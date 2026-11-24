@@ -1822,6 +1822,54 @@ class EKYSApp {
             badge: '🌟 23 Soru • Kapsamlı & Grafikli'
           },
           {
+            id: 'egitim_olcme_test_2_eb',
+            name: '📊 Ölçme ve Değerlendirme Testi 2',
+            icon: '📊',
+            desc: 'Dallanmış Ağaç, Ölçme Türleri, Hata, Korelasyon, Madde Analizi, Z-T Puanları ve Dağılım Grafikleri (12 Soru • Görselli & Çözümlü).',
+            filterKey: 'egitim_olcme_test_2',
+            badge: '🔥 YENİ • 12 Soru'
+          },
+          {
+            id: 'egitim_olcme_test_3_eb',
+            name: '📊 Ölçme ve Değerlendirme Testi 3',
+            icon: '📊',
+            desc: 'Ölçekler, Saçılım Diyagramları, Kutu Grafikleri (Box-Plot), Mod-Medyan ve Z-T Puanları (12 Soru • Görselli & Çözümlü).',
+            filterKey: 'egitim_olcme_test_3',
+            badge: '🔥 YENİ • 12 Soru'
+          },
+          {
+            id: 'egitim_olcme_test_4_eb',
+            name: '📊 Ölçme ve Değerlendirme Testi 4',
+            icon: '📊',
+            desc: 'Geçerlik-Güvenirlik, Madde Güçlüğü-Ayırt Edicilik, Normal Dağılım ve Çarpıklık Analizi (12 Soru • Görselli & Çözümlü).',
+            filterKey: 'egitim_olcme_test_4',
+            badge: '🔥 YENİ • 12 Soru'
+          },
+          {
+            id: 'egitim_guvenli_okul_kriz_1_eb',
+            name: '🛡️ Güvenli Okul, Akran Zorbalığı ve Kriz Yönetimi Testi (16 Soru)',
+            icon: '🛡️',
+            desc: 'Miles Örgüt Sağlığı, Zorbalıkta Dalga Etkisi ve Önleme, Doğal Karar Verme Modeli ve Acil Kriz Yönetim Aşamaları (16 Soru • Çözümlü).',
+            filterKey: 'egitim_guvenli_okul_kriz_1',
+            badge: '🛡️ 16 Soru • Konu Testi'
+          },
+          {
+            id: 'egitim_guvenli_okul_kriz_2_eb',
+            name: '🛡️ Güvenli Okul ve Kriz Yönetimi Testi 2',
+            icon: '🛡️',
+            desc: 'Örgüt Sağlığı, Akran Zorbalığı, Doğal Karar Verme, Kriz Ekibi ve Acil Durum Tahliye Yönetimi (16 Soru • Çözümlü).',
+            filterKey: 'egitim_guvenli_okul_kriz_2',
+            badge: '🔥 YENİ • 16 Soru'
+          },
+          {
+            id: 'egitim_guvenli_okul_kriz_3_eb',
+            name: '🛡️ Güvenli Okul ve Kriz Yönetimi Testi 3',
+            icon: '🛡️',
+            desc: 'Okul Güvenliği Politikaları, Çatışma Çözümü, Psikolojik İlk Yardım ve Kriz Sonrası İyileştirme (16 Soru • Çözümlü).',
+            filterKey: 'egitim_guvenli_okul_kriz_3',
+            badge: '🔥 YENİ • 16 Soru'
+          },
+          {
             id: 'egitim_prog_okur_eb',
             name: '🎯 Program Okuryazarlığı Testi',
             icon: '🎯',
@@ -2036,6 +2084,46 @@ class EKYSApp {
             badge: '🔥 YENİ • 16 Soru'
           },
           {
+            id: 'egitim_guvenli_okul_kriz_2',
+            name: '🛡️ Güvenli Okul ve Kriz Yönetimi Testi 2',
+            icon: '🛡️',
+            desc: 'Örgüt Sağlığı, Akran Zorbalığı, Doğal Karar Verme, Kriz Ekibi ve Acil Durum Tahliye Yönetimi (16 Soru • Çözümlü).',
+            filterKey: 'egitim_guvenli_okul_kriz_2',
+            badge: '🔥 YENİ • 16 Soru'
+          },
+          {
+            id: 'egitim_guvenli_okul_kriz_3',
+            name: '🛡️ Güvenli Okul ve Kriz Yönetimi Testi 3',
+            icon: '🛡️',
+            desc: 'Okul Güvenliği Politikaları, Çatışma Çözümü, Psikolojik İlk Yardım ve Kriz Sonrası İyileştirme (16 Soru • Çözümlü).',
+            filterKey: 'egitim_guvenli_okul_kriz_3',
+            badge: '🔥 YENİ • 16 Soru'
+          },
+          {
+            id: 'egitim_yonetimi_kuram_1',
+            name: '🏛️ Eğitim Yönetimi ve Denetimi Test 1: Örgüt Yapısı, İklim ve Süreçler',
+            icon: '🏛️',
+            desc: 'Örgütlenme İlkeleri, Etkililik-Verimlilik, Örgüt Kültürü, İklim, Sessizlik, Bağlılık ve Yönetim Süreçleri (17 Soru • Çözümlü).',
+            filterKey: 'egitim_yonetimi_kuram_1',
+            badge: '🔥 YENİ • 17 Soru • Test 1'
+          },
+          {
+            id: 'egitim_yonetimi_kuram_2',
+            name: '🏛️ Eğitim Yönetimi ve Denetimi Test 2: Karar Verme, Klasik-Neoklasik ve Motivasyon',
+            icon: '🏛️',
+            desc: 'Nominal Grup, Fayol, Weber Bürokrasi, X-Y Kuramı, Öz Yeterlik, Beklenti, Herzberg ve Adams Eşitlik (17 Soru • Çözümlü).',
+            filterKey: 'egitim_yonetimi_kuram_2',
+            badge: '🔥 YENİ • 17 Soru • Test 2'
+          },
+          {
+            id: 'egitim_yonetimi_kuram_3',
+            name: '🏛️ Eğitim Yönetimi ve Denetimi Test 3: Modern Kuramlar ve Eğitim Denetimi',
+            icon: '🏛️',
+            desc: 'Sistem, Durumsallık, Sibernetik, Sosyal Ağ, Bilimsel-Klinik-Sanatsal-Gelişimsel ve Farklılaştırılmış Denetim (18 Soru • Çözümlü).',
+            filterKey: 'egitim_yonetimi_kuram_3',
+            badge: '🔥 YENİ • 18 Soru • Test 3'
+          },
+          {
             id: 'ekys_2025_yonetim',
             name: '2025 EKYS Eğitim Yönetimi Çıkmış Soruları',
             icon: '📜',
@@ -2144,14 +2232,6 @@ class EKYSApp {
             desc: '05. TYMM - Eğitim Bilimleri Soru Çözümü PDF (Soru 1-25): Öğrenci Profili, Beceriler, Eğilimler, Okul Temelli Planlama ve Farklılaştırılmış Öğretim (25 Soru • A-E Çözümlü).',
             filterKey: 'egitim_tymm_6',
             badge: '🌱 25 Soru • Test 6'
-          },
-          {
-            id: 'egitim_tymm_05_tamami',
-            name: '🔥 05. TYMM - Eğitim Bilimleri Soru Çözümü Tamamı (40 Soru Tek Test)',
-            icon: '🔥',
-            desc: '05. TYMM - Eğitim Bilimleri (Soru Çözümü) PDF dosyasındaki 40 sorunun tamamı (Soru 1-25 TYMM + Soru 26-40 Eğitim Bilimleri & Ölçme-Değerlendirme • A-E Çözümlü).',
-            filterKey: 'tymm_05_40_soru',
-            badge: '🔥 40 Soru • Tamamı'
           },
           {
             id: 'maarif_2026',
@@ -2407,6 +2487,94 @@ class EKYSApp {
             desc: '2027 Anayasa 6. Test PDF dosyasındaki 47 sorunun tamamı ve 4 bölümlü pedagojik çözümleri.',
             filterKey: 'anayasa_2027_test_6_tam',
             badge: '🔥 YENİ • 47 Soru Tamamı'
+          },
+          {
+            id: 'anayasa_2027_test_7_1',
+            name: '⚖️ 1982 Anayasası Test 7.1: Cumhurbaşkanlığı, Seçimi ve Yürütme Yetkisi',
+            icon: '🆕',
+            desc: 'Cumhurbaşkanı Seçilme Yeterliliği, Vekâlet, OHAL, MGK, DDK ve Yönetmelikler (21 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_7_1',
+            badge: '🔥 YENİ • 21 Soru • Test 7.1'
+          },
+          {
+            id: 'anayasa_2027_test_7_2',
+            name: '⚖️ 1982 Anayasası Test 7.2: Olağanüstü Hâl, CBK, Bakanlıklar ve Bağlı Kurumlar',
+            icon: '🆕',
+            desc: 'Başkomutanlık, Bütçe, CBK Rejimi, Bakanlıklar, Üst Kademe Atamaları ve Bağlı Kuruluşlar (20 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_7_2',
+            badge: '🔥 YENİ • 20 Soru • Test 7.2'
+          },
+          {
+            id: 'anayasa_2027_test_7_3',
+            name: '⚖️ 1982 Anayasası Test 7.3: MGK, DDK, Yüce Divan ve Yürütme İşlemleri',
+            icon: '🆕',
+            desc: 'Yüce Divan Süreci, MGK, DDK, Yasama-Yürütme İşlemleri ve Meclis İçi/Dışı Atamalar (20 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_7_3',
+            badge: '🔥 YENİ • 20 Soru • Test 7.3'
+          },
+          {
+            id: 'anayasa_2027_test_7_tam',
+            name: '🔥 1982 Anayasası 7. Test Tamamı: Yürütme, CBK, MGK ve DDK (61 Soru)',
+            icon: '⚖️',
+            desc: '2027 Anayasa 7. Test PDF dosyasındaki sorular ve ek DDK sorusuyla 61 sorunun tamamı ve şık bazlı pedagojik çözümleri.',
+            filterKey: 'anayasa_2027_test_7_tam',
+            badge: '🔥 YENİ • 61 Soru Tamamı'
+          },
+          {
+            id: 'anayasa_2027_test_8_1',
+            name: '⚖️ 1982 Anayasası Test 8.1: Yargının Bağımsızlığı ve Yargı Kolları',
+            icon: '🆕',
+            desc: 'Yargı Yetkisi, Hâkimlik-Savcılık Teminatı, Adli/İdari Yargı ve Uyuşmazlık Mahkemesi (15 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_8_1',
+            badge: '🔥 YENİ • 15 Soru • Test 8.1'
+          },
+          {
+            id: 'anayasa_2027_test_8_2',
+            name: '⚖️ 1982 Anayasası Test 8.2: Anayasa Mahkemesinin Yapısı ve Bireysel Başvuru',
+            icon: '🆕',
+            desc: 'AYM Üye Seçimi (15 Üye), Görev Süresi, Bölümler ve Bireysel Başvuru Usulü (15 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_8_2',
+            badge: '🔥 YENİ • 15 Soru • Test 8.2'
+          },
+          {
+            id: 'anayasa_2027_test_8_3',
+            name: '⚖️ 1982 Anayasası Test 8.3: Anayasa Değişikliği Usulü',
+            icon: '🆕',
+            desc: 'Teklif ve Kabul Çoğunlukları (200/360/400), Serinleme Süresi, Halkoylaması ve Şekil Denetimi (15 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_8_3',
+            badge: '🔥 YENİ • 15 Soru • Test 8.3'
+          },
+          {
+            id: 'anayasa_2027_test_8_4',
+            name: '⚖️ 1982 Anayasası Test 8.4: Soyut ve Somut Norm Denetimi',
+            icon: '🆕',
+            desc: 'İptal Davası (10/60 Gün), İtiraz Yolu (5 Ay / 10 Yıl) ve Esas/Şekil Denetimi Farkları (15 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_8_4',
+            badge: '🔥 YENİ • 15 Soru • Test 8.4'
+          },
+          {
+            id: 'anayasa_2027_test_8_5',
+            name: '⚖️ 1982 Anayasası Test 8.5: Yüce Divan ve Anayasa Mahkemesi Kararları',
+            icon: '🆕',
+            desc: 'Yüce Divanda Yargılananlar, Yeniden İnceleme, Siyasi Parti Kapatma ve AYM Kararlarının Etkisi (15 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_8_5',
+            badge: '🔥 YENİ • 15 Soru • Test 8.5'
+          },
+          {
+            id: 'anayasa_2027_test_8_6',
+            name: '⚖️ 1982 Anayasası Test 8.6: Yüksek Mahkemeler ve Sayıştay',
+            icon: '🆕',
+            desc: 'Yargıtay, Danıştay, Uyuşmazlık Mahkemesi ve Sayıştayın Yapısı ile Görevleri (15 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_8_6',
+            badge: '🔥 YENİ • 15 Soru • Test 8.6'
+          },
+          {
+            id: 'anayasa_2027_test_8_7',
+            name: '⚖️ 1982 Anayasası Test 8.7: Hâkimler ve Savcılar Kurulu (HSK) ve Yargı Denetimi',
+            icon: '🆕',
+            desc: 'HSK Yapısı (13 Üye), Yargı Yolu Kapalı İşlemler, YAŞ Kararları ve İnkılap Kanunları (10 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_8_7',
+            badge: '🔥 YENİ • 10 Soru • Test 8.7'
           },
           {
             id: 'ekys_2026_mevzuat_anayasa',
@@ -2680,8 +2848,32 @@ class EKYSApp {
       'mevzuat-4688-subtopics': {
         parentKey: 'mevzuat',
         title: '🤝 4688 Sayılı Kamu Görevlileri Sendikaları Testleri',
-        desc: '4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu çıkmış soruları:',
+        desc: '4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu pekiştirme ve çıkmış soruları:',
         items: [
+          {
+            id: 'mevzuat_4688_peki_1',
+            name: '🤝 4688 Sayılı Kanun Pekiştirme Testi 1 (18 Soru)',
+            icon: '🤝',
+            desc: 'Üyelik, Sendika Yasakları, 11 Hizmet Kolu, Kuruluş, Zorunlu Organlar ve Genel Kurul (Soru 1–18 • A-E Çözümlü).',
+            filterKey: 'mevzuat_4688_peki_1',
+            badge: '🔥 18 Soru • Test 1'
+          },
+          {
+            id: 'mevzuat_4688_peki_2',
+            name: '🤝 4688 Sayılı Kanun Pekiştirme Testi 2 (16 Soru)',
+            icon: '🤝',
+            desc: 'Yönetim/Denetim/Disiplin Kurulları, Çekilme, Gelir-Gider, 15 Mayıs, Hakem Kurulu ve İzin Süreleri (Soru 19–34 • A-E Çözümlü).',
+            filterKey: 'mevzuat_4688_peki_2',
+            badge: '🔥 16 Soru • Test 2'
+          },
+          {
+            id: 'mevzuat_4688_peki_3',
+            name: '🤝 4688 Sayılı Kanun Pekiştirme Testi 3 (16 Soru)',
+            icon: '🤝',
+            desc: 'Genel Kurul, Hakem Kurulu Yeter Sayısı, Delege/Şube/Temsilci Sayıları, Kapatma ve Süreler (Soru 35–50 • A-E Çözümlü).',
+            filterKey: 'mevzuat_4688_peki_3',
+            badge: '🔥 16 Soru • Test 3'
+          },
           {
             id: 'ekys_2026_mevzuat_4688',
             name: '2026 EKYS 4688 Çıkmış Soruları',
@@ -2996,6 +3188,30 @@ class EKYSApp {
             badge: '🌟 15 Soru • Yeni Test'
           },
           {
+            id: 'egitim_olcme_test_2',
+            name: '📊 Ölçme ve Değerlendirme Testi 2',
+            icon: '📊',
+            desc: 'Dallanmış Ağaç, Ölçme Türleri, Hata, Korelasyon, Madde Analizi, Z-T Puanları ve Dağılım Grafikleri (12 Soru • Görselli & Çözümlü).',
+            filterKey: 'egitim_olcme_test_2',
+            badge: '🔥 YENİ • 12 Soru'
+          },
+          {
+            id: 'egitim_olcme_test_3',
+            name: '📊 Ölçme ve Değerlendirme Testi 3',
+            icon: '📊',
+            desc: 'Ölçekler, Saçılım Diyagramları, Kutu Grafikleri (Box-Plot), Mod-Medyan ve Z-T Puanları (12 Soru • Görselli & Çözümlü).',
+            filterKey: 'egitim_olcme_test_3',
+            badge: '🔥 YENİ • 12 Soru'
+          },
+          {
+            id: 'egitim_olcme_test_4',
+            name: '📊 Ölçme ve Değerlendirme Testi 4',
+            icon: '📊',
+            desc: 'Geçerlik-Güvenirlik, Madde Güçlüğü-Ayırt Edicilik, Normal Dağılım ve Çarpıklık Analizi (12 Soru • Görselli & Çözümlü).',
+            filterKey: 'egitim_olcme_test_4',
+            badge: '🔥 YENİ • 12 Soru'
+          },
+          {
             id: 'egitim_prog_okur',
             name: '🎯 Program Okuryazarlığı Testi',
             icon: '🎯',
@@ -3122,6 +3338,54 @@ class EKYSApp {
             desc: 'Yenilenmiş Bloom Taksonomisi (Bilişsel Süreç & Bilgi Boyutu), Duyuşsal ve Devinişsel Alan (15 Soru • 2. Video).',
             filterKey: 'egitim_video_test_8',
             badge: '15 Soru • Video Test 8'
+          },
+          {
+            id: 'egitim_guvenli_okul_kriz_1_card',
+            name: '🛡️ Güvenli Okul, Akran Zorbalığı ve Kriz Yönetimi Testi (16 Soru)',
+            icon: '🛡️',
+            desc: 'Miles Örgüt Sağlığı, Zorbalıkta Dalga Etkisi ve Önleme, Doğal Karar Verme Modeli ve Acil Kriz Yönetim Aşamaları (16 Soru • Çözümlü).',
+            filterKey: 'egitim_guvenli_okul_kriz_1',
+            badge: '🛡️ 16 Soru • Konu Testi'
+          },
+          {
+            id: 'egitim_guvenli_okul_kriz_2_card',
+            name: '🛡️ Güvenli Okul ve Kriz Yönetimi Testi 2',
+            icon: '🛡️',
+            desc: 'Örgüt Sağlığı, Akran Zorbalığı, Doğal Karar Verme, Kriz Ekibi ve Acil Durum Tahliye Yönetimi (16 Soru • Çözümlü).',
+            filterKey: 'egitim_guvenli_okul_kriz_2',
+            badge: '🔥 YENİ • 16 Soru'
+          },
+          {
+            id: 'egitim_guvenli_okul_kriz_3_card',
+            name: '🛡️ Güvenli Okul ve Kriz Yönetimi Testi 3',
+            icon: '🛡️',
+            desc: 'Okul Güvenliği Politikaları, Çatışma Çözümü, Psikolojik İlk Yardım ve Kriz Sonrası İyileştirme (16 Soru • Çözümlü).',
+            filterKey: 'egitim_guvenli_okul_kriz_3',
+            badge: '🔥 YENİ • 16 Soru'
+          },
+          {
+            id: 'egitim_yonetimi_kuram_1_card',
+            name: '🏛️ Eğitim Yönetimi ve Denetimi Test 1: Örgüt Yapısı, İklim ve Süreçler',
+            icon: '🏛️',
+            desc: 'Örgütlenme İlkeleri, Etkililik-Verimlilik, Örgüt Kültürü, İklim, Sessizlik, Bağlılık ve Yönetim Süreçleri (17 Soru • Çözümlü).',
+            filterKey: 'egitim_yonetimi_kuram_1',
+            badge: '🔥 YENİ • 17 Soru • Test 1'
+          },
+          {
+            id: 'egitim_yonetimi_kuram_2_card',
+            name: '🏛️ Eğitim Yönetimi ve Denetimi Test 2: Karar Verme, Klasik-Neoklasik ve Motivasyon',
+            icon: '🏛️',
+            desc: 'Nominal Grup, Fayol, Weber Bürokrasi, X-Y Kuramı, Öz Yeterlik, Beklenti, Herzberg ve Adams Eşitlik (17 Soru • Çözümlü).',
+            filterKey: 'egitim_yonetimi_kuram_2',
+            badge: '🔥 YENİ • 17 Soru • Test 2'
+          },
+          {
+            id: 'egitim_yonetimi_kuram_3_card',
+            name: '🏛️ Eğitim Yönetimi ve Denetimi Test 3: Modern Kuramlar ve Eğitim Denetimi',
+            icon: '🏛️',
+            desc: 'Sistem, Durumsallık, Sibernetik, Sosyal Ağ, Bilimsel-Klinik-Sanatsal-Gelişimsel ve Farklılaştırılmış Denetim (18 Soru • Çözümlü).',
+            filterKey: 'egitim_yonetimi_kuram_3',
+            badge: '🔥 YENİ • 18 Soru • Test 3'
           },
           {
             id: 'ekys_2026_egitim_card',
@@ -3373,9 +3637,6 @@ class EKYSApp {
       if (filterKey === 'egitim_tymm_4' || filterKey === 'tymm_4') return (q.testId === 'egitim_tymm_4' || tId === 'egitim_tymm_4');
       if (filterKey === 'egitim_tymm_5' || filterKey === 'tymm_5') return (q.testId === 'egitim_tymm_5' || tId === 'egitim_tymm_5');
       if (filterKey === 'egitim_tymm_6' || filterKey === 'tymm_6') return (q.testId === 'egitim_tymm_6' || tId === 'egitim_tymm_6');
-      if (filterKey === 'tymm_05_40_soru') {
-        return (q.testId === 'egitim_tymm_6' || tId === 'egitim_tymm_6' || q.testId === 'egitim_oyt_olcme_karma_7' || tId === 'egitim_oyt_olcme_karma_7');
-      }
       if (filterKey === 'egitim_tymm_tum' || filterKey === 'tymm_all') {
         return q.testId === 'egitim_tymm_1' || q.testId === 'egitim_tymm_2' || q.testId === 'egitim_tymm_3' || q.testId === 'egitim_tymm_4' || q.testId === 'egitim_tymm_5' || q.testId === 'egitim_tymm_6' || (q.testId && q.testId.startsWith('egitim_tymm_'));
       }
@@ -3391,6 +3652,17 @@ class EKYSApp {
       if (filterKey === 'anayasa_2027_test_6_1' || filterKey === 'anayasa_2027_6_1') return q.testId === 'anayasa_2027_test_6_1';
       if (filterKey === 'anayasa_2027_test_6_2' || filterKey === 'anayasa_2027_6_2') return q.testId === 'anayasa_2027_test_6_2';
       if (filterKey === 'anayasa_2027_test_6_tam' || filterKey === 'anayasa_2027_6_tam') return (q.testId === 'anayasa_2027_test_6_1' || q.testId === 'anayasa_2027_test_6_2');
+      if (filterKey === 'anayasa_2027_test_7_1' || filterKey === 'anayasa_2027_7_1') return q.testId === 'anayasa_2027_test_7_1';
+      if (filterKey === 'anayasa_2027_test_7_2' || filterKey === 'anayasa_2027_7_2') return q.testId === 'anayasa_2027_test_7_2';
+      if (filterKey === 'anayasa_2027_test_7_3' || filterKey === 'anayasa_2027_7_3') return q.testId === 'anayasa_2027_test_7_3';
+      if (filterKey === 'anayasa_2027_test_7_tam' || filterKey === 'anayasa_2027_7_tam') return (q.testId === 'anayasa_2027_test_7_1' || q.testId === 'anayasa_2027_test_7_2' || q.testId === 'anayasa_2027_test_7_3');
+      if (filterKey === 'anayasa_2027_test_8_1' || filterKey === 'anayasa_2027_8_1') return q.testId === 'anayasa_2027_test_8_1';
+      if (filterKey === 'anayasa_2027_test_8_2' || filterKey === 'anayasa_2027_8_2') return q.testId === 'anayasa_2027_test_8_2';
+      if (filterKey === 'anayasa_2027_test_8_3' || filterKey === 'anayasa_2027_8_3') return q.testId === 'anayasa_2027_test_8_3';
+      if (filterKey === 'anayasa_2027_test_8_4' || filterKey === 'anayasa_2027_8_4') return q.testId === 'anayasa_2027_test_8_4';
+      if (filterKey === 'anayasa_2027_test_8_5' || filterKey === 'anayasa_2027_8_5') return q.testId === 'anayasa_2027_test_8_5';
+      if (filterKey === 'anayasa_2027_test_8_6' || filterKey === 'anayasa_2027_8_6') return q.testId === 'anayasa_2027_test_8_6';
+      if (filterKey === 'anayasa_2027_test_8_7' || filterKey === 'anayasa_2027_8_7') return q.testId === 'anayasa_2027_test_8_7';
       if (filterKey === 'mevzuat_1cbk_t1') return q.testId === 'mevzuat_1cbk_t1';
       if (filterKey === 'mevzuat_1cbk_t2') return q.testId === 'mevzuat_1cbk_t2';
       if (filterKey === 'mevzuat_1cbk_t3') return q.testId === 'mevzuat_1cbk_t3';
@@ -3398,7 +3670,15 @@ class EKYSApp {
       if (filterKey === 'mevzuat_1cbk_t4_1') return q.testId === 'mevzuat_1cbk_t4_1';
       if (filterKey === 'mevzuat_1cbk_t4_2') return q.testId === 'mevzuat_1cbk_t4_2';
       if (filterKey === 'mevzuat_1cbk_t4_tam') return (q.testId === 'mevzuat_1cbk_t4_1' || q.testId === 'mevzuat_1cbk_t4_2');
+      if (filterKey === 'mevzuat_4688_peki_1') return q.testId === 'mevzuat_4688_peki_1';
+      if (filterKey === 'mevzuat_4688_peki_2') return q.testId === 'mevzuat_4688_peki_2';
+      if (filterKey === 'mevzuat_4688_peki_3') return q.testId === 'mevzuat_4688_peki_3';
       if (filterKey === 'egitim_guvenli_okul_kriz_1' || filterKey === 'guvenli_okul_1') return q.testId === 'egitim_guvenli_okul_kriz_1';
+      if (filterKey === 'egitim_guvenli_okul_kriz_2') return q.testId === 'egitim_guvenli_okul_kriz_2';
+      if (filterKey === 'egitim_guvenli_okul_kriz_3') return q.testId === 'egitim_guvenli_okul_kriz_3';
+      if (filterKey === 'egitim_yonetimi_kuram_1') return q.testId === 'egitim_yonetimi_kuram_1';
+      if (filterKey === 'egitim_yonetimi_kuram_2') return q.testId === 'egitim_yonetimi_kuram_2';
+      if (filterKey === 'egitim_yonetimi_kuram_3') return q.testId === 'egitim_yonetimi_kuram_3';
       if (filterKey === 'egitim_video_test_1') return (q.testId === 'egitim_video_test_1' || tId === 'egitim_video_test_1');
       if (filterKey === 'egitim_video_test_2') return (q.testId === 'egitim_video_test_2' || tId === 'egitim_video_test_2');
       if (filterKey === 'egitim_video_test_3') return (q.testId === 'egitim_video_test_3' || tId === 'egitim_video_test_3');
@@ -3433,6 +3713,9 @@ class EKYSApp {
       if (filterKey === 'egitim_olcme_test_1' || filterKey === 'egitim_olcme_1' || filterKey === 'olcme_test_1') {
         return (q.testId === 'egitim_olcme_test_1' || tId === 'egitim_olcme_test_1');
       }
+      if (filterKey === 'egitim_olcme_test_2') return q.testId === 'egitim_olcme_test_2';
+      if (filterKey === 'egitim_olcme_test_3') return q.testId === 'egitim_olcme_test_3';
+      if (filterKey === 'egitim_olcme_test_4') return q.testId === 'egitim_olcme_test_4';
       if (filterKey === 'egitim_olcme_ders_5' || filterKey === 'olcme_ders_5') {
         return (q.testId === 'egitim_olcme_ders_5' || tId === 'egitim_olcme_ders_5');
       }
@@ -3842,7 +4125,7 @@ class EKYSApp {
           const subTestRate = subTotalTests > 0 ? Math.min(100, Math.round((subSolvedCount / subTotalTests) * 100)) : 0;
 
           return `
-            <div class="card" style="border: 1px solid var(--border-active); background: rgba(30, 41, 59, 0.85); display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; transition: all 0.2s;" onclick="app.openSubTopicModal('${item.targetSubtopic}')" onmouseover="this.style.borderColor='#6366f1'; this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border-active)'; this.style.transform='none'">
+            <div class="card subtopic-test-card" style="border: 1px solid var(--border-active); background: var(--bg-card); display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; transition: all 0.2s;" onclick="app.openSubTopicModal('${item.targetSubtopic}')" onmouseover="this.style.borderColor='#6366f1'; this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='var(--border-active)'; this.style.transform='none'">
               <div>
                 <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px;">
                   <span style="font-size: 30px;">${item.icon}</span>
@@ -3850,21 +4133,21 @@ class EKYSApp {
                     <span class="badge badge-info" style="font-size: 0.72rem; font-weight: 700;">
                       ${qCount > 0 ? qCount + ' Soru Mevcut' : 'Testler Hazır'}
                     </span>
-                    <span class="badge" style="background: rgba(99, 102, 241, 0.2); color: #a5b4fc; font-size: 0.72rem;">
+                    <span class="badge test-tag-badge" style="background: rgba(99, 102, 241, 0.2); color: #a5b4fc; font-size: 0.72rem;">
                       ${item.badge}
                     </span>
                   </div>
                 </div>
-                <h3 style="font-size: 1.08rem; font-weight: 700; margin-bottom: 6px; color: #ffffff;">${item.name}</h3>
+                <h3 style="font-size: 1.08rem; font-weight: 700; margin-bottom: 6px; color: var(--text-primary);">${item.name}</h3>
                 <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.4; margin-bottom: 14px;">
                   ${item.desc}
                 </p>
 
                 <!-- Sadece Test Çözülme Oranı (Üst Kart) -->
-                <div style="margin-bottom: 14px; background: rgba(0,0,0,0.25); padding: 10px 12px; border-radius: 8px;">
+                <div class="test-progress-box" style="margin-bottom: 14px; padding: 10px 12px; border-radius: 8px;">
                   <div style="display: flex; justify-content: space-between; font-size: 0.8rem; font-weight: 700; margin-bottom: 5px;">
-                    <span style="color: #cbd5e1;">📋 Test Çözülme Oranı:</span>
-                    <span style="color: #38bdf8;">%${subTestRate} (${subSolvedCount}/${subTotalTests} Test)</span>
+                    <span style="color: var(--text-secondary);">📋 Test Çözülme Oranı:</span>
+                    <span style="color: #0284c7;">%${subTestRate} (${subSolvedCount}/${subTotalTests} Test)</span>
                   </div>
                   <div class="progress-bar" style="height: 6px;">
                     <div class="progress-fill" style="width: ${subTestRate}%; background: linear-gradient(90deg, #0ea5e9, #38bdf8);"></div>
@@ -3882,7 +4165,7 @@ class EKYSApp {
 
         // Bireysel / Tekil Çözülen Test Kartı (Başarı Oranı burada görünür)
         return `
-          <div class="card" style="border: 1px solid var(--border-active); background: rgba(30, 41, 59, 0.85); display: flex; flex-direction: column; justify-content: space-between;">
+          <div class="card subtopic-test-card" style="border: 1px solid var(--border-active); background: var(--bg-card); display: flex; flex-direction: column; justify-content: space-between;">
             <div>
               <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px;">
                 <span style="font-size: 30px;">${item.icon}</span>
@@ -3891,20 +4174,20 @@ class EKYSApp {
                     ${qCount > 0 ? qCount + ' Soru' : 'Test Hazır'}
                   </span>
                   ${item.badge && item.badge !== (qCount + ' Soru') && !item.badge.endsWith(' Soru') ? `
-                  <span class="badge" style="background: rgba(99, 102, 241, 0.2); color: #a5b4fc; font-size: 0.72rem;">
+                  <span class="badge test-tag-badge" style="background: rgba(99, 102, 241, 0.2); color: #a5b4fc; font-size: 0.72rem;">
                     ${item.badge}
                   </span>` : ''}
                 </div>
               </div>
-              <h3 style="font-size: 1.08rem; font-weight: 700; margin-bottom: 6px; color: #ffffff;">${item.name}</h3>
+              <h3 style="font-size: 1.08rem; font-weight: 700; margin-bottom: 6px; color: var(--text-primary);">${item.name}</h3>
               <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.4; margin-bottom: 12px;">
                 ${item.desc}
               </p>
 
               <!-- Çözülen Testin Başarı Oranı -->
-              <div style="margin-bottom: 14px; background: rgba(0,0,0,0.25); padding: 10px 12px; border-radius: 8px;">
+              <div class="test-progress-box" style="margin-bottom: 14px; padding: 10px 12px; border-radius: 8px;">
                 <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; font-weight: 700; margin-bottom: 5px;">
-                  <span style="color: #cbd5e1;">🎯 En Yüksek Başarı:</span>
+                  <span style="color: var(--text-secondary);">🎯 En Yüksek Başarı:</span>
                   <span style="color: ${bestAttempt ? (itemAccuracy >= 70 ? '#34d399' : itemAccuracy >= 50 ? '#fbbf24' : '#f87171') : '#94a3b8'};">
                     ${bestAttempt ? `%${itemAccuracy} (${itemCorrect}D / ${itemWrong}Y)` : 'Henüz Çözülmedi'}
                   </span>
@@ -4420,7 +4703,7 @@ class EKYSApp {
     const imgBox = document.getElementById('quiz-image-box');
     const imgEl = document.getElementById('quiz-q-image');
     if ((q.hasImage || q.image) && q.image) {
-      const cacheBust = 'v=210.0';
+      const cacheBust = 'v=322.0';
       const imgSrc = q.image.includes('?') ? q.image : `${q.image}?${cacheBust}`;
       if (imgEl) imgEl.src = imgSrc;
       if (imgBox) imgBox.style.display = 'block';
@@ -4528,7 +4811,7 @@ class EKYSApp {
       const optLabel = hasCustomText ? opt.text.trim() : `Seçenek (${opt.key})`;
 
       return `
-        <div class="option-item ${statusClass}" onclick="app.handleOptionClick('${opt.key}')" title="Şık ${opt.key}">
+        <div class="option-item ${statusClass}" data-key="${opt.key}" onclick="app.handleOptionClick('${opt.key}')" title="Şık ${opt.key}">
           <div class="option-key">${opt.key}</div>
           <div class="option-text">${optLabel}</div>
           <button class="option-strike-btn" onclick="event.stopPropagation(); app.toggleStrikeOption('${opt.key}')" title="Bu şıkkı ele (üstünü çiz)">
@@ -4543,7 +4826,7 @@ class EKYSApp {
     const expText = document.getElementById('quiz-explanation-text');
     if (expBox) {
       if (isAnswered && q.explanation && q.explanation.trim() && this.activeQuiz.mode === 'practice') {
-        if (expText) expText.innerHTML = q.explanation.replace(/\n/g, '<br>');
+        if (expText) expText.innerHTML = this.formatExplanationHTML(q.explanation, { question: q, userAnswer });
         expBox.style.display = 'block';
       } else {
         expBox.style.display = 'none';
@@ -4558,6 +4841,179 @@ class EKYSApp {
     const nextBtn = document.getElementById('btn-quiz-next');
     if (prevBtn) prevBtn.disabled = (curIdx === 0);
     if (nextBtn) nextBtn.textContent = (curIdx === totalQ - 1) ? '🏁 Sınavı Bitir' : 'Sonraki Soru ➡️';
+  }
+
+  formatExplanationHTML(rawHtml, context = null) {
+    if (!rawHtml) return '';
+    let html = String(rawHtml).replace(/\r\n/g, '\n').replace(/\n/g, '<br>');
+
+    // 1. Üstteki "✅ Doğru Cevap: ..." satırını belirgin özet şeridine al
+    html = html.replace(
+      /^(\s*✅\s*<strong>\s*Doğru Cevap[^<]*<\/strong>[^<]*?)(?:<br>\s*)+/i,
+      '<div class="exp-answer-banner">$1</div>'
+    );
+
+    // 2. Bölüm başlıklarını sınıflandır ve (Doğru)/(Yanlış ❌) rozetlerini renklendir
+    html = html.replace(/<strong>([\s\S]*?)<\/strong>/gi, (full, inner) => {
+      const low = inner.toLocaleLowerCase('tr-TR');
+      if (low.includes('doğru cevap') && !low.includes('(')) return `<strong class="exp-h-correct">${inner}</strong>`;
+      if (low.includes('kanun hükmü') || low.includes('mevzuat') || low.includes('anayasası') || low.includes('koordinat') || low.includes('dayanak')) {
+        return `<strong class="exp-h-law">${inner}</strong>`;
+      }
+      if (low.includes('çözüm') || low.includes('analiz') || low.includes('seçenekler') || low.includes('neden yanlıştır')) {
+        return `<strong class="exp-h-analysis">${inner}</strong>`;
+      }
+      if (low.includes('tüyosu') || low.includes('püf nokta') || low.includes('sınav notu')) {
+        return `<strong class="exp-h-tip">${inner}</strong>`;
+      }
+      let styledInner = inner
+        .replace(/(\((?:Yanlış(?:\s*❌)?|Zorunlu Değildir(?:\s*❌)?|Yer Almaz(?:\s*❌)?|Görevi Değildir(?:\s*❌)?|Yanlış Bilgi|Doğru Cevap ✔️\s*-\s*Yanlış Bilgi)\))/g, '<span class="exp-err">$1</span>')
+        .replace(/(\((?:Doğru(?:\s*✔️)?|Doğru Cevap(?:\s*✔️)?|Doğru Bilgi)\))/g, '<span class="exp-ok">$1</span>');
+      return `<strong>${styledInner}</strong>`;
+    });
+
+    // 3. 💡 Sınav Tüyosu satırını özel altın kutuya al
+    html = html.replace(/(?:<br>\s*)*💡\s*(<strong class="exp-h-tip">[\s\S]*)$/i, '<div class="exp-tip-block">💡 $1</div>');
+
+    // 4. Birleşik metin duvarlarını aç:
+    //    (a) ": A ...; B ...; C ..." şeklindeki hesaplama/karşılaştırma zincirlerini alt alta listeye çevir
+    const applyOutsideTags = (input, fn) => {
+      const chunks = input.split(/(<[^>]+>)/g);
+      let inList = 0;
+      for (let i = 0; i < chunks.length; i++) {
+        const c = chunks[i];
+        if (c.startsWith('<')) {
+          if (/^<ul\b/i.test(c)) inList++;
+          else if (/^<\/ul>/i.test(c) && inList > 0) inList--;
+          continue;
+        }
+        chunks[i] = fn(c, inList > 0);
+      }
+      return chunks.join('');
+    };
+
+    html = applyOutsideTags(html, (txt, insideUl) => {
+      if (insideUl || txt.length < 40) return txt;
+      // 2 veya daha fazla noktalı virgül içeren ": item1; item2; item3." bloğunu alt alta listeye dönüştür
+      return txt.replace(/:\s*([^.;]+(?:;\s*[^.;]+){2,})\./g, (match, listBody) => {
+        const items = listBody.split(/;\s*/).map(s => s.trim()).filter(Boolean);
+        if (items.length < 3) return match;
+        return `:<ul class="exp-calc-list">${items.map(it => `<li>${it}</li>`).join('')}</ul>`;
+      });
+    });
+
+    //    (b) Uzun düz paragrafları kısaltmaları bozmadan cümle sonlarından alt alta adımlara böl
+    const ABBREV_RE = /^(?:\d+|I{1,3}|IV|V|m|md|mad|vb|vd|vs|st|dr|prof|bkz|örn|ör|no|say|şb|madde)$/i;
+    html = applyOutsideTags(html, (txt, insideUl) => {
+      if (insideUl) return txt;
+      let out = txt;
+      // Satır içi Romen rakamlı öncülleri (I., II., III.) ve şık analizlerini (A), B), C)) yeni satıra al
+      out = out.replace(/(\.\s+)((?:I{1,3}|IV|V)\.\s+)/g, '$1<span class="exp-break"></span><span class="exp-step-badge">$2</span>');
+      out = out.replace(/(\.\s+)([A-E]\)\s+)/g, '$1<span class="exp-break"></span><span class="exp-step-badge">$2</span>');
+
+      // 110 karakterden uzun düz paragrafları cümle sonlarından (. + Büyük Harf) satır başına böl
+      if (out.length > 110) {
+        const sentences = [];
+        let lastIdx = 0;
+        const sentRe = /([^\s<>]+)\.\s+(?=[A-ZÇĞİÖŞÜ])/g;
+        let m;
+        while ((m = sentRe.exec(out)) !== null) {
+          const prevToken = m[1].replace(/^[("'«]+/, '');
+          if (ABBREV_RE.test(prevToken) || /\d$/.test(prevToken)) {
+            continue;
+          }
+          const cutPos = m.index + m[1].length + 1; // nokta dahil
+          const chunk = out.slice(lastIdx, cutPos).trim();
+          if (chunk) sentences.push(chunk);
+          lastIdx = m.index + m[0].length;
+        }
+        const tail = out.slice(lastIdx).trim();
+        if (tail) sentences.push(tail);
+        if (sentences.length >= 2) {
+          out = sentences.map(s => `<div class="exp-step-item">${s}</div>`).join('');
+        }
+      }
+      return out;
+    });
+
+    // 5. Yalnızca HTML tag'leri dışındaki düz metin parçalarında anlam odaklı renklendirme yap
+    const highlightText = (input, regex, replacer) => {
+      const parts = input.split(/(<[^>]+>)/g);
+      let skipDepth = 0;
+      for (let i = 0; i < parts.length; i++) {
+        const p = parts[i];
+        if (p.startsWith('<')) {
+          if (/^<span\b/i.test(p)) skipDepth++;
+          else if (/^<\/span>/i.test(p) && skipDepth > 0) skipDepth--;
+          continue;
+        }
+        if (skipDepth > 0) continue;
+        parts[i] = p.replace(regex, replacer);
+      }
+      return parts.join('');
+    };
+
+    // (a) Formüller ve aritmetik eşitlikler (Mod = ..., f = 7, 3 + 7 + 7 + 5 + 3 = 25, (25 + 1) / 2 = 13, Z = ...)
+    html = highlightText(
+      html,
+      /(\b(?:Mod|Medyan|Ortalama|Z|T|p|D|r|s|s²|f|N|X)\s*=\s*(?:[^.;,<>()]+|\([^()]*\))+)/g,
+      '<span class="exp-formula">$1</span>'
+    );
+    html = highlightText(
+      html,
+      /((?:\(\s*\d+(?:[,.]\d+)?(?:\s*[+\-−×*/÷]\s*\d+(?:[,.]\d+)?)+\s*\)|\d+(?:[,.]\d+)?)(?:\s*[+\-−×*/÷]\s*(?:\([^()]+\)|\d+(?:[,.]\d+)?))+\s*=\s*[+−\-]?\d+(?:[,.]\d+)?)/g,
+      '<span class="exp-formula">$1</span>'
+    );
+    // (b) Adım başı anahtar kavram vurgusu
+    html = highlightText(
+      html,
+      /(^|\s)((?:Sınıf mevcudu|Mod \(tepe değeri\)|Medyan \(ortanca\)|Aritmetik ortalama|Yığılmalı frekanslar|Standart sapma|Varyans|Güçlük indeksi|Ayırt edicilik indeksi|Korelasyon katsayısı|İlk önermede|Üst kutuda|Alt kutuda|Sonuç olarak|Bu nedenle|Buna göre|Dolayısıyla|Özetle))\b/g,
+      '$1<span class="exp-lead">$2</span>'
+    );
+    // (c) Doğru / Olumlu / Kazanan sonuç vurguları
+    html = highlightText(
+      html,
+      /(Doğru ✔️|Doğrudur|Doğru Bilgi|Doğru \(D\)|\ben yüksek\b|\ben kolay\b|\ben ayırt edici\b|\ben homojen\b|\btam puan\b)/gi,
+      '<span class="exp-ok">$1</span>'
+    );
+    // (d) Yanlış / Olumsuz / Uyarı vurguları
+    html = highlightText(
+      html,
+      /(Yanlış ❌|Zorunlu Değildir ❌|Yer Almaz ❌|Görevi Değildir ❌|Yanlış Bilgi|Yanlıştır|Yanlış \(Y\)|\baykırıdır\b|\ben düşük\b|\ben zor\b|\ben heterojen\b)/gi,
+      '<span class="exp-err">$1</span>'
+    );
+    // (e) Kanun ve madde atıfları
+    html = highlightText(
+      html,
+      /(\b(?:1982 Anayasası|4688 sayılı|657 sayılı|1739 sayılı|5018 sayılı|4483 sayılı|3071 sayılı|2575 sayılı|m\.\s*\d+(?:\/\d+)?|Madde\s*\d+(?:\/\d+)?)\b)/gi,
+      '<span class="exp-law-ref">$1</span>'
+    );
+    // (f) Sayısal değerler, yüzdeler, işaretli katsayılar ve ölçüm birimleri
+    html = highlightText(
+      html,
+      /([+−]\d+(?:[,.]\d+)?|%\s*\d+(?:[,.]\d+)?|\b\d+(?:[–\-]\d+)?\s*(?:gün|ay|yıl|saat|üye|denetçi|kat|delege|kişi|puan|soru|öğrenci|standart sapma)\b)/gi,
+      '<span class="exp-num">$1</span>'
+    );
+
+    // 6. Yanlış yapıldıysa en üste "Senin Seçimin vs Doğru Cevap" karşılaştırma şeridi ekle
+    //    ve alttaki tekrar eden ikinci Doğru Cevap kutusunu kaldır
+    if (context && context.question && context.userAnswer && context.userAnswer !== context.question.correctAnswer) {
+      const q = context.question;
+      const opts = Array.isArray(q.options) ? q.options : [];
+      const userOpt = opts.find(o => o && o.key === context.userAnswer);
+      const rightOpt = opts.find(o => o && o.key === q.correctAnswer);
+      const userText = userOpt ? `${userOpt.key}) ${userOpt.text}` : context.userAnswer;
+      const rightText = rightOpt ? `${rightOpt.key}) ${rightOpt.text}` : q.correctAnswer;
+      const compareHtml =
+        `<div class="exp-compare-box">` +
+          `<div class="exp-compare-wrong">❌ <strong>Senin Seçimin:</strong> ${userText}</div>` +
+          `<div class="exp-compare-right">✅ <strong>Doğru Cevap:</strong> ${rightText}</div>` +
+        `</div>`;
+      html = html.replace(/<div class="exp-answer-banner">[\s\S]*?<\/div>\s*/i, '');
+      html = compareHtml + html;
+    }
+
+    return html;
   }
 
   handleOptionClick(key) {
@@ -4579,16 +5035,22 @@ class EKYSApp {
 
     // Yanlış havuza otomatik ekle / 1-7-30 Gün Aralıklı Tekrar ilerletmesi
     if (key !== q.correctAnswer) {
-      window.storageService.addToWrongPool(q, key);
+      const isSmartTour = this.activeQuiz.topicId === 'smart-tour';
+      const preserveStage = isSmartTour || Boolean(this.activeQuiz.preserveStageOnWrong);
+      const wasInWrongPool = isSmartTour && window.storageService.getWrongPool().some(item => item.id === q.id);
+      window.storageService.addToWrongPool(q, key, { preserveStage });
       if (!this.activeQuiz.recordedWrongs) this.activeQuiz.recordedWrongs = {};
       this.activeQuiz.recordedWrongs[q.id] = true;
-      if (this.activeQuiz.topicId === 'wrong-pool') {
+      if (preserveStage && (this.activeQuiz.topicId === 'wrong-pool' || wasInWrongPool)) {
+        this.showToast('⚠️ Yanlış yapıldı; soru mevcut tekrar aşamasında korundu.', 'info');
+      } else if (this.activeQuiz.topicId === 'wrong-pool') {
         this.showToast('⚠️ Tekrar yanlış yapıldı! Soru 1. Aşamaya (Kritik Soru) sıfırlandı.', 'error');
       }
     } else {
-      // Eğer Yanlış Defteri tekrarında doğru bildiyse 1-7-30 gün basamağını ilerlet
-      if (this.activeQuiz.topicId === 'wrong-pool' && typeof window.storageService.advanceWrongPoolReview === 'function') {
-        const res = window.storageService.advanceWrongPoolReview(q.id);
+      // Eğer Yanlış Defteri veya Akıllı Tur tekrarında doğru bildiyse 1-7-30 gün basamağını ilerlet
+      if ((this.activeQuiz.topicId === 'wrong-pool' || this.activeQuiz.topicId === 'smart-tour') && typeof window.storageService.advanceWrongPoolReview === 'function') {
+        const forceAdvance = this.activeQuiz.topicId === 'smart-tour' || Boolean(this.activeQuiz.forceAdvanceOnCorrect);
+        const res = window.storageService.advanceWrongPoolReview(q.id, { forceAdvance });
         if (res && res.status === 'advanced') {
           this.showToast(`✅ Doğru! Soru ${res.stage}. Aşamaya (${res.days} Gün Sonra Tekrar) yükseldi.`, 'success');
         } else if (res && res.status === 'graduated') {
@@ -4599,7 +5061,60 @@ class EKYSApp {
       }
     }
 
-    this.renderCurrentQuestion();
+    this.updateCurrentQuestionUIOnAnswer();
+  }
+
+  updateCurrentQuestionUIOnAnswer() {
+    if (!this.activeQuiz) return;
+    const curIdx = this.activeQuiz.currentIndex;
+    const q = this.activeQuiz.questions[curIdx];
+    const userAnswer = this.activeQuiz.userAnswers[curIdx];
+    const isAnswered = userAnswer !== undefined;
+    const isPractice = this.activeQuiz.mode === 'practice';
+
+    const optionsList = document.getElementById('quiz-options-list');
+    if (optionsList) {
+      const items = optionsList.querySelectorAll('.option-item');
+      items.forEach(el => {
+        const key = el.getAttribute('data-key');
+        el.classList.remove('correct', 'wrong', 'selected');
+        if (isPractice && isAnswered) {
+          if (key === q.correctAnswer) {
+            el.classList.add('correct');
+          } else if (key === userAnswer) {
+            el.classList.add('wrong');
+          }
+        } else if (key === userAnswer) {
+          el.classList.add('selected');
+        }
+      });
+    }
+
+    const expBox = document.getElementById('quiz-explanation-box');
+    const expText = document.getElementById('quiz-explanation-text');
+    if (expBox) {
+      if (isAnswered && q.explanation && q.explanation.trim() && isPractice) {
+        if (expText) expText.innerHTML = this.formatExplanationHTML(q.explanation, { question: q, userAnswer });
+        expBox.style.display = 'block';
+      } else {
+        expBox.style.display = 'none';
+      }
+    }
+
+    const grid = document.getElementById('quiz-matrix-grid');
+    if (grid && grid.children[curIdx]) {
+      const btn = grid.children[curIdx];
+      btn.classList.remove('correct-ans', 'wrong-ans', 'answered');
+      if (isAnswered) {
+        if (isPractice) {
+          btn.classList.add(userAnswer === q.correctAnswer ? 'correct-ans' : 'wrong-ans');
+        } else {
+          btn.classList.add('answered');
+        }
+      }
+    } else {
+      this.renderQuestionMatrix();
+    }
   }
 
   toggleStrikeOption(key) {
@@ -4608,8 +5123,14 @@ class EKYSApp {
     if (!this.activeQuiz.struckOptions[curIdx]) {
       this.activeQuiz.struckOptions[curIdx] = {};
     }
-    this.activeQuiz.struckOptions[curIdx][key] = !this.activeQuiz.struckOptions[curIdx][key];
-    this.renderCurrentQuestion();
+    const nextState = !this.activeQuiz.struckOptions[curIdx][key];
+    this.activeQuiz.struckOptions[curIdx][key] = nextState;
+    const el = document.querySelector(`#quiz-options-list .option-item[data-key="${key}"]`);
+    if (el) {
+      el.classList.toggle('struck-through', nextState);
+    } else {
+      this.renderCurrentQuestion();
+    }
   }
 
   toggleStrikeMode() {
@@ -4718,9 +5239,10 @@ class EKYSApp {
     // Yanlış Defteri Güvenceleme: Bu testte yanlış yapılan soruları (öğrenme modunda zaten kaydedilmediyse) havuza ekle
     if (this.activeQuiz.topicId !== 'wrong-pool' && quizWrongs.length > 0 && window.storageService) {
       const recordedWrongs = this.activeQuiz.recordedWrongs || {};
+      const preserveStage = this.activeQuiz.topicId === 'smart-tour';
       quizWrongs.forEach(item => {
         if (!recordedWrongs[item.question.id]) {
-          window.storageService.addToWrongPool(item.question, item.userAnswer);
+          window.storageService.addToWrongPool(item.question, item.userAnswer, { preserveStage });
           recordedWrongs[item.question.id] = true;
         }
       });
@@ -4830,6 +5352,193 @@ class EKYSApp {
     }
   }
 
+  _shuffleArray(arr) {
+    const copy = [...arr];
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }
+
+  _shuffleQuestionOptions(q) {
+    if (!q) return q;
+    const cloned = { ...q };
+    if (cloned.hasImage || cloned.image) return cloned;
+    if (!Array.isArray(cloned.options) || cloned.options.length < 2) return cloned;
+
+    const keys = ['A', 'B', 'C', 'D', 'E'];
+    const normalized = cloned.options.map((opt, idx) => {
+      if (typeof opt === 'string') {
+        return { key: keys[idx] || `${idx + 1}`, text: opt };
+      }
+      return { key: opt.key || keys[idx] || `${idx + 1}`, text: opt.text || '' };
+    });
+
+    // Şıklar sadece placeholder ('A'..'E') ise karıştırma
+    const hasRealText = normalized.some(o => o.text && o.text.trim() !== o.key);
+    if (!hasRealText) return cloned;
+
+    const oldKey = cloned.correctAnswer;
+    const correctOpt = normalized.find(o => o.key === oldKey);
+    const shuffledOpts = this._shuffleArray(normalized).map((o, idx) => ({
+      key: keys[idx] || `${idx + 1}`,
+      text: o.text
+    }));
+
+    if (correctOpt) {
+      const newIdx = shuffledOpts.findIndex(o => o.text === correctOpt.text);
+      if (newIdx !== -1) {
+        const newKey = shuffledOpts[newIdx].key;
+        cloned.correctAnswer = newKey;
+        if (newKey !== oldKey && typeof cloned.explanation === 'string' && cloned.explanation) {
+          cloned.explanation = cloned.explanation.replace(
+            /(Doğru Cevap:\s*(?:<[^>]+>\s*)*)([A-E])(?=\s|<|\(|$|\.)/,
+            (_, prefix, letter) => (letter === oldKey ? `${prefix}${newKey}` : `${prefix}${letter}`)
+          );
+        }
+      }
+    }
+    cloned.options = shuffledOpts;
+    return cloned;
+  }
+
+  retryCurrentQuizShuffled() {
+    if (!this.activeQuiz || !Array.isArray(this.activeQuiz.questions) || this.activeQuiz.questions.length === 0) {
+      this.navigateTo('test-hub');
+      return;
+    }
+
+    const baseQuestions = this.activeQuiz.filterKey
+      ? this.getQuestionsForFilter(this.activeQuiz.filterKey)
+      : this.activeQuiz.questions;
+
+    const shuffledQuestions = this._shuffleArray(baseQuestions).map(q => this._shuffleQuestionOptions(q));
+    const cleanTitle = (this.activeQuiz.title || 'Test').replace(/^🔀\s*/, '');
+
+    this.activeQuiz = {
+      title: `🔀 ${cleanTitle}`,
+      topicId: this.activeQuiz.topicId,
+      filterKey: this.activeQuiz.filterKey,
+      mode: this.activeQuiz.mode || 'practice',
+      questions: shuffledQuestions,
+      currentIndex: 0,
+      userAnswers: {},
+      struckOptions: {},
+      starred: {},
+      isFinished: false,
+      startTime: Date.now(),
+      durationSeconds: this.activeQuiz.durationSeconds || 0,
+      elapsedSeconds: 0
+    };
+
+    this.navigateTo('quiz-active');
+    this.startQuizTimer();
+    this.renderCurrentQuestion();
+    this.showToast('Soru ve şık sırası karıştırıldı! 🔀', 'info');
+  }
+
+  startSmartQuickTour(count = 15) {
+    const allQuestions = window.storageService ? window.storageService.getQuestions() : [];
+    if (!allQuestions || allQuestions.length === 0) {
+      this.showToast('Soru havuzu henüz yüklenmedi.', 'error');
+      return;
+    }
+
+    const wrongPool = window.storageService ? window.storageService.getWrongPool() : [];
+    const selected = [];
+    const seenIds = new Set();
+
+    // Akıllı Tur tekrar hafızası (önceki turlarda görülen soruları tekrar etmemek için)
+    const TOUR_SEEN_KEY = 'ekys_smart_tour_seen_v1';
+    let tourSeenSet = new Set();
+    try {
+      const rawSeen = localStorage.getItem(TOUR_SEEN_KEY);
+      if (rawSeen) tourSeenSet = new Set(JSON.parse(rawSeen));
+    } catch (_) {
+      tourSeenSet = new Set();
+    }
+
+    // 1. Yanlış Defteri'nden en fazla kontenjanın 1/3'ü (5 soru) kadar al; tekrarı gelmemiş/yeni soruları öncele
+    const maxFromWrong = Math.min(5, Math.floor(count / 3));
+    const nowMs = Date.now();
+    const prioritizedWrong = [
+      ...this._shuffleArray(wrongPool.filter(q => q && q.id && !tourSeenSet.has(q.id) && ((q.srsStage || 1) === 1 || (q.nextReviewDate && new Date(q.nextReviewDate).getTime() <= nowMs)))),
+      ...this._shuffleArray(wrongPool.filter(q => q && q.id && !tourSeenSet.has(q.id))),
+      ...this._shuffleArray(wrongPool)
+    ];
+    for (const q of prioritizedWrong) {
+      if (selected.length >= maxFromWrong) break;
+      if (q && q.id && !seenIds.has(q.id)) {
+        seenIds.add(q.id);
+        selected.push(q);
+      }
+    }
+
+    // 2. Kalan kontenjanı genel havuzdan görülmemiş + ders dengeli sorularla doldur
+    const needed = count - selected.length;
+    if (needed > 0) {
+      let candidatePool = allQuestions.filter(q => q && q.id && !seenIds.has(q.id) && !tourSeenSet.has(q.id));
+      if (candidatePool.length < needed) {
+        // Havuzdaki tüm sorular görüldüyse hafızayı sıfırla (şu an seçilenler hariç)
+        tourSeenSet = new Set();
+        candidatePool = allQuestions.filter(q => q && q.id && !seenIds.has(q.id));
+      }
+
+      // Kategori / ders bazlı grupla ve her gruptan sırayla (round-robin) dengeli seç
+      const buckets = new Map();
+      this._shuffleArray(candidatePool).forEach(q => {
+        const cat = (q.category || q.topicName || 'Genel').trim();
+        if (!buckets.has(cat)) buckets.set(cat, []);
+        buckets.get(cat).push(q);
+      });
+      const catKeys = this._shuffleArray(Array.from(buckets.keys()));
+      let addedInRound = true;
+      while (selected.length < count && addedInRound) {
+        addedInRound = false;
+        for (const cat of catKeys) {
+          if (selected.length >= count) break;
+          const bucket = buckets.get(cat);
+          while (bucket && bucket.length > 0) {
+            const q = bucket.pop();
+            if (q && q.id && !seenIds.has(q.id)) {
+              seenIds.add(q.id);
+              selected.push(q);
+              addedInRound = true;
+              break;
+            }
+          }
+        }
+      }
+    }
+
+    // Seçilen soruları Akıllı Tur hafızasına kaydet
+    selected.forEach(q => { if (q && q.id) tourSeenSet.add(q.id); });
+    try {
+      localStorage.setItem(TOUR_SEEN_KEY, JSON.stringify(Array.from(tourSeenSet)));
+    } catch (_) {}
+
+    const prepared = this._shuffleArray(selected).map(q => this._shuffleQuestionOptions(q));
+    this.activeQuiz = {
+      title: `⚡ ${prepared.length} Soruluk Akıllı Hızlı Tur`,
+      topicId: 'smart-tour',
+      mode: 'practice',
+      questions: prepared,
+      currentIndex: 0,
+      userAnswers: {},
+      struckOptions: {},
+      starred: {},
+      isFinished: false,
+      startTime: Date.now(),
+      elapsedSeconds: 0
+    };
+
+    this.navigateTo('quiz-active');
+    this.startQuizTimer();
+    this.renderCurrentQuestion();
+    this.showToast(`⚡ ${prepared.length} soruluk karışık akıllı tur başlatıldı!`, 'info');
+  }
+
   // --- GÖRSEL BÜYÜTEÇ (INTERACTIVE ZOOM & PAN LIGHTBOX) ---
   openImageZoom(imgSrc = null) {
     let src = imgSrc;
@@ -4842,7 +5551,7 @@ class EKYSApp {
     const modal = document.getElementById('modal-zoom-image') || document.getElementById('image-zoom-modal');
     const img = document.getElementById('zoom-modal-img');
     if (modal && img) {
-      const cacheBust = 'v=210.0';
+      const cacheBust = 'v=322.0';
       const imgSrc = src.includes('?') ? src : `${src}?${cacheBust}`;
       img.src = imgSrc;
       this.resetImageZoom(false);
@@ -5134,6 +5843,67 @@ class EKYSApp {
     this.renderCurrentQuestion();
   }
 
+
+  startWrongPoolQuickQuiz(count = 15) {
+    const allPool = window.storageService ? window.storageService.getWrongPool() : [];
+    if (allPool.length === 0) {
+      this.showToast('Yanlış defterinizde soru bulunmuyor! Harika gidiyorsunuz! 🎉', 'success');
+      return;
+    }
+
+    const filtered = typeof this.getFilteredWrongPool === 'function' ? this.getFilteredWrongPool(allPool) : allPool;
+    const sourcePool = filtered.length > 0 ? filtered : allPool;
+
+    // Öneri 1: Aşama Dengeli Dağılım (5 adet 3. Aşama + 5 adet 2. Aşama + 5 adet 1. Aşama, üstten aşağı sırayla)
+    const perStage = Math.max(1, Math.floor(count / 3));
+    const stage3 = sourcePool.filter(q => (q.srsStage || 1) >= 3).slice(0, perStage);
+    const stage2 = sourcePool.filter(q => (q.srsStage || 1) === 2).slice(0, perStage);
+    const stage1 = sourcePool.filter(q => (q.srsStage || 1) <= 1).slice(0, perStage);
+
+    const picked = [];
+    const pickedIds = new Set();
+    for (const q of [...stage3, ...stage2, ...stage1]) {
+      if (picked.length >= count) break;
+      if (q && q.id && !pickedIds.has(q.id)) {
+        picked.push(q);
+        pickedIds.add(q.id);
+      }
+    }
+
+    // Bir aşamada 5'ten az soru varsa kalan kontenjanı listedeki sıradaki sorulardan tamamla
+    if (picked.length < count) {
+      for (const q of sourcePool) {
+        if (picked.length >= count) break;
+        if (q && q.id && !pickedIds.has(q.id)) {
+          picked.push(q);
+          pickedIds.add(q.id);
+        }
+      }
+    }
+
+    const quizQuestions = picked.map(q => typeof this._shuffleQuestionOptions === 'function' ? this._shuffleQuestionOptions(q) : q);
+
+    this.activeQuiz = {
+      title: `⚡ Yanlış Defteri ${quizQuestions.length} Soruluk Tekrar Testi`,
+      topicId: 'wrong-pool',
+      mode: 'practice',
+      preserveStageOnWrong: true,
+      forceAdvanceOnCorrect: true,
+      questions: quizQuestions,
+      currentIndex: 0,
+      userAnswers: {},
+      struckOptions: {},
+      starred: {},
+      isFinished: false,
+      startTime: Date.now(),
+      elapsedSeconds: 0
+    };
+
+    this.navigateTo('quiz-active');
+    this.startQuizTimer();
+    this.renderCurrentQuestion();
+  }
+
   toggleWrongCardDetail(id) {
     const el = document.getElementById(`wrong-detail-${id}`);
     const btn = document.getElementById(`btn-wrong-detail-${id}`);
@@ -5306,6 +6076,9 @@ class EKYSApp {
             </p>
           </div>
           <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <button class="btn btn-primary btn-sm" onclick="app.startWrongPoolQuickQuiz(15)" style="background: linear-gradient(135deg, #6366f1, #8b5cf6); border: none; font-weight: 700;">
+              ⚡ 15 Soruluk Test Hazırla
+            </button>
             <button class="btn btn-primary btn-sm" onclick="app.startDueWrongPoolQuiz()" style="background: linear-gradient(135deg, #10b981, #059669); border: none; font-weight: 700;">
               ⏰ Bugün Tekrar Zamanı Gelenleri Çöz (${dueCount})
             </button>
@@ -5430,7 +6203,7 @@ class EKYSApp {
               : (totalWCount >= 2 ? `❌ Toplam ${totalWCount} Kez Yanlış` : `❌ 1 Kez Yanlış`);
 
             const expHtml = (q.explanation && q.explanation.trim())
-              ? q.explanation.replace(/\n/g, '<br>')
+              ? `<div class="explanation-text">${this.formatExplanationHTML(q.explanation)}</div>`
               : 'Bu soru için detaylı açıklama bulunmuyor.';
 
             return `
