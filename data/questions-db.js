@@ -104597,7 +104597,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.1: Yargının Bağımsızlığı ve Yargı Kolları",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 2,
-    "questionText": "I. Anayasa\nII. Kanun\nIII. Hukuk Hâkimler vicdanî kanaatlerine göre hüküm verirken yukarıdakilerden hangilerine uygun hareket eder?",
+    "questionText": "I. Anayasa\nII. Kanun\nIII. Hukuk\nHâkimler vicdanî kanaatlerine göre hüküm verirken yukarıdakilerden hangilerine uygun hareket eder?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -104669,7 +104669,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.1: Yargının Bağımsızlığı ve Yargı Kolları",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 4,
-    "questionText": "I. Hâkimlere talimat vermek\nII. Mahkemelere yargı yetkisinin kullanılmasıyla ilgili genelge göndermek\nIII. Mahkeme kararının yerine getirilmesini geciktirmek Anayasa’nın 138. maddesi yukarıdakilerden hangilerini yasaklar?",
+    "questionText": "I. Hâkimlere talimat vermek\nII. Mahkemelere yargı yetkisinin kullanılmasıyla ilgili genelge göndermek\nIII. Mahkeme kararının yerine getirilmesini geciktirmek\nAnayasa’nın 138. maddesi yukarıdakilerden hangilerini yasaklar?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -105029,7 +105029,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.1: Yargının Bağımsızlığı ve Yargı Kolları",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 14,
-    "questionText": "I. Disiplin mahkemeleri\nII. Savaş hâlinde asker kişilerin görevleriyle ilgili suçlarına bakmak üzere kurulan askerî mahkemeler\nIII. Barış döneminde sürekli görev yapan askerî ceza mahkemeleri Anayasa’ya göre hangilerinin kurulması mümkündür?",
+    "questionText": "I. Disiplin mahkemeleri\nII. Savaş hâlinde asker kişilerin görevleriyle ilgili suçlarına bakmak üzere kurulan askerî mahkemeler\nIII. Barış döneminde sürekli görev yapan askerî ceza mahkemeleri\nAnayasa’ya göre hangilerinin kurulması mümkündür?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -105245,7 +105245,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.2: Anayasa Mahkemesinin Yapısı ve Bireysel Başvuru",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 5,
-    "questionText": "I. Üyeler on iki yıl için seçilir.\nII. Aynı kişi ikinci kez üye seçilebilir.\nIII. Üyeler 65 yaşını doldurunca emekliye ayrılır. AYM üyeliğiyle ilgili hangileri doğrudur?",
+    "questionText": "I. Üyeler on iki yıl için seçilir.\nII. Aynı kişi ikinci kez üye seçilebilir.\nIII. Üyeler 65 yaşını doldurunca emekliye ayrılır.\nAYM üyeliğiyle ilgili hangileri doğrudur?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -105425,7 +105425,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.2: Anayasa Mahkemesinin Yapısı ve Bireysel Başvuru",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 10,
-    "questionText": "I. Siyasi parti kapatma davası\nII. Kanuna karşı açılan iptal davası\nIII. Yüce Divan sıfatıyla yargılama AYM’de bu işlerden hangileri Genel Kurulca görülür?",
+    "questionText": "I. Siyasi parti kapatma davası\nII. Kanuna karşı açılan iptal davası\nIII. Yüce Divan sıfatıyla yargılama\nAYM’de bu işlerden hangileri Genel Kurulca görülür?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -105569,7 +105569,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.2: Anayasa Mahkemesinin Yapısı ve Bireysel Başvuru",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 14,
-    "questionText": "I. Olağan kanun yollarının tüketilmesi gerekir.\nII. Kanun yolunda gözetilmesi gereken hususlar bireysel başvuruda incelenemez.\nIII. Bireysel başvurunun doğrudan konusu bir yasama işlemi olabilir. Hangileri doğrudur?",
+    "questionText": "I. Olağan kanun yollarının tüketilmesi gerekir.\nII. Kanun yolunda gözetilmesi gereken hususlar bireysel başvuruda incelenemez.\nIII. Bireysel başvurunun doğrudan konusu bir yasama işlemi olabilir.\nHangileri doğrudur?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -105929,7 +105929,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.3: Anayasa Değişikliği Usulü",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 9,
-    "questionText": "I. Teklif çoğunluğu\nII. Oylama çoğunluğu\nIII. İvedilikle görüşme yasağı AYM’nin Anayasa değişikliklerine ilişkin şekil denetimi hangilerini kapsar?",
+    "questionText": "I. Teklif çoğunluğu\nII. Oylama çoğunluğu\nIII. İvedilikle görüşme yasağı\nAYM’nin Anayasa değişikliklerine ilişkin şekil denetimi hangilerini kapsar?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -106217,7 +106217,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.4: Soyut ve Somut Norm Denetimi",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 2,
-    "questionText": "I. Cumhurbaşkanı\nII. TBMM’de en fazla üyeye sahip iki siyasi parti grubu\nIII. TBMM üye tam sayısının en az beşte biri tutarındaki milletvekilleri Bir kanuna esas yönünden iptal davası açma yetkisi olanlar hangileridir?",
+    "questionText": "I. Cumhurbaşkanı\nII. TBMM’de en fazla üyeye sahip iki siyasi parti grubu\nIII. TBMM üye tam sayısının en az beşte biri tutarındaki milletvekilleri\nBir kanuna esas yönünden iptal davası açma yetkisi olanlar hangileridir?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -106613,7 +106613,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.4: Soyut ve Somut Norm Denetimi",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 13,
-    "questionText": "I. Yönetmelik\nII. Olağan dönem Cumhurbaşkanlığı kararnamesi\nIII. Kanun Hangileri AYM’nin şekil ve esas yönünden norm denetimine konu olabilir?",
+    "questionText": "I. Yönetmelik\nII. Olağan dönem Cumhurbaşkanlığı kararnamesi\nIII. Kanun\nHangileri AYM’nin şekil ve esas yönünden norm denetimine konu olabilir?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -106793,7 +106793,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.5: Yüce Divan ve Anayasa Mahkemesi Kararları",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 3,
-    "questionText": "I. Genelkurmay Başkanı\nII. Kara Kuvvetleri Komutanı\nIII. Jandarma Genel Komutanı Anayasa’nın güncel metnine göre hangileri görevleriyle ilgili suçlardan dolayı Yüce Divanda yargılanabilir?",
+    "questionText": "I. Genelkurmay Başkanı\nII. Kara Kuvvetleri Komutanı\nIII. Jandarma Genel Komutanı\nAnayasa’nın güncel metnine göre hangileri görevleriyle ilgili suçlardan dolayı Yüce Divanda yargılanabilir?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -107081,7 +107081,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.5: Yüce Divan ve Anayasa Mahkemesi Kararları",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 11,
-    "questionText": "I. Yasama organı\nII. İdare makamları\nIII. Gerçek ve tüzel kişiler AYM kararları, Anayasa’nın 153. maddesine göre hangilerini bağlar?",
+    "questionText": "I. Yasama organı\nII. İdare makamları\nIII. Gerçek ve tüzel kişiler\nAYM kararları, Anayasa’nın 153. maddesine göre hangilerini bağlar?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -107477,7 +107477,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.6: Yüksek Mahkemeler ve Sayıştay",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 7,
-    "questionText": "I. Adli ve idari yargı mercileri arasındaki görev uyuşmazlıkları\nII. Adli ve idari yargı mercileri arasındaki hüküm uyuşmazlıkları\nIII. Kanunların Anayasa’ya uygunluğu Uyuşmazlık Mahkemesinin yetkisine hangileri girer?",
+    "questionText": "I. Adli ve idari yargı mercileri arasındaki görev uyuşmazlıkları\nII. Adli ve idari yargı mercileri arasındaki hüküm uyuşmazlıkları\nIII. Kanunların Anayasa’ya uygunluğu\nUyuşmazlık Mahkemesinin yetkisine hangileri girer?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -107945,7 +107945,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.7: Hâkimler ve Savcılar Kurulu (HSK) ve Yargı Denetimi",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 5,
-    "questionText": "I. Adli ve idari yargı hâkim ve savcılarını mesleğe kabul etmek\nII. Adli ve idari yargı hâkim ve savcılarının yükselmeleri hakkında karar almak\nIII. Yargı yetkisinin kullanılmasıyla ilgili hâkimlere emir vermek Hangileri HSK’nın görevlerindendir?",
+    "questionText": "I. Adli ve idari yargı hâkim ve savcılarını mesleğe kabul etmek\nII. Adli ve idari yargı hâkim ve savcılarının yükselmeleri hakkında karar almak\nIII. Yargı yetkisinin kullanılmasıyla ilgili hâkimlere emir vermek\nHangileri HSK’nın görevlerindendir?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -108053,7 +108053,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.7: Hâkimler ve Savcılar Kurulu (HSK) ve Yargı Denetimi",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 8,
-    "questionText": "I. HSK’nın meslekten çıkarma kararı\nII. YAŞ’ın terfi kararı\nIII. YAŞ’ın kadrosuzluk nedeniyle emekliye ayırma kararı Güncel Anayasa’ya göre hangilerine karşı yargı yolu kapalıdır?",
+    "questionText": "I. HSK’nın meslekten çıkarma kararı\nII. YAŞ’ın terfi kararı\nIII. YAŞ’ın kadrosuzluk nedeniyle emekliye ayırma kararı\nGüncel Anayasa’ya göre hangilerine karşı yargı yolu kapalıdır?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -108089,7 +108089,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.7: Hâkimler ve Savcılar Kurulu (HSK) ve Yargı Denetimi",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 9,
-    "questionText": "I. Yüksek Seçim Kurulu kararları\nII. Kamu Görevlileri Hakem Kurulu kararları\nIII. HSK’nın meslekten çıkarma kararları Anayasa’ya göre hangilerine karşı yargı yolu kapalıdır?",
+    "questionText": "I. Yüksek Seçim Kurulu kararları\nII. Kamu Görevlileri Hakem Kurulu kararları\nIII. HSK’nın meslekten çıkarma kararları\nAnayasa’ya göre hangilerine karşı yargı yolu kapalıdır?",
     "hasImage": false,
     "image": null,
     "options": [
