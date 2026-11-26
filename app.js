@@ -2876,19 +2876,19 @@ class EKYSApp {
           },
           {
             id: 'mevzuat_4688_quiz_1',
-            name: '⚡ 4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)',
-            icon: '🆕',
+            name: '🤝 4688 Sayılı Kanun Pekiştirme Testi 4 (15 Soru)',
+            icon: '🤝',
             desc: 'Kapsam, Amaç, Tanımlar, 11 Hizmet Kolu, Kuruluş, Tüzük, Zorunlu Organlar ve Genel Kurul (Soru 1–15 • A-E Çözümlü).',
             filterKey: 'mevzuat_4688_quiz_1',
-            badge: '🔥 YENİ • 15 Soru • Quiz 1'
+            badge: '🔥 YENİ • 15 Soru • Test 4'
           },
           {
             id: 'mevzuat_4688_quiz_2',
-            name: '⚡ 4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)',
-            icon: '🆕',
+            name: '🤝 4688 Sayılı Kanun Pekiştirme Testi 5 (15 Soru)',
+            icon: '🤝',
             desc: 'Üyelik, DSİ İstisnası, Emeklilik, 400 Şube Barajı, Yasaklar, KPDK, Temsilci ve Toplu Sözleşme/Hakem Kurulu (Soru 16–30 • A-E Çözümlü).',
             filterKey: 'mevzuat_4688_quiz_2',
-            badge: '🔥 YENİ • 15 Soru • Quiz 2'
+            badge: '🔥 YENİ • 15 Soru • Test 5'
           },
           {
             id: 'ekys_2026_mevzuat_4688',
