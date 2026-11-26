@@ -108152,5 +108152,1085 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     ],
     "correctAnswer": "A",
     "explanation": "✅ <strong>Doğru Cevap: A</strong> (Tevhid-i Tedrisat Kanunu)<br><br>📐 <strong>1982 Anayasası & Mevzuat Koordinatı:</strong><br>1982 Anayasası Madde 174 (İnkılap Kanunlarının Korunması)<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Anayasa'nın 174. maddesi, Türk toplumunu çağdaş uygarlık seviyesinin üstüne çıkarma ve Cumhuriyetin laiklik niteliğini koruma amacını güden <strong>8 adet inkılap kanununu</strong> özel anayasal koruma altına almıştır; bu kanunların Anayasa'ya aykırı olduğu anlaşılamaz ve yorumlanamaz. 3 Mart 1340 (1924) tarihli ve 430 sayılı <strong>Tevhid-i Tedrisat (Öğretimin Birleştirilmesi) Kanunu</strong>, 174. maddede sayılan ilk inkılap kanunudur.<br><br>• <strong>A) Tevhid-i Tedrisat Kanunu (Doğru Cevap ✔️):</strong> Madde 174/1'de yer alan ve anayasal koruma altındaki 8 inkılap kanununun birincisidir.<br>• <strong>B) Soyadı Kanunu ❌:</strong> Atatürk inkılaplarından biri olmakla birlikte Anayasa'nın 174. maddesinde sayılan 8 kanun arasında yer almaz.<br>• <strong>C) Belediye Kanunu ❌:</strong> İdare hukukuna ilişkin olağan bir kanundur; 174. madde kapsamında değildir.<br>• <strong>D) Takrir-i Sükûn Kanunu ❌:</strong> 1925–1929 yılları arasında yürürlükte kalmış geçici bir kanundur; 174. maddede yer almaz.<br>• <strong>E) Kabotaj Kanunu ❌:</strong> Denizcilikle ilgili önemli bir inkılap yasası olsa da 174. maddede sayılan 8 kanun listesinde bulunmaz.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>174. maddedeki 8 inkılap kanununu <strong>\"Tevhid, Şapka, Tekke, Medeni Nikâh, Rakam, Harf, Lakap-Unvan, Bazı Kisveler\"</strong> diye ezberleyin; <strong>Soyadı Kanunu ve Kabotaj Kanunu</strong> bu listede YOKTUR (en meşhur sınav tuzağı)!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_1_q1",
+    "testId": "mevzuat_4688_quiz_1",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 1,
+    "questionText": "Aşağıdakilerden hangisi 4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu kapsamı dışındadır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İl Özel İdaresinde çalışan kamu görevlileri"
+      },
+      {
+        "key": "B",
+        "text": "Belediyelerde çalışan kamu görevlileri"
+      },
+      {
+        "key": "C",
+        "text": "Kamu Kurumlarında çalışan işçiler"
+      },
+      {
+        "key": "D",
+        "text": "Kamu bankalarında çalışan kamu görevlileri"
+      },
+      {
+        "key": "E",
+        "text": "Cumhurbaşkanlığı kararnameleri ile kurulan teşekküllerde çalışan kamu görevlileri"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Kamu Kurumlarında çalışan işçiler)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 2 (Kapsam) ve Madde 3/a (Kamu Görevlisi Tanımı)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun, kamu kurum ve kuruluşlarının işçi statüsü dışındaki bir kadro veya sözleşmeli personel pozisyonunda çalışan kamu görevlilerini kapsar. Kamu kurumlarında çalışan <strong>işçiler</strong> 4688 kapsamı dışındadır; onlar 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanununa tabidir.<br><br>\n• <strong>A) İl Özel İdaresinde çalışan kamu görevlileri ❌:</strong> İl özel idarelerinde işçi statüsü dışında çalışan kamu görevlileri 4688 kapsamındadır.<br>• <strong>B) Belediyelerde çalışan kamu görevlileri ❌:</strong> Belediyelerde çalışan kamu görevlileri (memur/sözleşmeli) 4688 kapsamındadır.<br>• <strong>C) Kamu Kurumlarında çalışan işçiler (Doğru Cevap ✔️):</strong> İşçi statüsünde çalışanlar kamu kurumunda görev yapsalar dahi 4688 kapsamı dışındadır; işçi sendikaları ayrı kanuna tabidir.<br>• <strong>D) Kamu bankalarında çalışan kamu görevlileri ❌:</strong> Kamu bankalarında işçi statüsü dışında çalışan kamu görevlileri 4688 kapsamındadır.<br>• <strong>E) Cumhurbaşkanlığı kararnameleri ile kurulan teşekküllerde çalışan kamu görevlileri ❌:</strong> Cumhurbaşkanlığı kararnameleriyle kurulan teşekküllerdeki kamu görevlileri 4688 kapsamındadır.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nOkulda çalışan <strong>kadrolu işçi</strong> öğretmenle aynı sendikaya üye olamaz; ama okulda çalışan <strong>kadrolu hizmetli, memur, VHKİ veya pansiyon hemşiresi</strong> işçi olmadığı için üye olabilir!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_1_q2",
+    "testId": "mevzuat_4688_quiz_1",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 2,
+    "questionText": "Aşağıdakilerden hangisi 4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu amaçlarından biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kamu görevlilerinin ortak ekonomik hak ve menfaatlerini korumak"
+      },
+      {
+        "key": "B",
+        "text": "Meslek Odaları, sendika ve konfederasyonlarda görev alacak kamu görevlilerinin hak ve sorumluluklarını belirlemek"
+      },
+      {
+        "key": "C",
+        "text": "Kamu görevlilerinin ortak sosyal hak ve menfaatlerini korumak"
+      },
+      {
+        "key": "D",
+        "text": "Kamu görevlilerinin ortak mesleki hak ve menfaatlerini korumak"
+      },
+      {
+        "key": "E",
+        "text": "Toplu sözleşme yapılmasına ilişkin usul ve esasları düzenlemektir."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Meslek Odaları, sendika ve konfederasyonlarda görev alacak kamu görevlilerinin hak ve sorumluluklarını belirlemek)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 1 (Amaç)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun'un amacı; kamu görevlilerinin ortak ekonomik, sosyal ve mesleki hak ve menfaatlerini korumak için oluşturulan <strong>sendika ve konfederasyonların</strong> kuruluş, organ, yetki, faaliyet ve görevlilerinin hak-sorumluluklarını ile toplu sözleşme esaslarını düzenlemektir. <strong>Meslek odaları</strong> bu kanunun kapsamında veya amacında yer almaz.<br><br>\n• <strong>A) Kamu görevlilerinin ortak ekonomik hak ve menfaatlerini korumak ❌:</strong> Kamu görevlilerinin ortak ekonomik hak ve menfaatlerini korumak m.1'deki temel amaçlardandır.<br>• <strong>B) Meslek Odaları, sendika ve konfederasyonlarda görev alacak kamu görevlilerinin hak ve sorumluluklarını belirlemek (Doğru Cevap ✔️):</strong> Kanun yalnızca sendika ve konfederasyonları düzenler; 'Meslek Odaları' ifadesi amaç maddesinde yer almaz.<br>• <strong>C) Kamu görevlilerinin ortak sosyal hak ve menfaatlerini korumak ❌:</strong> Ortak sosyal hak ve menfaatleri korumak m.1'de açıkça yer alır.<br>• <strong>D) Kamu görevlilerinin ortak mesleki hak ve menfaatlerini korumak ❌:</strong> Ortak mesleki hak ve menfaatleri korumak m.1'de açıkça yer alır.<br>• <strong>E) Toplu sözleşme yapılmasına ilişkin usul ve esasları düzenlemektir. ❌:</strong> Toplu sözleşme yapılmasına ilişkin usul ve esasları belirlemek kanunun temel amaçlarındandır.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\n4688'in 3 hak ayağı: <strong>Ekonomik + Sosyal + Mesleki</strong> haklar. <strong>Meslek odaları</strong> ve <strong>işçi sendikaları</strong> bu kanunda kesinlikle yoktur!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_1_q3",
+    "testId": "mevzuat_4688_quiz_1",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 3,
+    "questionText": "Kamu kurum ve kuruluşlarını temsile ve bütününü sevk ve idareye yetkili olanlar ile bunların yardımcılarına ne ad verilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kamu İşvereni"
+      },
+      {
+        "key": "B",
+        "text": "İşyeri"
+      },
+      {
+        "key": "C",
+        "text": "Kurum"
+      },
+      {
+        "key": "D",
+        "text": "Sendika"
+      },
+      {
+        "key": "E",
+        "text": "Kamu İşveren Vekili"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Kamu İşveren Vekili)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 3/c (Tanımlar — Kamu İşveren Vekili)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun'un 3. maddesine göre kamu kurum ve kuruluşlarını temsile ve bütününü sevk ve idareye yetkili olanlar ile bunların yardımcılarına <strong>Kamu İşveren Vekili</strong> denir (örneğin Millî Eğitim Bakanı, okul müdürü ve müdür yardımcıları).<br><br>\n• <strong>A) Kamu İşvereni ❌:</strong> Kamu işvereni yönetici kişi değil, kamu görevlilerinin çalıştığı kamu kuruluşunun kendisidir (bina/kurum).<br>• <strong>B) İşyeri ❌:</strong> İşyeri, kamu hizmetinin yürütüldüğü mekân/birimdir (örn. her bir okul).<br>• <strong>C) Kurum ❌:</strong> Kurum, kuruluş kanunları veya Cumhurbaşkanlığı kararnameleriyle kurulan ve kamu hizmeti yürüten kamu idaresidir.<br>• <strong>D) Sendika ❌:</strong> Sendika, kamu görevlilerinin hak ve menfaatlerini korumak için kurulan tüzel kişiliğe sahip kuruluştur.<br>• <strong>E) Kamu İşveren Vekili (Doğru Cevap ✔️):</strong> Kurumu temsile ve sevk-idareye yetkili yönetici kişi ve yardımcıları 'Kamu İşveren Vekili'dir.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nAyrım: <strong>Kamu İşvereni = Kurum/Bina</strong> (örn. MEB) | <strong>Kamu İşveren Vekili = Yönetici Kişi</strong> (örn. Bakan, Okul Müdürü ve yardımcısı)."
+  },
+  {
+    "id": "mevzuat_4688_quiz_1_q4",
+    "testId": "mevzuat_4688_quiz_1",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 4,
+    "questionText": "Bir işyerinde en çok üye kaydetmiş sendikaca o işyerinden seçilen kamu görevlisine ne ad verilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sendika işyeri temsilcisi"
+      },
+      {
+        "key": "B",
+        "text": "İşyeri sendika yetkilisi"
+      },
+      {
+        "key": "C",
+        "text": "İşyeri sendika temsilcisi"
+      },
+      {
+        "key": "D",
+        "text": "Sendika işyeri yetkilisi"
+      },
+      {
+        "key": "E",
+        "text": "Sendika İl Temsilcisi"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (İşyeri sendika temsilcisi)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 3/j ve Madde 23 (İşyeri Sendika Temsilcisi)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\nBir işyerinde <strong>en çok üye kaydetmiş sendika</strong> tarafından o işyerinden seçilen ve tüm işyerini temsil eden kamu görevlisine <strong>İşyeri Sendika Temsilcisi</strong> denir. Bu temsilci haftada 4 saat izinli sayılır.<br><br>\n• <strong>A) Sendika işyeri temsilcisi ❌:</strong> Sendika işyeri temsilcisi, yetkili (en çok üyeli) olmayan diğer sendikaların kendi üyelerini temsil eden görevlisidir.<br>• <strong>B) İşyeri sendika yetkilisi ❌:</strong> Kanunda 'işyeri sendika yetkilisi' şeklinde bir tanım yer almaz.<br>• <strong>C) İşyeri sendika temsilcisi (Doğru Cevap ✔️):</strong> En çok üye kaydeden sendikanın seçtiği ve tüm işyerini temsil eden görevli 'İşyeri sendika temsilcisi'dir.<br>• <strong>D) Sendika işyeri yetkilisi ❌:</strong> Kanunda 'sendika işyeri yetkilisi' şeklinde bir tanım yer almaz.<br>• <strong>E) Sendika İl Temsilcisi ❌:</strong> Sendika il temsilcisi, şube açılamayan (400 üye altı) illerde kurulan il temsilciliğinin görevlisidir.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\n1. Ders Taktiği: Ortadaki kelimeyi sil! <strong>İşyeri(nin)</strong> [sendika] <strong>temsilcisi</strong> = En çok üyeli sendika, tüm işyeri (haftada 4 saat izinli). <strong>Sendika(nın)</strong> [işyeri] <strong>temsilcisi</strong> = Diğer sendikalar."
+  },
+  {
+    "id": "mevzuat_4688_quiz_1_q5",
+    "testId": "mevzuat_4688_quiz_1",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 5,
+    "questionText": "Aşağıdaki ifadelerden hangisi yanlıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sendikalar meslek kolu esasına göre kurulu"
+      },
+      {
+        "key": "B",
+        "text": "Sendikalar bir hizmet kolundaki kamu işyerlerinde çalışan kamu görevlileri tarafından kurulur"
+      },
+      {
+        "key": "C",
+        "text": "Bir hizmet kolunda birden fazla sendika kurulabilir"
+      },
+      {
+        "key": "D",
+        "text": "İşyeri esasına göre sendika kurulamaz"
+      },
+      {
+        "key": "E",
+        "text": "Kamu işvereninin birden fazla işyeri varsa bu işyerlerinin tamamı işyerinden sayılır."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Sendikalar meslek kolu esasına göre kurulu)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 4 (Sendikaların Kurulabilecekleri Hizmet Kolları ve Esasları)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun'un 4. maddesine göre sendikalar <strong>hizmet kolu esasına göre</strong> Türkiye çapında faaliyette bulunmak amacıyla kurulur. <strong>Meslek veya işyeri esasına göre sendika kurulamaz.</strong><br><br>\n• <strong>A) Sendikalar meslek kolu esasına göre kurulu (Doğru Cevap ✔️):</strong> Sendikalar meslek kolu esasına göre değil, yalnızca hizmet kolu esasına göre kurulabilir; bu ifade yanlıştır.<br>• <strong>B) Sendikalar bir hizmet kolundaki kamu işyerlerinde çalışan kamu görevlileri tarafından kurulur ❌:</strong> Sendikalar ilgili hizmet kolundaki kamu işyerlerinde çalışan kamu görevlilerince kurulur.<br>• <strong>C) Bir hizmet kolunda birden fazla sendika kurulabilir ❌:</strong> Aynı hizmet kolunda birden fazla sendika kurulabilir (örn. eğitim kolunda onlarca sendika vardır).<br>• <strong>D) İşyeri esasına göre sendika kurulamaz ❌:</strong> Kanun m.4 gereği meslek veya işyeri esasına göre sendika kurulamaz.<br>• <strong>E) Kamu işvereninin birden fazla işyeri varsa bu işyerlerinin tamamı işyerinden sayılır. ❌:</strong> Kanun m.3 gereği kamu işvereninin birden fazla işyeri varsa tamamı işyeri sayılır.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nOkul pansiyonundaki hemşire <strong>Sağlık</strong> koluna değil, okulda çalıştığı için <strong>Eğitim</strong> koluna üye olur — çünkü 4688'de <strong>meslek değil, hizmet kolu</strong> esastır!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_1_q6",
+    "testId": "mevzuat_4688_quiz_1",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 6,
+    "questionText": "Aşağıdaki hizmet kollarından hangisi yanlış verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Büro, bankacılık ve sigortacılık hizmetleri"
+      },
+      {
+        "key": "B",
+        "text": "Eğitim, öğretim ve bilim hizmetleri"
+      },
+      {
+        "key": "C",
+        "text": "Diyanet ve vakıf hizmetleri"
+      },
+      {
+        "key": "D",
+        "text": "Yerel yönetim hizmetleri"
+      },
+      {
+        "key": "E",
+        "text": "Emniyet hizmetleri"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Emniyet hizmetleri)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 5 (11 Hizmet Kolu) ve Madde 15<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun'un 5. maddesinde toplam <strong>11 hizmet kolu</strong> sayılmıştır. Emniyet hizmetleri sınıfı personeli m.15 gereği sendika kuramayacağı ve üye olamayacağı için <strong>Emniyet hizmetleri</strong> diye bir hizmet kolu bulunmaz.<br><br>\n• <strong>A) Büro, bankacılık ve sigortacılık hizmetleri ❌:</strong> 1. hizmet koludur (Büro, bankacılık ve sigortacılık hizmetleri).<br>• <strong>B) Eğitim, öğretim ve bilim hizmetleri ❌:</strong> 2. hizmet koludur (Eğitim, öğretim ve bilim hizmetleri).<br>• <strong>C) Diyanet ve vakıf hizmetleri ❌:</strong> 11. hizmet koludur (Diyanet ve vakıf hizmetleri).<br>• <strong>D) Yerel yönetim hizmetleri ❌:</strong> 4. hizmet koludur (Yerel yönetim hizmetleri).<br>• <strong>E) Emniyet hizmetleri (Doğru Cevap ✔️):</strong> Emniyet, TSK ve Yargı/Adalet hizmet kolları 4688'de yer almaz (2021, 2024 ve 2026 EKYS soruları).<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\n<strong>Bankacı Ulaş Bey Hikâyesi (11 Kol):</strong> Bankacı Ulaş Bey ormanda kültür mantarı ararken enerjisini kaybedip yere yuvarlanıyor; sağlığının bay-bas ameliyatıyla düzeleceğini bilim insanı Vakıf Bey'den öğreniyor. <strong>Emniyet, TSK, Yargı YOK!</strong>"
+  },
+  {
+    "id": "mevzuat_4688_quiz_1_q7",
+    "testId": "mevzuat_4688_quiz_1",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 7,
+    "questionText": "Sendika ve konfederasyonlar ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Önceden izin almaksızın serbestçe kurulurlar."
+      },
+      {
+        "key": "B",
+        "text": "Emekli kamu görevlisi sendika kurabilir ve üye olabilir."
+      },
+      {
+        "key": "C",
+        "text": "Sendika kurucusu olabilmek için kamu görevlisi olarak çalışmak yeterlidir"
+      },
+      {
+        "key": "D",
+        "text": "Üyeler sendikadan serbestçe çekilebilir."
+      },
+      {
+        "key": "E",
+        "text": "Üyelik için mülki amir iznine gerek yoktur."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Emekli kamu görevlisi sendika kurabilir ve üye olabilir.)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 6 (Kuruluş İşlemleri) ve Madde 14 (Üyelik)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun'un 6. maddesine göre sendika kurucusu olabilmek veya üye olabilmek için fiilen <strong>kamu görevlisi olarak çalışmak</strong> gerekir. <strong>Emekli kamu görevlileri</strong> sendika kuramaz ve sendikaya yeni üye olamaz (yalnızca seçilmiş yöneticiler emekli olurlarsa görevleri dönem sonuna kadar sürer).<br><br>\n• <strong>A) Önceden izin almaksızın serbestçe kurulurlar. ❌:</strong> Sendika ve konfederasyonlar önceden izin almaksızın serbestçe kurulurlar.<br>• <strong>B) Emekli kamu görevlisi sendika kurabilir ve üye olabilir. (Doğru Cevap ✔️):</strong> Emekliler fiilen kamu görevlisi statüsünde olmadığından sendika kuramaz ve üye olamaz; bu ifade yanlıştır.<br>• <strong>C) Sendika kurucusu olabilmek için kamu görevlisi olarak çalışmak yeterlidir ❌:</strong> Sendika kurucusu olmak için (m.15 yasaklıları hariç) kamu görevlisi olarak çalışmak yeterlidir.<br>• <strong>D) Üyeler sendikadan serbestçe çekilebilir. ❌:</strong> Her üye, önceden izin almadan ve gerekçe göstermeden sendikadan serbestçe çekilebilir.<br>• <strong>E) Üyelik için mülki amir iznine gerek yoktur. ❌:</strong> Sendika üyeliği serbesttir; mülki amir veya kurum amiri izni gerekmez.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nAyrıma dikkat: <strong>Emekli kişi yeni sendika kuramaz/üye olamaz</strong>; ancak <em>organlara seçilmiş bir yönetici</em> görevdeyken emekliye ayrılırsa görevi <strong>seçildiği dönemin sonuna kadar</strong> devam eder!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_1_q8",
+    "testId": "mevzuat_4688_quiz_1",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 8,
+    "questionText": "Sendikanın kurucuları; kuruluş aşamasında hangisini sendika merkezinin bulunacağı ilin valiliğine vermek zorunda değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sendika tüzüğü"
+      },
+      {
+        "key": "B",
+        "text": "Kamu görevlisi olduklarını gösterir belge"
+      },
+      {
+        "key": "C",
+        "text": "Kuruluş dilekçeleri"
+      },
+      {
+        "key": "D",
+        "text": "Sendikayı ilk genel kurula kadar sevk ve idare edeceklerin TC kimlik numaraları"
+      },
+      {
+        "key": "E",
+        "text": "Sendikayı ilk genel kurula kadar sevk ve idare edeceklerin isimleri"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Sendikayı ilk genel kurula kadar sevk ve idare edeceklerin TC kimlik numaraları)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 6 (Kuruluş İşlemleri)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun m.6'ya göre sendika kurucuları; <strong>sendika tüzüğünü</strong>, <strong>kamu görevlisi olduklarını gösterir belgeyi</strong>, <strong>ilk genel kurula kadar sevk ve idare edeceklerin isimlerini</strong> ve <strong>kuruluş dilekçesini</strong> merkez il valiliğine verirler. <strong>T.C. kimlik numaraları</strong> kanunda sayılan zorunlu kuruluş belgeleri arasında değildir.<br><br>\n• <strong>A) Sendika tüzüğü ❌:</strong> Sendika tüzüğü Valiliğe verilmesi zorunlu temel belgedir.<br>• <strong>B) Kamu görevlisi olduklarını gösterir belge ❌:</strong> Kurucuların kamu görevlisi olduklarını gösterir belge zorunludur.<br>• <strong>C) Kuruluş dilekçeleri ❌:</strong> Kuruluş dilekçesi Valiliğe verilen zorunlu belgelerdendir.<br>• <strong>D) Sendikayı ilk genel kurula kadar sevk ve idare edeceklerin TC kimlik numaraları (Doğru Cevap ✔️):</strong> Kanun m.6'da sevk ve idare edeceklerin 'isimleri' istenir; 'T.C. kimlik numaraları' zorunlu belgeler arasında sayılmaz.<br>• <strong>E) Sendikayı ilk genel kurula kadar sevk ve idare edeceklerin isimleri ❌:</strong> İlk genel kurula kadar sevk ve idare edeceklerin isimleri Valiliğe bildirilir.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nBelgelerin <strong>Valiliğe verildiği anda</strong> tüzel kişilik kazanılır (2025 EKYS). Valilik belgeleri <strong>15 iş günü</strong> içinde Çalışma ve Sosyal Güvenlik Bakanlığına gönderir."
+  },
+  {
+    "id": "mevzuat_4688_quiz_1_q9",
+    "testId": "mevzuat_4688_quiz_1",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 9,
+    "questionText": "Sendika ve konfederasyonların tüzüklerinde aşağıdaki hususların hangisini belirtilmesi zorunlu değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Üyelik ödentisinin oranı."
+      },
+      {
+        "key": "B",
+        "text": "Adı, merkezi ve adresi."
+      },
+      {
+        "key": "C",
+        "text": "Faaliyet göstereceği hizmet kolu."
+      },
+      {
+        "key": "D",
+        "text": "Sendika kurucularının ad ve soyadları, meslek veya görevleri ve adresleri;"
+      },
+      {
+        "key": "E",
+        "text": "Üyelikten çekilme durumunda onay süresi"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Üyelikten çekilme durumunda onay süresi)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 7 (Tüzük) ve Madde 16 (Üyelikten Çekilme)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun m.16 gereği üyelikten çekilme hiçbir makamın veya sendikanın <strong>onayına tabi değildir</strong>; kuruma başvuru tarihinden itibaren 30 gün sonra kendiliğinden geçerli olur. Dolayısıyla tüzükte <strong>'üyelikten çekilme durumunda onay süresi'</strong> diye bir husus yer alamaz.<br><br>\n• <strong>A) Üyelik ödentisinin oranı. ❌:</strong> Üyelik ödentisinin oranı tüzükte belirtilmesi zorunlu unsurlardandır (m.7).<br>• <strong>B) Adı, merkezi ve adresi. ❌:</strong> Sendikanın adı, merkezi ve adresi tüzükte mutlaka yer alır (m.7).<br>• <strong>C) Faaliyet göstereceği hizmet kolu. ❌:</strong> Faaliyet gösterilecek hizmet kolu tüzükte zorunlu olarak belirtilir (m.7).<br>• <strong>D) Sendika kurucularının ad ve soyadları, meslek veya görevleri ve adresleri; ❌:</strong> Sendika kurucularının ad-soyad, meslek/görev ve adresleri tüzükte yer alır (yönetim kurulu değil, kurucular!).<br>• <strong>E) Üyelikten çekilme durumunda onay süresi (Doğru Cevap ✔️):</strong> Üyelikten çekilmede onay mekanizması yoktur; çekilme 30 gün sonunda kendiliğinden geçerli olur.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nTüzükte 2 büyük EKYS tuzağı: (1) <strong>Yönetim kurulu değil, kurucuların</strong> bilgileri yazar (2022 EKYS). (2) <strong>Çekilmede onay yoktur</strong>, 30 gün sonunda kendiliğinden biter (2024 EKYS)."
+  },
+  {
+    "id": "mevzuat_4688_quiz_1_q10",
+    "testId": "mevzuat_4688_quiz_1",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 10,
+    "questionText": "Hangisi Sendika şubesi, sendika ve konfederasyonların zorunlu organları arasında yer almaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Genel Kurul"
+      },
+      {
+        "key": "B",
+        "text": "Merkezi kurul"
+      },
+      {
+        "key": "C",
+        "text": "Yönetim kurulu"
+      },
+      {
+        "key": "D",
+        "text": "Denetleme kurulu"
+      },
+      {
+        "key": "E",
+        "text": "Disiplin kurulu"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Merkezi kurul)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 8 (Zorunlu Organlar)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun'un 8. maddesine göre sendika şubesi, sendika ve konfederasyonların <strong>4 zorunlu organı</strong> vardır: <strong>Genel Kurul, Yönetim Kurulu, Denetleme Kurulu ve Disiplin Kurulu</strong>. 'Merkezi kurul' zorunlu organ değildir.<br><br>\n• <strong>A) Genel Kurul ❌:</strong> Genel Kurul zorunlu organdır ve görev/yetkileri başka organa devredilemez.<br>• <strong>B) Merkezi kurul (Doğru Cevap ✔️):</strong> 'Merkezi kurul' kanunda sayılan 4 zorunlu organ arasında yer almaz.<br>• <strong>C) Yönetim kurulu ❌:</strong> Yönetim Kurulu 4 zorunlu organdan biridir.<br>• <strong>D) Denetleme kurulu ❌:</strong> Denetleme Kurulu 4 zorunlu organdan biridir (şubelerde 1 denetçi ile yetinilebilir).<br>• <strong>E) Disiplin kurulu ❌:</strong> Disiplin Kurulu 4 zorunlu organdan biridir.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\n4 Zorunlu Organ: <strong>Genel + Yönetim + Denetleme + Disiplin</strong>. Seçim kurulu, danışma kurulu, merkezi kurul gibi yapılar zorunlu değildir (2020 & 2023 EKYS)."
+  },
+  {
+    "id": "mevzuat_4688_quiz_1_q11",
+    "testId": "mevzuat_4688_quiz_1",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 11,
+    "questionText": "Genel kurullar tarafından zorunlu organlara seçilen üyelerin bilgileri Sendika şubesinin, sendikanın veya konfederasyonun bulunduğu illerin valiliklerine ve Çalışma ve Sosyal Güvenlik Bakanlığına kaç gün içinde bildirilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "5"
+      },
+      {
+        "key": "B",
+        "text": "10"
+      },
+      {
+        "key": "C",
+        "text": "15"
+      },
+      {
+        "key": "D",
+        "text": "30"
+      },
+      {
+        "key": "E",
+        "text": "2 ay"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (30)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 8/3 (Zorunlu Organların Bildirimi)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\nGenel kurullarca zorunlu organlara seçilen üyelerin ad ve soyadları, meslek ve görevleri, adresleri ile tüzük değişiklikleri ve açılan/kapatılan/birleştirilen şubeler <strong>30 gün</strong> içinde bulundukları ilin Valiliğine ve Çalışma ve Sosyal Güvenlik Bakanlığına bildirilir.<br><br>\n• <strong>A) 5 ❌:</strong> 5 gün, kesilen üyelik ödentilerinin sendika banka hesabına aktarılma süresidir.<br>• <strong>B) 10 ❌:</strong> 4688 sayılı Kanun'da organ bildirimi için 10 günlük bir süre yoktur.<br>• <strong>C) 15 ❌:</strong> 15 gün, genel kurul çağrısı veya üyelik/çekilme belgelerinin gönderim süresidir.<br>• <strong>D) 30 (Doğru Cevap ✔️):</strong> Zorunlu organlara seçilenlerin Valiliğe ve Bakanlığa bildirim süresi kesin olarak 30 gündür.<br>• <strong>E) 2 ay ❌:</strong> 2 ay, yalnızca üyelikten çıkarmaya itirazda İş Mahkemesinin karar süresidir.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nOrganlara seçilenler hem <strong>Valiliğe + Bakanlığa</strong> (m.8) hem de <strong>kurumlarına</strong> (m.18) <strong>30 gün</strong> içinde bildirilir!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_1_q12",
+    "testId": "mevzuat_4688_quiz_1",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 12,
+    "questionText": "Sendika şubesi genel kurulları ve üye sayısı kaçı aşan sendikaların genel kurulları delegelerle yapılabilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "100"
+      },
+      {
+        "key": "B",
+        "text": "200"
+      },
+      {
+        "key": "C",
+        "text": "400"
+      },
+      {
+        "key": "D",
+        "text": "500"
+      },
+      {
+        "key": "E",
+        "text": "1000"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (1000)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 9 (Genel Kurulların Oluşması)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun m.9 gereği sendika şubesi genel kurulları ve üye sayısı <strong>1000'i aşan</strong> sendikaların genel kurulları delegelerle yapılabilir. Delegeler gizli oy, açık sayım ve döküm esasına göre seçilir.<br><br>\n• <strong>A) 100 ❌:</strong> 100 üye, şube olmayan illerde haftada 4 saat izinli il temsilcisi barajıdır.<br>• <strong>B) 200 ❌:</strong> 200 çalışan, 1 işyeri sendika temsilcisi seçilebilecek üst sınırdır (1–200: 1 temsilci).<br>• <strong>C) 400 ❌:</strong> 400 üye, sendika şubesi kurabilmek için gereken en az üye sayısıdır.<br>• <strong>D) 500 ❌:</strong> 500, konfederasyon genel kurulundaki en çok delege sayısıdır.<br>• <strong>E) 1000 (Doğru Cevap ✔️):</strong> Üye sayısı 1000'i aşan sendikaların genel kurulları delegelerle yapılabilir.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nDelege İkilisi: Sendika üye sayısı <strong>1000'i</strong> aşarsa delegelerle toplanır | Konfederasyon genel kurulu en çok <strong>500</strong> delegeden oluşur. Tüzüğe delege seçilmeyi engelleyici hüküm konulamaz!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_1_q13",
+    "testId": "mevzuat_4688_quiz_1",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 13,
+    "questionText": "Konfederasyon genel kurulları, üye sendikalarca seçilen en çok kaç delegeden oluşur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1000"
+      },
+      {
+        "key": "B",
+        "text": "500"
+      },
+      {
+        "key": "C",
+        "text": "400"
+      },
+      {
+        "key": "D",
+        "text": "300"
+      },
+      {
+        "key": "E",
+        "text": "200"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (500)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 9/2 (Konfederasyon Genel Kurulu)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun m.9'a göre konfederasyon genel kurulları, üye sendikalarca tüzükte belirlenen esaslara göre seçilen <strong>en çok 500 delegeden</strong> oluşur. Yönetim ve denetleme kurulu üyeleri bu sıfatla doğal delegedir.<br><br>\n• <strong>A) 1000 ❌:</strong> 1000, sendikaların delegelerle genel kurul yapabilmesi için aşılması gereken üye sayısıdır.<br>• <strong>B) 500 (Doğru Cevap ✔️):</strong> Konfederasyon genel kurulu en çok 500 delegeden oluşur (2023 GYS sorusu).<br>• <strong>C) 400 ❌:</strong> 400, sendika şubesi kurma barajıdır.<br>• <strong>D) 300 ❌:</strong> 300 sayısı 4688'de delege sınırı olarak yer almaz.<br>• <strong>E) 200 ❌:</strong> 200, işyeri sendika temsilcisi diliminde (1–200 kişi = 1 temsilci) geçer.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nEzber: <strong>Konfederasyon = 5</strong> (5 hece → en az <strong>5</strong> sendika, <strong>5–10</strong> yönetim, en çok <strong>500</strong> delege)!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_1_q14",
+    "testId": "mevzuat_4688_quiz_1",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 14,
+    "questionText": "Genel kurula katılacaklara toplantı tarihinden en az kaç gün önce yazılı veya elektronik ortamda gönderilir ve internet sitesinde ilan edilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "5"
+      },
+      {
+        "key": "B",
+        "text": "10"
+      },
+      {
+        "key": "C",
+        "text": "15"
+      },
+      {
+        "key": "D",
+        "text": "30"
+      },
+      {
+        "key": "E",
+        "text": "45"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (15)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 10 (Genel Kurulların Toplanma Zamanı)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\nİki genel kurul arasındaki döneme ait faaliyet ve hesap raporları, denetleme kurulu raporu ve gelecek dönem bütçe önerisi, genel kurula katılacaklara toplantı tarihinden <strong>en az 15 gün önce</strong> yazılı veya elektronik ortamda gönderilir ve internet sitesinde ilan edilir.<br><br>\n• <strong>A) 5 ❌:</strong> 5 gün, kesilen ödentilerin sendika hesabına yatırılma süresidir.<br>• <strong>B) 10 ❌:</strong> 4688'de genel kurul çağrısı için 10 günlük bir süre yoktur.<br>• <strong>C) 15 (Doğru Cevap ✔️):</strong> Genel kurul raporları ve bütçe önerisi toplantıdan en az 15 gün önce gönderilir ve ilan edilir.<br>• <strong>D) 30 ❌:</strong> 30 gün, genel kurul sonrası seçilen organların Valiliğe/Bakanlığa bildirim süresidir.<br>• <strong>E) 45 ❌:</strong> 4688 sayılı Kanun'da 45 günlük bir genel kurul süresi yoktur.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nGenel Kurul 15'leri: Toplantıdan <strong>en az 15 gün önce</strong> çağrı/ilan; ilk toplantıda salt çoğunluk sağlanamazsa 2. toplantı <strong>en çok 15 gün</strong> sonra!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_1_q15",
+    "testId": "mevzuat_4688_quiz_1",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 15,
+    "questionText": "Hangisi Genel kurulların görev ve yetkileri arasında yer almaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Organların seçimi."
+      },
+      {
+        "key": "B",
+        "text": "Yönetmelik değişikliği."
+      },
+      {
+        "key": "C",
+        "text": "Yönetim ve denetleme kurulu raporlarının görüşülmesi ve aklanması."
+      },
+      {
+        "key": "D",
+        "text": "Aynı hizmet kolunda bulunmak koşuluyla başka bir sendika ile birleşme ve katılma."
+      },
+      {
+        "key": "E",
+        "text": "Başka bir konfederasyonla birleşme ve katılma."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Yönetmelik değişikliği.)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 12 (Genel Kurulun Görev ve Yetkileri)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\nSendika ve konfederasyonların temel düzenleyici metni yönetmelik değil <strong>tüzüktür</strong>. Genel kurulun görevleri arasında 'Yönetmelik değişikliği' değil, <strong>Tüzük değişikliği</strong> yer alır.<br><br>\n• <strong>A) Organların seçimi. ❌:</strong> Zorunlu organların seçimi genel kurulun temel görevidir (m.12/a).<br>• <strong>B) Yönetmelik değişikliği. (Doğru Cevap ✔️):</strong> Sendika/konfederasyonlarda yönetmelik değil 'tüzük değişikliği' yapılır; bu ifade yanlıştır.<br>• <strong>C) Yönetim ve denetleme kurulu raporlarının görüşülmesi ve aklanması. ❌:</strong> Yönetim ve denetleme kurulu raporlarının görüşülüp ibra edilmesi (aklanması) genel kurulun görevidir.<br>• <strong>D) Aynı hizmet kolunda bulunmak koşuluyla başka bir sendika ile birleşme ve katılma. ❌:</strong> Aynı hizmet kolundaki başka bir sendikayla birleşme ve katılma kararı genel kurula aittir.<br>• <strong>E) Başka bir konfederasyonla birleşme ve katılma. ❌:</strong> Başka bir konfederasyonla birleşme ve katılma kararı genel kurula aittir.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\n1. Ders Altın Kuralı: 4688'de sendikanın iç kuralları için <strong>yönetmelik, yönerge, kararname</strong> görürsen çiz; cevap daima <strong>TÜZÜK</strong>tür!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_2_q1",
+    "testId": "mevzuat_4688_quiz_2",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 1,
+    "questionText": "Sendika şubesi ve sendika yönetim kurulları kaç üyeden oluşur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "3 – 7"
+      },
+      {
+        "key": "B",
+        "text": "3 – 5"
+      },
+      {
+        "key": "C",
+        "text": "5 – 7"
+      },
+      {
+        "key": "D",
+        "text": "5 – 10"
+      },
+      {
+        "key": "E",
+        "text": "3 – 10"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (3 – 7)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 13 (Yönetim, Denetleme ve Disiplin Kurullarının Oluşumu)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun m.13'e göre sendika şubesi ve sendika yönetim kurulları <strong>en az 3, en çok 7 üyeden</strong> oluşur.<br><br>\n• <strong>A) 3 – 7 (Doğru Cevap ✔️):</strong> Sendika ve şube yönetim kurulları 3–7 üyeden oluşur.<br>• <strong>B) 3 – 5 ❌:</strong> 3–5 üye, Disiplin ve Denetleme Kurullarının üye sayısıdır.<br>• <strong>C) 5 – 7 ❌:</strong> 5–7 aralığı 4688'de herhangi bir kurulun üye sayısı değildir.<br>• <strong>D) 5 – 10 ❌:</strong> 5–10 üye, Konfederasyon Yönetim Kurulunun üye sayısıdır.<br>• <strong>E) 3 – 10 ❌:</strong> 3–10 aralığı 4688'de yer almaz.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nHece-Harf Kodlaması: <strong>Sen-di-ka</strong> = 3 hece, 7 harf → <strong>3–7</strong> | <strong>Kon-fe-de-ras-yon</strong> = 5 hece, 10'la biter → <strong>5–10</strong> | Disiplin & Denetleme = <strong>3–5</strong> ('35')!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_2_q2",
+    "testId": "mevzuat_4688_quiz_2",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 2,
+    "questionText": "Üyelik başvurusu, sendika tarafından en çok ................................... gün içinde reddedilmediği takdirde üyelik istemi kabul edilmiş sayılır.",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "10"
+      },
+      {
+        "key": "B",
+        "text": "15"
+      },
+      {
+        "key": "C",
+        "text": "20"
+      },
+      {
+        "key": "D",
+        "text": "30"
+      },
+      {
+        "key": "E",
+        "text": "45"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (30)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 14/2 (Üyeliğin Kazanılması)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\nÜyelik başvurusunda bulunulan sendika tarafından başvuru <strong>en çok 30 gün</strong> içinde reddedilmediği takdirde üyelik istemi kendiliğinden kabul edilmiş sayılır.<br><br>\n• <strong>A) 10 ❌:</strong> 4688'de üyelik başvurusu için 10 günlük bir süre yoktur.<br>• <strong>B) 15 ❌:</strong> 15 gün, kesinleşen üyelik formunun 1 nüshasının işverene gönderilme süresidir.<br>• <strong>C) 20 ❌:</strong> 4688'de üyelik başvurusu için 20 günlük bir süre yoktur.<br>• <strong>D) 30 (Doğru Cevap ✔️):</strong> Üyelik başvurusu 30 gün içinde reddedilmezse kabul edilmiş sayılır (haklı sebepsiz redde de 30 gün içinde İş Mahkemesinde dava açılır).<br>• <strong>E) 45 ❌:</strong> 4688'de 45 günlük bir üyelik süresi yoktur.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nÜyelik 30'ları: <strong>30 gün</strong>de reddedilmezse kabul + haksız redde <strong>30 gün</strong>de İş Mahkemesi + çekilme <strong>30 gün</strong> sonra geçerli!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_2_q3",
+    "testId": "mevzuat_4688_quiz_2",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 3,
+    "questionText": "Aşağıdakilerden hangisi yanlış verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sendikalara üye olmak serbesttir."
+      },
+      {
+        "key": "B",
+        "text": "Kamu görevlileri görev yaptıkları meslek kolunda kurulu bir sendikaya üye olabilirler."
+      },
+      {
+        "key": "C",
+        "text": "Birden çok sendikaya üye olunamaz."
+      },
+      {
+        "key": "D",
+        "text": "Birden çok sendikaya üyelik halinde sonraki üyelikler geçersizdir."
+      },
+      {
+        "key": "E",
+        "text": "Aynı tarihli birden fazla üyeliğe ilişkin bildirimler dikkate alınmaz"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Kamu görevlileri görev yaptıkları meslek kolunda kurulu bir sendikaya üye olabilirler.)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 14 (Üyeliğin Kazanılması)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun m.14'e göre kamu görevlileri çalıştıkları işyerinin girdiği <strong>hizmet kolunda</strong> kurulu bir sendikaya üye olabilirler; <strong>'meslek kolu'</strong> ifadesi yanlıştır.<br><br>\n• <strong>A) Sendikalara üye olmak serbesttir. ❌:</strong> Sendika üyeliği serbesttir; kimse üye olmaya veya olmamaya zorlanamaz.<br>• <strong>B) Kamu görevlileri görev yaptıkları meslek kolunda kurulu bir sendikaya üye olabilirler. (Doğru Cevap ✔️):</strong> Sendikalar meslek kolu değil 'hizmet kolu' esasına göre kurulur ve üyelik de işyerinin hizmet koluna göre yapılır.<br>• <strong>C) Birden çok sendikaya üye olunamaz. ❌:</strong> Bir kamu görevlisi aynı anda yalnızca 1 sendikaya üye olabilir.<br>• <strong>D) Birden çok sendikaya üyelik halinde sonraki üyelikler geçersizdir. ❌:</strong> Farklı tarihlerde birden fazla sendikaya üye olunursa ilk üyelik geçerli, sonrakiler geçersizdir.<br>• <strong>E) Aynı tarihli birden fazla üyeliğe ilişkin bildirimler dikkate alınmaz ❌:</strong> Aynı tarihli birden fazla üyelik bildirimi dikkate alınmaz ve işveren durumu sendikalara yazılı bildirir.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\n4688'de <strong>'meslek kolu'</strong> veya <strong>'işyeri esası'</strong> gördüğün her cümle YANLIŞTIR; doğrusu daima <strong>hizmet kolu</strong>dur!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_2_q4",
+    "testId": "mevzuat_4688_quiz_2",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 4,
+    "questionText": "Aşağıdakilerden hangisi sendika üyesi olabilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mülkî idare amirleri,"
+      },
+      {
+        "key": "B",
+        "text": "Silahlı Kuvvetler mensupları,"
+      },
+      {
+        "key": "C",
+        "text": "Millî İstihbarat Teşkilâtı mensupları,"
+      },
+      {
+        "key": "D",
+        "text": "Savunma Sanayi Başkanlığı"
+      },
+      {
+        "key": "E",
+        "text": "Bakanlar, bakan yardımcıları,"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Savunma Sanayi Başkanlığı)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 15/a (Sendika Üyesi Olamayacaklar ve 3 İstisna)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\nCumhurbaşkanlığı merkez teşkilatı ve bağlı kuruluşlar kural olarak sendika üyesi olamaz; <strong>ancak 3 istisna hariç:</strong> <strong>Diyanet İşleri Başkanlığı, Savunma Sanayii Başkanlığı ve İletişim Başkanlığı</strong> personeli sendika üyesi olabilir!<br><br>\n• <strong>A) Mülkî idare amirleri, ❌:</strong> Mülki idare amirleri (Vali, Kaymakam vb.) m.15 gereği sendika kuramaz ve üye olamaz.<br>• <strong>B) Silahlı Kuvvetler mensupları, ❌:</strong> Türk Silahlı Kuvvetleri mensupları m.15 gereği sendika üyesi olamaz.<br>• <strong>C) Millî İstihbarat Teşkilâtı mensupları, ❌:</strong> MİT mensupları m.15 gereği sendika üyesi olamaz.<br>• <strong>D) Savunma Sanayi Başkanlığı (Doğru Cevap ✔️):</strong> Savunma Sanayii Başkanlığı, Cumhurbaşkanlığı bağlı kuruluşları içindeki 3 istisnadan (DSİ) biridir; personeli üye olabilir.<br>• <strong>E) Bakanlar, bakan yardımcıları, ❌:</strong> Bakanlar ve bakan yardımcıları m.15 gereği sendika üyesi olamaz.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\n<strong>DSİ Kodlaması (2026 EKYS!):</strong> Cumhurbaşkanlığı teşkilatında sadece <strong>D</strong>iyanet, <strong>S</strong>avunma Sanayii ve <strong>İ</strong>letişim Başkanlıkları sendikaya üye OLABİLİR! (Ayrıca <strong>dekanlar</strong> da artık üye olabilir!)"
+  },
+  {
+    "id": "mevzuat_4688_quiz_2_q5",
+    "testId": "mevzuat_4688_quiz_2",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 5,
+    "questionText": "Emekliye ayrılanların sendika şubesi, sendika veya konfederasyon organlarındaki görevleri ne zamana kadar devam eder?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Emeklilik süresince devam eder"
+      },
+      {
+        "key": "B",
+        "text": "Emeklilik dilekçelerini verdikleri zamana kadar"
+      },
+      {
+        "key": "C",
+        "text": "2 ay içerisinde"
+      },
+      {
+        "key": "D",
+        "text": "30 gün içerisinde"
+      },
+      {
+        "key": "E",
+        "text": "Seçildikleri dönemin sonuna kadar"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Seçildikleri dönemin sonuna kadar)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 16/6 (Üyeliğin Sona Ermesi — Emeklilik İstisnası)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun m.16 gereği çekilme, göreve son verilme veya sair nedenlerle kamu görevinden ayrılanların sendika/şube/konfederasyon organlarındaki görevleri sona erer; <strong>ancak emekliye ayrılanların</strong> bu organlardaki görevleri <strong>seçildikleri dönemin sonuna kadar devam eder</strong>.<br><br>\n• <strong>A) Emeklilik süresince devam eder ❌:</strong> Görev ömür boyu/emeklilik süresince değil, yalnızca seçildikleri dönemin sonuna kadar sürer.<br>• <strong>B) Emeklilik dilekçelerini verdikleri zamana kadar ❌:</strong> Emeklilik dilekçesiyle görev hemen bitmez; dönemin sonuna kadar devam eder.<br>• <strong>C) 2 ay içerisinde ❌:</strong> 2 ay, üyelikten çıkarmaya itirazda mahkeme karar süresidir.<br>• <strong>D) 30 gün içerisinde ❌:</strong> 30 gün, çekilmenin geçerlilik süresidir; emekli yöneticinin görevi 30 günde bitmez.<br>• <strong>E) Seçildikleri dönemin sonuna kadar (Doğru Cevap ✔️):</strong> Emekliye ayrılan yöneticilerin organlardaki görevleri seçildikleri dönemin sonuna kadar devam eder (2021 EKYS sorusu).<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\n2021 EKYS Sorusu: <strong>Emeklilik = Seçildiği dönemin sonuna kadar devam</strong> | <strong>Farklı hizmet koluna atanma = Sendika görevi biter, Konfederasyon görevi devam eder!</strong>"
+  },
+  {
+    "id": "mevzuat_4688_quiz_2_q6",
+    "testId": "mevzuat_4688_quiz_2",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 6,
+    "questionText": "Sendika şubeleri en az kaç üye ile kurulur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "100"
+      },
+      {
+        "key": "B",
+        "text": "200"
+      },
+      {
+        "key": "C",
+        "text": "300"
+      },
+      {
+        "key": "D",
+        "text": "400"
+      },
+      {
+        "key": "E",
+        "text": "500"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (400)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 18/5 (Sendika Şubesi Kurma Barajı)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun m.18'e göre sendika şubeleri <strong>en az 400 üye</strong> ile kurulur. 400 üyeye ulaşılamayan il ve ilçelerde şube yerine il/ilçe temsilciliği açılabilir.<br><br>\n• <strong>A) 100 ❌:</strong> 100 üye, şube olmayan illerde haftada 4 saat izinli il temsilcisi için gereken barajdır.<br>• <strong>B) 200 ❌:</strong> 200, 1 işyeri sendika temsilcisi seçimi için üst çalışan sınırıdır.<br>• <strong>C) 300 ❌:</strong> 300, 4688'de şube kuruluş barajı değildir.<br>• <strong>D) 400 (Doğru Cevap ✔️):</strong> Sendika şubeleri en az 400 üye ile kurulur (2021 EKYS öncülü).<br>• <strong>E) 500 ❌:</strong> 500, konfederasyon genel kurulu azami delege sayısıdır.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nÜye Barajları Merdiveni: <strong>50</strong> (İlçe temsilcisi 4 saat izin) → <strong>100</strong> (İl temsilcisi 4 saat izin) → <strong>400</strong> (Sendika şubesi) → <strong>1000+</strong> (Delegeli genel kurul)!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_2_q7",
+    "testId": "mevzuat_4688_quiz_2",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 7,
+    "questionText": "İzine ayrılmayan yönetim kurulu üyeleri haftada kaç gün kurumlarından izinli sayılırlar?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "5"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "2"
+      },
+      {
+        "key": "E",
+        "text": "1"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (1)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 18/4 (Sendika Yöneticilerinin Güvencesi)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\nSendika veya şube yönetim kuruluna seçilenler isterlerse aylıksız izne ayrılabilirler. Aylıksız izin talebinde bulunmayan yönetim kurulu üyeleri ise kurumlarından <strong>haftada 1 gün</strong> izinli sayılırlar.<br><br>\n• <strong>A) 5 ❌:</strong> Haftada 5 gün izinli sayılma söz konusu değildir; tam zamanlı görev için aylıksız izin istenir.<br>• <strong>B) 4 ❌:</strong> 4 gün değil, 4 saat vardır — o da il/ilçe ve işyeri temsilcilerinin haftalık iznidir.<br>• <strong>C) 3 ❌:</strong> Haftada 3 gün şeklinde bir sendikal izin süresi yoktur.<br>• <strong>D) 2 ❌:</strong> Haftada 2 gün şeklinde bir sendikal izin süresi yoktur.<br>• <strong>E) 1 (Doğru Cevap ✔️):</strong> Aylıksız izne ayrılmayan sendika/şube yönetim kurulu üyeleri haftada 1 gün izinli sayılırlar.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nİzin Ayrımı: <strong>Yönetim Kurulu Üyesi (aylıksız izne ayrılmazsa) = Haftada 1 GÜN</strong> | <strong>İl (≥100), İlçe (≥50) ve İşyeri Sendika Temsilcisi = Haftada 4 SAAT</strong>!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_2_q8",
+    "testId": "mevzuat_4688_quiz_2",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 8,
+    "questionText": "Aşağıdakilerden hangisi yanlıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sendika ve konfederasyonlar kamu makamlarından maddî yardım alabilir."
+      },
+      {
+        "key": "B",
+        "text": "Sendika ve konfederasyonlar siyasî partilerden maddî yardım alamaz ve onlara maddî yardımda bulunamazlar."
+      },
+      {
+        "key": "C",
+        "text": "Sendika ve konfederasyonlar siyasî partilerin kuruluşu içinde yer alamazlar"
+      },
+      {
+        "key": "D",
+        "text": "Sendika ve konfederasyonlar ticaretle uğraşamazlar."
+      },
+      {
+        "key": "E",
+        "text": "Sendika ve konfederasyonların yönetim ve işleyişleri Anayasada belirtilen Cumhuriyetin niteliklerine ve demokratik esaslara aykırı olamaz."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Sendika ve konfederasyonlar kamu makamlarından maddî yardım alabilir.)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 20 (Yasaklar)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun'un 20. maddesine göre sendika ve konfederasyonlar <strong>kamu makamlarından maddî yardım kabul edemez</strong>, siyasi partilerden yardım alamaz/veremez, siyasi parti amblemi kullanamaz ve ticaretle uğraşamazlar.<br><br>\n• <strong>A) Sendika ve konfederasyonlar kamu makamlarından maddî yardım alabilir. (Doğru Cevap ✔️):</strong> Kanun m.20 gereği sendika ve konfederasyonlar kamu makamlarından maddi yardım kabul EDEMEZ; 'alabilir' ifadesi yanlıştır.<br>• <strong>B) Sendika ve konfederasyonlar siyasî partilerden maddî yardım alamaz ve onlara maddî yardımda bulunamazlar. ❌:</strong> Siyasi partilerle karşılıklı maddi yardım yasağı m.20'de açıkça düzenlenmiştir.<br>• <strong>C) Sendika ve konfederasyonlar siyasî partilerin kuruluşu içinde yer alamazlar ❌:</strong> Sendika ve konfederasyonlar siyasi partilerin kuruluşu içinde yer alamazlar.<br>• <strong>D) Sendika ve konfederasyonlar ticaretle uğraşamazlar. ❌:</strong> Sendika ve konfederasyonlar ticaretle uğraşamazlar (kooperatif ve demirbaş satışı ticaret sayılmaz).<br>• <strong>E) Sendika ve konfederasyonların yönetim ve işleyişleri Anayasada belirtilen Cumhuriyetin niteliklerine ve demokratik esaslara aykırı olamaz. ❌:</strong> Yönetim ve işleyişleri Anayasadaki Cumhuriyetin niteliklerine ve demokratik esaslara aykırı olamaz.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\n2022 EKYS Tuzağı: Sendikalar <strong>kamu makamlarından ve siyasi partilerden</strong> yardım alamaz, ticaret yapamaz; ama <strong>toplantı ve gösteri yürüyüşü düzenleyebilir</strong>!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_2_q9",
+    "testId": "mevzuat_4688_quiz_2",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 9,
+    "questionText": "Kamu Personeli Danışma Kurulu, yılın hangi aylarında toplanır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mart – Aralık"
+      },
+      {
+        "key": "B",
+        "text": "Mart – Ekim"
+      },
+      {
+        "key": "C",
+        "text": "Mart – Kasım"
+      },
+      {
+        "key": "D",
+        "text": "Ocak – Temmuz"
+      },
+      {
+        "key": "E",
+        "text": "Temmuz – Aralık"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Mart – Kasım)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 21 (Kamu Personeli Danışma Kurulu)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\nKamu Personeli Danışma Kurulu (KPDK), her yıl <strong>Mart ve Kasım</strong> aylarında olmak üzere yılda iki kez toplanır. Kurula en çok üyeye sahip 3 konfederasyonun genel başkanı ile her hizmet kolunda en çok üyeye sahip sendika başkanı katılır.<br><br>\n• <strong>A) Mart – Aralık ❌:</strong> Aralık ayı 4688 sayılı Kanun'da hiç geçmez.<br>• <strong>B) Mart – Ekim ❌:</strong> Ekim ayı 4688 sayılı Kanun'da hiç geçmez.<br>• <strong>C) Mart – Kasım (Doğru Cevap ✔️):</strong> Kamu Personeli Danışma Kurulu her yıl Mart ve Kasım aylarında toplanır (2023 GYS sorusu).<br>• <strong>D) Ocak – Temmuz ❌:</strong> Ocak ayı toplu sözleşmenin yürürlük başlangıcıdır; KPDK toplantı ayı değildir.<br>• <strong>E) Temmuz – Aralık ❌:</strong> Temmuz üye sayılarının Resmî Gazete'de yayım ayıdır; Aralık kanunda geçmez.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\n<strong>5 Ay Kuralı:</strong> 4688'de sadece <strong>Mart, Kasım, Mayıs, Temmuz, Ağustos</strong> geçer! Mart–Kasım sadece KPDK'da vardır!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_2_q10",
+    "testId": "mevzuat_4688_quiz_2",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 10,
+    "questionText": "İşyerindeki kamu görevlisi sayısı 150 olan bir işyeri kaç işyeri sendika temsilcisi seçilebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      },
+      {
+        "key": "E",
+        "text": "5"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (1)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 23 (İşyeri Sendika Temsilcileri)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun m.23'e göre işyerindeki kamu görevlisi sayısı <strong>200'e kadar ise 1</strong> işyeri sendika temsilcisi seçilir. 150 sayısı 1–200 aralığında olduğundan <strong>1 temsilci</strong> seçilir.<br><br>\n• <strong>A) 1 (Doğru Cevap ✔️):</strong> 1–200 kamu görevlisi bulunan işyerlerinde 1 işyeri sendika temsilcisi seçilir (150 bu aralıktadır).<br>• <strong>B) 2 ❌:</strong> 2 temsilci için 201–600 arası kamu görevlisi gerekir.<br>• <strong>C) 3 ❌:</strong> 3 temsilci için 601–1000 arası kamu görevlisi gerekir.<br>• <strong>D) 4 ❌:</strong> 4 temsilci için 1001–2000 arası kamu görevlisi gerekir.<br>• <strong>E) 5 ❌:</strong> 5 temsilci için 2000'den fazla kamu görevlisi gerekir.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nTemsilci Basamakları: <strong>1–200: 1</strong> | <strong>201–600: 2</strong> | <strong>601–1000: 3</strong> | <strong>1001–2000: 4</strong> | <strong>2001+: 5</strong> (birden fazlaysa biri baştemsilci!)."
+  },
+  {
+    "id": "mevzuat_4688_quiz_2_q11",
+    "testId": "mevzuat_4688_quiz_2",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 11,
+    "questionText": "Hangisi Sendika ve konfederasyonların gelirleri arasında yer almaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Üyelerinin ödeyecekleri üyelik ödentiler"
+      },
+      {
+        "key": "B",
+        "text": "Yapabilecekleri faaliyetlerden elde edilecek gelirlerden,"
+      },
+      {
+        "key": "C",
+        "text": "Ticari faaliyetlerden"
+      },
+      {
+        "key": "D",
+        "text": "Bağış ve yardımlardan,"
+      },
+      {
+        "key": "E",
+        "text": "Mal varlığından elde edilen gelirlerden,"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Ticari faaliyetlerden)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 24 (Gelirler) ve Madde 20 (Yasaklar)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun m.24'e göre sendika ve konfederasyonların gelirleri; üyelik ödentileri, bu kanuna göre yapabilecekleri faaliyetlerden elde edilecek gelirler, bağış ve yardımlar ile mal varlığından elde edilen gelirlerdir. <strong>Ticari faaliyetler</strong> m.20 gereği yasak olduğundan gelir kaynağı olamaz.<br><br>\n• <strong>A) Üyelerinin ödeyecekleri üyelik ödentiler ❌:</strong> Üyelik ödentileri sendikaların en temel gelir kaynağıdır (m.24/a).<br>• <strong>B) Yapabilecekleri faaliyetlerden elde edilecek gelirlerden, ❌:</strong> Kanuna uygun faaliyetlerden (kermes, kooperatif vb.) elde edilen gelirler m.24/b'de sayılır.<br>• <strong>C) Ticari faaliyetlerden (Doğru Cevap ✔️):</strong> Sendika ve konfederasyonlar ticaretle uğraşamazlar; ticari faaliyet gelirleri arasında yer almaz.<br>• <strong>D) Bağış ve yardımlardan, ❌:</strong> Kamu makamları ve siyasi partiler hariç bağış ve yardımlar gelirler arasındadır (m.24/c).<br>• <strong>E) Mal varlığından elde edilen gelirlerden, ❌:</strong> Mal varlığından elde edilen gelirler m.24/d'de sayılmıştır.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nSendika gelirlerinin <strong>en az %10'unu</strong> üyelerinin mesleki eğitimine harcamak zorundadır; hiçbir kuruluşa <strong>borç para veremez</strong>!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_2_q12",
+    "testId": "mevzuat_4688_quiz_2",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 12,
+    "questionText": "Kamu Görevlileri Sendikaları Heyeti kaç üyeden oluşur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "6"
+      },
+      {
+        "key": "B",
+        "text": "7"
+      },
+      {
+        "key": "C",
+        "text": "8"
+      },
+      {
+        "key": "D",
+        "text": "11"
+      },
+      {
+        "key": "E",
+        "text": "15"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (15)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 29 (Toplu Sözleşmenin Tarafları)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\nToplu sözleşme görüşmelerinde kamu görevlilerini temsil eden <strong>Kamu Görevlileri Sendikaları Heyeti 15 üyeden</strong> oluşur: en çok üyeli konfederasyonun heyet başkanı (1) + 11 hizmet kolunda en çok üyeli sendikaların birer temsilcisi (11) + toplam üye sayısında 1., 2. ve 3. sıradaki konfederasyonlardan birer temsilci (3) = <strong>15 üye</strong>.<br><br>\n• <strong>A) 6 ❌:</strong> 6 sayısı 4688'de sendikalar heyeti üye sayısı değildir.<br>• <strong>B) 7 ❌:</strong> 7, sendika yönetim kurulunun üst üye sınırıdır.<br>• <strong>C) 8 ❌:</strong> 8, Kamu Görevlileri Hakem Kurulunun toplantı yeter sayısıdır.<br>• <strong>D) 11 ❌:</strong> 11, Kamu Görevlileri Hakem Kurulunun toplam üye sayısıdır (Sendikalar Heyeti değil!).<br>• <strong>E) 15 (Doğru Cevap ✔️):</strong> Kamu Görevlileri Sendikaları Heyeti 15 üyeden oluşur (ayrıca en fazla 15 uzman teknik destek için katılabilir).<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nKarıştırma! <strong>Sendikalar Heyeti = 15 üye</strong> (görüşmeden <strong>15 gün önce</strong> bildirilir) | <strong>Hakem Kurulu = 11 üye</strong> (en az <strong>8</strong> ile toplanır)!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_2_q13",
+    "testId": "mevzuat_4688_quiz_2",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 13,
+    "questionText": "Kamu görevlileri sendikaları ile konfederasyonların toplam üye sayısı sonuçları her yıl hangi ayının ilk haftasında Resmî Gazetede yayımlar?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ocak"
+      },
+      {
+        "key": "B",
+        "text": "Ekim"
+      },
+      {
+        "key": "C",
+        "text": "Temmuz"
+      },
+      {
+        "key": "D",
+        "text": "Kasım"
+      },
+      {
+        "key": "E",
+        "text": "Aralık"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Temmuz)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 30 (Üye Sayılarının Tespiti)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\nÜye sayıları her yıl <strong>15 Mayıs</strong> itibarıyla tespit edilip Mayıs son iş gününe kadar Çalışma ve Sosyal Güvenlik Bakanlığına gönderilir; Bakanlık toplam üye sayılarını her yıl <strong>Temmuz ayının ilk haftasında</strong> Resmî Gazete'de yayımlar.<br><br>\n• <strong>A) Ocak ❌:</strong> Ocak ayı toplu sözleşmenin yürürlüğe girdiği aydır.<br>• <strong>B) Ekim ❌:</strong> Ekim ayı 4688 sayılı Kanun'da yer almaz.<br>• <strong>C) Temmuz (Doğru Cevap ✔️):</strong> Toplam üye sayıları her yıl Temmuz ayının ilk haftasında Resmî Gazete'de yayımlanır (itiraz: 5 iş günü, Ankara İş Mahkemesi 15 günde karar verir).<br>• <strong>D) Kasım ❌:</strong> Kasım ayı, Mart ile birlikte Kamu Personeli Danışma Kurulu toplantı ayıdır.<br>• <strong>E) Aralık ❌:</strong> Aralık ayı 4688 sayılı Kanun'da yer almaz.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nYetki Zinciri: <strong>15 Mayıs (Sayım)</strong> → <strong>Temmuz İlk Haftası (Resmî Gazete)</strong> → <strong>Ağustos İlk İş Günü (Toplu Sözleşme)</strong>!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_2_q14",
+    "testId": "mevzuat_4688_quiz_2",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 14,
+    "questionText": "Toplu sözleşme görüşmeleri aşağıdaki yıllardan hangisinde yapılmamıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "2015"
+      },
+      {
+        "key": "B",
+        "text": "2017"
+      },
+      {
+        "key": "C",
+        "text": "2019"
+      },
+      {
+        "key": "D",
+        "text": "2020"
+      },
+      {
+        "key": "E",
+        "text": "2021"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (2020)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 31 (Toplu Sözleşme Görüşmeleri — Tek Yıllar)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\n4688 sayılı Kanun m.31 gereği toplu sözleşme görüşmeleri <strong>son rakamı tek olan yıllarda</strong> (2 yılda bir: 2015, 2017, 2019, 2021, 2023, 2025, 2027...) Ağustos ayında yapılır ve takip eden 2 mali yıl geçerli olur. <strong>2020 çift yıl</strong> olduğundan görüşme yapılmamıştır.<br><br>\n• <strong>A) 2015 ❌:</strong> 2015 tek yıldır; toplu sözleşme görüşmesi yapılmıştır (2016–2017 dönemi).<br>• <strong>B) 2017 ❌:</strong> 2017 tek yıldır; toplu sözleşme görüşmesi yapılmıştır (2018–2019 dönemi).<br>• <strong>C) 2019 ❌:</strong> 2019 tek yıldır; toplu sözleşme görüşmesi yapılmıştır (2020–2021 dönemi).<br>• <strong>D) 2020 (Doğru Cevap ✔️):</strong> 2020 çift yıldır; toplu sözleşme görüşmeleri yalnızca son rakamı tek olan yıllarda yapılır.<br>• <strong>E) 2021 ❌:</strong> 2021 tek yıldır; toplu sözleşme görüşmesi yapılmıştır (2022–2023 dönemi).<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nKolay Kural: Toplu sözleşme hep <strong>TEK YILLARDA</strong> (Ağustos) yapılır, sonraki <strong>2 mali yıl</strong> (1 Ocak'tan itibaren) uygulanır!"
+  },
+  {
+    "id": "mevzuat_4688_quiz_2_q15",
+    "testId": "mevzuat_4688_quiz_2",
+    "testTitle": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "topicId": "mevzuat_4688",
+    "topicName": "4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)",
+    "category": "Mevzuat (Kanun & CBK)",
+    "questionNumber": 15,
+    "questionText": "Kamu Görevlileri Hakem Kurulu kaç üyeden oluşur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "6"
+      },
+      {
+        "key": "B",
+        "text": "7"
+      },
+      {
+        "key": "C",
+        "text": "8"
+      },
+      {
+        "key": "D",
+        "text": "11"
+      },
+      {
+        "key": "E",
+        "text": "15"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (11)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 34 (Kamu Görevlileri Hakem Kurulu)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\nToplu sözleşmede uzlaşmazlık halinde 3 iş günü içinde başvurulan <strong>Kamu Görevlileri Hakem Kurulu 11 üyeden</strong> oluşur (7'si Cumhurbaşkanınca, 4'ü sendikalarca belirlenir). En az 8 üye ile toplanır, 5 gün içinde kesin karar verir.<br><br>\n• <strong>A) 6 ❌:</strong> 6 sayısı Hakem Kurulu üye sayısı değildir.<br>• <strong>B) 7 ❌:</strong> 7, Hakem Kurulunda yalnızca Cumhurbaşkanınca seçilen üye sayısıdır (toplam değil).<br>• <strong>C) 8 ❌:</strong> 8, Hakem Kurulunun toplam üye sayısı değil, toplantı yeter sayısıdır.<br>• <strong>D) 11 (Doğru Cevap ✔️):</strong> Kamu Görevlileri Hakem Kurulu toplam 11 üyeden oluşur (7 + 4).<br>• <strong>E) 15 ❌:</strong> 15, Hakem Kurulu değil, Kamu Görevlileri Sendikaları Heyeti üye sayısıdır.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nHakem Kurulu Şifresi <strong>11 – 8 – 5 – 3</strong>: <strong>11</strong> üye | en az <strong>8</strong> ile toplanır | <strong>5</strong> günde karar | <strong>3</strong> günde Resmî Gazete (Başkan 5000, üye 4500 gösterge; yargı yolu kapalı!)."
   }
 ];

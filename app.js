@@ -2875,6 +2875,22 @@ class EKYSApp {
             badge: '🔥 16 Soru • Test 3'
           },
           {
+            id: 'mevzuat_4688_quiz_1',
+            name: '⚡ 4688 Sayılı Kanun Quizizz Testi 1 (15 Soru)',
+            icon: '🆕',
+            desc: 'Kapsam, Amaç, Tanımlar, 11 Hizmet Kolu, Kuruluş, Tüzük, Zorunlu Organlar ve Genel Kurul (Soru 1–15 • A-E Çözümlü).',
+            filterKey: 'mevzuat_4688_quiz_1',
+            badge: '🔥 YENİ • 15 Soru • Quiz 1'
+          },
+          {
+            id: 'mevzuat_4688_quiz_2',
+            name: '⚡ 4688 Sayılı Kanun Quizizz Testi 2 (15 Soru)',
+            icon: '🆕',
+            desc: 'Üyelik, DSİ İstisnası, Emeklilik, 400 Şube Barajı, Yasaklar, KPDK, Temsilci ve Toplu Sözleşme/Hakem Kurulu (Soru 16–30 • A-E Çözümlü).',
+            filterKey: 'mevzuat_4688_quiz_2',
+            badge: '🔥 YENİ • 15 Soru • Quiz 2'
+          },
+          {
             id: 'ekys_2026_mevzuat_4688',
             name: '2026 EKYS 4688 Çıkmış Soruları',
             icon: '📜',
@@ -3673,6 +3689,8 @@ class EKYSApp {
       if (filterKey === 'mevzuat_4688_peki_1') return q.testId === 'mevzuat_4688_peki_1';
       if (filterKey === 'mevzuat_4688_peki_2') return q.testId === 'mevzuat_4688_peki_2';
       if (filterKey === 'mevzuat_4688_peki_3') return q.testId === 'mevzuat_4688_peki_3';
+      if (filterKey === 'mevzuat_4688_quiz_1') return q.testId === 'mevzuat_4688_quiz_1';
+      if (filterKey === 'mevzuat_4688_quiz_2') return q.testId === 'mevzuat_4688_quiz_2';
       if (filterKey === 'egitim_guvenli_okul_kriz_1' || filterKey === 'guvenli_okul_1') return q.testId === 'egitim_guvenli_okul_kriz_1';
       if (filterKey === 'egitim_guvenli_okul_kriz_2') return q.testId === 'egitim_guvenli_okul_kriz_2';
       if (filterKey === 'egitim_guvenli_okul_kriz_3') return q.testId === 'egitim_guvenli_okul_kriz_3';
