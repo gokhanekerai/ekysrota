@@ -10,18 +10,18 @@
       "**/.*/**",
       "node_modules/**",
       "scratch/**",
-      "coğrafya soruları/**",
-      "genel tarih soruları/**",
-      "ekys çıkmış sorular/**",
-      "ekys2027 konular/**",
-      "EĞİTİM BİLİMLERİ SORULAR/**",
+      "EKYS 2027 KONU VE SORULAR/**",
+      "**/__pycache__/**",
+      "scripts/**",
       "*.py",
       "*.pdf",
+      "*.txt",
+      "*.md",
       "*.bat",
       "*.ps1",
       "*.cmd",
       "*.exe",
-      "scripts/**"
+      "scratch_raw_questions.json"
     ],
     "headers": [
       {

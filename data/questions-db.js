@@ -107225,33 +107225,33 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.5: Yüce Divan ve Anayasa Mahkemesi Kararları",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 15,
-    "questionText": "Milletvekilliğinin düşmesine ilişkin TBMM Genel Kurulu kararlarından hangisi Anayasa’nın 85. maddesi kapsamında AYM’ye götürülebilir?",
+    "questionText": "1982 Anayasası’na göre, milletvekilliği sona eren bir kişi aşağıdaki durumlardan hangisinde 7 gün içinde Anayasa Mahkemesine iptal başvurusunda bulunabilir?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Milletvekilliğiyle bağdaşmayan görev veya hizmeti sürdürme nedeniyle düşürme"
+        "text": "Milletvekilliğiyle bağdaşmayan bir görevi sürdürmekte ısrar etmesi nedeniyle TBMM Genel Kurulu kararıyla düşürülmesi"
       },
       {
         "key": "B",
-        "text": "Kısıtlama kararının Genel Kurula bildirilmesiyle gerçekleşen düşme"
+        "text": "Hakkındaki kısıtlanma kararının TBMM Genel Kuruluna bildirilmesiyle düşmesi"
       },
       {
         "key": "C",
-        "text": "Milletvekilinin vefatı nedeniyle sona erme"
+        "text": "Hakkındaki kesinleşmiş mahkûmiyet (kesin hüküm) kararının TBMM Genel Kuruluna bildirilmesiyle düşmesi"
       },
       {
         "key": "D",
-        "text": "Kesin hükmün Genel Kurula bildirilmesiyle gerçekleşen düşme"
+        "text": "Cumhurbaşkanı yardımcısı veya bakan olarak atanması nedeniyle görevinin sona ermesi"
       },
       {
         "key": "E",
-        "text": "Yeni yasama döneminin başlaması nedeniyle görevin sona ermesi"
+        "text": "Yeni yasama döneminin başlaması nedeniyle görevinin sona ermesi"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Milletvekilliğiyle bağdaşmayan görev veya hizmeti sürdürme nedeniyle düşürme)<br><br>📐 <strong>1982 Anayasası & Mevzuat Koordinatı:</strong><br>1982 Anayasası Madde 84 ve Madde 85 — Milletvekilliğinin Düşmesi ve AYM’ye İptal İstemi<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Anayasa’nın 85. maddesine göre yalnızca 84. maddenin <strong>1. fıkrası (istifa)</strong>, <strong>3. fıkrası (milletvekilliğiyle bağdaşmayan bir görev veya hizmeti sürdürmekte ısrar etme)</strong> ve <strong>4. fıkrası (bir ay içinde toplam 5 birleşim günü özürsüz veya izinsiz devamsızlık)</strong> uyarınca TBMM Genel Kurulu kararıyla gerçekleşen milletvekilliğinin düşmesi hâllerinde 7 gün içinde AYM’ye iptal istemiyle başvurulabilir. Buna karşılık kesin hüküm giyme veya kısıtlanma (m. 84/2) hâlinde Meclis oylaması yapılmaz; kesinleşmiş mahkeme kararının Genel Kurula bildirilmesiyle düşme kendiliğinden gerçekleşir.<br><br>• <strong>A) Milletvekilliğiyle bağdaşmayan görev veya hizmeti sürdürme nedeniyle düşürme (Doğru Cevap ✔️):</strong> Madde 84/3 kapsamında TBMM Genel Kurulu kararıyla gerçekleştiği için m. 85 uyarınca AYM’ye götürülebilir.<br>• <strong>B) Kısıtlama kararının Genel Kurula bildirilmesiyle gerçekleşen düşme ❌:</strong> Madde 84/2 kapsamındadır; kesinleşmiş yargı kararının okunmasıyla kendiliğinden düşer, m. 85 yolu kapalıdır.<br>• <strong>C) Milletvekilinin vefatı nedeniyle sona erme ❌:</strong> Doğal bir sona erme sebebidir; Meclis kararına ve AYM denetimine konu olmaz.<br>• <strong>D) Kesin hükmün Genel Kurula bildirilmesiyle gerçekleşen düşme ❌:</strong> Madde 84/2 gereği kesinleşmiş mahkeme hükmünün bildirilmesiyle düşme gerçekleşir; m. 85 kapsamında AYM’ye götürülemez.<br>• <strong>E) Yeni yasama döneminin başlaması nedeniyle görevin sona ermesi ❌:</strong> Genel seçimle dönemin bitmesine bağlı doğal sona ermedir; m. 85 kapsamında değildir.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>AYM’ye götürülebilen düşme sebeplerini <strong>“İ-B-D”</strong> diye kodlayın: <strong>İstifa (84/1)</strong>, <strong>Bağdaşmayan görevde ısrar (84/3)</strong>, <strong>Devamsızlık (84/4)</strong>. Kesin hüküm ve kısıtlanma (84/2) zaten yargı kararıyla olduğu için tekrar AYM’ye gitmez!"
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Milletvekilliğiyle bağdaşmayan bir görevi sürdürmekte ısrar etmesi nedeniyle TBMM Genel Kurulu kararıyla düşürülmesi)<br><br>📐 <strong>1982 Anayasası & Mevzuat Koordinatı:</strong><br>1982 Anayasası Madde 84 (Milletvekilliğinin Düşmesi) ve Madde 85 (AYM’ye İptal İstemi)<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Bir milletvekilinin görevi iki farklı yolla sona erer:<br>1) <strong>TBMM Genel Kurulu oylamasıyla düşürme:</strong> Yalnızca <strong>istifa (m. 84/1)</strong>, <strong>bağdaşmayan görev/hizmeti sürdürmekte ısrar (m. 84/3)</strong> ve <strong>bir ayda toplam 5 birleşim günü özürsüz/izinsiz devamsızlık (m. 84/4)</strong> hâllerinde Meclis oylama yapar. Siyasi veya hukuka aykırı bir Meclis kararına karşı ilgili milletvekili ya da bir diğer milletvekili, karar tarihinden itibaren <strong>7 gün içinde Anayasa Mahkemesine</strong> iptal başvurusunda bulunabilir; AYM <strong>15 gün içinde</strong> kesin karara bağlar (m. 85).<br>2) <strong>Kendiliğinden düşme / sona erme:</strong> Kesin hüküm giyme veya kısıtlanma (m. 84/2) hâlinde Meclis oylama yapmaz; kesinleşmiş mahkeme kararının Genel Kurula bildirilmesiyle düşme kendiliğinden gerçekleşir. Cumhurbaşkanı yardımcısı veya bakan atanma (m. 106) ile yasama döneminin bitimi de kendiliğinden sona erme hâlleridir; ortada itiraz edilecek bir Meclis düşürme kararı olmadığı için m. 85 yolu kapalıdır.<br><br>• <strong>A) Milletvekilliğiyle bağdaşmayan bir görevi sürdürmekte ısrar etmesi nedeniyle TBMM Genel Kurulu kararıyla düşürülmesi (Doğru Cevap ✔️):</strong> Madde 84/3 kapsamında Meclis Genel Kurulu oylamasıyla (gizli oyla) düşürüldüğü için 7 gün içinde AYM’ye iptal başvurusunda bulunulabilir.<br>• <strong>B) Hakkındaki kısıtlanma kararının TBMM Genel Kuruluna bildirilmesiyle düşmesi ❌:</strong> Madde 84/2 kapsamındadır; mahkeme kararının Genel Kurula okunmasıyla kendiliğinden düşer, Meclis oylaması yapılmaz ve AYM’ye gidilemez.<br>• <strong>C) Hakkındaki kesinleşmiş mahkûmiyet (kesin hüküm) kararının TBMM Genel Kuruluna bildirilmesiyle düşmesi ❌:</strong> Madde 84/2 gereği kesinleşmiş yargı kararının bildirilmesiyle düşer; tekrar AYM’ye m. 85 başvurusu yapılamaz.<br>• <strong>D) Cumhurbaşkanı yardımcısı veya bakan olarak atanması nedeniyle görevinin sona ermesi ❌:</strong> Anayasa m. 106 gereği TBMM üyeleri Cumhurbaşkanı yardımcısı veya bakan olarak atandığında milletvekilliği kendiliğinden sona erer; Meclis düşürme kararı yoktur.<br>• <strong>E) Yeni yasama döneminin başlaması nedeniyle görevinin sona ermesi ❌:</strong> Seçimlerle yasama döneminin bitmesine bağlı doğal sona ermedir; AYM denetimine konu olmaz.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>AYM’ye (7 gün içinde) itiraz edilebilen milletvekilliği düşme sebeplerini <strong>“İ-B-D”</strong> diye kodlayın: <strong>İstifa (84/1)</strong>, <strong>Bağdaşmayan görevde ısrar (84/3)</strong>, <strong>Devamsızlık (84/4)</strong>. Kesin hüküm ve kısıtlanma (84/2) zaten mahkeme kararıyla olduğu için Meclis oylamaz ve AYM’ye gitmez!"
   },
   {
     "id": "anayasa_2027_test_8_6_q1",
