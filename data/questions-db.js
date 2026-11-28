@@ -8821,7 +8821,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "category": "Cografya",
     "icon": "factory",
     "questionNumber": 18,
-    "questionText": "I. Büyükbaş besi ve ahır hayvancılığı\nII. Kümes hayvancılığı\nIII. İpek böcekçiliği (Dut yaprağına bağımlı)\nIV. Arıcılık (Çiçek ve bitki örtüsüne bağımlı)\n\nYukarıda verilen hayvancılık türlerinden hangi ikisi üzerinde doğal çevre koşullarının, iklim ve bitki örtüsünün doğrudan etkisi en fazladır?",
+    "questionText": "I. Büyükbaş besi ve ahır hayvancılığı\nII. Kümes hayvancılığı\nIII. İpek böcekçiliği\nIV. Arıcılık\n\nYukarıda verilen hayvancılık türlerinden hangi ikisi üzerinde doğal çevre koşullarının, iklim ve bitki örtüsünün doğrudan etkisi en fazladır?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -8847,7 +8847,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       }
     ],
     "correctAnswer": "E",
-    "explanation": "Doğru Cevap: <strong>E</strong> (III ve IV - İpek böcekçiliği ve Arıcılık)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• Arıcılık (IV) tamamen hava koşullarına, ilkbahar donlarına ve çiçekli bitki florasına bağımlıdır. İpek böcekçiliği (III) doğrudan taze dut yaprağı üretimine bağlıdır. Bu iki faaliyet doğal koşullardan en çok etkilenir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• Büyükbaş besi (I) ve kümes hayvancılığı (II) kapalı, iklimlendirmeli modern çiftliklerde yapay yemle yapılır; doğal hava şartlarından bağımsızdır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Doğal koşullara en az bağımlı olan: Kümes ve Besi hayvancılığı; en çok bağımlı olan: Arıcılık ve Mera hayvancılığıdır."
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (III ve IV)<br><br>📐 <strong>Konu & Coğrafya Koordinatı:</strong><br>Türkiye’de Hayvancılık Türleri ve Doğal Koşullara (İklim &amp; Bitki Örtüsü) Bağımlılık<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Doğal çevre ve iklim koşullarına en fazla bağımlı hayvancılık türleri <strong>arıcılık (IV)</strong> (çiçekli bitki çeşitliliği ve hava şartlarına doğrudan bağlıdır) ile <strong>ipek böcekçiliği (III)</strong> (doğrudan taze dut yaprağına bağımlıdır) ve mera hayvancılığıdır. Buna karşılık <strong>besi/ahır hayvancılığı (I)</strong> ve <strong>kümes hayvancılığı (II)</strong> kapalı, iklimlendirmeli tesislerde yapay yemle yürütüldüğünden doğal koşullardan en az etkilenir.<br><br>• <strong>A) I ve II ❌:</strong> Besi ve kümes hayvancılığı doğal koşullardan en az etkilenen türlerdir.<br>• <strong>B) I ve III ❌:</strong> Besi/ahır hayvancılığı (I) kapalı tesiste yapılır, iklime bağlılığı düşüktür.<br>• <strong>C) II ve III ❌:</strong> Kümes hayvancılığı (II) iklimden bağımsız olarak büyük kentlerin çevresinde yaygındır.<br>• <strong>D) II ve IV ❌:</strong> Kümes hayvancılığı (II) doğal çevreye bağımlı değildir.<br>• <strong>E) III ve IV (Doğru Cevap ✔️):</strong> İpek böcekçiliği (dut yaprağı) ve arıcılık (bitki florası/iklim) doğal koşullara doğrudan bağımlıdır.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>İklime en AZ bağlı:</strong> Kümes + Besi/Ahır (kapalı tesis, nüfus/pazara yakın) | <strong>İklime en ÇOK bağlı:</strong> Mera + Arıcılık + İpek Böcekçiliği!"
   },
   {
     "id": "cogr_hafta4_1-q19",
@@ -9672,7 +9672,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "category": "Cografya",
     "icon": "factory",
     "questionNumber": 1,
-    "questionText": "Sanayi tesislerinin kuruluş yeri seçiminde hammaddeye yakınlık, pazar, ulaşım (liman) veya enerji kaynağına yakınlık belirleyicidir.\n\nBuna göre;\nI. Samsun Bakır İzabe Tesisleri (Liman ve ulaşım kolaylığı)\nII. Karabük Demir-Çelik Fabrikası (Taş kömürü - Enerji kaynağı)\nIII. Muğla Yatağan Termik Santrali (Linyit havzası - Ham madde)\n\nkuruluşlarından hangilerinin yer seçiminde ham maddeye yakınlık faktörü etkili olmamıştır?",
+    "questionText": "Sanayi tesislerinin kuruluş yeri seçiminde ham maddeye yakınlık, pazar, ulaşım (liman) veya enerji kaynağına yakınlık belirleyicidir.\n\nBuna göre;\nI. Samsun Bakır İzabe Tesisleri\nII. Karabük Demir-Çelik Fabrikası\nIII. Muğla Yatağan Termik Santrali\n\nkuruluşlarından hangilerinin yer seçiminde ham maddeye yakınlık faktörü etkili olmamıştır?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -9698,7 +9698,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Doğru Cevap: <strong>C</strong> (I ve II)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• Samsun'da bakır madeni çıkmaz; liman ve demiryolu ulaşımı için kurulmuştur (I). Karabük'te demir madeni çıkmaz; taş kömürüne (enerji kaynağı) yakınlık için kurulmuştur (II). Dolayısıyla bu ikisinde hammadde değil ulaşım ve enerji etkilidir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• Yatağan doğrudan linyit yatağının üzerine (hammaddeye yakın) kurulmuştur.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Karabük ve Ereğli Demir-Çelik = Enerji kaynağına yakınlık; Samsun Bakır = Ulaşım/Liman."
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (I ve II)<br><br>📐 <strong>Konu & Coğrafya Koordinatı:</strong><br>Türkiye’de Sanayi Tesislerinin Kuruluş Yerini Etkileyen Faktörler (Ham Madde – Enerji – Ulaşım/Liman)<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Her üç tesisin kuruluş yerini belirleyen temel etmenler şöyledir:<br>• <strong>I. Samsun Bakır İzabe Tesisleri:</strong> Samsun’da bakır madeni çıkarılmaz; Kastamonu (Küre) ve Artvin (Murgul)’den gelen bakırı işlemek için <strong>liman ve demiryolu ulaşımı</strong> nedeniyle kurulmuştur (ham madde değil ✔️).<br>• <strong>II. Karabük Demir-Çelik Fabrikası:</strong> Karabük’te demir madeni çıkarılmaz; Zonguldak’taki taş kömürü yataklarına, yani <strong>enerji kaynağına yakınlık</strong> nedeniyle kurulmuştur (ham madde değil ✔️).<br>• <strong>III. Muğla Yatağan Termik Santrali:</strong> Doğrudan kendi linyit havzasının üzerine, yani <strong>ham maddeye (linyite) yakınlık</strong> esasıyla kurulmuştur.<br><br>• <strong>A) Yalnız I ❌:</strong> Karabük Demir-Çelik (II) de ham maddeye değil enerji kaynağına yakın kurulduğu için eksiktir.<br>• <strong>B) Yalnız III ❌:</strong> Yatağan Termik Santrali tam tersine ham maddeye (linyit) yakın kurulmuştur.<br>• <strong>C) I ve II (Doğru Cevap ✔️):</strong> Samsun Bakır (ulaşım/liman) ve Karabük Demir-Çelik (enerji kaynağı) ham maddeye yakınlık dışında etmenlerle kurulmuştur.<br>• <strong>D) II ve III ❌:</strong> III numaralı Yatağan ham maddeye yakın olduğu için dâhil edilemez.<br>• <strong>E) I, II ve III ❌:</strong> III numaralı Yatağan Termik Santrali linyit yatağının üzerindedir.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>ÖSYM’nin değişmez sanayi şifresi: <strong>Karabük &amp; Ereğli Demir-Çelik = Enerji (Taş Kömürü)</strong> • <strong>Samsun Bakır &amp; İskenderun Demir-Çelik = Ulaşım / Liman</strong> • <strong>Yatağan / Soma / Afşin-Elbistan = Ham Madde (Linyit)!</strong>"
   },
   {
     "id": "cogr_hafta4_3-q2",

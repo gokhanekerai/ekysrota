@@ -5016,8 +5016,8 @@ class EKYSApp {
     // (a) Formüller ve aritmetik eşitlikler (Mod = ..., f = 7, 3 + 7 + 7 + 5 + 3 = 25, (25 + 1) / 2 = 13, Z = ...)
     html = highlightText(
       html,
-      /(\b(?:Mod|Medyan|Ortalama|Z|T|p|D|r|s|s²|f|N|X)\s*=\s*(?:[^.;,<>()]+|\([^()]*\))+)/g,
-      '<span class="exp-formula">$1</span>'
+      /(^|[^A-Za-zÇĞİÖŞÜçğıöşü0-9_])((?:Mod|Medyan|Ortalama|Z|T|p|D|r|s|s²|f|N|X)\s*=\s*(?:[^.;,<>()]+|\([^()]*\))+)/g,
+      '$1<span class="exp-formula">$2</span>'
     );
     html = highlightText(
       html,
