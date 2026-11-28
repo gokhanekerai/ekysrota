@@ -109359,5 +109359,545 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     ],
     "correctAnswer": "D",
     "explanation": "✅ <strong>Doğru Cevap: D</strong> (11)<br><br>\n📐 <strong>4688 Sayılı Kanun & Mevzuat Koordinatı:</strong><br>\n4688 Sayılı Kanun Madde 34 (Kamu Görevlileri Hakem Kurulu)<br><br>\n🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>\nToplu sözleşmede uzlaşmazlık halinde 3 iş günü içinde başvurulan <strong>Kamu Görevlileri Hakem Kurulu 11 üyeden</strong> oluşur (7'si Cumhurbaşkanınca, 4'ü sendikalarca belirlenir). En az 8 üye ile toplanır, 5 gün içinde kesin karar verir.<br><br>\n• <strong>A) 6 ❌:</strong> 6 sayısı Hakem Kurulu üye sayısı değildir.<br>• <strong>B) 7 ❌:</strong> 7, Hakem Kurulunda yalnızca Cumhurbaşkanınca seçilen üye sayısıdır (toplam değil).<br>• <strong>C) 8 ❌:</strong> 8, Hakem Kurulunun toplam üye sayısı değil, toplantı yeter sayısıdır.<br>• <strong>D) 11 (Doğru Cevap ✔️):</strong> Kamu Görevlileri Hakem Kurulu toplam 11 üyeden oluşur (7 + 4).<br>• <strong>E) 15 ❌:</strong> 15, Hakem Kurulu değil, Kamu Görevlileri Sendikaları Heyeti üye sayısıdır.<br><br>\n💡 <strong>EKYS Sınav Tüyosu:</strong><br>\nHakem Kurulu Şifresi <strong>11 – 8 – 5 – 3</strong>: <strong>11</strong> üye | en az <strong>8</strong> ile toplanır | <strong>5</strong> günde karar | <strong>3</strong> günde Resmî Gazete (Başkan 5000, üye 4500 gösterge; yargı yolu kapalı!)."
+  },
+  {
+    "id": "egitim_yonetimi_kuram_4_q1",
+    "testId": "egitim_yonetimi_kuram_4",
+    "testTitle": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "topicId": "egitim_yonetimi",
+    "topicName": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "category": "Eğitim Yönetimi",
+    "questionNumber": 1,
+    "questionText": "Bir okul müdürü, tüm öğretim süreçlerini öğretmenlerin görüşünü almadan tek başına ayrıntılı biçimde planlamakta; öğretmenlerden yalnızca bu standart adımları belirlenen sürelerde eksiksiz uygulamalarını beklemekte ve motivasyonun ancak ek ders/ücret artışı ile sağlanabileceğini savunmaktadır.\nBu okul müdürünün yaklaşımı aşağıdaki yönetim kuramlarından hangisiyle doğrudan örtüşür?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İnsan İlişkileri (Hawthorne) Yaklaşımı"
+      },
+      {
+        "key": "B",
+        "text": "Durumsallık Yaklaşımı"
+      },
+      {
+        "key": "C",
+        "text": "Bilimsel Yönetim Yaklaşımı (Frederick Taylor)"
+      },
+      {
+        "key": "D",
+        "text": "Z Kuramı (William Ouchi)"
+      },
+      {
+        "key": "E",
+        "text": "Y Kuramı (Douglas McGregor)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Bilimsel Yönetim Yaklaşımı — Frederick Taylor)<br><br>📐 <strong>Eğitim Yönetimi & Kuramsal Koordinat:</strong><br>Klasik Yönetim Kuramları — Frederick Taylor / Bilimsel Yönetim Yaklaşımı (Ussal Ekonomik İnsan)<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Frederick Taylor’ın Bilimsel Yönetim Yaklaşımı; çalışana değil <strong>yapılan işe ve verimliliğe</strong> odaklanır. Temel ilkeleri arasında <strong>planlama (yönetici) – uygulama (çalışan) ayrımı</strong>, standart iş süresi/yöntemi belirleme, sıkı işlevsel denetim ve insanın yalnızca parayla motive olduğunu savunan <strong>ussal ekonomik insan (parça başı ücret)</strong> varsayımı yer alır.<br><br>• <strong>A) İnsan İlişkileri (Hawthorne) Yaklaşımı ❌:</strong> Parasal teşvikten çok psikolojik ilgi, değer verme ve informal grupları merkeze alır.<br>• <strong>B) Durumsallık Yaklaşımı ❌:</strong> Tek bir standart yol yerine okulun içinde bulunduğu koşullara göre esnek yönetim savunur.<br>• <strong>C) Bilimsel Yönetim Yaklaşımı (Frederick Taylor) (Doğru Cevap ✔️):</strong> Planlama-uygulama ayrımı, standart süre ve ekonomik ödül odaklı klasik yaklaşımın birebir tanımıdır.<br>• <strong>D) Z Kuramı (William Ouchi) ❌:</strong> Örgüt kültürü ve çalışanların kararlara katılımını esas alır.<br>• <strong>E) Y Kuramı (Douglas McGregor) ❌:</strong> Çalışanın işini sevdiğini, öz denetim yapabileceğini ve yöneticinin rehber olduğunu savunur.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soruda <strong>“işe odaklanma + standart süre + parça başı ücret + planlama/uygulama ayrımı + ussal ekonomik insan”</strong> ipuçları varsa gözünüz kapalı <strong>Taylor (Bilimsel Yönetim)</strong> işaretleyin!"
+  },
+  {
+    "id": "egitim_yonetimi_kuram_4_q2",
+    "testId": "egitim_yonetimi_kuram_4",
+    "testTitle": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "topicId": "egitim_yonetimi",
+    "topicName": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "category": "Eğitim Yönetimi",
+    "questionNumber": 2,
+    "questionText": "Bir okulda aynı proje görevi hakkında hem okul müdürünün hem de müdür başyardımcısının bir öğretmene birbiriyle çelişen talimatlar vermesi nedeniyle iş akışı aksamış ve yetki karmaşası yaşanmıştır.\nBu durum Henri Fayol’un Yönetim Süreci Kuramı’ndaki hangi ilkenin ihlal edildiğini gösterir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Komuta birliği"
+      },
+      {
+        "key": "B",
+        "text": "Görevde süreklilik"
+      },
+      {
+        "key": "C",
+        "text": "Hakkaniyet"
+      },
+      {
+        "key": "D",
+        "text": "Merkezîleşme"
+      },
+      {
+        "key": "E",
+        "text": "Adil ücretlendirme"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Komuta birliği)<br><br>📐 <strong>Eğitim Yönetimi & Kuramsal Koordinat:</strong><br>Klasik Yönetim Kuramları — Henri Fayol / Yönetim Süreci Kuramı (14 Yönetim İlkesi)<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Henri Fayol’un <strong>Komuta Birliği (Emir-Komuta Birliği)</strong> ilkesine göre her ast, belirli bir iş konusunda <strong>yalnızca tek bir üstten emir almalı</strong> ve ona karşı sorumlu olmalıdır. Aynı anda birden fazla üstten çelişkili emir gelmesi otorite çatışmasına, disiplin zayıflamasına ve karmaşaya yol açar.<br><br>• <strong>A) Komuta birliği (Doğru Cevap ✔️):</strong> Her çalışanın yalnızca tek bir amirden emir almasını öngörür; iki üstten çelişkili talimat gelmesi doğrudan bu ilkenin ihlalidir.<br>• <strong>B) Görevde süreklilik ❌:</strong> Personelin sık sık yer değiştirmemesi ve iş güvencesiyle verimliliğin korunmasıdır.<br>• <strong>C) Hakkaniyet ❌:</strong> Yöneticilerin tüm çalışanlara adil, tarafsız ve saygılı davranmasıdır.<br>• <strong>D) Merkezîleşme ❌:</strong> Karar alma yetkisinin üst yönetimde toplanma derecesidir.<br>• <strong>E) Adil ücretlendirme ❌:</strong> Çalışanlara emeklerinin karşılığı olan tatmin edici ücret verilmesidir.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Komuta Birliği = Tek Amir, Tek Emir!</strong> (2026 EKYS’nin favori ayrımı: <em>Komuta birliği</em> tek üstten emir almayı, <em>yönetim birliği</em> ise aynı amaca yönelik faaliyetlerin tek plan altında toplanmasını ifade eder.)"
+  },
+  {
+    "id": "egitim_yonetimi_kuram_4_q3",
+    "testId": "egitim_yonetimi_kuram_4",
+    "testTitle": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "topicId": "egitim_yonetimi",
+    "topicName": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "category": "Eğitim Yönetimi",
+    "questionNumber": 3,
+    "questionText": "Henri Fayol’un Yönetim Süreci Kuramı kapsamında aşağıdakilerden hangisi bu kuramın temel işlevleri veya ilkeleri arasında yer almaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Planlama ve örgütleme işlevlerini üst yönetimin merkezine koyması"
+      },
+      {
+        "key": "B",
+        "text": "İş bölümü ve uzmanlaşma ile verimliliği artırmayı amaçlaması"
+      },
+      {
+        "key": "C",
+        "text": "Kurumsal (genel) çıkarların bireysel çıkarların üstünde tutulması"
+      },
+      {
+        "key": "D",
+        "text": "Eşgüdümleme (koordinasyon) ve denetim süreçlerini tanımlaması"
+      },
+      {
+        "key": "E",
+        "text": "Çalışanların kararlara katılımı ve örgütsel aidiyetinin öncelikli motivasyon aracı sayılması"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Çalışanların kararlara katılımı ve örgütsel aidiyetinin öncelikli motivasyon aracı sayılması)<br><br>📐 <strong>Eğitim Yönetimi & Kuramsal Koordinat:</strong><br>Klasik Yönetim Kuramları — Henri Fayol / 5 Yönetim İşlevi ve Sınırları<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Fayol klasik bir kuramcıdır ve yönetimin <strong>5 temel işlevini</strong> (Planlama, Örgütleme, Yöneltme/Emir-Komuta, Eşgüdümleme, Denetim) ile iş bölümü, genel çıkarın üstünlüğü, disiplin, komuta birliği gibi ilkeleri sistemleştirmiştir. Buna karşılık <strong>çalışanların kararlara katılımı ve örgütsel aidiyet duygusunun güçlendirilmesi</strong> klasik yaklaşımda değil, <strong>Neoklasik (İnsan İlişkileri) ve Z Kuramı</strong> yaklaşımlarında yer alır.<br><br>• <strong>A) Planlama ve örgütleme işlevleri ❌:</strong> Fayol’un tanımladığı 5 temel yönetim sürecinin ilk ikisidir.<br>• <strong>B) İş bölümü ve uzmanlaşma ❌:</strong> Fayol’un 14 ilkesinin en başında yer alır.<br>• <strong>C) Genel çıkarların bireysel çıkarların üstünde tutulması ❌:</strong> Fayol’un temel ilkelerindendir.<br>• <strong>D) Eşgüdümleme ve denetim süreçleri ❌:</strong> Fayol’un 5 yönetim işlevinin son ikisidir.<br>• <strong>E) Kararlara katılım ve örgütsel aidiyetin öncelikli sayılması (Doğru Cevap ✔️):</strong> Klasik (Fayol) değil, Neoklasik/İnsan İlişkileri ve Z Kuramı yaklaşımının özelliğidir.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>2021 EKYS Tuzağı:</strong> Fayol’da “birlik ruhu” geçse de <em>kararlara demokratik katılım</em> ve <em>aidiyet temelli insan ilişkileri yönetimi</em> <strong>YOKTUR</strong>; bunlar Neoklasik ve Z Kuramı’na aittir!"
+  },
+  {
+    "id": "egitim_yonetimi_kuram_4_q4",
+    "testId": "egitim_yonetimi_kuram_4",
+    "testTitle": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "topicId": "egitim_yonetimi",
+    "topicName": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "category": "Eğitim Yönetimi",
+    "questionNumber": 4,
+    "questionText": "Millî Eğitim Bakanlığında okul müdürü olarak görevlendirilebilmek için öncelikle belirli bir süre öğretmenlik veya müdür yardımcılığı yapmış olma, yani görev alanında deneyim ve yetkinlik kazanma koşulunun aranması, Max Weber’in Bürokrasi Kuramı’ndaki hangi ilkeyle doğrudan ilişkilidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Belge ve kayıtların arşivlenmesi"
+      },
+      {
+        "key": "B",
+        "text": "İşlevsel uzmanlaşma"
+      },
+      {
+        "key": "C",
+        "text": "Karizmatik otorite"
+      },
+      {
+        "key": "D",
+        "text": "Açık kapı ve yüz yüze iletişim"
+      },
+      {
+        "key": "E",
+        "text": "Geleneksel yetki devri"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (İşlevsel uzmanlaşma)<br><br>📐 <strong>Eğitim Yönetimi & Kuramsal Koordinat:</strong><br>Klasik Yönetim Kuramları — Max Weber / Bürokrasi Kuramı İlkeleri<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Max Weber’in ideal bürokrasi modelinde <strong>işlevsel uzmanlaşma</strong>; her görevin o alanda teknik eğitim, bilgi ve deneyim kazanmış uzman kişilerce yürütülmesini ifade eder. Okul müdürü olmadan önce müdür yardımcılığı veya ilgili görev basamaklarında yetişme şartı, görevin liyakat ve uzmanlık temelinde yürütülmesini amaçlar.<br><br>• <strong>A) Belge ve kayıtların arşivlenmesi ❌:</strong> “Söz uçar, yazı kalır” anlayışıyla tüm resmî işlemlerin yazılı kayıt altına alınmasını ifade eder.<br>• <strong>B) İşlevsel uzmanlaşma (Doğru Cevap ✔️):</strong> Görev alanına özgü mesleki yetkinlik, deneyim ve uzmanlık şartını karşılar.<br>• <strong>C) Karizmatik otorite ❌:</strong> Kişisel çekicilik ve olağanüstü liderlik niteliklerine dayanan yetkidir; bürokrasinin ideal ilkesi değildir.<br>• <strong>D) Açık kapı ve yüz yüze iletişim ❌:</strong> Weber bürokrasisi yazılı ve resmî iletişimi esas alır; samimi/yüz yüze açık kapı yaklaşımı Weber’de yoktur.<br>• <strong>E) Geleneksel yetki devri ❌:</strong> Soy, gelenek ve töreye dayalı otoritedir; modern bürokrasiyle bağdaşmaz.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>2026 EKYS Ayrımı:</strong> Kademe/terfi/ödül kurallarının önceden yazılı standartlara bağlanması = <em>Yönergeli yeterlilik</em>; görev öncesi o alanda uzmanlık/deneyim kazanma (müdür yardımcılığı → müdürlük) = <strong>İşlevsel uzmanlaşma</strong>!"
+  },
+  {
+    "id": "egitim_yonetimi_kuram_4_q5",
+    "testId": "egitim_yonetimi_kuram_4",
+    "testTitle": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "topicId": "egitim_yonetimi",
+    "topicName": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "category": "Eğitim Yönetimi",
+    "questionNumber": 5,
+    "questionText": "Max Weber’in tanımladığı üç yetki türü (geleneksel, karizmatik, rasyonel/yasal) dikkate alındığında, ideal bürokrasinin temelini oluşturan yetki türü ve temel dayanağı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Geleneksel yetki — yöneticinin soydan gelen meşruiyeti"
+      },
+      {
+        "key": "B",
+        "text": "Karizmatik yetki — yöneticinin kişisel çekiciliği ve duygusal bağlılık"
+      },
+      {
+        "key": "C",
+        "text": "Rasyonel yetki — tüm kurumsal gücün tek yöneticinin kişisel takdirinde toplanması"
+      },
+      {
+        "key": "D",
+        "text": "Rasyonel (yasal) yetki — saygının kişiye değil makama ve yazılı hukuk kurallarına duyulması"
+      },
+      {
+        "key": "E",
+        "text": "Karizmatik yetki — yazılı belgeler yerine sözlü geleneklerin bağlayıcılığı"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Rasyonel/yasal yetki — saygının kişiye değil makama ve yazılı hukuk kurallarına duyulması)<br><br>📐 <strong>Eğitim Yönetimi & Kuramsal Koordinat:</strong><br>Klasik Yönetim Kuramları — Max Weber / Otorite (Yetki) Türleri<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Weber’e göre ideal bürokrasi <strong>rasyonel (yasal) yetki</strong> üzerine kurulur. Bu yetkide itaat ve saygı yöneticinin şahsına değil, o <strong>makama ve makamın yetkisini tanımlayan nesnel, yazılı kurallara</strong> duyulur. Kişisel keyfiliğe veya tüm gücün tek kişinin keyfî takdirinde toplanmasına yer yoktur.<br><br>• <strong>A) Geleneksel yetki ❌:</strong> Soya ve geçmiş geleneklere dayanır; rasyonel bürokrasiye uygun değildir.<br>• <strong>B) Karizmatik yetki ❌:</strong> Kişisel üstünlük ve duygusal bağlılığa dayanır; kişi gidince sürekliliği zayıflar.<br>• <strong>C) Tüm gücün tek yöneticinin kişisel takdirinde toplanması ❌:</strong> Büyük sınav tuzağıdır! Weber’de güç kişide değil, yazılı kurallarla sınırlandırılmış makamdadır.<br>• <strong>D) Rasyonel (yasal) yetki — makama ve yazılı kurallara saygı (Doğru Cevap ✔️):</strong> İdeal bürokrasinin nesnellik ve hukukilik temelini tam olarak ifade eder.<br>• <strong>E) Karizmatik yetki — sözlü gelenekler ❌:</strong> Hem yetki türü hem de yazılılık ilkesi açısından Weber’e aykırıdır.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Weber sorularında <strong>“tüm güç yöneticidedir / duygusal yakınlık / yüz yüze açık kapı”</strong> görürseniz hemen eleyin! Weber’in şifresi: <strong>Makam + Yazılı Kural + Nesnellik + Arşiv!</strong>"
+  },
+  {
+    "id": "egitim_yonetimi_kuram_4_q6",
+    "testId": "egitim_yonetimi_kuram_4",
+    "testTitle": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "topicId": "egitim_yonetimi",
+    "topicName": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "category": "Eğitim Yönetimi",
+    "questionNumber": 6,
+    "questionText": "Bir okulda sınıfların aydınlatması, ısıtılması ve fiziksel donanımı iyileştirilmesine rağmen öğretmen verimliliğinde belirgin bir artış olmamıştır. Ancak yeni atanan okul müdürünün öğretmenlere değer vermesi, onları dinlemesi, ortak moral etkinlikleri düzenlemesi ve okul içi doğal (informal) arkadaşlık gruplarıyla olumlu ilişkiler kurmasıyla okul başarısı hızla yükselmiştir.\nBu durum aşağıdaki yaklaşımlardan hangisinin temel bulgusunu yansıtır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Elton Mayo — İnsan İlişkileri (Hawthorne) Yaklaşımı"
+      },
+      {
+        "key": "B",
+        "text": "Frederick Taylor — Bilimsel Yönetim Yaklaşımı"
+      },
+      {
+        "key": "C",
+        "text": "Max Weber — İdeal Bürokrasi Yaklaşımı"
+      },
+      {
+        "key": "D",
+        "text": "Henri Fayol — Yönetim Süreci Yaklaşımı"
+      },
+      {
+        "key": "E",
+        "text": "Douglas McGregor — X Kuramı"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Elton Mayo — İnsan İlişkileri / Hawthorne Yaklaşımı)<br><br>📐 <strong>Eğitim Yönetimi & Kuramsal Koordinat:</strong><br>Neoklasik Yönetim Kuramları — Elton Mayo ve Hawthorne Araştırmaları<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Elton Mayo liderliğindeki <strong>Hawthorne araştırmaları</strong>, üretimi ve verimliliği belirleyen asıl unsurun ışık/ısı gibi fiziksel koşullar ya da yalnızca ücret değil; <strong>psikolojik ilgi, değer verilme hissi, aidiyet ve informal (doğal) örgüt grupları</strong> olduğunu ortaya koymuştur. Neoklasik yaklaşım klasikten kopuş değil, verimlilik amacına <em>insan ilişkileri</em> aracılığıyla ulaşma yaklaşımıdır.<br><br>• <strong>A) Elton Mayo — İnsan İlişkileri (Hawthorne) Yaklaşımı (Doğru Cevap ✔️):</strong> Fiziksel koşullardan çok psikolojik değer görme ve informal grupların verimliliğe etkisini kanıtlayan yaklaşımdır.<br>• <strong>B) Frederick Taylor — Bilimsel Yönetim ❌:</strong> Psikolojik ilgi ve informal grupları değil, standart süre ve parça başı ücreti esas alır.<br>• <strong>C) Max Weber — İdeal Bürokrasi ❌:</strong> Duygusal ve informal ilişkileri dışlar, yazılı formal kurallara dayanır.<br>• <strong>D) Henri Fayol — Yönetim Süreci ❌:</strong> Üst yönetimin formal işlev ve ilkelerine odaklanır.<br>• <strong>E) Douglas McGregor — X Kuramı ❌:</strong> Çalışanı tembel görür; sıkı denetim ve ceza uygular.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soruda <strong>“fiziksel şartlar yetmedi + değer görme/ilgi + informal grup/doğal lider”</strong> geçiyorsa cevap kesinlikle <strong>Elton Mayo / Hawthorne (İnsan İlişkileri)</strong>!"
+  },
+  {
+    "id": "egitim_yonetimi_kuram_4_q7",
+    "testId": "egitim_yonetimi_kuram_4",
+    "testTitle": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "topicId": "egitim_yonetimi",
+    "topicName": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "category": "Eğitim Yönetimi",
+    "questionNumber": 7,
+    "questionText": "I. Çalışanların sorumluluktan kaçtığını varsayarak sıkı denetim, sınır koyma ve yaptırım uygular.\nII. Uygun ortam sağlandığında çalışanların işini seveceğine, öz denetim geliştireceğine inanır ve rehberlik eder.\nIII. Personeli kendisini ilgilendiren kurumsal kararlara ortak ederek güçlü bir örgüt kültürü oluşturur.\nYukarıdaki yönetici anlayışları sırasıyla hangi kuramlarla eşleşir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Y Kuramı – X Kuramı – Z Kuramı"
+      },
+      {
+        "key": "B",
+        "text": "Z Kuramı – Y Kuramı – X Kuramı"
+      },
+      {
+        "key": "C",
+        "text": "X Kuramı – Y Kuramı – Z Kuramı"
+      },
+      {
+        "key": "D",
+        "text": "X Kuramı – Z Kuramı – Y Kuramı"
+      },
+      {
+        "key": "E",
+        "text": "Y Kuramı – Z Kuramı – X Kuramı"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (X Kuramı – Y Kuramı – Z Kuramı)<br><br>📐 <strong>Eğitim Yönetimi & Kuramsal Koordinat:</strong><br>Neoklasik Kuramlar — Douglas McGregor (X ve Y Kuramları) & William Ouchi (Z Kuramı)<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül (X Kuramı — McGregor):</strong> Klasik/otoriter bakışı temsil eder; çalışan tembeldir, sorumluluktan kaçar, dışsal denetim ve ceza gerekir.<br>• <strong>II. Öncül (Y Kuramı — McGregor):</strong> X’e tepki niteliğindeki demokratik bakıştır; çalışan uygun koşullarda işini sever, sorumluluk ve <strong>öz denetim</strong> geliştirir, yönetici rehberdir.<br>• <strong>III. Öncül (Z Kuramı — William Ouchi):</strong> Japon–Amerikan yönetim sentezi olup <strong>örgüt kültürü ve kararlara katılım</strong> vurgusuyla öne çıkar.<br><br>• <strong>A) Y – X – Z ❌:</strong> I ve II ters verilmiştir.<br>• <strong>B) Z – Y – X ❌:</strong> Otoriter yaklaşım (I) Z değil X Kuramıdır.<br>• <strong>C) X Kuramı – Y Kuramı – Z Kuramı (Doğru Cevap ✔️):</strong> Üç öncülün tamamı doğru sırayla eşleştirilmiştir.<br>• <strong>D) X – Z – Y ❌:</strong> II. öncüldeki öz denetim Y Kuramı’na, III’teki kararlara katılım Z Kuramı’na aittir.<br>• <strong>E) Y – Z – X ❌:</strong> Sıralama tamamen yanlıştır.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Tek satırlık şifre: <strong>X = Otorite &amp; Sıkı Denetim</strong> | <strong>Y = Öz Denetim &amp; Sorumluluk</strong> | <strong>Z = Örgüt Kültürü &amp; Kararlara Katılım!</strong>"
+  },
+  {
+    "id": "egitim_yonetimi_kuram_4_q8",
+    "testId": "egitim_yonetimi_kuram_4",
+    "testTitle": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "topicId": "egitim_yonetimi",
+    "topicName": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "category": "Eğitim Yönetimi",
+    "questionNumber": 8,
+    "questionText": "Abraham Maslow’un genişletilmiş 7 basamaklı İhtiyaçlar Hiyerarşisi’ne göre, dört temel “var olma (eksiklik)” ihtiyacı asgari düzeyde karşılandıktan sonra bireyin geçtiği ilk “gelişimsel (büyüme)” ihtiyaç basamağı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Güvenlik ihtiyacı"
+      },
+      {
+        "key": "B",
+        "text": "Ait olma ve sevgi ihtiyacı"
+      },
+      {
+        "key": "C",
+        "text": "Saygınlık (statü) ihtiyacı"
+      },
+      {
+        "key": "D",
+        "text": "Estetik ihtiyacı"
+      },
+      {
+        "key": "E",
+        "text": "Bilme ve anlama ihtiyacı"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Bilme ve anlama ihtiyacı)<br><br>📐 <strong>Eğitim Yönetimi & Kuramsal Koordinat:</strong><br>Motivasyon Kapsam Kuramları — Abraham Maslow / 7 Basamaklı İhtiyaçlar Hiyerarşisi<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Maslow’un 7 basamaklı hiyerarşisi iki ana gruptan oluşur:<br>1) <strong>Var Olma (Eksiklik) İhtiyaçları:</strong> (1) Fizyolojik → (2) Güvenlik → (3) Ait olma ve sevgi → (4) Saygınlık.<br>2) <strong>Gelişimsel (Büyüme) İhtiyaçları:</strong> (5) <strong>Bilme ve anlama</strong> → (6) Estetik → (7) Kendini gerçekleştirme.<br>Dolayısıyla 4. basamak olan saygınlıktan sonra geçilen ilk gelişimsel basamak <strong>bilme ve anlama</strong> ihtiyacıdır.<br><br>• <strong>A) Güvenlik ihtiyacı ❌:</strong> 2. basamaktır; var olma (eksiklik) ihtiyaçlarındandır.<br>• <strong>B) Ait olma ve sevgi ihtiyacı ❌:</strong> 3. basamaktır; var olma grubundadır.<br>• <strong>C) Saygınlık ihtiyacı ❌:</strong> 4. basamak olup var olma ihtiyaçlarının sonuncusudur.<br>• <strong>D) Estetik ihtiyacı ❌:</strong> 6. basamaktır; bilme ve anlamadan sonra gelir.<br>• <strong>E) Bilme ve anlama ihtiyacı (Doğru Cevap ✔️):</strong> 5. basamak olup gelişimsel (büyüme) ihtiyaçlarının ilk adımıdır.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Maslow’da ilk 4 basamak (<strong>F-G-A-S</strong>) <em>var olma</em>, son 3 basamak (<strong>B-E-K: Bilme – Estetik – Kendini Gerçekleştirme</strong>) <em>gelişimsel</em> basamaktır!"
+  },
+  {
+    "id": "egitim_yonetimi_kuram_4_q9",
+    "testId": "egitim_yonetimi_kuram_4",
+    "testTitle": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "topicId": "egitim_yonetimi",
+    "topicName": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "category": "Eğitim Yönetimi",
+    "questionNumber": 9,
+    "questionText": "Bir okulda öğretmenlerin çalışma ortamı, ek ders/ücret düzeni ve iş güvencesi iyileştirilmesine rağmen iş doyumunun ve içsel motivasyonun beklenen düzeyde artmadığı görülmüştür. Ancak öğretmenlere yeni sorumluluk alanları verilip başarıları takdir edildiğinde ve mesleki/kişisel gelişim fırsatları sunulduğunda motivasyonun belirgin biçimde yükseldiği saptanmıştır.\nFrederick Herzberg’in Çift Etken Kuramı’na göre motivasyonu gerçek anlamda artıran bu ikinci gruptaki unsurlar nasıl adlandırılır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Hijyen (sağlık) etmenleri"
+      },
+      {
+        "key": "B",
+        "text": "Dışsal koruyucu etmenler"
+      },
+      {
+        "key": "C",
+        "text": "Örgütsel politika etmenleri"
+      },
+      {
+        "key": "D",
+        "text": "Güdüleyici (motive edici / içsel) etmenler"
+      },
+      {
+        "key": "E",
+        "text": "Bürokratik statü etmenleri"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Güdüleyici — motive edici / içsel etmenler)<br><br>📐 <strong>Eğitim Yönetimi & Kuramsal Koordinat:</strong><br>Motivasyon Kapsam Kuramları — Frederick Herzberg / Çift Etken (Hijyen–Güdüleyici) Kuramı<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Herzberg’e göre iş ortamındaki faktörler ikiye ayrılır:<br>• <strong>Hijyen (Dışsal/Sağlık) Etmenleri:</strong> Ücret, çalışma koşulları, iş güvencesi, statü, yönetim politikası. Bunların <em>yokluğu doyumsuzluk yaratır</em>, ancak <em>varlığı tek başına motivasyon sağlamaz</em>.<br>• <strong>Güdüleyici (Motive Edici/İçsel) Etmenler:</strong> Başarı, takdir/tanınma, işin kendisi, sorumluluk ve <strong>kişisel gelişim fırsatları</strong>. Gerçek motivasyon ve iş doyumunu sağlayan asıl etmenler bunlardır.<br><br>• <strong>A) Hijyen (sağlık) etmenleri ❌:</strong> İlk gruptaki ücret, fiziki şart ve iş güvencesi unsurlarıdır; tek başına motive etmez.<br>• <strong>B) Dışsal koruyucu etmenler ❌:</strong> Hijyen faktörlerinin diğer özelliğidir.<br>• <strong>C) Örgütsel politika etmenleri ❌:</strong> Herzberg’de hijyen (dışsal) etmen kabul edilir.<br>• <strong>D) Güdüleyici (motive edici / içsel) etmenler (Doğru Cevap ✔️):</strong> Başarı, takdir, sorumluluk ve kişisel gelişim fırsatlarının tamamı bu gruptadır.<br>• <strong>E) Bürokratik statü etmenleri ❌:</strong> Statü de Herzberg’de hijyen etmeni sayılır.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Herzberg’in altın tuzağı: <strong>Ücret, statü ve çalışma şartı = HİJYEN (motive etmez, sadece şikâyeti önler)</strong>; <strong>Başarı, takdir, sorumluluk, kişisel gelişim = GÜDÜLEYİCİ!</strong>"
+  },
+  {
+    "id": "egitim_yonetimi_kuram_4_q10",
+    "testId": "egitim_yonetimi_kuram_4",
+    "testTitle": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "topicId": "egitim_yonetimi",
+    "topicName": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "category": "Eğitim Yönetimi",
+    "questionNumber": 10,
+    "questionText": "Bir öğretmen, mesleki gelişim ve kariyer ilerlemesi konusunda uzun süre beklediği fırsatı yakalayamayınca hayal kırıklığı yaşamış ve bunun yerine okul içindeki meslektaşlarıyla sosyal bağlarını ve arkadaşlık ilişkilerini güçlendirmeye daha fazla önem vermeye başlamıştır.\nÜst düzey bir ihtiyaç karşılanmadığında bireyin bir alt basamaktaki ihtiyaca geri dönebileceğini savunarak Maslow’dan ayrılan motivasyon kuramı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Herzberg’in Çift Etken Kuramı"
+      },
+      {
+        "key": "B",
+        "text": "Alderfer’in ERG Kuramı"
+      },
+      {
+        "key": "C",
+        "text": "Vroom’un Beklenti Kuramı"
+      },
+      {
+        "key": "D",
+        "text": "Locke’un Amaç Saptama Kuramı"
+      },
+      {
+        "key": "E",
+        "text": "Adams’ın Eşitlik Kuramı"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Alderfer’in ERG Kuramı)<br><br>📐 <strong>Eğitim Yönetimi & Kuramsal Koordinat:</strong><br>Motivasyon Kapsam Kuramları — Clayton Alderfer / ERG (Existence–Relatedness–Growth) Kuramı<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Clayton Alderfer, Maslow’un basamaklarını üç grupta toplamıştır: <strong>E (Var Olma)</strong>, <strong>R (İlişki Kurma)</strong> ve <strong>G (Gelişme/Büyüme)</strong>. Maslow’dan en kritik farkı <strong>gerileme (frustration-regression)</strong> ilkesidir: Üst basamaktaki bir ihtiyaç (ör. gelişme) doyurulamadığında birey bir alt basamağa (ör. ilişki kurma) geri dönerek o ihtiyaca daha yoğun yönelir.<br><br>• <strong>A) Herzberg’in Çift Etken Kuramı ❌:</strong> Hijyen ve güdüleyici faktör ayrımına dayanır.<br>• <strong>B) Alderfer’in ERG Kuramı (Doğru Cevap ✔️):</strong> Maslow’u 3 basamağa indirger ve üst ihtiyaç karşılanmadığında alt basamağa geri dönüşü açıklar.<br>• <strong>C) Vroom’un Beklenti Kuramı ❌:</strong> Beklenti × Araçsallık × Değer formülüne dayalı süreç kuramıdır.<br>• <strong>D) Locke’un Amaç Saptama Kuramı ❌:</strong> Zor ve açık hedeflerin performansı artırdığını savunur.<br>• <strong>E) Adams’ın Eşitlik Kuramı ❌:</strong> Girdi–çıktı oranının başkalarıyla kıyaslanmasına dayanır.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Maslow = <em>“Alt dolmadan üste çıkılmaz”</em> | <strong>Alderfer (ERG) = “Üst olmayınca alta GERİ DÖNÜŞ vardır!”</strong>"
+  },
+  {
+    "id": "egitim_yonetimi_kuram_4_q11",
+    "testId": "egitim_yonetimi_kuram_4",
+    "testTitle": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "topicId": "egitim_yonetimi",
+    "topicName": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "category": "Eğitim Yönetimi",
+    "questionNumber": 11,
+    "questionText": "David McClelland’ın Başarı Güdüsü (Üç İhtiyaç) Kuramı ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Başarı, güç ve bağlanma ihtiyaçları doğuştan değil sonradan öğrenilir; kişi başardıkça ve takdir edildikçe daha çok motive olur."
+      },
+      {
+        "key": "B",
+        "text": "Bireyin tüm motivasyon ihtiyaçları doğuştan gelir ve kesin bir hiyerarşik sırayla doyurulur."
+      },
+      {
+        "key": "C",
+        "text": "Başarı güdüsü yüksek bireyler tamamen şansa dayalı, kontrol edemedikleri görevleri tercih ederler."
+      },
+      {
+        "key": "D",
+        "text": "Kuram yalnızca ücret ve fiziksel çalışma koşullarının iyileştirilmesiyle ilgilenir."
+      },
+      {
+        "key": "E",
+        "text": "Üst düzey bir ihtiyaç karşılanmadığında otomatik olarak fizyolojik ihtiyaçlara gerileme yaşanır."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Başarı, güç ve bağlanma ihtiyaçları doğuştan değil sonradan öğrenilir; kişi başardıkça ve takdir edildikçe daha çok motive olur.)<br><br>📐 <strong>Eğitim Yönetimi & Kuramsal Koordinat:</strong><br>Motivasyon Kapsam Kuramları — David McClelland / Başarı Güdüsü (Üç İhtiyaç) Kuramı<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>McClelland’a göre insanı güdüleyen üç temel ihtiyaç (<strong>Başarı, Güç, Bağlanma</strong>) doğuştan gelmez; yaşantılarla <strong>sonradan öğrenilir</strong>. Başarı güdüsü yüksek bireyler şansa güvenmek yerine kişisel sorumluluk alır, makul ölçüde zorlayıcı hedefler seçer ve elde ettiği başarıların ardından daha da motive olur.<br><br>• <strong>A) Sonradan öğrenilme ve başardıkça motive olma (Doğru Cevap ✔️):</strong> McClelland’ın temel varsayımı ve Herzberg’den ayrılan ana noktasıdır.<br>• <strong>B) Doğuştan gelir ve hiyerarşiktir ❌:</strong> Hiyerarşik ve doğuştan yaklaşım Maslow’a aittir; McClelland’da ihtiyaçlar sonradan öğrenilir.<br>• <strong>C) Şansa dayalı görevleri tercih ederler ❌:</strong> Tam tersine, McClelland’da şansa yer yoktur; başarı kendi çabasına bağlı olmalıdır.<br>• <strong>D) Yalnızca ücret ve fiziksel koşullar ❌:</strong> Bu klasik/hijyen yaklaşımıdır.<br>• <strong>E) Alt basamağa gerileme ❌:</strong> Bu ilke Alderfer’in ERG Kuramı’na aittir.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>McClelland Şifresi:</strong> <em>Doğuştan değil SONRADAN öğrenilir + Şansa yer yok + Elde ettiği başarı/takdir sonrası DAHA ÇOK motive olur!</em>"
+  },
+  {
+    "id": "egitim_yonetimi_kuram_4_q12",
+    "testId": "egitim_yonetimi_kuram_4",
+    "testTitle": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "topicId": "egitim_yonetimi",
+    "topicName": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "category": "Eğitim Yönetimi",
+    "questionNumber": 12,
+    "questionText": "İlk kez ulusal bir proje yürütme konusunda çekingen davranan bir öğretmene okul müdürü, “Geçen yılki etkinlikleri harika yönetmiştin, bu projeyi de başarıyla yürüteceğine yürekten inanıyorum.” diyerek cesaret vermiş ve aynı projeyi daha önce başarıyla tamamlayan bir meslektaşının deneyimlerini paylaşmasını sağlamıştır.\nAlbert Bandura’nın Öz Yeterlilik Kuramı’na göre okul müdürü, öğretmenin öz yeterlilik inancını artırmak için sırasıyla hangi iki kaynağı kullanmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Fizyolojik durum – Dışsal ödüllendirme"
+      },
+      {
+        "key": "B",
+        "text": "Hijyen etmenleri – Örgütsel adalet"
+      },
+      {
+        "key": "C",
+        "text": "Yükleme – Amaç saptama"
+      },
+      {
+        "key": "D",
+        "text": "Sözel ikna – Model alma (dolaylı yaşantı)"
+      },
+      {
+        "key": "E",
+        "text": "Araçsallık – Valens (değer)"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Sözel ikna – Model alma / dolaylı yaşantı)<br><br>📐 <strong>Eğitim Yönetimi & Kuramsal Koordinat:</strong><br>Bilişsel Motivasyon Kuramları — Albert Bandura / Öz Yeterlilik (Self-Efficacy) Kuramı<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Bandura’ya göre <strong>öz yeterlilik</strong>, bireyin <em>“Ben bu işi başarabilirim”</em> inancıdır ve dört temel kaynaktan beslenir: (1) Doğrudan yaşantılar (kendi geçmiş başarıları), (2) <strong>Dolaylı yaşantılar / Model alma</strong> (başkalarının başarı deneyimlerini gözlemleme), (3) <strong>Sözel ikna</strong> (cesaretlendirici ve güven verici konuşma), (4) Psikolojik/fizyolojik durum. Senaryoda müdürün güven verici konuşması <strong>sözel ikna</strong>, deneyimli meslektaşın paylaşımı ise <strong>model alma (dolaylı yaşantı)</strong>dır.<br><br>• <strong>A) Fizyolojik durum – Dışsal ödüllendirme ❌:</strong> Senaryoda bedensel/duygusal gerilim veya maddi ödül değil, sözlü cesaretlendirme ve meslektaş örneği vardır.<br>• <strong>B) Hijyen etmenleri – Örgütsel adalet ❌:</strong> Herzberg ve Adams’a ait kavramlardır.<br>• <strong>C) Yükleme – Amaç saptama ❌:</strong> Weiner ve Locke’a ait kavramlardır.<br>• <strong>D) Sözel ikna – Model alma (dolaylı yaşantı) (Doğru Cevap ✔️):</strong> Bandura’nın 4 öz yeterlilik kaynağından senaryoda kullanılan ikisini eksiksiz verir.<br>• <strong>E) Araçsallık – Valens ❌:</strong> Vroom’un Beklenti Kuramı’nın bileşenleridir.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>2025 EKYS Odağı:</strong> Bandura’nın 4 kaynağı: <strong>1. Kendi geçmiş başarısı (en güçlüsü) • 2. Model alma • 3. Sözel ikna • 4. Psikolojik durum!</strong>"
+  },
+  {
+    "id": "egitim_yonetimi_kuram_4_q13",
+    "testId": "egitim_yonetimi_kuram_4",
+    "testTitle": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "topicId": "egitim_yonetimi",
+    "topicName": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "category": "Eğitim Yönetimi",
+    "questionNumber": 13,
+    "questionText": "Bir okul müdürü, dönem başı kurul toplantısında öğretmenlere yalnızca “elinizden geleni yapın” demek yerine, okulun imkânlarını dikkate alarak ulaşılabilir en yüksek hedefi açık ve ölçülebilir biçimde birlikte belirlemiştir. Bu zorlayıcı ama ulaşılabilir hedef sonrasında öğretmenlerin ders içi hazırlık ve çabalarının belirgin biçimde arttığı gözlenmiştir.\nBu durum aşağıdaki motivasyon kuramlarından hangisiyle en doğrudan açıklanır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Maslow’un İhtiyaçlar Hiyerarşisi"
+      },
+      {
+        "key": "B",
+        "text": "Herzberg’in Çift Etken Kuramı"
+      },
+      {
+        "key": "C",
+        "text": "Edwin Locke’un Amaç Saptama (Hedef Belirleme) Kuramı"
+      },
+      {
+        "key": "D",
+        "text": "Alderfer’in ERG Kuramı"
+      },
+      {
+        "key": "E",
+        "text": "Elton Mayo’nun Hawthorne Yaklaşımı"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Edwin Locke’un Amaç Saptama / Hedef Belirleme Kuramı)<br><br>📐 <strong>Eğitim Yönetimi & Kuramsal Koordinat:</strong><br>Motivasyon Süreç Kuramları — Edwin Locke / Amaç Saptama (Hedef Belirleme) Kuramı<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Edwin Locke’un Amaç Saptama Kuramı’na göre, belirsiz (“elinden geleni yap”) ifadeler yerine <strong>açık, belirgin ve ulaşılabilir en yüksek düzeyde zorlayıcı hedefler</strong> koymak bireyin çabasını, odaklanmasını ve performansını en üst düzeye çıkarır. Hedef ne kadar net ve yüksek (ama gerçekçi) olursa motivasyon da o kadar yükselir.<br><br>• <strong>A) Maslow’un İhtiyaçlar Hiyerarşisi ❌:</strong> Hedef zorluğundan değil, ihtiyaçların hiyerarşik doyumundan söz eder.<br>• <strong>B) Herzberg’in Çift Etken Kuramı ❌:</strong> Hijyen–güdüleyici faktör ayrımına odaklanır.<br>• <strong>C) Edwin Locke’un Amaç Saptama Kuramı (Doğru Cevap ✔️):</strong> Açık ve ulaşılabilir en yüksek hedefin motivasyonu artırmasını doğrudan açıklar.<br>• <strong>D) Alderfer’in ERG Kuramı ❌:</strong> Var olma–ilişki–gelişme ve alt basamağa gerileme ilkesini inceler.<br>• <strong>E) Elton Mayo’nun Hawthorne Yaklaşımı ❌:</strong> İnsan ilişkileri ve informal grupların etkisine odaklanır.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Locke = Ulaşılabilir En Yüksek Hedef!</strong> (Sınavda “zor ama gerçekçi, net ve ölçülebilir hedef → yüksek çaba” diyorsa cevap <strong>Locke</strong>!)"
+  },
+  {
+    "id": "egitim_yonetimi_kuram_4_q14",
+    "testId": "egitim_yonetimi_kuram_4",
+    "testTitle": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "topicId": "egitim_yonetimi",
+    "topicName": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "category": "Eğitim Yönetimi",
+    "questionNumber": 14,
+    "questionText": "Victor Vroom’un Beklenti Kuramı’na göre bir öğretmen; çok çalışırsa projesinin birinci olacağına inanmakta (Beklenti yüksek) ve birinci olursa başarı belgesi alacağını bilmektedir (Araçsallık yüksek), ancak başarı belgesine kişisel olarak hiç değer vermemektedir (Valens = 0).\nBu öğretmenin motivasyon durumu ve Vroom ile Lawler–Porter kuramları arasındaki temel vurgu farkı aşağıdakilerden hangisinde doğru verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Motivasyonu yüksektir; Vroom yalnızca iş doyumuna odaklanır."
+      },
+      {
+        "key": "B",
+        "text": "Motivasyonu orta düzeydedir; iki kuram arasında hiçbir fark yoktur."
+      },
+      {
+        "key": "C",
+        "text": "Motivasyonu yüksektir; Lawler–Porter yalnızca dışsal para ödülünü dikkate alır."
+      },
+      {
+        "key": "D",
+        "text": "Motivasyonu sıfırdır; Vroom tamamen hijyen faktörlerine dayanır."
+      },
+      {
+        "key": "E",
+        "text": "Motivasyonu sıfırdır (çarpım kuralı); Vroom ürün/ödül beklentisine odaklanırken Lawler–Porter performans ve iş doyumunu öne çıkarır."
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Motivasyonu sıfırdır; Vroom ürün/ödül beklentisine odaklanırken Lawler–Porter performans ve iş doyumunu öne çıkarır.)<br><br>📐 <strong>Eğitim Yönetimi & Kuramsal Koordinat:</strong><br>Motivasyon Süreç Kuramları — Victor Vroom (Beklenti Kuramı) & Lawler–Porter (Geliştirilmiş Beklenti Kuramı)<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Vroom’un formülü <strong>Motivasyon = Beklenti × Araçsallık × Değer (Valens)</strong> şeklindedir. İlişki çarpımsal olduğu için üç bileşenden herhangi biri <strong>0</strong> olduğunda toplam motivasyon da <strong>0</strong> olur. Lawler ve Porter, Vroom’un bu modelini geliştirerek yalnızca çaba–ödül (ürün) beklentisine değil, <strong>performansın adil ödüllendirilmesi sonucunda ortaya çıkan iş doyumuna</strong> vurgu yapmıştır.<br><br>• <strong>A) Motivasyonu yüksektir ❌:</strong> Valens = 0 olduğundan çarpım sonucu motivasyon sıfırdır.<br>• <strong>B) Orta düzeydedir; fark yoktur ❌:</strong> Çarpım kuralına aykırıdır ve Lawler–Porter performans/iş doyumu boyutunu eklemiştir.<br>• <strong>C) Motivasyonu yüksektir; Lawler–Porter para ödülü ❌:</strong> Hem motivasyon değeri hem de Lawler–Porter tanımı yanlıştır.<br>• <strong>D) Vroom hijyen faktörlerine dayanır ❌:</strong> Hijyen faktörleri Vroom’a değil Herzberg’e aittir.<br>• <strong>E) Motivasyonu sıfırdır; Vroom ürün/ödül, Lawler–Porter performans ve iş doyumu (Doğru Cevap ✔️):</strong> İki kuramın hem matematiksel kuralını hem ayırt edici vurgusunu tam olarak verir.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Vroom Formülü:</strong> B × A × V = <strong>Biri 0 ise hepsi 0!</strong><br><strong>Vroom</strong> = Ürün &amp; Ödül beklentisi | <strong>Lawler–Porter</strong> = Performans &amp; İş Doyumu!"
+  },
+  {
+    "id": "egitim_yonetimi_kuram_4_q15",
+    "testId": "egitim_yonetimi_kuram_4",
+    "testTitle": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "topicId": "egitim_yonetimi",
+    "topicName": "Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları",
+    "category": "Eğitim Yönetimi",
+    "questionNumber": 15,
+    "questionText": "Aynı okulda görev yapan ve yıl boyunca aynı özveriyle proje hazırlayan iki öğretmenden birine okul yönetimi tarafından üstün başarı ödülü ve takdir verilirken diğerinin emeği görmezden gelinmiştir. Kendisini meslektaşıyla kıyaslayan ikinci öğretmen, emeğinin karşılığını alamadığını düşünerek bir sonraki dönemde çabasını bilinçli olarak azaltmıştır.\nBu durum aşağıdaki motivasyon kuramlarından hangisiyle doğrudan açıklanır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Albert Bandura — Öz Yeterlilik Kuramı"
+      },
+      {
+        "key": "B",
+        "text": "J. Stacy Adams — Eşitlik (Ödül Adaleti) Kuramı"
+      },
+      {
+        "key": "C",
+        "text": "Frederick Taylor — Bilimsel Yönetim Kuramı"
+      },
+      {
+        "key": "D",
+        "text": "Abraham Maslow — İhtiyaçlar Hiyerarşisi"
+      },
+      {
+        "key": "E",
+        "text": "Edwin Locke — Amaç Saptama Kuramı"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (J. Stacy Adams — Eşitlik / Ödül Adaleti Kuramı)<br><br>📐 <strong>Eğitim Yönetimi & Kuramsal Koordinat:</strong><br>Motivasyon Süreç Kuramları — J. Stacy Adams / Eşitlik (Ödül Adaleti) Kuramı<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Adams’ın <strong>Eşitlik (Ödül Adaleti) Kuramı</strong>’na göre çalışanlar, örgüte sundukları <strong>girdiler (emek, çaba, deneyim)</strong> ile elde ettikleri <strong>çıktılar (ücret, takdir, ödül)</strong> arasındaki oranı, aynı konumdaki <strong>başka çalışanların oranlarıyla kıyaslar</strong>. Eşitsizlik algıladıklarında gerilim yaşar ve dengeyi kurmak için çabalarını azaltma, kuruma bağlılığı düşürme gibi davranışlara yönelirler.<br><br>• <strong>A) Albert Bandura — Öz Yeterlilik ❌:</strong> Başkasıyla ödül adaleti kıyaslaması değil, “ben başarabilirim” inancıyla ilgilidir.<br>• <strong>B) J. Stacy Adams — Eşitlik (Ödül Adaleti) Kuramı (Doğru Cevap ✔️):</strong> Emek–ödül oranının meslektaşla kıyaslanması ve adaletsizlik algısıyla çabanın düşmesi bu kuramın özüdür.<br>• <strong>C) Frederick Taylor — Bilimsel Yönetim ❌:</strong> Klasik verimlilik ve standart iş yaklaşımıdır.<br>• <strong>D) Abraham Maslow — İhtiyaçlar Hiyerarşisi ❌:</strong> Bireysel ihtiyaç basamaklarını inceler; meslektaşla girdi–çıktı kıyası yapmaz.<br>• <strong>E) Edwin Locke — Amaç Saptama Kuramı ❌:</strong> Zor ve açık hedef belirlemenin performans etkisini inceler.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soruda <strong>“aynı emek / meslektaşıyla kıyaslama / adaletsizlik algısı / çabasını azaltma”</strong> geçiyorsa düşünmeden <strong>Adams’ın Eşitlik (Ödül Adaleti) Kuramı</strong>!"
   }
 ];

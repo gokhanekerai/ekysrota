@@ -2124,6 +2124,14 @@ class EKYSApp {
             badge: '🔥 YENİ • 18 Soru • Test 3'
           },
           {
+            id: 'egitim_yonetimi_kuram_4',
+            name: '🏛️ Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları',
+            icon: '🆕',
+            desc: 'Taylor, Fayol (Komuta Birliği), Weber Bürokrasi, Hawthorne, X-Y-Z, Maslow, Herzberg, ERG, McClelland, Bandura, Locke, Vroom & Adams (15 Soru • 2027 Özel).',
+            filterKey: 'egitim_yonetimi_kuram_4',
+            badge: '🔥 YENİ • 15 Soru • Test 4'
+          },
+          {
             id: 'ekys_2025_yonetim',
             name: '2025 EKYS Eğitim Yönetimi Çıkmış Soruları',
             icon: '📜',
@@ -3396,6 +3404,14 @@ class EKYSApp {
             badge: '🔥 YENİ • 18 Soru • Test 3'
           },
           {
+            id: 'egitim_yonetimi_kuram_4_card',
+            name: '🏛️ Eğitim Yönetimi ve Denetimi Test 4: Klasik, Neoklasik & Motivasyon Kuramları',
+            icon: '🆕',
+            desc: 'Taylor, Fayol (Komuta Birliği), Weber Bürokrasi, Hawthorne, X-Y-Z, Maslow, Herzberg, ERG, McClelland, Bandura, Locke, Vroom & Adams (15 Soru • 2027 Özel).',
+            filterKey: 'egitim_yonetimi_kuram_4',
+            badge: '🔥 YENİ • 15 Soru • Test 4'
+          },
+          {
             id: 'ekys_2026_egitim_card',
             name: '📜 2026 EKYS Çıkmış Değerler & Eğitim Bilimleri',
             icon: '📜',
@@ -3691,6 +3707,7 @@ class EKYSApp {
       if (filterKey === 'egitim_yonetimi_kuram_1') return q.testId === 'egitim_yonetimi_kuram_1';
       if (filterKey === 'egitim_yonetimi_kuram_2') return q.testId === 'egitim_yonetimi_kuram_2';
       if (filterKey === 'egitim_yonetimi_kuram_3') return q.testId === 'egitim_yonetimi_kuram_3';
+      if (filterKey === 'egitim_yonetimi_kuram_4') return q.testId === 'egitim_yonetimi_kuram_4';
       if (filterKey === 'egitim_video_test_1') return (q.testId === 'egitim_video_test_1' || tId === 'egitim_video_test_1');
       if (filterKey === 'egitim_video_test_2') return (q.testId === 'egitim_video_test_2' || tId === 'egitim_video_test_2');
       if (filterKey === 'egitim_video_test_3') return (q.testId === 'egitim_video_test_3' || tId === 'egitim_video_test_3');
