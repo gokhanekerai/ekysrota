@@ -5435,29 +5435,81 @@ class EKYSApp {
       return { key: opt.key || keys[idx] || `${idx + 1}`, text: opt.text || '' };
     });
 
-    // Şıklar sadece placeholder ('A'..'E') ise karıştırma
+    // Şıklar sadece placeholder ('A'..'E') veya sabit sıralı Romen rakamı (I..V) ise karıştırma
     const hasRealText = normalized.some(o => o.text && o.text.trim() !== o.key);
     if (!hasRealText) return cloned;
+    const isFixedRomanOrder =
+      (normalized.length === 5 && normalized[0].text.trim() === 'I' && normalized[4].text.trim() === 'V') ||
+      (cloned.hasImage && normalized.length === 5 && /^I\b/.test(normalized[0].text.trim()) && /^V\b/.test(normalized[4].text.trim()));
+    if (isFixedRomanOrder) return cloned;
 
     const oldKey = cloned.correctAnswer;
-    const correctOpt = normalized.find(o => o.key === oldKey);
-    const shuffledOpts = this._shuffleArray(normalized).map((o, idx) => ({
-      key: keys[idx] || `${idx + 1}`,
-      text: o.text
-    }));
+    const pinLastE = normalized.length === 5 && /^hiçbiri$/i.test(normalized[4].text.trim());
+    const toShuffle = pinLastE ? normalized.slice(0, 4) : normalized;
+    const shuffledCore = this._shuffleArray(toShuffle);
+    const orderedSource = pinLastE ? shuffledCore.concat([normalized[4]]) : shuffledCore;
 
-    if (correctOpt) {
-      const newIdx = shuffledOpts.findIndex(o => o.text === correctOpt.text);
-      if (newIdx !== -1) {
-        const newKey = shuffledOpts[newIdx].key;
-        cloned.correctAnswer = newKey;
-        if (newKey !== oldKey && typeof cloned.explanation === 'string' && cloned.explanation) {
-          cloned.explanation = cloned.explanation.replace(
-            /(Doğru Cevap:\s*(?:<[^>]+>\s*)*)([A-E])(?=\s|<|\(|$|\.)/,
-            (_, prefix, letter) => (letter === oldKey ? `${prefix}${newKey}` : `${prefix}${letter}`)
-          );
+    const oldToNew = {};
+    const shuffledOpts = orderedSource.map((o, idx) => {
+      const nk = keys[idx] || `${idx + 1}`;
+      oldToNew[o.key] = nk;
+      return { key: nk, text: o.text };
+    });
+
+    const newKey = oldToNew[oldKey] || oldKey;
+    cloned.correctAnswer = newKey;
+
+    const changed = Object.keys(oldToNew).some(k => oldToNew[k] !== k);
+    if (changed && typeof cloned.explanation === 'string' && cloned.explanation) {
+      let exp = cloned.explanation;
+
+      // 1. Üst başlık: Doğru Cevap harfini güncelle
+      if (newKey !== oldKey) {
+        exp = exp.replace(
+          /(Doğru Cevap:\s*(?:<[^>]+>\s*)*)([A-E])(?=\s|<|\(|$|\.)/,
+          (_, prefix, letter) => (letter === oldKey ? `${prefix}${newKey}` : `${prefix}${letter}`)
+        );
+      }
+
+      // 2. Madde madde şık analizlerini (• <strong>A) ...</strong> veya • <strong>A Şıkkı ...</strong>) yeniden eşle ve A-E sırala
+      const remapProseLetters = (str) => str.replace(
+        /\(([A-E])\)|\b([A-E])(\s+[şŞ]ıkk)/g,
+        (m, g1, g2, g3) => (g1 ? `(${oldToNew[g1] || g1})` : `${oldToNew[g2] || g2}${g3}`)
+      );
+
+      const bulletRe = /((?:•\s*<strong>[A-E](?:\)|\s+Şıkkı)[\s\S]*?(?=<br>\s*(?:<br>|💡|$)|$))+)/;
+      const bMatch = exp.match(bulletRe);
+      if (bMatch && /•\s*<strong>A(?:\)|\s+Şıkkı)/.test(bMatch[1]) && /•\s*<strong>E(?:\)|\s+Şıkkı)/.test(bMatch[1])) {
+        const block = bMatch[1];
+        const bIdx = exp.indexOf(block);
+        const before = exp.slice(0, bIdx);
+        const after = exp.slice(bIdx + block.length);
+        const lines = block.split(/<br>\s*\n?/).filter(l => l.trim());
+        const byNewKey = {};
+        let validBullets = 0;
+        for (const line of lines) {
+          const lm = line.match(/^(•\s*<strong>)([A-E])(\)|\s+Şıkkı)/);
+          if (lm && oldToNew[lm[2]]) {
+            const nk = oldToNew[lm[2]];
+            byNewKey[nk] = line.replace(/^(•\s*<strong>)[A-E](\)|\s+Şıkkı)/, `$1${nk}$2`);
+            validBullets++;
+          }
+        }
+        if (validBullets === 5 && keys.every(k => byNewKey[k])) {
+          const sortedBlock = keys.map(k => byNewKey[k]).join('<br>');
+          exp = remapProseLetters(before) + sortedBlock + after;
+        } else {
+          exp = remapProseLetters(exp);
+        }
+      } else {
+        // Başlıktan sonraki metindeki (A)..(E) ve X şıkkı atıflarını tek geçişte güncelle
+        const firstBr = exp.indexOf('<br>');
+        if (firstBr !== -1) {
+          exp = exp.slice(0, firstBr) + remapProseLetters(exp.slice(firstBr));
         }
       }
+
+      cloned.explanation = exp;
     }
     cloned.options = shuffledOpts;
     return cloned;
