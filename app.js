@@ -1572,27 +1572,27 @@ class EKYSApp {
         items: [
           {
             id: 'yurttaslik_anayasa_test_6_1',
-            name: '⚖️ 1982 Anayasası Test 6.1: Temel Hakların Sınıflandırılması ve Sınırlandırılması (24 Soru)',
+            name: '⚖️ 1982 Anayasası Test 6.1: Temel Hakların Sınıflandırılması (16 Soru)',
             icon: '🆕',
-            desc: 'Negatif/Pozitif/Aktif Statü Hakları, 2001 Değişikliği, Çekirdek Alan ve Hakların Sınırlandırılması (24 Soru • 2027 Özel).',
+            desc: 'Negatif, Pozitif ve Aktif Statü Hakları; Kişi, Sosyal-Ekonomik ve Siyasi Haklar Ayrımı (16 Soru • 2027 Özel).',
             filterKey: 'anayasa_2027_test_6_1',
-            badge: '🔥 YENİ • 24 Soru'
+            badge: '16 Soru • Test 6.1'
           },
           {
             id: 'yurttaslik_anayasa_test_6_2',
-            name: '⚖️ 1982 Anayasası Test 6.2: Vatandaşlık, KDK, Seçim İlkeleri ve Siyasi Partiler (23 Soru)',
+            name: '⚖️ 1982 Anayasası Test 6.2: Temel Hakların Sınırlandırılması & Vatandaşlık (15 Soru)',
             icon: '🆕',
-            desc: 'Türk Vatandaşlığı, Kamu Başdenetçisi (KDK), Bilgi Edinme, Seçmen Yaşı ve Siyasi Partiler Hukuku (23 Soru • 2027 Özel).',
+            desc: 'Olağan ve Olağanüstü Dönem Sınırlandırma, Çekirdek Haklar, Özel Sınırlama Sebepleri ve Türk Vatandaşlığı (15 Soru • 2027 Özel).',
             filterKey: 'anayasa_2027_test_6_2',
-            badge: '🔥 YENİ • 23 Soru'
+            badge: '15 Soru • Test 6.2'
           },
           {
-            id: 'yurttaslik_anayasa_test_6_tam',
-            name: '🔥 1982 Anayasası 6. Test Tamamı: Temel Haklar, KDK ve Siyasi Partiler (47 Soru)',
-            icon: '⚖️',
-            desc: '2027 Anayasa 6. Test PDF dosyasındaki 47 sorunun tamamı ve 4 bölümlü pedagojik çözümleri.',
-            filterKey: 'anayasa_2027_test_6_tam',
-            badge: '🔥 YENİ • 47 Soru Tamamı'
+            id: 'yurttaslik_anayasa_test_6_3',
+            name: '⚖️ 1982 Anayasası Test 6.3: Kamu Denetçiliği (KDK), Seçim & Siyasi Partiler (16 Soru)',
+            icon: '🆕',
+            desc: 'Kamu Başdenetçisi (KDK) Seçimi ve Görev Alanı, Seçmen Olma Şartları ve Siyasi Partiler Hukuku (16 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_6_3',
+            badge: '16 Soru • Test 6.3'
           },
           {
             id: 'ekys_2026_yurttaslik',
@@ -2466,27 +2466,27 @@ class EKYSApp {
           },
           {
             id: 'anayasa_2027_test_6_1',
-            name: '⚖️ 1982 Anayasası Test 6.1: Temel Hakların Sınıflandırılması ve Sınırlandırılması',
+            name: '⚖️ 1982 Anayasası Test 6.1: Temel Hakların Sınıflandırılması',
             icon: '🆕',
-            desc: 'Negatif/Pozitif/Aktif Statü Hakları, 2001 Değişikliği, Çekirdek Alan ve Hakların Sınırlandırılması (24 Soru • 2027 Özel).',
+            desc: 'Negatif, Pozitif ve Aktif Statü Hakları; Kişi, Sosyal-Ekonomik ve Siyasi Haklar Ayrımı (16 Soru • 2027 Özel).',
             filterKey: 'anayasa_2027_test_6_1',
-            badge: '🔥 YENİ • 24 Soru • Test 6.1'
+            badge: '16 Soru • Test 6.1'
           },
           {
             id: 'anayasa_2027_test_6_2',
-            name: '⚖️ 1982 Anayasası Test 6.2: Vatandaşlık, KDK, Seçim İlkeleri ve Siyasi Partiler',
+            name: '⚖️ 1982 Anayasası Test 6.2: Temel Hakların Sınırlandırılması, Durdurulması & Vatandaşlık',
             icon: '🆕',
-            desc: 'Türk Vatandaşlığı, Kamu Başdenetçisi (KDK), Bilgi Edinme, Seçmen Yaşı ve Siyasi Partiler Hukuku (23 Soru • 2027 Özel).',
+            desc: 'Olağan ve Olağanüstü Dönem Sınırlandırma, Çekirdek Haklar, Özel Sınırlama Sebepleri ve Türk Vatandaşlığı (15 Soru • 2027 Özel).',
             filterKey: 'anayasa_2027_test_6_2',
-            badge: '🔥 YENİ • 23 Soru • Test 6.2'
+            badge: '15 Soru • Test 6.2'
           },
           {
-            id: 'anayasa_2027_test_6_tam',
-            name: '🔥 1982 Anayasası 6. Test Tamamı: Temel Haklar, KDK ve Siyasi Partiler (47 Soru)',
-            icon: '⚖️',
-            desc: '2027 Anayasa 6. Test PDF dosyasındaki 47 sorunun tamamı ve 4 bölümlü pedagojik çözümleri.',
-            filterKey: 'anayasa_2027_test_6_tam',
-            badge: '🔥 YENİ • 47 Soru Tamamı'
+            id: 'anayasa_2027_test_6_3',
+            name: '⚖️ 1982 Anayasası Test 6.3: Kamu Denetçiliği (KDK), Seçim İlkeleri & Siyasi Partiler',
+            icon: '🆕',
+            desc: 'Kamu Başdenetçisi (KDK) Seçimi ve Görev Alanı, Seçmen Olma Şartları ve Siyasi Partiler Hukuku (16 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_6_3',
+            badge: '16 Soru • Test 6.3'
           },
           {
             id: 'anayasa_2027_test_7_1',
@@ -2511,14 +2511,6 @@ class EKYSApp {
             desc: 'Yüce Divan Süreci, MGK, DDK, Yasama-Yürütme İşlemleri ve Meclis İçi/Dışı Atamalar (20 Soru • 2027 Özel).',
             filterKey: 'anayasa_2027_test_7_3',
             badge: '🔥 YENİ • 20 Soru • Test 7.3'
-          },
-          {
-            id: 'anayasa_2027_test_7_tam',
-            name: '🔥 1982 Anayasası 7. Test Tamamı: Yürütme, CBK, MGK ve DDK (61 Soru)',
-            icon: '⚖️',
-            desc: '2027 Anayasa 7. Test PDF dosyasındaki sorular ve ek DDK sorusuyla 61 sorunun tamamı ve şık bazlı pedagojik çözümleri.',
-            filterKey: 'anayasa_2027_test_7_tam',
-            badge: '🔥 YENİ • 61 Soru Tamamı'
           },
           {
             id: 'anayasa_2027_test_8_1',
@@ -3667,7 +3659,8 @@ class EKYSApp {
       if (filterKey === 'anayasa_2027_test_5_2' || filterKey === 'anayasa_2027_5_2') return q.testId === 'anayasa_2027_test_5_2';
       if (filterKey === 'anayasa_2027_test_6_1' || filterKey === 'anayasa_2027_6_1') return q.testId === 'anayasa_2027_test_6_1';
       if (filterKey === 'anayasa_2027_test_6_2' || filterKey === 'anayasa_2027_6_2') return q.testId === 'anayasa_2027_test_6_2';
-      if (filterKey === 'anayasa_2027_test_6_tam' || filterKey === 'anayasa_2027_6_tam') return (q.testId === 'anayasa_2027_test_6_1' || q.testId === 'anayasa_2027_test_6_2');
+      if (filterKey === 'anayasa_2027_test_6_3' || filterKey === 'anayasa_2027_6_3') return q.testId === 'anayasa_2027_test_6_3';
+      if (filterKey === 'anayasa_2027_test_6_tam' || filterKey === 'anayasa_2027_6_tam') return (q.testId === 'anayasa_2027_test_6_1' || q.testId === 'anayasa_2027_test_6_2' || q.testId === 'anayasa_2027_test_6_3');
       if (filterKey === 'anayasa_2027_test_7_1' || filterKey === 'anayasa_2027_7_1') return q.testId === 'anayasa_2027_test_7_1';
       if (filterKey === 'anayasa_2027_test_7_2' || filterKey === 'anayasa_2027_7_2') return q.testId === 'anayasa_2027_test_7_2';
       if (filterKey === 'anayasa_2027_test_7_3' || filterKey === 'anayasa_2027_7_3') return q.testId === 'anayasa_2027_test_7_3';
