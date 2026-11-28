@@ -92707,7 +92707,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "id": "mevzuat_1cbk_t4_1_q1",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 1,
     "questionText": "1 sayılı CB Kararnamesi kapsamında Millî Eğitim Bakanlığının görevlerinden biri aşağıdakilerden hangisidir?",
@@ -92716,34 +92716,34 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Yükseköğretim kurumlarının açılmasına doğrudan izin vermek"
-      },
-      {
-        "key": "B",
-        "text": "Eğitim ve öğretim programlarını tasarlamak, uygulamak ve güncellemek"
-      },
-      {
-        "key": "C",
         "text": "Üniversitelerin akademik personel atamalarını yapmak"
       },
       {
+        "key": "B",
+        "text": "Özel sektörün bütün istihdam politikalarını belirlemek"
+      },
+      {
+        "key": "C",
+        "text": "Yükseköğretim kurumlarının açılmasına doğrudan izin vermek"
+      },
+      {
         "key": "D",
-        "text": "Tüm belediye eğitim hizmetlerini yürütmek"
+        "text": "Eğitim ve öğretim programlarını tasarlamak, uygulamak ve güncellemek"
       },
       {
         "key": "E",
-        "text": "Özel sektörün bütün istihdam politikalarını belirlemek"
+        "text": "Tüm belediye eğitim hizmetlerini yürütmek"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Eğitim ve öğretim programlarını tasarlamak, uygulamak ve güncellemek)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 301/1-b (Millî Eğitim Bakanlığının Görev ve Yetkileri)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nMillî Eğitim Bakanlığının temel görevlerinden biri; okul öncesi, ilk ve orta öğretim çağındaki öğrencilere yönelik <strong>eğitim ve öğretim programlarını tasarlamak, uygulamak, güncellemek</strong> ve eğitim-öğretim hizmetlerini yürütmektir. Yükseköğretim kurumları (üniversiteler) MEB'in görev alanı dışındadır.<br><br>\n• <strong>A Şıkkı (Yükseköğretim kurumlarının açılmasına doğrudan izin vermek ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Eğitim ve öğretim programlarını tasarlamak, uygulamak ve güncellemek — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Üniversitelerin akademik personel atamalarını yapmak ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Tüm belediye eğitim hizmetlerini yürütmek ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Özel sektörün bütün istihdam politikalarını belirlemek ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Madde 301 Kuralı:</strong> MEB <em>yükseköğretim dışındaki</em> eğitim-öğretim kurumlarını açar ve programlarını tasarlar; üniversite açmak veya akademik personel atamak MEB'in görevi değildir!",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Eğitim ve öğretim programlarını tasarlamak, uygulamak ve güncellemek)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 301/1-b (Millî Eğitim Bakanlığının Görev ve Yetkileri)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nMillî Eğitim Bakanlığının temel görevlerinden biri; okul öncesi, ilk ve orta öğretim çağındaki öğrencilere yönelik <strong>eğitim ve öğretim programlarını tasarlamak, uygulamak, güncellemek</strong> ve eğitim-öğretim hizmetlerini yürütmektir. Yükseköğretim kurumları (üniversiteler) MEB'in görev alanı dışındadır.<br><br>\n• <strong>A Şıkkı (Üniversitelerin akademik personel atamalarını yapmak ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Özel sektörün bütün istihdam politikalarını belirlemek ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Yükseköğretim kurumlarının açılmasına doğrudan izin vermek ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Eğitim ve öğretim programlarını tasarlamak, uygulamak ve güncellemek — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>E Şıkkı (Tüm belediye eğitim hizmetlerini yürütmek ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Madde 301 Kuralı:</strong> MEB <em>yükseköğretim dışındaki</em> eğitim-öğretim kurumlarını açar ve programlarını tasarlar; üniversite açmak veya akademik personel atamak MEB'in görevi değildir!",
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
     "id": "mevzuat_1cbk_t4_1_q2",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 2,
     "questionText": "Millî Eğitim Bakanlığının teşkilat yapısı aşağıdakilerden hangisinde doğru verilmiştir?",
@@ -92752,34 +92752,34 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Merkez ve taşra"
-      },
-      {
-        "key": "B",
-        "text": "Merkez ve yurtdışı"
-      },
-      {
-        "key": "C",
         "text": "Merkez, taşra ve yurtdışı"
       },
       {
-        "key": "D",
+        "key": "B",
+        "text": "Merkez ve taşra"
+      },
+      {
+        "key": "C",
         "text": "Taşra ve yurtdışı"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Merkez, bölge ve ilçe"
+      },
+      {
+        "key": "E",
+        "text": "Merkez ve yurtdışı"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Merkez, taşra ve yurtdışı)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 302/1 (Teşkilat Yapısı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 302'ye göre Millî Eğitim Bakanlığı teşkilatı; <strong>Merkez, Taşra ve Yurt Dışı (C şıkkı)</strong> teşkilatından oluşur. Bakanlık teşkilatında 'Bölge teşkilatı' yer almaz.<br><br>\n• <strong>A Şıkkı (Merkez ve taşra ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Merkez ve yurtdışı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Merkez, taşra ve yurtdışı — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (Taşra ve yurtdışı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Merkez, bölge ve ilçe ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>3'lü Teşkilat Şifresi:</strong> MEB Teşkilatı = <strong>Merkez + Taşra + Yurt Dışı</strong> ('Bölge' teşkilatı kesinlikle yoktur!).",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Merkez, taşra ve yurtdışı)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 302/1 (Teşkilat Yapısı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 302'ye göre Millî Eğitim Bakanlığı teşkilatı; <strong>Merkez, Taşra ve Yurt Dışı (A şıkkı)</strong> teşkilatından oluşur. Bakanlık teşkilatında 'Bölge teşkilatı' yer almaz.<br><br>\n• <strong>A Şıkkı (Merkez, taşra ve yurtdışı — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>B Şıkkı (Merkez ve taşra ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Taşra ve yurtdışı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Merkez, bölge ve ilçe ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Merkez ve yurtdışı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>3'lü Teşkilat Şifresi:</strong> MEB Teşkilatı = <strong>Merkez + Taşra + Yurt Dışı</strong> ('Bölge' teşkilatı kesinlikle yoktur!).",
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
     "id": "mevzuat_1cbk_t4_1_q3",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 3,
     "questionText": "Aşağıdakilerden hangisi 1 sayılı CB Kararnamesinde sayılan hizmet birimlerinden biridir?",
@@ -92788,11 +92788,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Yükseköğretim Kurulu Başkanlığı"
+        "text": "Yükseköğretim Denetleme Kurulu"
       },
       {
         "key": "B",
-        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
+        "text": "Üniversitelerarası Kurul"
       },
       {
         "key": "C",
@@ -92800,22 +92800,22 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Yükseköğretim Denetleme Kurulu"
+        "text": "Yükseköğretim Kurulu Başkanlığı"
       },
       {
         "key": "E",
-        "text": "Üniversitelerarası Kurul"
+        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 303 (Hizmet Birimleri — 22 Birim)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n<strong>Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü (B şıkkı)</strong>, MEB merkez teşkilatındaki 22 hizmet biriminden biridir. YÖK, ÖSYM, Yükseköğretim Denetleme Kurulu ve Üniversitelerarası Kurul ise yükseköğretim/bağımsız kurumlardır.<br><br>\n• <strong>A Şıkkı (Yükseköğretim Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (ÖSYM Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Yükseköğretim Denetleme Kurulu ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Üniversitelerarası Kurul ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nMEB Merkez Teşkilatı = <strong>16 Genel Müdürlük + 4 Başkanlık + 1 Müşavirlik + 1 Özel Kalem = 22 Hizmet Birimi</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 303 (Hizmet Birimleri — 22 Birim)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n<strong>Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü (E şıkkı)</strong>, MEB merkez teşkilatındaki 22 hizmet biriminden biridir. YÖK, ÖSYM, Yükseköğretim Denetleme Kurulu ve Üniversitelerarası Kurul ise yükseköğretim/bağımsız kurumlardır.<br><br>\n• <strong>A Şıkkı (Yükseköğretim Denetleme Kurulu ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Üniversitelerarası Kurul ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (ÖSYM Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Yükseköğretim Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nMEB Merkez Teşkilatı = <strong>16 Genel Müdürlük + 4 Başkanlık + 1 Müşavirlik + 1 Özel Kalem = 22 Hizmet Birimi</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
     "id": "mevzuat_1cbk_t4_1_q4",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 4,
     "questionText": "Okul öncesi ve ilköğretim kurumlarının yönetimi ve öğrencilerinin eğitim-öğretimine yönelik çalışmalar hangi birimin görevidir?",
@@ -92845,13 +92845,13 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     ],
     "correctAnswer": "C",
     "explanation": "✅ <strong>Doğru Cevap: C</strong> (Temel Eğitim Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 304 (Temel Eğitim Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n<strong>Okul öncesi ve ilköğretim</strong> (ilkokul + ortaokul) kurumlarının eğitim-öğretim ve yönetim işlerini yürütmek <strong>Temel Eğitim Genel Müdürlüğünün (C şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Ortaöğretim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Hayat Boyu Öğrenme Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Temel Eğitim Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (Özel Öğretim Kurumları Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Din Öğretimi Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Okul Öncesi + İlköğretim (İlkokul/Ortaokul)</em> = <strong>Temel Eğitim Genel Müdürlüğü</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
     "id": "mevzuat_1cbk_t4_1_q5",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 5,
     "questionText": "Ortaöğretim kurumlarının eğitim-öğretim programları, ders kitapları ve eğitim araç- gereçleriyle ilgili çalışmalar hangi birime aittir?",
@@ -92860,7 +92860,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Temel Eğitim Genel Müdürlüğü"
+        "text": "Mesleki ve Teknik Eğitim Genel Müdürlüğü"
       },
       {
         "key": "B",
@@ -92868,26 +92868,26 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Mesleki ve Teknik Eğitim Genel Müdürlüğü"
+        "text": "Talim ve Terbiye Kurulu Başkanlığı"
       },
       {
         "key": "D",
-        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
+        "text": "Temel Eğitim Genel Müdürlüğü"
       },
       {
         "key": "E",
-        "text": "Talim ve Terbiye Kurulu Başkanlığı"
+        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
       }
     ],
     "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Ortaöğretim Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 305/1-b (Ortaöğretim Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 305/1-b'ye göre: <em>\"Ortaöğretim kurumlarının eğitim ve öğretim programlarını, ders kitaplarını, eğitim araç-gereçlerini hazırlamak veya hazırlatmak ve Talim ve Terbiye Kuruluna sunmak\"</em> <strong>Ortaöğretim Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Temel Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Ortaöğretim Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Mesleki ve Teknik Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Dikkat:</strong> Ortaöğretim program ve ders kitaplarını <em>hazırlamak/hazırlatmak ve TTKB'ye sunmak</em> <strong>Ortaöğretim GM</strong>'nin; <em>inceleyip Bakana onaya sunmak</em> ise <strong>TTKB</strong>'nin görevidir!",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Ortaöğretim Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 305/1-b (Ortaöğretim Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 305/1-b'ye göre: <em>\"Ortaöğretim kurumlarının eğitim ve öğretim programlarını, ders kitaplarını, eğitim araç-gereçlerini hazırlamak veya hazırlatmak ve Talim ve Terbiye Kuruluna sunmak\"</em> <strong>Ortaöğretim Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Mesleki ve Teknik Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Ortaöğretim Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Temel Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Dikkat:</strong> Ortaöğretim program ve ders kitaplarını <em>hazırlamak/hazırlatmak ve TTKB'ye sunmak</em> <strong>Ortaöğretim GM</strong>'nin; <em>inceleyip Bakana onaya sunmak</em> ise <strong>TTKB</strong>'nin görevidir!",
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
     "id": "mevzuat_1cbk_t4_1_q6",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 6,
     "questionText": "Eğitim-istihdam ilişkisini güçlendirme ve mesleki eğitimi yaygınlaştırma politikalarını geliştirme görevi hangi birime verilmiştir?",
@@ -92896,34 +92896,34 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Mesleki ve Teknik Eğitim Genel Müdürlüğü"
-      },
-      {
-        "key": "B",
         "text": "Personel Genel Müdürlüğü"
       },
       {
-        "key": "C",
-        "text": "Hayat Boyu Öğrenme Genel Müdürlüğü"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "Ortaöğretim Genel Müdürlüğü"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Strateji Geliştirme Başkanlığı"
+      },
+      {
+        "key": "D",
+        "text": "Mesleki ve Teknik Eğitim Genel Müdürlüğü"
+      },
+      {
+        "key": "E",
+        "text": "Hayat Boyu Öğrenme Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Mesleki ve Teknik Eğitim Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 306/1-c (Mesleki ve Teknik Eğitim Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nEğitim-istihdam ilişkisini güçlendirmek, mesleki eğitimi yaygınlaştırmak ve sektörel iş birliklerini geliştirmek <strong>Mesleki ve Teknik Eğitim Genel Müdürlüğünün (A şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Mesleki ve Teknik Eğitim Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>B Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Hayat Boyu Öğrenme Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Ortaöğretim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Eğitim-İstihdam İlişkisi + 3308 Sayılı Kanun + Çırak/Kalfa/Usta</em> = <strong>Mesleki ve Teknik Eğitim GM</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Mesleki ve Teknik Eğitim Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 306/1-c (Mesleki ve Teknik Eğitim Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nEğitim-istihdam ilişkisini güçlendirmek, mesleki eğitimi yaygınlaştırmak ve sektörel iş birliklerini geliştirmek <strong>Mesleki ve Teknik Eğitim Genel Müdürlüğünün (D şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Ortaöğretim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Mesleki ve Teknik Eğitim Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>E Şıkkı (Hayat Boyu Öğrenme Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Eğitim-İstihdam İlişkisi + 3308 Sayılı Kanun + Çırak/Kalfa/Usta</em> = <strong>Mesleki ve Teknik Eğitim GM</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
     "id": "mevzuat_1cbk_t4_1_q7",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 7,
     "questionText": "3308 sayılı Mesleki Eğitim Kanununa göre aday çırak, çırak, kalfa ve ustaların genel ve mesleki eğitimlerini sağlamak kimin görevidir?",
@@ -92932,34 +92932,34 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Temel Eğitim Genel Müdürlüğü"
-      },
-      {
-        "key": "B",
-        "text": "Özel Öğretim Kurumları Genel Müdürlüğü"
-      },
-      {
-        "key": "C",
         "text": "Mesleki ve Teknik Eğitim Genel Müdürlüğü"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Personel Genel Müdürlüğü"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Hayat Boyu Öğrenme Genel Müdürlüğü"
+      },
+      {
+        "key": "D",
+        "text": "Özel Öğretim Kurumları Genel Müdürlüğü"
+      },
+      {
+        "key": "E",
+        "text": "Temel Eğitim Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Mesleki ve Teknik Eğitim Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 306/1-ç (Mesleki ve Teknik Eğitim Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n5/6/1986 tarihli ve <strong>3308 sayılı Mesleki Eğitim Kanunu</strong> hükümlerine göre aday çırak, çırak, kalfa ve ustaların genel ve mesleki eğitimlerini sağlamak <strong>Mesleki ve Teknik Eğitim Genel Müdürlüğünün (C şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Temel Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Özel Öğretim Kurumları Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Mesleki ve Teknik Eğitim Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Hayat Boyu Öğrenme Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nSoru kökünde <strong>3308 sayılı Kanun</strong> veya <strong>aday çırak, çırak, kalfa, usta</strong> geçtiği anda cevap <strong>Mesleki ve Teknik Eğitim GM</strong>'dir.",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Mesleki ve Teknik Eğitim Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 306/1-ç (Mesleki ve Teknik Eğitim Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n5/6/1986 tarihli ve <strong>3308 sayılı Mesleki Eğitim Kanunu</strong> hükümlerine göre aday çırak, çırak, kalfa ve ustaların genel ve mesleki eğitimlerini sağlamak <strong>Mesleki ve Teknik Eğitim Genel Müdürlüğünün (A şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Mesleki ve Teknik Eğitim Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>B Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Hayat Boyu Öğrenme Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Özel Öğretim Kurumları Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Temel Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nSoru kökünde <strong>3308 sayılı Kanun</strong> veya <strong>aday çırak, çırak, kalfa, usta</strong> geçtiği anda cevap <strong>Mesleki ve Teknik Eğitim GM</strong>'dir.",
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
     "id": "mevzuat_1cbk_t4_1_q8",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 8,
     "questionText": "İmam hatip ortaokulları ve liselerinde hafızlık eğitimine yönelik çalışmaları hangi genel müdürlük yürütür?",
@@ -92972,30 +92972,30 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Din Öğretimi Genel Müdürlüğü"
-      },
-      {
-        "key": "C",
         "text": "Hayat Boyu Öğrenme Genel Müdürlüğü"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Ortaöğretim Genel Müdürlüğü"
+      },
+      {
+        "key": "E",
+        "text": "Din Öğretimi Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Din Öğretimi Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 307 (Din Öğretimi Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nİmam hatip ortaokulları ve imam hatip liselerinin eğitim-öğretim ve yönetim işleri ile <strong>hafızlık eğitimine</strong> yönelik çalışmaları yürütmek <strong>Din Öğretimi Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Temel Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Din Öğretimi Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Hayat Boyu Öğrenme Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Ortaöğretim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>İmam Hatip + Hafızlık Eğitimi + Tüm kademelerdeki DKAB dersi</em> = <strong>Din Öğretimi GM</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Din Öğretimi Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 307 (Din Öğretimi Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nİmam hatip ortaokulları ve imam hatip liselerinin eğitim-öğretim ve yönetim işleri ile <strong>hafızlık eğitimine</strong> yönelik çalışmaları yürütmek <strong>Din Öğretimi Genel Müdürlüğünün (E şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Temel Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Hayat Boyu Öğrenme Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Ortaöğretim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Din Öğretimi Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>İmam Hatip + Hafızlık Eğitimi + Tüm kademelerdeki DKAB dersi</em> = <strong>Din Öğretimi GM</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
     "id": "mevzuat_1cbk_t4_1_q9",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 9,
     "questionText": "Özel eğitim sınıfları, özel eğitim okulları ve rehberlik ve araştırma merkezlerine yönelik çalışmalar hangi birimin sorumluluğundadır?",
@@ -93004,34 +93004,34 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Özel Öğretim Kurumları Genel Müdürlüğü"
-      },
-      {
-        "key": "B",
         "text": "Temel Eğitim Genel Müdürlüğü"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü"
       },
       {
+        "key": "C",
+        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
+      },
+      {
         "key": "D",
-        "text": "Hayat Boyu Öğrenme Genel Müdürlüğü"
+        "text": "Özel Öğretim Kurumları Genel Müdürlüğü"
       },
       {
         "key": "E",
-        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
+        "text": "Hayat Boyu Öğrenme Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 308 (Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nİlgili bakanlıklarla iş birliği içinde <strong>özel eğitim sınıfları, özel eğitim okulları, rehberlik ve araştırma merkezleri (RAM), BİLSEM, iş okulları ve iş eğitim merkezlerine</strong> yönelik çalışmaları yürütmek <strong>Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğünün (C şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Özel Öğretim Kurumları Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Temel Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (Hayat Boyu Öğrenme Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Büyük Ayrım:</strong> <em>Öğrencinin kendisi özel gereksinimli ise (RAM, BİLSEM, Özel Eğitim Sınıfı)</em> → <strong>Özel Eğitim ve Rehberlik GM</strong>; <em>Kurum özel sektör/vakıf okulu ise (5580 sayılı Kanun)</em> → <strong>Özel Öğretim Kurumları GM</strong>!",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 308 (Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nİlgili bakanlıklarla iş birliği içinde <strong>özel eğitim sınıfları, özel eğitim okulları, rehberlik ve araştırma merkezleri (RAM), BİLSEM, iş okulları ve iş eğitim merkezlerine</strong> yönelik çalışmaları yürütmek <strong>Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Temel Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Özel Öğretim Kurumları Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Hayat Boyu Öğrenme Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Büyük Ayrım:</strong> <em>Öğrencinin kendisi özel gereksinimli ise (RAM, BİLSEM, Özel Eğitim Sınıfı)</em> → <strong>Özel Eğitim ve Rehberlik GM</strong>; <em>Kurum özel sektör/vakıf okulu ise (5580 sayılı Kanun)</em> → <strong>Özel Öğretim Kurumları GM</strong>!",
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
     "id": "mevzuat_1cbk_t4_1_q10",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 10,
     "questionText": "Özel öğretim kurumlarının açılması, devri, nakli ve kapatılmasıyla ilgili esasları belirlemek ve denetlemek hangi birimin görevidir?",
@@ -93040,34 +93040,34 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Özel Öğretim Kurumları Genel Müdürlüğü"
-      },
-      {
-        "key": "B",
-        "text": "Destek Hizmetleri Genel Müdürlüğü"
-      },
-      {
-        "key": "C",
-        "text": "Teftiş Kurulu Başkanlığı"
-      },
-      {
-        "key": "D",
         "text": "Temel Eğitim Genel Müdürlüğü"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Hukuk Hizmetleri Genel Müdürlüğü"
+      },
+      {
+        "key": "C",
+        "text": "Destek Hizmetleri Genel Müdürlüğü"
+      },
+      {
+        "key": "D",
+        "text": "Özel Öğretim Kurumları Genel Müdürlüğü"
+      },
+      {
+        "key": "E",
+        "text": "Teftiş Kurulu Başkanlığı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Özel Öğretim Kurumları Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 310 (Özel Öğretim Kurumları Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n5580 sayılı Özel Öğretim Kurumları Kanunu kapsamında gerçek ve tüzel kişilerce açılacak <strong>özel öğretim kurumlarının açılması, devri, nakli ve kapatılmasıyla ilgili esasları belirlemek ve denetlemek</strong> <strong>Özel Öğretim Kurumları Genel Müdürlüğünün (A şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Özel Öğretim Kurumları Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>B Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Temel Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>5580 Sayılı Kanun + Özel Okul/Kurs/Yurt Açma, Devir, Nakil, Kapatma</em> = <strong>Özel Öğretim Kurumları GM</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Özel Öğretim Kurumları Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 310 (Özel Öğretim Kurumları Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n5580 sayılı Özel Öğretim Kurumları Kanunu kapsamında gerçek ve tüzel kişilerce açılacak <strong>özel öğretim kurumlarının açılması, devri, nakli ve kapatılmasıyla ilgili esasları belirlemek ve denetlemek</strong> <strong>Özel Öğretim Kurumları Genel Müdürlüğünün (D şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Temel Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Özel Öğretim Kurumları Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>E Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>5580 Sayılı Kanun + Özel Okul/Kurs/Yurt Açma, Devir, Nakil, Kapatma</em> = <strong>Özel Öğretim Kurumları GM</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
     "id": "mevzuat_1cbk_t4_1_q11",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 11,
     "questionText": "Eğitim ve öğretimin teknoloji ile desteklenmesine yönelik işleri yürütmek hangi birimin görevidir?",
@@ -93076,34 +93076,34 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Bilgi İşlem Genel Müdürlüğü"
-      },
-      {
-        "key": "B",
-        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
-      },
-      {
-        "key": "C",
-        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
-      },
-      {
-        "key": "D",
         "text": "Strateji Geliştirme Başkanlığı"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Talim ve Terbiye Kurulu Başkanlığı"
+      },
+      {
+        "key": "C",
+        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
+      },
+      {
+        "key": "D",
+        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
+      },
+      {
+        "key": "E",
+        "text": "Bilgi İşlem Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 311/1-a (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü - YEĞİTEK)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 311/1-a uyarınca <em>\"Eğitim ve öğretimin teknoloji ile desteklenmesine yönelik işleri yürütmek\"</em> doğrudan <strong>Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünün (YEĞİTEK — B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Bilgi İşlem Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>YEĞİTEK vs. Bilgi İşlem Şifresi:</strong> <em>Eğitim-öğretim + Teknoloji/Dijital İçerik/EBA</em> diyorsa → <strong>YEĞİTEK</strong>; <em>Bakanlığın veri tabanı + MEBBİS/e-Okul/EBYS/Sunucu</em> diyorsa → <strong>Bilgi İşlem GM</strong>!",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 311/1-a (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü - YEĞİTEK)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 311/1-a uyarınca <em>\"Eğitim ve öğretimin teknoloji ile desteklenmesine yönelik işleri yürütmek\"</em> doğrudan <strong>Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünün (YEĞİTEK — C şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Bilgi İşlem Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>YEĞİTEK vs. Bilgi İşlem Şifresi:</strong> <em>Eğitim-öğretim + Teknoloji/Dijital İçerik/EBA</em> diyorsa → <strong>YEĞİTEK</strong>; <em>Bakanlığın veri tabanı + MEBBİS/e-Okul/EBYS/Sunucu</em> diyorsa → <strong>Bilgi İşlem GM</strong>!",
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
     "id": "mevzuat_1cbk_t4_1_q12",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 12,
     "questionText": "Eğitimde yapay zekâ ve bilgi-iletişim teknolojileri alanlarında proje geliştirme ve yürütme görevi hangi birime aittir?",
@@ -93116,30 +93116,30 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
-      },
-      {
-        "key": "C",
         "text": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Talim ve Terbiye Kurulu Başkanlığı"
+      },
+      {
+        "key": "E",
+        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 311/1-ç (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü - YEĞİTEK)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 311/1-ç uyarınca: <em>\"<strong>Eğitim ve öğretimde;</strong> yapay zekâ ile bilgi ve iletişim teknolojileri alanlarında proje geliştirip yürütmek, uygulanan yeni teknoloji ve gelişmeleri izlemek ve değerlendirmek\"</em> <strong>Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Bilgi İşlem Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nCümle <strong>\"Eğitim ve öğretimde yapay zekâ...\"</strong> diye başlıyorsa cevap <strong>YEĞİTEK</strong>'tir!",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 311/1-ç (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü - YEĞİTEK)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 311/1-ç uyarınca: <em>\"<strong>Eğitim ve öğretimde;</strong> yapay zekâ ile bilgi ve iletişim teknolojileri alanlarında proje geliştirip yürütmek, uygulanan yeni teknoloji ve gelişmeleri izlemek ve değerlendirmek\"</em> <strong>Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünün (E şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Bilgi İşlem Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nCümle <strong>\"Eğitim ve öğretimde yapay zekâ...\"</strong> diye başlıyorsa cevap <strong>YEĞİTEK</strong>'tir!",
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
     "id": "mevzuat_1cbk_t4_1_q13",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 13,
     "questionText": "Eğitim-öğretimde siber güvenlik ve teknolojilerin etik, güvenli kullanımı konusunda strateji geliştiren birim hangisidir?",
@@ -93148,7 +93148,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Destek Hizmetleri Genel Müdürlüğü"
+        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
       },
       {
         "key": "B",
@@ -93156,26 +93156,26 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
+        "text": "Teftiş Kurulu Başkanlığı"
       },
       {
         "key": "D",
-        "text": "Personel Genel Müdürlüğü"
+        "text": "Destek Hizmetleri Genel Müdürlüğü"
       },
       {
         "key": "E",
-        "text": "Teftiş Kurulu Başkanlığı"
+        "text": "Personel Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 311/1-g (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü - YEĞİTEK)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 311/1-g'ye göre: <em>\"<strong>Eğitim ve öğretimde siber güvenlik, bilgi ve iletişim teknolojilerinin etik ve güvenli kullanımı</strong> konularında strateji geliştirmek, öğrenci, eğitim çalışanı ve velileri bilinçlendirmeye yönelik çalışmalar yürütmek\"</em> <strong>Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünün (C şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Bilgi İşlem Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Çok Kritik Tuzak:</strong> <em>\"Eğitim ve öğretimde siber güvenlik ve teknolojilerin etik/güvenli kullanımı konusunda öğrenci ve velileri bilinçlendirmek\"</em> Bilgi İşlem'in değil, <strong>YEĞİTEK</strong>'in görevidir!",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 311/1-g (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü - YEĞİTEK)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 311/1-g'ye göre: <em>\"<strong>Eğitim ve öğretimde siber güvenlik, bilgi ve iletişim teknolojilerinin etik ve güvenli kullanımı</strong> konularında strateji geliştirmek, öğrenci, eğitim çalışanı ve velileri bilinçlendirmeye yönelik çalışmalar yürütmek\"</em> <strong>Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünün (A şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>B Şıkkı (Bilgi İşlem Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Çok Kritik Tuzak:</strong> <em>\"Eğitim ve öğretimde siber güvenlik ve teknolojilerin etik/güvenli kullanımı konusunda öğrenci ve velileri bilinçlendirmek\"</em> Bilgi İşlem'in değil, <strong>YEĞİTEK</strong>'in görevidir!",
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
     "id": "mevzuat_1cbk_t4_1_q14",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 14,
     "questionText": "Merkezi sistemle yürütülen yerleştirme, bitirme ve karşılaştırma sınavlarını planlamak, uygulamak ve değerlendirmek hangi birimin görevidir?",
@@ -93184,34 +93184,34 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "ÖSYM"
-      },
-      {
-        "key": "B",
-        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
-      },
-      {
-        "key": "C",
-        "text": "Talim ve Terbiye Kurulu Başkanlığı"
-      },
-      {
-        "key": "D",
         "text": "Personel Genel Müdürlüğü"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü"
+      },
+      {
+        "key": "C",
+        "text": "ÖSYM"
+      },
+      {
+        "key": "D",
+        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
+      },
+      {
+        "key": "E",
+        "text": "Talim ve Terbiye Kurulu Başkanlığı"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 313/1-a (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nMerkezî sistemle yürütülen resmî ve özel yerleştirme, bitirme ve karşılaştırma sınavlarını planlamak, uygulamak ve değerlendirmek <strong>Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (ÖSYM ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Sınav + Soru Hazırlama + PISA/TIMSS + Ölçme Araçları</em> = <strong>Ölçme, Değerlendirme ve Sınav Hizmetleri GM</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 313/1-a (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nMerkezî sistemle yürütülen resmî ve özel yerleştirme, bitirme ve karşılaştırma sınavlarını planlamak, uygulamak ve değerlendirmek <strong>Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğünün (D şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (ÖSYM ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>E Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Sınav + Soru Hazırlama + PISA/TIMSS + Ölçme Araçları</em> = <strong>Ölçme, Değerlendirme ve Sınav Hizmetleri GM</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
     "id": "mevzuat_1cbk_t4_1_q15",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 15,
     "questionText": "Kamu kurumlarının talep ettiği göreve giriş ve görevde yükselme sınavlarını yürütmek hangi birimin görevleri arasındadır?",
@@ -93220,34 +93220,34 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Personel Genel Müdürlüğü"
-      },
-      {
-        "key": "B",
-        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
-      },
-      {
-        "key": "C",
-        "text": "Teftiş Kurulu Başkanlığı"
-      },
-      {
-        "key": "D",
         "text": "Strateji Geliştirme Başkanlığı"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Hukuk Hizmetleri Genel Müdürlüğü"
+      },
+      {
+        "key": "C",
+        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
+      },
+      {
+        "key": "D",
+        "text": "Teftiş Kurulu Başkanlığı"
+      },
+      {
+        "key": "E",
+        "text": "Personel Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 313/1-b (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nKamu kurum ve kuruluşları ile özel hukuk tüzel kişileri tarafından talep edilen <strong>mesleğe giriş, yeterlik, görevde yükselme ve benzeri sınav hizmetlerini yürütmek</strong> <strong>Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nGörevde yükselme veya mesleğe giriş <strong>sınav hizmetini yürütmek</strong> Personel GM'nin değil, <strong>Ölçme, Değerlendirme ve Sınav Hizmetleri GM</strong>'nin görevidir!",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 313/1-b (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nKamu kurum ve kuruluşları ile özel hukuk tüzel kişileri tarafından talep edilen <strong>mesleğe giriş, yeterlik, görevde yükselme ve benzeri sınav hizmetlerini yürütmek</strong> <strong>Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğünün (C şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nGörevde yükselme veya mesleğe giriş <strong>sınav hizmetini yürütmek</strong> Personel GM'nin değil, <strong>Ölçme, Değerlendirme ve Sınav Hizmetleri GM</strong>'nin görevidir!",
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
     "id": "mevzuat_1cbk_t4_1_q16",
     "testId": "mevzuat_1cbk_t4_1",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 16,
     "questionText": "Bakanlıkça yapılan sınavlarda soruları hazırlamak veya hazırlatmak ve güvenli biçimde saklamak kimin görevidir?",
@@ -93277,30 +93277,30 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     ],
     "correctAnswer": "B",
     "explanation": "✅ <strong>Doğru Cevap: B</strong> (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 313/1-d (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nBakanlıkça yapılan sınavlarda kullanılacak <strong>soruları hazırlamak veya hazırlatmak, denetlemek ve güvenli bir şekilde saklamak</strong> için gerekli tedbirleri almak <strong>Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Bilgi İşlem Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Ortaöğretim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nSınav sorularının hazırlanması, denetlenmesi ve soru bankası güvenliği doğrudan <strong>Ölçme, Değerlendirme ve Sınav Hizmetleri GM</strong>'ye aittir.",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "testTitle": "1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_1_q17",
-    "testId": "mevzuat_1cbk_t4_1",
+    "id": "mevzuat_1cbk_t4_2_q1",
+    "testId": "mevzuat_1cbk_t4_2",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 17,
+    "questionNumber": 1,
     "questionText": "1416 sayılı Kanun kapsamında yurt dışına yükseköğrenim için gönderileceklerle ilgili işlemleri hangi birim yürütür?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü"
+        "text": "Personel Genel Müdürlüğü"
       },
       {
         "key": "B",
-        "text": "Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü"
+        "text": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü"
       },
       {
         "key": "C",
-        "text": "Personel Genel Müdürlüğü"
+        "text": "Talim ve Terbiye Kurulu Başkanlığı"
       },
       {
         "key": "D",
@@ -93308,27 +93308,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Talim ve Terbiye Kurulu Başkanlığı"
+        "text": "Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 314/1-c (Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n8/4/1929 tarihli ve <strong>1416 sayılı Ecnebi Memleketlere Gönderilecek Talebe Hakkında Kanun</strong> hükümlerine göre yurt dışına yükseköğrenim görmek amacıyla gönderileceklerle ilgili iş ve işlemleri yürütmek <strong>Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Hayat Boyu Öğrenme Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>1416 Sayılı Kanun + Ecnebi Memleketlere Gönderilecek Öğrenciler + Yurt Dışındaki Vatandaşlarımızın Eğitimi</em> = <strong>Yükseköğretim ve Yurt Dışı Eğitim GM</strong>!",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 314/1-c (Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n8/4/1929 tarihli ve <strong>1416 sayılı Ecnebi Memleketlere Gönderilecek Talebe Hakkında Kanun</strong> hükümlerine göre yurt dışına yükseköğrenim görmek amacıyla gönderileceklerle ilgili iş ve işlemleri yürütmek <strong>Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğünün (E şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Hayat Boyu Öğrenme Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>1416 Sayılı Kanun + Ecnebi Memleketlere Gönderilecek Öğrenciler + Yurt Dışındaki Vatandaşlarımızın Eğitimi</em> = <strong>Yükseköğretim ve Yurt Dışı Eğitim GM</strong>!",
+    "testTitle": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_1_q18",
-    "testId": "mevzuat_1cbk_t4_1",
+    "id": "mevzuat_1cbk_t4_2_q2",
+    "testId": "mevzuat_1cbk_t4_2",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 18,
+    "questionNumber": 2,
     "questionText": "Bakanlığın AB ve diğer uluslararası kuruluşlarla iş birliği çalışmalarını ve ikili anlaşmalara ilişkin işlemleri hangi birim yürütür?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü"
+        "text": "Özel Kalem Müdürlüğü"
       },
       {
         "key": "B",
@@ -93336,39 +93336,39 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Strateji Geliştirme Başkanlığı"
+        "text": "Personel Genel Müdürlüğü"
       },
       {
         "key": "D",
-        "text": "Özel Kalem Müdürlüğü"
+        "text": "Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü"
       },
       {
         "key": "E",
-        "text": "Personel Genel Müdürlüğü"
+        "text": "Strateji Geliştirme Başkanlığı"
       }
     ],
     "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 315/1-a (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nBakanlığın Avrupa Birliği ve diğer uluslararası kuruluşlarla ilgili iş birliği çalışmaları ile ikili anlaşmalara ilişkin iş ve işlemleri yürütmek <strong>Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Özel Kalem Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>AB + Uluslararası Kuruluşlar + İkili Anlaşmalar ve Protokoller + Yabancı Hükümet Bursları</em> = <strong>Avrupa Birliği ve Dış İlişkiler GM</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 315/1-a (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nBakanlığın Avrupa Birliği ve diğer uluslararası kuruluşlarla ilgili iş birliği çalışmaları ile ikili anlaşmalara ilişkin iş ve işlemleri yürütmek <strong>Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Özel Kalem Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>AB + Uluslararası Kuruluşlar + İkili Anlaşmalar ve Protokoller + Yabancı Hükümet Bursları</em> = <strong>Avrupa Birliği ve Dış İlişkiler GM</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_1_q19",
-    "testId": "mevzuat_1cbk_t4_1",
+    "id": "mevzuat_1cbk_t4_2_q3",
+    "testId": "mevzuat_1cbk_t4_2",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 19,
+    "questionNumber": 3,
     "questionText": "Bakanlığın diğer birimlerince yürütülen ulusal ve uluslararası projelerin uyumlu uygulanması ve koordinasyonu hangi birimin görevidir?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
+        "text": "Talim ve Terbiye Kurulu Başkanlığı"
       },
       {
         "key": "B",
-        "text": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü"
+        "text": "Destek Hizmetleri Genel Müdürlüğü"
       },
       {
         "key": "C",
@@ -93376,35 +93376,35 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Talim ve Terbiye Kurulu Başkanlığı"
+        "text": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü"
       },
       {
         "key": "E",
-        "text": "Destek Hizmetleri Genel Müdürlüğü"
+        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 315/1-b–c (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 315/1-c'ye göre: <em>\"Bakanlığın diğer birimleri tarafından yürütülen ulusal ve uluslararası projelerin birbiriyle uyumlu bir şekilde uygulanmasını, izlenmesini, değerlendirilmesini ve koordinasyonunu sağlamak\"</em> <strong>Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nDiğer birimlerin yürüttüğü ulusal ve uluslararası projelerin <strong>koordinasyonunu sağlamak</strong> <strong>Avrupa Birliği ve Dış İlişkiler GM</strong>'nin görevidir.",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 315/1-b–c (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 315/1-c'ye göre: <em>\"Bakanlığın diğer birimleri tarafından yürütülen ulusal ve uluslararası projelerin birbiriyle uyumlu bir şekilde uygulanmasını, izlenmesini, değerlendirilmesini ve koordinasyonunu sağlamak\"</em> <strong>Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğünün (D şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>E Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nDiğer birimlerin yürüttüğü ulusal ve uluslararası projelerin <strong>koordinasyonunu sağlamak</strong> <strong>Avrupa Birliği ve Dış İlişkiler GM</strong>'nin görevidir.",
+    "testTitle": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_1_q20",
-    "testId": "mevzuat_1cbk_t4_1",
+    "id": "mevzuat_1cbk_t4_2_q4",
+    "testId": "mevzuat_1cbk_t4_2",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 20,
+    "questionNumber": 4,
     "questionText": "Atama, nakil, terfi ve emeklilik gibi personel özlük işlemlerini hangi birim yürütür?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Destek Hizmetleri Genel Müdürlüğü"
+        "text": "Personel Genel Müdürlüğü"
       },
       {
         "key": "B",
-        "text": "Personel Genel Müdürlüğü"
+        "text": "Destek Hizmetleri Genel Müdürlüğü"
       },
       {
         "key": "C",
@@ -93419,100 +93419,100 @@ window.EKYS_EXTRACTED_QUESTIONS = [
         "text": "Teftiş Kurulu Başkanlığı"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Personel Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 316/1-b (Personel Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nBakanlık personelinin <strong>atama, nakil, terfi, emeklilik ve benzeri özlük işlemlerini</strong> yürütmek <strong>Personel Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Personel Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Personel Politikası + Atama, Nakil, Terfi, Emeklilik, Özlük</em> = <strong>Personel Genel Müdürlüğü</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Personel Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 316/1-b (Personel Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nBakanlık personelinin <strong>atama, nakil, terfi, emeklilik ve benzeri özlük işlemlerini</strong> yürütmek <strong>Personel Genel Müdürlüğünün (A şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Personel Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>B Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Personel Politikası + Atama, Nakil, Terfi, Emeklilik, Özlük</em> = <strong>Personel Genel Müdürlüğü</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_1_q21",
-    "testId": "mevzuat_1cbk_t4_1",
+    "id": "mevzuat_1cbk_t4_2_q5",
+    "testId": "mevzuat_1cbk_t4_2",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 21,
+    "questionNumber": 5,
     "questionText": "Milli Eğitim Akademisinde öğretmenlik mesleğine hazırlık eğitimine alınacak adayların belirlenmesine ilişkin işlemler hangi birimin görevidir?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü"
-      },
-      {
-        "key": "B",
-        "text": "Personel Genel Müdürlüğü"
-      },
-      {
-        "key": "C",
         "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
       },
       {
+        "key": "B",
+        "text": "Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü"
+      },
+      {
+        "key": "C",
+        "text": "Personel Genel Müdürlüğü"
+      },
+      {
         "key": "D",
-        "text": "Temel Eğitim Genel Müdürlüğü"
+        "text": "Talim ve Terbiye Kurulu Başkanlığı"
       },
       {
         "key": "E",
-        "text": "Talim ve Terbiye Kurulu Başkanlığı"
+        "text": "Temel Eğitim Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Personel Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 316/1-c (Personel Genel Müdürlüğü — 7528 Sayılı Kanun Değişikliği)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n7528 sayılı Öğretmenlik Mesleği Kanunu ile Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü kaldırılmış ve 1 Sayılı CBK m. 316/1-c'ye eklenen hükümle: <em>\"<strong>Millî Eğitim Akademisinde öğretmenlik mesleğine hazırlık eğitimine alınacak öğretmen adaylarının</strong> 7528 sayılı Kanun kapsamında belirlenmesine ilişkin iş ve işlemleri yürütmek\"</em> görevi <strong>Personel Genel Müdürlüğüne (B şıkkı)</strong> verilmiştir!<br><br>\n• <strong>A Şıkkı (Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Personel Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Temel Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>2027 EKYS Güncel Mevzuat Tuzağı:</strong> <em>Öğretmen Yetiştirme ve Geliştirme GM</em> kaldırıldı! Millî Eğitim Akademisine alınacak adayların belirlenmesi işlemlerini artık <strong>Personel Genel Müdürlüğü</strong> yürütür!",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Personel Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 316/1-c (Personel Genel Müdürlüğü — 7528 Sayılı Kanun Değişikliği)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n7528 sayılı Öğretmenlik Mesleği Kanunu ile Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü kaldırılmış ve 1 Sayılı CBK m. 316/1-c'ye eklenen hükümle: <em>\"<strong>Millî Eğitim Akademisinde öğretmenlik mesleğine hazırlık eğitimine alınacak öğretmen adaylarının</strong> 7528 sayılı Kanun kapsamında belirlenmesine ilişkin iş ve işlemleri yürütmek\"</em> görevi <strong>Personel Genel Müdürlüğüne (C şıkkı)</strong> verilmiştir!<br><br>\n• <strong>A Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Personel Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Temel Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>2027 EKYS Güncel Mevzuat Tuzağı:</strong> <em>Öğretmen Yetiştirme ve Geliştirme GM</em> kaldırıldı! Millî Eğitim Akademisine alınacak adayların belirlenmesi işlemlerini artık <strong>Personel Genel Müdürlüğü</strong> yürütür!",
+    "testTitle": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_1_q22",
-    "testId": "mevzuat_1cbk_t4_1",
+    "id": "mevzuat_1cbk_t4_2_q6",
+    "testId": "mevzuat_1cbk_t4_2",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 22,
+    "questionNumber": 6,
     "questionText": "659 sayılı KHK hükümlerine göre hukuk birimlerine verilen görevleri hangi birim yerine getirir?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Hukuk Hizmetleri Genel Müdürlüğü"
-      },
-      {
-        "key": "B",
-        "text": "Teftiş Kurulu Başkanlığı"
-      },
-      {
-        "key": "C",
-        "text": "Personel Genel Müdürlüğü"
-      },
-      {
-        "key": "D",
         "text": "Strateji Geliştirme Başkanlığı"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Destek Hizmetleri Genel Müdürlüğü"
+      },
+      {
+        "key": "C",
+        "text": "Teftiş Kurulu Başkanlığı"
+      },
+      {
+        "key": "D",
+        "text": "Personel Genel Müdürlüğü"
+      },
+      {
+        "key": "E",
+        "text": "Hukuk Hizmetleri Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Hukuk Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 317 (Hukuk Hizmetleri Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n26/9/2011 tarihli ve <strong>659 sayılı Kanun Hükmünde Kararname</strong> hükümlerine göre hukuk birimlerine verilen görevleri yapmak <strong>Hukuk Hizmetleri Genel Müdürlüğünün (A şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>B Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>659 Sayılı KHK + Hukuk Birimi Görevleri / Adli ve İdari Davalar</em> = <strong>Hukuk Hizmetleri GM</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Hukuk Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 317 (Hukuk Hizmetleri Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n26/9/2011 tarihli ve <strong>659 sayılı Kanun Hükmünde Kararname</strong> hükümlerine göre hukuk birimlerine verilen görevleri yapmak <strong>Hukuk Hizmetleri Genel Müdürlüğünün (E şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>659 Sayılı KHK + Hukuk Birimi Görevleri / Adli ve İdari Davalar</em> = <strong>Hukuk Hizmetleri GM</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_1_q23",
-    "testId": "mevzuat_1cbk_t4_1",
+    "id": "mevzuat_1cbk_t4_2_q7",
+    "testId": "mevzuat_1cbk_t4_2",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 23,
+    "questionNumber": 7,
     "questionText": "Kiralama, satın alma, temizlik, güvenlik, ısınma, onarım ve taşıma hizmetlerini yürütmek hangi birimin görevidir?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "İnşaat ve Emlak Genel Müdürlüğü"
+        "text": "Strateji Geliştirme Başkanlığı"
       },
       {
         "key": "B",
-        "text": "Destek Hizmetleri Genel Müdürlüğü"
+        "text": "Personel Genel Müdürlüğü"
       },
       {
         "key": "C",
@@ -93520,24 +93520,24 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Strateji Geliştirme Başkanlığı"
+        "text": "Destek Hizmetleri Genel Müdürlüğü"
       },
       {
         "key": "E",
-        "text": "Personel Genel Müdürlüğü"
+        "text": "İnşaat ve Emlak Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Destek Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 318/1-b (Destek Hizmetleri Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n5018 sayılı Kanun hükümleri çerçevesinde <strong>kiralama ve satın alma</strong> işlerini yürütmek; <strong>temizlik, güvenlik, aydınlatma, ısınma, onarım, taşıma</strong> ve benzeri hizmetleri yapmak veya yaptırmak <strong>Destek Hizmetleri Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (İnşaat ve Emlak Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Destek Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Bilgi İşlem Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Destek vs. İnşaat Ayrımı:</strong> <em>Kiralama, satın alma, temizlik, ısınma, küçük onarım, taşıma</em> → <strong>Destek Hizmetleri GM</strong>; <em>Okul binası inşası, arsa temini, kamulaştırma, büyük tadilat/proje</em> → <strong>İnşaat ve Emlak GM</strong>!",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Destek Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 318/1-b (Destek Hizmetleri Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n5018 sayılı Kanun hükümleri çerçevesinde <strong>kiralama ve satın alma</strong> işlerini yürütmek; <strong>temizlik, güvenlik, aydınlatma, ısınma, onarım, taşıma</strong> ve benzeri hizmetleri yapmak veya yaptırmak <strong>Destek Hizmetleri Genel Müdürlüğünün (D şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Bilgi İşlem Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Destek Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>E Şıkkı (İnşaat ve Emlak Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Destek vs. İnşaat Ayrımı:</strong> <em>Kiralama, satın alma, temizlik, ısınma, küçük onarım, taşıma</em> → <strong>Destek Hizmetleri GM</strong>; <em>Okul binası inşası, arsa temini, kamulaştırma, büyük tadilat/proje</em> → <strong>İnşaat ve Emlak GM</strong>!",
+    "testTitle": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_1_q24",
-    "testId": "mevzuat_1cbk_t4_1",
+    "id": "mevzuat_1cbk_t4_2_q8",
+    "testId": "mevzuat_1cbk_t4_2",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Madde 301-318)",
+    "topicName": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 24,
+    "questionNumber": 8,
     "questionText": "Genel evrak ve arşiv faaliyetlerini düzenlemek ve yürütmek hangi birimin görevidir?",
     "hasImage": false,
     "image": null,
@@ -93552,11 +93552,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Hukuk Hizmetleri Genel Müdürlüğü"
+        "text": "Özel Kalem Müdürlüğü"
       },
       {
         "key": "D",
-        "text": "Özel Kalem Müdürlüğü"
+        "text": "Hukuk Hizmetleri Genel Müdürlüğü"
       },
       {
         "key": "E",
@@ -93564,99 +93564,99 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       }
     ],
     "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Destek Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 318/1-ç (Destek Hizmetleri Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 318/1-ç uyarınca <em>\"Genel evrak ve arşiv faaliyetlerini düzenlemek ve yürütmek\"</em> <strong>Destek Hizmetleri Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Bilgi İşlem Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Destek Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Özel Kalem Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Basın ve Halkla İlişkiler Müşavirliği ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Genel Evrak ve Arşiv + Taşınır/Taşınmaz Kayıtları + Ders Kitaplarının Basım ve Dağıtımı</em> = <strong>Destek Hizmetleri GM</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (1. Kısım • 24 Soru)"
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Destek Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 318/1-ç (Destek Hizmetleri Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 318/1-ç uyarınca <em>\"Genel evrak ve arşiv faaliyetlerini düzenlemek ve yürütmek\"</em> <strong>Destek Hizmetleri Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Bilgi İşlem Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Destek Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Özel Kalem Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Basın ve Halkla İlişkiler Müşavirliği ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Genel Evrak ve Arşiv + Taşınır/Taşınmaz Kayıtları + Ders Kitaplarının Basım ve Dağıtımı</em> = <strong>Destek Hizmetleri GM</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q1",
+    "id": "mevzuat_1cbk_t4_2_q9",
     "testId": "mevzuat_1cbk_t4_2",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 1,
+    "questionNumber": 9,
     "questionText": "Bakanlığa bağlı döner sermaye işletmeleriyle ilgili işleri yürütmek hangi birimin görevleri arasındadır?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Strateji Geliştirme Başkanlığı"
-      },
-      {
-        "key": "B",
         "text": "Destek Hizmetleri Genel Müdürlüğü"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "Personel Genel Müdürlüğü"
       },
       {
+        "key": "C",
+        "text": "Strateji Geliştirme Başkanlığı"
+      },
+      {
         "key": "D",
-        "text": "İnşaat ve Emlak Genel Müdürlüğü"
+        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
       },
       {
         "key": "E",
-        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
+        "text": "İnşaat ve Emlak Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Destek Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 318/1-e (Destek Hizmetleri Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 318/1-e'ye göre: <em>\"Bakanlığa bağlı döner sermaye işletmeleri ile öğretmen evi, akşam sanat okulu ve benzeri sosyal tesislerle ilgili işleri yürütmek\"</em> <strong>Destek Hizmetleri Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Destek Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (İnşaat ve Emlak Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Altın Şifre:</strong> <em>Döner Sermaye İşletmeleri + Öğretmenevleri + Akşam Sanat Okulları (ASO) + Sosyal Tesisler</em> = <strong>Destek Hizmetleri GM</strong>!",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Destek Hizmetleri Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 318/1-e (Destek Hizmetleri Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 318/1-e'ye göre: <em>\"Bakanlığa bağlı döner sermaye işletmeleri ile öğretmen evi, akşam sanat okulu ve benzeri sosyal tesislerle ilgili işleri yürütmek\"</em> <strong>Destek Hizmetleri Genel Müdürlüğünün (A şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Destek Hizmetleri Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>B Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (İnşaat ve Emlak Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Altın Şifre:</strong> <em>Döner Sermaye İşletmeleri + Öğretmenevleri + Akşam Sanat Okulları (ASO) + Sosyal Tesisler</em> = <strong>Destek Hizmetleri GM</strong>!",
+    "testTitle": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q2",
+    "id": "mevzuat_1cbk_t4_2_q10",
     "testId": "mevzuat_1cbk_t4_2",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 2,
+    "questionNumber": 10,
     "questionText": "MEBBİS ve e-Okul uygulamaları ile elektronik imza ve elektronik belge uygulamalarını yürütmek hangi birime aittir?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
-      },
-      {
-        "key": "B",
-        "text": "Bilgi İşlem Genel Müdürlüğü"
-      },
-      {
-        "key": "C",
-        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
-      },
-      {
-        "key": "D",
         "text": "Destek Hizmetleri Genel Müdürlüğü"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Talim ve Terbiye Kurulu Başkanlığı"
+      },
+      {
+        "key": "C",
+        "text": "Bilgi İşlem Genel Müdürlüğü"
+      },
+      {
+        "key": "D",
+        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
+      },
+      {
+        "key": "E",
+        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Bilgi İşlem Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 318/A-1/c (Bilgi İşlem Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nBakanlığın internet sayfaları, <strong>elektronik imza ve elektronik belge uygulamaları, bilişim sistemleri (MEBBİS), e-Okul uygulamaları</strong> ile yapay zekâ, büyük veri ve makine öğrenmesi konusundaki çalışmaları yürütmek <strong>Bilgi İşlem Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Bilgi İşlem Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>MEBBİS + e-Okul + e-İmza + Elektronik Belge + Veri Tabanı</em> = <strong>Bilgi İşlem Genel Müdürlüğü</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Bilgi İşlem Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 318/A-1/c (Bilgi İşlem Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nBakanlığın internet sayfaları, <strong>elektronik imza ve elektronik belge uygulamaları, bilişim sistemleri (MEBBİS), e-Okul uygulamaları</strong> ile yapay zekâ, büyük veri ve makine öğrenmesi konusundaki çalışmaları yürütmek <strong>Bilgi İşlem Genel Müdürlüğünün (C şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Bilgi İşlem Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>MEBBİS + e-Okul + e-İmza + Elektronik Belge + Veri Tabanı</em> = <strong>Bilgi İşlem Genel Müdürlüğü</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q3",
+    "id": "mevzuat_1cbk_t4_2_q11",
     "testId": "mevzuat_1cbk_t4_2",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 3,
+    "questionNumber": 11,
     "questionText": "Bakanlığın bilişim altyapısının kurulumu, bakımı, geliştirilmesi ve haberleşme güvenliği hangi birimin sorumluluğundadır?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
+        "text": "İnşaat ve Emlak Genel Müdürlüğü"
       },
       {
         "key": "B",
-        "text": "Bilgi İşlem Genel Müdürlüğü"
+        "text": "Teftiş Kurulu Başkanlığı"
       },
       {
         "key": "C",
@@ -93664,24 +93664,24 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "İnşaat ve Emlak Genel Müdürlüğü"
+        "text": "Bilgi İşlem Genel Müdürlüğü"
       },
       {
         "key": "E",
-        "text": "Teftiş Kurulu Başkanlığı"
+        "text": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Bilgi İşlem Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 318/A-1/d (Bilgi İşlem Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nBakanlığın mevcut <strong>bilişim altyapısının kurulumu, bakımı, ikmali, geliştirilmesi ve güncellenmesi</strong> ile ilgili işleri yürütmek ve <strong>haberleşme güvenliğini</strong> sağlamak <strong>Bilgi İşlem Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Bilgi İşlem Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (İnşaat ve Emlak Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nBakanlığın teknik bilişim altyapısı, sunucu bakımı ve haberleşme güvenliği doğrudan <strong>Bilgi İşlem GM</strong>'nin sorumluluğundadır.",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Bilgi İşlem Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 318/A-1/d (Bilgi İşlem Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nBakanlığın mevcut <strong>bilişim altyapısının kurulumu, bakımı, ikmali, geliştirilmesi ve güncellenmesi</strong> ile ilgili işleri yürütmek ve <strong>haberleşme güvenliğini</strong> sağlamak <strong>Bilgi İşlem Genel Müdürlüğünün (D şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (İnşaat ve Emlak Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Bilgi İşlem Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>E Şıkkı (Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nBakanlığın teknik bilişim altyapısı, sunucu bakımı ve haberleşme güvenliği doğrudan <strong>Bilgi İşlem GM</strong>'nin sorumluluğundadır.",
+    "testTitle": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q4",
+    "id": "mevzuat_1cbk_t4_2_q12",
     "testId": "mevzuat_1cbk_t4_2",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 4,
+    "questionNumber": 12,
     "questionText": "Okul binalarının yapımı, bakım-onarımı, tadilatı ve mimari proje çalışmalarını hangi birim yürütür?",
     "hasImage": false,
     "image": null,
@@ -93692,7 +93692,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "İnşaat ve Emlak Genel Müdürlüğü"
+        "text": "Temel Eğitim Genel Müdürlüğü"
       },
       {
         "key": "C",
@@ -93700,132 +93700,132 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Temel Eğitim Genel Müdürlüğü"
+        "text": "Bilgi İşlem Genel Müdürlüğü"
       },
       {
         "key": "E",
-        "text": "Bilgi İşlem Genel Müdürlüğü"
+        "text": "İnşaat ve Emlak Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (İnşaat ve Emlak Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 319/1-a–b (İnşaat ve Emlak Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nOkul ve kurum binaları dâhil taşınmazlara ilişkin her türlü <strong>etüt, plan, proje, yapım, bakım ve onarım, tadilat ve geliştirme</strong> işlerini yürütmek <strong>İnşaat ve Emlak Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (İnşaat ve Emlak Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Temel Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Bilgi İşlem Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Okul Binası Yapımı + Mimari Proje + Arsa Temini + Kamulaştırma</em> = <strong>İnşaat ve Emlak GM</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (İnşaat ve Emlak Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 319/1-a–b (İnşaat ve Emlak Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nOkul ve kurum binaları dâhil taşınmazlara ilişkin her türlü <strong>etüt, plan, proje, yapım, bakım ve onarım, tadilat ve geliştirme</strong> işlerini yürütmek <strong>İnşaat ve Emlak Genel Müdürlüğünün (E şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Temel Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Bilgi İşlem Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (İnşaat ve Emlak Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Okul Binası Yapımı + Mimari Proje + Arsa Temini + Kamulaştırma</em> = <strong>İnşaat ve Emlak GM</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q5",
+    "id": "mevzuat_1cbk_t4_2_q13",
     "testId": "mevzuat_1cbk_t4_2",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 5,
+    "questionNumber": 13,
     "questionText": "Kamulaştırma işlemlerini yürütmek hangi birimin görevidir?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "İnşaat ve Emlak Genel Müdürlüğü"
-      },
-      {
-        "key": "B",
-        "text": "Destek Hizmetleri Genel Müdürlüğü"
-      },
-      {
-        "key": "C",
         "text": "Hukuk Hizmetleri Genel Müdürlüğü"
       },
       {
+        "key": "B",
+        "text": "İnşaat ve Emlak Genel Müdürlüğü"
+      },
+      {
+        "key": "C",
+        "text": "Destek Hizmetleri Genel Müdürlüğü"
+      },
+      {
         "key": "D",
-        "text": "Strateji Geliştirme Başkanlığı"
+        "text": "Teftiş Kurulu Başkanlığı"
       },
       {
         "key": "E",
-        "text": "Teftiş Kurulu Başkanlığı"
+        "text": "Strateji Geliştirme Başkanlığı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "✅ <strong>Doğru Cevap: A</strong> (İnşaat ve Emlak Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 319/1-c (İnşaat ve Emlak Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 319/1-c uyarınca <strong>kamulaştırma işlemlerini yürütmek</strong>, Bakanlığa ait arsa ve arazilerin imar ve tahsis işlemlerini gerçekleştirmek <strong>İnşaat ve Emlak Genel Müdürlüğünün (A şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (İnşaat ve Emlak Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>B Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nKamulaştırma, arsa temini ve bina inşası işlemleri her zaman <strong>İnşaat ve Emlak GM</strong>'ye aittir.",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (İnşaat ve Emlak Genel Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 319/1-c (İnşaat ve Emlak Genel Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 319/1-c uyarınca <strong>kamulaştırma işlemlerini yürütmek</strong>, Bakanlığa ait arsa ve arazilerin imar ve tahsis işlemlerini gerçekleştirmek <strong>İnşaat ve Emlak Genel Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (İnşaat ve Emlak Genel Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nKamulaştırma, arsa temini ve bina inşası işlemleri her zaman <strong>İnşaat ve Emlak GM</strong>'ye aittir.",
+    "testTitle": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q6",
+    "id": "mevzuat_1cbk_t4_2_q14",
     "testId": "mevzuat_1cbk_t4_2",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 6,
+    "questionNumber": 14,
     "questionText": "Talim ve Terbiye Kurulu Başkanlığının Bakanlık içindeki temel niteliği aşağıdakilerden hangisidir?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "İdari denetim organı"
-      },
-      {
-        "key": "B",
         "text": "Bilimsel danışma ve inceleme organı"
       },
       {
-        "key": "C",
-        "text": "Personel atama organı"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "Sınav uygulama organı"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Mali denetim organı"
+      },
+      {
+        "key": "D",
+        "text": "İdari denetim organı"
+      },
+      {
+        "key": "E",
+        "text": "Personel atama organı"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Bilimsel danışma ve inceleme organı)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 320/1 (Talim ve Terbiye Kurulu Başkanlığı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 320'ye göre <strong>Talim ve Terbiye Kurulu Başkanlığı</strong>, Bakanlığın <strong>bilimsel danışma ve inceleme organıdır (B şıkkı)</strong>; eğitim sisteminin kalite, eşitlik ve etkililik ilkeleri doğrultusunda geliştirilmesi için çalışır.<br><br>\n• <strong>A Şıkkı (İdari denetim organı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Bilimsel danışma ve inceleme organı — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Personel atama organı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Sınav uygulama organı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Mali denetim organı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>TTKB Karakteri:</strong> Bakanlığın <strong>Bilimsel Danışma ve İnceleme Organıdır</strong> (İdari denetim organı ise Teftiş Kurulu Başkanlığıdır).",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Bilimsel danışma ve inceleme organı)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 320/1 (Talim ve Terbiye Kurulu Başkanlığı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 320'ye göre <strong>Talim ve Terbiye Kurulu Başkanlığı</strong>, Bakanlığın <strong>bilimsel danışma ve inceleme organıdır (A şıkkı)</strong>; eğitim sisteminin kalite, eşitlik ve etkililik ilkeleri doğrultusunda geliştirilmesi için çalışır.<br><br>\n• <strong>A Şıkkı (Bilimsel danışma ve inceleme organı — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>B Şıkkı (Sınav uygulama organı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Mali denetim organı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (İdari denetim organı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Personel atama organı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>TTKB Karakteri:</strong> Bakanlığın <strong>Bilimsel Danışma ve İnceleme Organıdır</strong> (İdari denetim organı ise Teftiş Kurulu Başkanlığıdır).",
+    "testTitle": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q7",
+    "id": "mevzuat_1cbk_t4_2_q15",
     "testId": "mevzuat_1cbk_t4_2",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 7,
+    "questionNumber": 15,
     "questionText": "Yurt dışındaki eğitim kurumlarından alınan ilköğretim ve ortaöğretim diploma ve öğrenim belgelerinin derece ve denkliklerine ilişkin ilke kararlarını kim Bakanın onayına sunar?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü"
-      },
-      {
-        "key": "B",
-        "text": "Talim ve Terbiye Kurulu Başkanlığı"
-      },
-      {
-        "key": "C",
         "text": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
       },
       {
-        "key": "E",
+        "key": "C",
+        "text": "Talim ve Terbiye Kurulu Başkanlığı"
+      },
+      {
+        "key": "D",
         "text": "Personel Genel Müdürlüğü"
+      },
+      {
+        "key": "E",
+        "text": "Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Talim ve Terbiye Kurulu Başkanlığı)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 320/2-ç (Talim ve Terbiye Kurulu Başkanlığı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nYurt içi ve yurt dışı eğitim hareketlerini takip etmek, <strong>yurt dışındaki eğitim-öğretim kurumlarından alınan ilköğretim ve ortaöğretim diploma ve öğrenim belgelerinin derece ve denkliklerine ilişkin ilke kararlarını Bakanın onayına sunmak</strong> <strong>Talim ve Terbiye Kurulu Başkanlığının (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Talim ve Terbiye Kurulu Başkanlığı — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Büyük Turnusol Şifre:</strong> Cümlenin sonunda <em>\"...ilke kararlarını / programları / ders kitaplarını <strong>Bakanın onayına sunmak</strong>\"</em> diyorsa cevap her zaman <strong>Talim ve Terbiye Kurulu Başkanlığı</strong>dır!",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Talim ve Terbiye Kurulu Başkanlığı)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 320/2-ç (Talim ve Terbiye Kurulu Başkanlığı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nYurt içi ve yurt dışı eğitim hareketlerini takip etmek, <strong>yurt dışındaki eğitim-öğretim kurumlarından alınan ilköğretim ve ortaöğretim diploma ve öğrenim belgelerinin derece ve denkliklerine ilişkin ilke kararlarını Bakanın onayına sunmak</strong> <strong>Talim ve Terbiye Kurulu Başkanlığının (C şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Talim ve Terbiye Kurulu Başkanlığı — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Büyük Turnusol Şifre:</strong> Cümlenin sonunda <em>\"...ilke kararlarını / programları / ders kitaplarını <strong>Bakanın onayına sunmak</strong>\"</em> diyorsa cevap her zaman <strong>Talim ve Terbiye Kurulu Başkanlığı</strong>dır!",
+    "testTitle": "1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB (15 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q8",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q1",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 8,
+    "questionNumber": 1,
     "questionText": "Teftiş Kurulu Başkanlığı görevlerini hangi makamın emri veya onayı üzerine yerine getirir?",
     "hasImage": false,
     "image": null,
@@ -93840,11 +93840,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Valinin"
+        "text": "İl millî eğitim müdürünün"
       },
       {
         "key": "D",
-        "text": "İl millî eğitim müdürünün"
+        "text": "Valinin"
       },
       {
         "key": "E",
@@ -93852,124 +93852,124 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       }
     ],
     "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Bakanın)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 321/1 (Teftiş Kurulu Başkanlığı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 321/1'e göre <strong>Teftiş Kurulu Başkanlığı</strong>, doğrudan <strong>Bakanın emri veya onayı üzerine (B şıkkı)</strong> Bakan adına rehberlik, denetim, inceleme ve soruşturma görevlerini yapar.<br><br>\n• <strong>A Şıkkı (Cumhurbaşkanının ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Bakanın — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Valinin ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (İl millî eğitim müdürünün ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Talim ve Terbiye Kurulu Başkanının ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nTeftiş Kurulu Başkanlığı doğrudan <strong>Bakana bağlıdır</strong> ve görevlerini <strong>Bakanın emri veya onayı</strong> üzerine yerine getirir.",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Bakanın)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 321/1 (Teftiş Kurulu Başkanlığı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 321/1'e göre <strong>Teftiş Kurulu Başkanlığı</strong>, doğrudan <strong>Bakanın emri veya onayı üzerine (B şıkkı)</strong> Bakan adına rehberlik, denetim, inceleme ve soruşturma görevlerini yapar.<br><br>\n• <strong>A Şıkkı (Cumhurbaşkanının ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Bakanın — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (İl millî eğitim müdürünün ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Valinin ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Talim ve Terbiye Kurulu Başkanının ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nTeftiş Kurulu Başkanlığı doğrudan <strong>Bakana bağlıdır</strong> ve görevlerini <strong>Bakanın emri veya onayı</strong> üzerine yerine getirir.",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q9",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q2",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 9,
+    "questionNumber": 2,
     "questionText": "Bakanlık tarafından veya Bakanlığın denetiminde sunulan hizmetlerin kontrol ve denetimini ilgili birimlerle iş birliği içinde yapmak, süreç ve sonuçlarını mevzuata, önceden belirlenmiş amaç ve hedeflere, performans ölçütlerine ve kalite standartlarına göre analiz etmek, karşılaştırmak ve ölçmek, kanıtlara dayalı olarak değerlendirmek, elde edilen sonuçları rapor hâline getirerek ilgili birimlere ve kişilere iletmek,hangi birimin görevidir?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Strateji Geliştirme Başkanlığı"
-      },
-      {
-        "key": "B",
-        "text": "Teftiş Kurulu Başkanlığı"
-      },
-      {
-        "key": "C",
         "text": "Talim ve Terbiye Kurulu Başkanlığı"
       },
       {
+        "key": "B",
+        "text": "Strateji Geliştirme Başkanlığı"
+      },
+      {
+        "key": "C",
+        "text": "Personel Genel Müdürlüğü"
+      },
+      {
         "key": "D",
-        "text": "Hukuk Hizmetleri Genel Müdürlüğü"
+        "text": "Teftiş Kurulu Başkanlığı"
       },
       {
         "key": "E",
-        "text": "Personel Genel Müdürlüğü"
+        "text": "Hukuk Hizmetleri Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Teftiş Kurulu Başkanlığı)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 321/1-b (Teftiş Kurulu Başkanlığı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nBakanlık tarafından veya Bakanlığın denetiminde sunulan hizmetlerin <strong>kontrol ve denetimini</strong> yapmak, süreç ve sonuçlarını mevzuata ve performans ölçütlerine göre analiz etmek ve rapor hâline getirmek <strong>Teftiş Kurulu Başkanlığının (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Teftiş Kurulu Başkanlığı — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Kontrol ve Denetim + Rehberlik + İnceleme ve Soruşturma + Raporlama</em> = <strong>Teftiş Kurulu Başkanlığı</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Teftiş Kurulu Başkanlığı)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 321/1-b (Teftiş Kurulu Başkanlığı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nBakanlık tarafından veya Bakanlığın denetiminde sunulan hizmetlerin <strong>kontrol ve denetimini</strong> yapmak, süreç ve sonuçlarını mevzuata ve performans ölçütlerine göre analiz etmek ve rapor hâline getirmek <strong>Teftiş Kurulu Başkanlığının (D şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Talim ve Terbiye Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Strateji Geliştirme Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Teftiş Kurulu Başkanlığı — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>E Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Kontrol ve Denetim + Rehberlik + İnceleme ve Soruşturma + Raporlama</em> = <strong>Teftiş Kurulu Başkanlığı</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q10",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q3",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 10,
+    "questionNumber": 3,
     "questionText": "Teftiş Kurulu Başkanlığının görev merkezi neresidir?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "İstanbul"
-      },
-      {
-        "key": "B",
-        "text": "İzmir"
-      },
-      {
-        "key": "C",
         "text": "Ankara"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Eskişehir"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Konya"
+      },
+      {
+        "key": "D",
+        "text": "İstanbul"
+      },
+      {
+        "key": "E",
+        "text": "İzmir"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Ankara)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 321/2 (Teftiş Kurulu Başkanlığının Görev Merkezi)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 321/2'ye göre: <em>\"Teftiş Kurulu Başkanlığının görev merkezi <strong>Ankara</strong>'dır (C şıkkı). Gerektiğinde Bakan onayı ile diğer illerde çalışma merkezleri kurulabilir.\"</em><br><br>\n• <strong>A Şıkkı (İstanbul ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (İzmir ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Ankara — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (Eskişehir ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Konya ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nTeftiş Kurulu Başkanlığının görev merkezi <strong>Ankara</strong>'dır; çalışma usul ve esasları <strong>yönetmelikle</strong> düzenlenir.",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Ankara)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 321/2 (Teftiş Kurulu Başkanlığının Görev Merkezi)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 321/2'ye göre: <em>\"Teftiş Kurulu Başkanlığının görev merkezi <strong>Ankara</strong>'dır (A şıkkı). Gerektiğinde Bakan onayı ile diğer illerde çalışma merkezleri kurulabilir.\"</em><br><br>\n• <strong>A Şıkkı (Ankara — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>B Şıkkı (Eskişehir ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Konya ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (İstanbul ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (İzmir ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nTeftiş Kurulu Başkanlığının görev merkezi <strong>Ankara</strong>'dır; çalışma usul ve esasları <strong>yönetmelikle</strong> düzenlenir.",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q11",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q4",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 11,
+    "questionNumber": 4,
     "questionText": "5018 sayılı Kanun ve ilgili mevzuatla strateji geliştirme ve mali hizmetler birimlerine verilen görevleri hangi birim yerine getirir?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Destek Hizmetleri Genel Müdürlüğü"
-      },
-      {
-        "key": "B",
-        "text": "Strateji Geliştirme Başkanlığı"
-      },
-      {
-        "key": "C",
         "text": "Personel Genel Müdürlüğü"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Teftiş Kurulu Başkanlığı"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Hukuk Hizmetleri Genel Müdürlüğü"
+      },
+      {
+        "key": "D",
+        "text": "Destek Hizmetleri Genel Müdürlüğü"
+      },
+      {
+        "key": "E",
+        "text": "Strateji Geliştirme Başkanlığı"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Strateji Geliştirme Başkanlığı)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 322 (Strateji Geliştirme Başkanlığı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n<strong>5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu</strong> ve ilgili mevzuatla strateji geliştirme ve mali hizmetler birimlerine verilen görevleri yapmak <strong>Strateji Geliştirme Başkanlığının (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Strateji Geliştirme Başkanlığı — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>5018 İkili Ayrımı:</strong> <em>5018 sayılı Kanun kapsamında kiralama/satın alma</em> → <strong>Destek Hizmetleri GM</strong>; <em>5018 sayılı Kanun kapsamında strateji geliştirme ve mali hizmetler (bütçe/kesin hesap)</em> → <strong>Strateji Geliştirme Başkanlığı</strong>!",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Strateji Geliştirme Başkanlığı)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 322 (Strateji Geliştirme Başkanlığı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n<strong>5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu</strong> ve ilgili mevzuatla strateji geliştirme ve mali hizmetler birimlerine verilen görevleri yapmak <strong>Strateji Geliştirme Başkanlığının (E şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Strateji Geliştirme Başkanlığı — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>5018 İkili Ayrımı:</strong> <em>5018 sayılı Kanun kapsamında kiralama/satın alma</em> → <strong>Destek Hizmetleri GM</strong>; <em>5018 sayılı Kanun kapsamında strateji geliştirme ve mali hizmetler (bütçe/kesin hesap)</em> → <strong>Strateji Geliştirme Başkanlığı</strong>!",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q12",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q5",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 12,
+    "questionNumber": 5,
     "questionText": "Afet ve acil durum, sivil savunma, seferberlik ve savaş hâline ilişkin iş ve işlemleri diğer hizmet birimleriyle koordineli yürütmek hangi birimin görevidir?",
     "hasImage": false,
     "image": null,
@@ -93980,39 +93980,39 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı"
+        "text": "Bilgi İşlem Genel Müdürlüğü"
       },
       {
         "key": "C",
-        "text": "Destek Hizmetleri Genel Müdürlüğü"
+        "text": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı"
       },
       {
         "key": "D",
-        "text": "Bilgi İşlem Genel Müdürlüğü"
+        "text": "Destek Hizmetleri Genel Müdürlüğü"
       },
       {
         "key": "E",
         "text": "Özel Kalem Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 323/A (Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nAfet ve acil durum, sivil savunma, seferberlik ve savaş hâli hazırlıklarına ilişkin iş ve işlemleri yürütmek, Bakanlığın en son ihdas edilen daire başkanlığı düzeyindeki hizmet birimi olan <strong>Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığının (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Bilgi İşlem Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Özel Kalem Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nMEB merkez teşkilatındaki 22 hizmet birimi içinde unvanında <em>\"Dairesi Başkanlığı\"</em> geçen tek birim <strong>Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı</strong>dır!",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 323/A (Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nAfet ve acil durum, sivil savunma, seferberlik ve savaş hâli hazırlıklarına ilişkin iş ve işlemleri yürütmek, Bakanlığın en son ihdas edilen daire başkanlığı düzeyindeki hizmet birimi olan <strong>Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığının (C şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Bilgi İşlem Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Özel Kalem Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nMEB merkez teşkilatındaki 22 hizmet birimi içinde unvanında <em>\"Dairesi Başkanlığı\"</em> geçen tek birim <strong>Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı</strong>dır!",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q13",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q6",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 13,
+    "questionNumber": 6,
     "questionText": "4982 sayılı Bilgi Edinme Hakkı Kanunu kapsamındaki başvuruların etkin, süratli ve doğru sonuçlandırılması için tedbir almak hangi birimin görevidir?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Özel Kalem Müdürlüğü"
+        "text": "Hukuk Hizmetleri Genel Müdürlüğü"
       },
       {
         "key": "B",
@@ -94020,28 +94020,28 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Hukuk Hizmetleri Genel Müdürlüğü"
+        "text": "Özel Kalem Müdürlüğü"
       },
       {
         "key": "D",
-        "text": "Teftiş Kurulu Başkanlığı"
+        "text": "Personel Genel Müdürlüğü"
       },
       {
         "key": "E",
-        "text": "Personel Genel Müdürlüğü"
+        "text": "Teftiş Kurulu Başkanlığı"
       }
     ],
     "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Basın ve Halkla İlişkiler Müşavirliği)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 324/1-b (Basın ve Halkla İlişkiler Müşavirliği)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n9/10/2003 tarihli ve <strong>4982 sayılı Bilgi Edinme Hakkı Kanunu</strong> hükümleri çerçevesinde bilgi edinme başvurularının etkin, süratli ve doğru sonuçlandırılması amacıyla gerekli tedbirleri almak <strong>Basın ve Halkla İlişkiler Müşavirliğinin (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Özel Kalem Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Basın ve Halkla İlişkiler Müşavirliği — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Basın ve Medya + 4982 Sayılı Bilgi Edinme Hakkı Kanunu Başvuruları</em> = <strong>Basın ve Halkla İlişkiler Müşavirliği</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Basın ve Halkla İlişkiler Müşavirliği)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 324/1-b (Basın ve Halkla İlişkiler Müşavirliği)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n9/10/2003 tarihli ve <strong>4982 sayılı Bilgi Edinme Hakkı Kanunu</strong> hükümleri çerçevesinde bilgi edinme başvurularının etkin, süratli ve doğru sonuçlandırılması amacıyla gerekli tedbirleri almak <strong>Basın ve Halkla İlişkiler Müşavirliğinin (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Basın ve Halkla İlişkiler Müşavirliği — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Özel Kalem Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Teftiş Kurulu Başkanlığı ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Basın ve Medya + 4982 Sayılı Bilgi Edinme Hakkı Kanunu Başvuruları</em> = <strong>Basın ve Halkla İlişkiler Müşavirliği</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q14",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q7",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 14,
+    "questionNumber": 7,
     "questionText": "Bakanın çalışma programını düzenlemek, resmî ve özel yazışmalarını ve protokol işlerini yürütmek hangi birimin görevidir?",
     "hasImage": false,
     "image": null,
@@ -94052,119 +94052,119 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Özel Kalem Müdürlüğü"
+        "text": "Hukuk Hizmetleri Genel Müdürlüğü"
       },
       {
         "key": "C",
-        "text": "Personel Genel Müdürlüğü"
-      },
-      {
-        "key": "D",
         "text": "Destek Hizmetleri Genel Müdürlüğü"
       },
       {
+        "key": "D",
+        "text": "Personel Genel Müdürlüğü"
+      },
+      {
         "key": "E",
-        "text": "Hukuk Hizmetleri Genel Müdürlüğü"
+        "text": "Özel Kalem Müdürlüğü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Özel Kalem Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 325 (Özel Kalem Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nBakanın çalışma programını düzenlemek, Bakanın resmî ve özel yazışmalarını, protokol ve tören işlerini düzenlemek ve yürütmek <strong>Özel Kalem Müdürlüğünün (B şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Basın ve Halkla İlişkiler Müşavirliği ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Özel Kalem Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Bakanın Çalışma Programı + Bakanın Resmî/Özel Yazışmaları + Protokol ve Tören</em> = <strong>Özel Kalem Müdürlüğü</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Özel Kalem Müdürlüğü)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 325 (Özel Kalem Müdürlüğü)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\nBakanın çalışma programını düzenlemek, Bakanın resmî ve özel yazışmalarını, protokol ve tören işlerini düzenlemek ve yürütmek <strong>Özel Kalem Müdürlüğünün (E şıkkı)</strong> görevidir.<br><br>\n• <strong>A Şıkkı (Basın ve Halkla İlişkiler Müşavirliği ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Hukuk Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Destek Hizmetleri Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Personel Genel Müdürlüğü ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Özel Kalem Müdürlüğü — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Turnusol Şifre:</strong> <em>Bakanın Çalışma Programı + Bakanın Resmî/Özel Yazışmaları + Protokol ve Tören</em> = <strong>Özel Kalem Müdürlüğü</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q15",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q8",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 15,
+    "questionNumber": 8,
     "questionText": "Aşağıdakilerden hangisi Bakanlık birimlerinin ortak görevleri arasında yer alır?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Üniversitelerin akademik kadrolarını belirlemek"
-      },
-      {
-        "key": "B",
-        "text": "Eğitim-öğretim hedef, politika ve standartlarının belirlenmesi için çalışma yapmak"
-      },
-      {
-        "key": "C",
         "text": "Özel sektörün ücret politikasını düzenlemek"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Belediye bütçelerini onaylamak"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Yükseköğretim kurumlarını kapatmak"
+      },
+      {
+        "key": "D",
+        "text": "Eğitim-öğretim hedef, politika ve standartlarının belirlenmesi için çalışma yapmak"
+      },
+      {
+        "key": "E",
+        "text": "Üniversitelerin akademik kadrolarını belirlemek"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Eğitim-öğretim hedef, politika ve standartlarının belirlenmesi için çalışma yapmak)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 326/1-a (Bakanlık Birimlerinin Ortak Görevleri)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 326/1-a'ya göre tüm Bakanlık birimleri kendi sorumluluk alanlarıyla ilgili olarak: <em>\"<strong>Eğitim ve öğretime ilişkin hedef, politika ve standartların belirlenmesi amacıyla gerekli çalışmaları yapmak</strong> (B şıkkı)\"</em> ortak görevini yerine getirirler.<br><br>\n• <strong>A Şıkkı (Üniversitelerin akademik kadrolarını belirlemek ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Eğitim-öğretim hedef, politika ve standartlarının belirlenmesi için çalışma yapmak — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Özel sektörün ücret politikasını düzenlemek ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Belediye bütçelerini onaylamak ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Yükseköğretim kurumlarını kapatmak ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nMadde 326'daki ortak görevler: Kendi alanında hedef/politika/standart belirleme çalışması yapmak, Ar-Ge yapmak, özel eğitim-rehberlik ve ölçme sonuçlarını değerlendirmek.",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Eğitim-öğretim hedef, politika ve standartlarının belirlenmesi için çalışma yapmak)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 326/1-a (Bakanlık Birimlerinin Ortak Görevleri)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 326/1-a'ya göre tüm Bakanlık birimleri kendi sorumluluk alanlarıyla ilgili olarak: <em>\"<strong>Eğitim ve öğretime ilişkin hedef, politika ve standartların belirlenmesi amacıyla gerekli çalışmaları yapmak</strong> (D şıkkı)\"</em> ortak görevini yerine getirirler.<br><br>\n• <strong>A Şıkkı (Özel sektörün ücret politikasını düzenlemek ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Belediye bütçelerini onaylamak ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Yükseköğretim kurumlarını kapatmak ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Eğitim-öğretim hedef, politika ve standartlarının belirlenmesi için çalışma yapmak — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>E Şıkkı (Üniversitelerin akademik kadrolarını belirlemek ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nMadde 326'daki ortak görevler: Kendi alanında hedef/politika/standart belirleme çalışması yapmak, Ar-Ge yapmak, özel eğitim-rehberlik ve ölçme sonuçlarını değerlendirmek.",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q16",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q9",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 16,
+    "questionNumber": 9,
     "questionText": "İlçe millî eğitim müdürlükleri görev ve hizmetleri yürütürken kime karşı da sorumludur?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Kaymakama"
-      },
-      {
-        "key": "B",
-        "text": "Valiye"
-      },
-      {
-        "key": "C",
         "text": "İl millî eğitim müdürlüklerine"
       },
       {
-        "key": "D",
+        "key": "B",
+        "text": "Kaymakama"
+      },
+      {
+        "key": "C",
         "text": "Talim ve Terbiye Kuruluna"
+      },
+      {
+        "key": "D",
+        "text": "Valiye"
       },
       {
         "key": "E",
         "text": "Bakanlık merkez teşkilatına doğrudan"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "✅ <strong>Doğru Cevap: C</strong> (İl millî eğitim müdürlüklerine)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 327/1 (Taşra Teşkilatı — İl ve İlçe Millî Eğitim Müdürlükleri)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 327/1'e göre: <em>\"Her ilde ve ilçede bir millî eğitim müdürlüğü kurulur. <strong>İlçe millî eğitim müdürlükleri, görev ve hizmetleri yürütürken il millî eğitim müdürlüklerine karşı da sorumludur</strong> (C şıkkı).\"</em><br><br>\n• <strong>A Şıkkı (Kaymakama ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Valiye ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (İl millî eğitim müdürlüklerine — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (Talim ve Terbiye Kuruluna ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Bakanlık merkez teşkilatına doğrudan ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>ÖSYM'nin Klasik Taşra Sorusu:</strong> İlçe millî eğitim müdürlükleri kaymakama bağlı olmakla birlikte, 1 Sayılı CBK m. 327 hükmü gereğince <strong>il millî eğitim müdürlüklerine karşı da sorumludur</strong>!",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (İl millî eğitim müdürlüklerine)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 327/1 (Taşra Teşkilatı — İl ve İlçe Millî Eğitim Müdürlükleri)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 327/1'e göre: <em>\"Her ilde ve ilçede bir millî eğitim müdürlüğü kurulur. <strong>İlçe millî eğitim müdürlükleri, görev ve hizmetleri yürütürken il millî eğitim müdürlüklerine karşı da sorumludur</strong> (A şıkkı).\"</em><br><br>\n• <strong>A Şıkkı (İl millî eğitim müdürlüklerine — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>B Şıkkı (Kaymakama ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Talim ve Terbiye Kuruluna ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Valiye ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Bakanlık merkez teşkilatına doğrudan ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>ÖSYM'nin Klasik Taşra Sorusu:</strong> İlçe millî eğitim müdürlükleri kaymakama bağlı olmakla birlikte, 1 Sayılı CBK m. 327 hükmü gereğince <strong>il millî eğitim müdürlüklerine karşı da sorumludur</strong>!",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q17",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q10",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 17,
-    "questionText": "Bakanlığın görev alanındaki konularda geçici çalışma grupları oluşturulurken aşağıdakilerden hangisinin katılımı maddede açıkça öngörülmemiştir?",
+    "questionNumber": 10,
+    "questionText": "1 Sayılı Cumhurbaşkanlığı Kararnamesine göre, Bakanlığın görev alanındaki konularda geçici çalışma grupları oluşturulurken aşağıdakilerden hangisinin katılımı öngörülmemiştir?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Diğer bakanlıklar"
-      },
-      {
-        "key": "B",
         "text": "Kamu kurum ve kuruluşları"
       },
       {
+        "key": "B",
+        "text": "Diğer bakanlıklar"
+      },
+      {
         "key": "C",
-        "text": "Sivil toplum kuruluşları"
+        "text": "Yalnızca üniversite rektörleri"
       },
       {
         "key": "D",
@@ -94172,20 +94172,20 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Yalnızca üniversite rektörleri"
+        "text": "Sivil toplum kuruluşları"
       }
     ],
-    "correctAnswer": "E",
-    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Yalnızca üniversite rektörleri)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 329 (Çalışma Grupları)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 329'a göre Bakanlık; görev alanına giren konularla ilgili olarak <strong>diğer bakanlıklar (A), kamu kurum ve kuruluşları (B), sivil toplum kuruluşları (C), özel sektör temsilcileri (D) ve konu ile ilgili uzmanların</strong> katılımıyla geçici çalışma grupları oluşturabilir. Maddede <em>\"yalnızca üniversite rektörleri\" (E şıkkı)</em> gibi kısıtlayıcı bir ifade yer almaz.<br><br>\n• <strong>A Şıkkı (Diğer bakanlıklar ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Kamu kurum ve kuruluşları ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Sivil toplum kuruluşları ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Özel sektör temsilcileri ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Yalnızca üniversite rektörleri — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nGeçici çalışma gruplarına (m. 329) katılan 5 unsur: <strong>Diğer Bakanlıklar + Kamu Kurumları + STK'lar + Özel Sektör Temsilcileri + Konu Uzmanları</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Yalnızca üniversite rektörleri)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 329 (Çalışma Grupları)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 329'a göre Bakanlık; görev alanına giren konularla ilgili olarak <strong>diğer bakanlıklar (B), kamu kurum ve kuruluşları (A), sivil toplum kuruluşları (E), özel sektör temsilcileri (D) ve konu ile ilgili uzmanların</strong> katılımıyla geçici çalışma grupları oluşturabilir. Maddede <em>\"yalnızca üniversite rektörleri\" (C şıkkı)</em> gibi kısıtlayıcı bir ifade yer almaz.<br><br>\n• <strong>A Şıkkı (Kamu kurum ve kuruluşları ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Diğer bakanlıklar ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Yalnızca üniversite rektörleri — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (Özel sektör temsilcileri ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Sivil toplum kuruluşları ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nGeçici çalışma gruplarına (m. 329) katılan 5 unsur: <strong>Diğer Bakanlıklar + Kamu Kurumları + STK'lar + Özel Sektör Temsilcileri + Konu Uzmanları</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q18",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q11",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 18,
+    "questionNumber": 11,
     "questionText": "Öğretmen kadroları, merkez ve taşra birimlerine değil, hangi esas dikkate alınarak dağıtılır?",
     "hasImage": false,
     "image": null,
@@ -94200,7 +94200,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Hizmet yılı esas alınarak ilçelere"
+        "text": "Valiliklerin serbest takdirine göre"
       },
       {
         "key": "D",
@@ -94208,56 +94208,56 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Valiliklerin serbest takdirine göre"
+        "text": "Hizmet yılı esas alınarak ilçelere"
       }
     ],
     "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Branşlar esas alınarak okul ve kurumlara)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 330/1 (Kadrolar ve Norm Kadro Dağıtımı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 330/1'e göre: <em>\"Bakanlığa tahsis edilmiş bulunan serbest kadrolardan öğretmen kadroları dışındaki kadrolar merkez ve taşra birimlerine, <strong>öğretmen kadroları ise branşlar esas alınarak okul ve kurumlara</strong> (B şıkkı), Cumhurbaşkanınca çıkarılacak yönetmelikte belirlenen norm kadro sayılarına uygun olarak dağıtılır.\"</em><br><br>\n• <strong>A Şıkkı (İl nüfusu esas alınarak ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Branşlar esas alınarak okul ve kurumlara — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Hizmet yılı esas alınarak ilçelere ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Okul aile birliği kararına göre ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Valiliklerin serbest takdirine göre ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Madde 330 Şifresi:</strong> Öğretmen kadroları <em>branşlar esas alınarak doğrudan okul ve kurumlara</em> (Cumhurbaşkanı yönetmeliğindeki norm kadro sayılarına göre) dağıtılır!",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Branşlar esas alınarak okul ve kurumlara)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 330/1 (Kadrolar ve Norm Kadro Dağıtımı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 330/1'e göre: <em>\"Bakanlığa tahsis edilmiş bulunan serbest kadrolardan öğretmen kadroları dışındaki kadrolar merkez ve taşra birimlerine, <strong>öğretmen kadroları ise branşlar esas alınarak okul ve kurumlara</strong> (B şıkkı), Cumhurbaşkanınca çıkarılacak yönetmelikte belirlenen norm kadro sayılarına uygun olarak dağıtılır.\"</em><br><br>\n• <strong>A Şıkkı (İl nüfusu esas alınarak ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Branşlar esas alınarak okul ve kurumlara — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (Valiliklerin serbest takdirine göre ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Okul aile birliği kararına göre ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Hizmet yılı esas alınarak ilçelere ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Madde 330 Şifresi:</strong> Öğretmen kadroları <em>branşlar esas alınarak doğrudan okul ve kurumlara</em> (Cumhurbaşkanı yönetmeliğindeki norm kadro sayılarına göre) dağıtılır!",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q19",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q12",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 19,
+    "questionNumber": 12,
     "questionText": "Öğretmenlerin emeklilik işlemleri kural olarak hangi aylarda yapılır?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Ocak ve Şubat"
-      },
-      {
-        "key": "B",
         "text": "Mart ve Nisan"
       },
       {
-        "key": "C",
-        "text": "Haziran ve Temmuz"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "Ağustos ve Eylül"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Kasım ve Aralık"
+      },
+      {
+        "key": "D",
+        "text": "Ocak ve Şubat"
+      },
+      {
+        "key": "E",
+        "text": "Haziran ve Temmuz"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Haziran ve Temmuz)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 331/1 (Öğretmenlerin Emekliliği — 2022 EKYS Çıkmış Soru Konusu)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 331/1'e göre eğitim-öğretim bütünlüğünün bozulmaması amacıyla: <em>\"Öğretmenlerin emeklilik işlemleri <strong>Haziran ve Temmuz ayları içinde</strong> (C şıkkı) yapılır.\"</em><br><br>\n• <strong>A Şıkkı (Ocak ve Şubat ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Mart ve Nisan ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Haziran ve Temmuz — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (Ağustos ve Eylül ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Kasım ve Aralık ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>2022 EKYS Çıkmış Soru:</strong> Öğretmenlerin olağan emeklilik ayları = <strong>Haziran ve Temmuz</strong>!",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Haziran ve Temmuz)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 331/1 (Öğretmenlerin Emekliliği — 2022 EKYS Çıkmış Soru Konusu)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 331/1'e göre eğitim-öğretim bütünlüğünün bozulmaması amacıyla: <em>\"Öğretmenlerin emeklilik işlemleri <strong>Haziran ve Temmuz ayları içinde</strong> (E şıkkı) yapılır.\"</em><br><br>\n• <strong>A Şıkkı (Mart ve Nisan ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Ağustos ve Eylül ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Kasım ve Aralık ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Ocak ve Şubat ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Haziran ve Temmuz — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>2022 EKYS Çıkmış Soru:</strong> Öğretmenlerin olağan emeklilik ayları = <strong>Haziran ve Temmuz</strong>!",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q20",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q13",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 20,
+    "questionNumber": 13,
     "questionText": "Haziran ve Temmuz dışında öğretmen emekliliği yapılabilmesi hangi koşula bağlıdır?",
     "hasImage": false,
     "image": null,
@@ -94268,7 +94268,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Görev yapılan il sınırlarında ilgili sınıf ve branşta öğretmen fazlası bulunmasına ve Bakanlığın uygun görmesine"
+        "text": "Öğretmenin en az 20 yıl hizmet yapmasına"
       },
       {
         "key": "C",
@@ -94276,31 +94276,31 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Öğretmenin en az 20 yıl hizmet yapmasına"
+        "text": "Görev yapılan il sınırlarında ilgili sınıf ve branşta öğretmen fazlası bulunmasına ve Bakanlığın uygun görmesine"
       },
       {
         "key": "E",
         "text": "Sendika temsilcisinin onayına"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Görev yapılan il sınırlarında ilgili sınıf ve branşta öğretmen fazlası bulunmasına ve Bakanlığın uygun görmesine)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 331/1 (Haziran-Temmuz Dışında Emeklilik İstisnası)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 331/1'in ikinci cümlesine göre Haziran ve Temmuz ayları dışında emeklilik işlemi yapılabilmesi iki şartın birlikte gerçekleşmesine bağlıdır:<br>1) <strong>Görev yapılan il sınırları içinde emeklilik talebinde bulunan personelin sınıf ve branşında öğretmen fazlasının bulunması,</strong><br>2) <strong>İşlemin Bakanlıkça uygun görülmesi (B şıkkı).</strong><br><br>\n• <strong>A Şıkkı (Her durumda okul müdürünün onayına ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Görev yapılan il sınırlarında ilgili sınıf ve branşta öğretmen fazlası bulunmasına ve Bakanlığın uygun görmesine — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (İlçe millî eğitim müdürünün tek taraflı talebine ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Öğretmenin en az 20 yıl hizmet yapmasına ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Sendika temsilcisinin onayına ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nHaziran-Temmuz dışı emeklilik formülü: <strong>İlde Sınıf/Branş Öğretmen Fazlası + Bakanlığın Uygun Görmesi</strong>.",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Görev yapılan il sınırlarında ilgili sınıf ve branşta öğretmen fazlası bulunmasına ve Bakanlığın uygun görmesine)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 331/1 (Haziran-Temmuz Dışında Emeklilik İstisnası)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 331/1'in ikinci cümlesine göre Haziran ve Temmuz ayları dışında emeklilik işlemi yapılabilmesi iki şartın birlikte gerçekleşmesine bağlıdır:<br>1) <strong>Görev yapılan il sınırları içinde emeklilik talebinde bulunan personelin sınıf ve branşında öğretmen fazlasının bulunması,</strong><br>2) <strong>İşlemin Bakanlıkça uygun görülmesi (D şıkkı).</strong><br><br>\n• <strong>A Şıkkı (Her durumda okul müdürünün onayına ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Öğretmenin en az 20 yıl hizmet yapmasına ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (İlçe millî eğitim müdürünün tek taraflı talebine ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Görev yapılan il sınırlarında ilgili sınıf ve branşta öğretmen fazlası bulunmasına ve Bakanlığın uygun görmesine — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>E Şıkkı (Sendika temsilcisinin onayına ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nHaziran-Temmuz dışı emeklilik formülü: <strong>İlde Sınıf/Branş Öğretmen Fazlası + Bakanlığın Uygun Görmesi</strong>.",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q21",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q14",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 21,
+    "questionNumber": 14,
     "questionText": "Bakanlık merkez teşkilatında Millî Eğitim Uzmanı ve Uzman Yardımcısı hangi hükme göre istihdam edilir?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "657 sayılı Kanunun ek 41. maddesine göre"
+        "text": "7528 sayılı Kanunun geçici maddesine göre"
       },
       {
         "key": "B",
@@ -94308,43 +94308,43 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "2547 sayılı Kanuna göre"
+        "text": "657 sayılı Kanunun ek 41. maddesine göre"
       },
       {
         "key": "D",
-        "text": "5018 sayılı Kanuna göre"
+        "text": "2547 sayılı Kanuna göre"
       },
       {
         "key": "E",
-        "text": "7528 sayılı Kanunun geçici maddesine göre"
+        "text": "5018 sayılı Kanuna göre"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "✅ <strong>Doğru Cevap: A</strong> (657 sayılı Kanunun ek 41. maddesine göre)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 332/1 (Millî Eğitim Uzmanı ve Uzman Yardımcısı İstihdamı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 332/1'e göre: <em>\"Bakanlık merkez teşkilatında; <strong>657 sayılı Kanunun ek 41 inci maddesine göre</strong> (A şıkkı) Millî Eğitim Uzmanları ve Millî Eğitim Uzman Yardımcıları istihdam edilir.\"</em><br><br>\n• <strong>A Şıkkı (657 sayılı Kanunun ek 41. maddesine göre — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>B Şıkkı (3308 sayılı Kanuna göre ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (2547 sayılı Kanuna göre ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (5018 sayılı Kanuna göre ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (7528 sayılı Kanunun geçici maddesine göre ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nMerkez teşkilatındaki kariyer uzmanlar (Millî Eğitim Uzmanı / Uzman Yrd.) → <strong>657 sayılı Kanun Ek Madde 41</strong>'e göre istihdam edilir.",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (657 sayılı Kanunun ek 41. maddesine göre)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 332/1 (Millî Eğitim Uzmanı ve Uzman Yardımcısı İstihdamı)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 332/1'e göre: <em>\"Bakanlık merkez teşkilatında; <strong>657 sayılı Kanunun ek 41 inci maddesine göre</strong> (C şıkkı) Millî Eğitim Uzmanları ve Millî Eğitim Uzman Yardımcıları istihdam edilir.\"</em><br><br>\n• <strong>A Şıkkı (7528 sayılı Kanunun geçici maddesine göre ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (3308 sayılı Kanuna göre ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (657 sayılı Kanunun ek 41. maddesine göre — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (2547 sayılı Kanuna göre ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (5018 sayılı Kanuna göre ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\nMerkez teşkilatındaki kariyer uzmanlar (Millî Eğitim Uzmanı / Uzman Yrd.) → <strong>657 sayılı Kanun Ek Madde 41</strong>'e göre istihdam edilir.",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q22",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q15",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 22,
+    "questionNumber": 15,
     "questionText": "Taslak ders kitapları, eğitim araç-gereçleri ve Bakanlık sınav sorularının hazırlatılması veya inceletilmesi karşılığındaki bedel ve telif ücretleri hangi hesaptan karşılanır?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Genel bütçe vergi gelirlerinden"
+        "text": "Döner sermaye hesabından"
       },
       {
         "key": "B",
-        "text": "Okul aile birliği hesabından"
+        "text": "Genel bütçe vergi gelirlerinden"
       },
       {
         "key": "C",
-        "text": "Döner sermaye hesabından"
+        "text": "Sosyal etkinlikler hesabından"
       },
       {
         "key": "D",
@@ -94352,48 +94352,48 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Sosyal etkinlikler hesabından"
+        "text": "Okul aile birliği hesabından"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Döner sermaye hesabından)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 333/1 (Telif ve Sınav Ücretleri)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 333/1'e göre; taslak ders kitapları, eğitim araç-gereçleri ve Bakanlıkça yapılan sınavların sorularının hazırlatılması veya inceletilmesi karşılığı ödenecek <strong>bedel ve telif ücretleri döner sermaye hesabından (C şıkkı)</strong> karşılanır.<br><br>\n• <strong>A Şıkkı (Genel bütçe vergi gelirlerinden ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Okul aile birliği hesabından ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Döner sermaye hesabından — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (İl özel idaresi bütçesinden ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Sosyal etkinlikler hesabından ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Madde 333 Şifresi:</strong> Ders kitabı ve sınav sorusu telif/inceleme ücretleri genel bütçeden değil, <strong>Döner Sermaye Hesabından</strong> ödenir (Usul ve esasları Hazine ve Maliye Bakanlığının görüşü alınarak MEB tarafından belirlenir).",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Döner sermaye hesabından)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 333/1 (Telif ve Sınav Ücretleri)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 333/1'e göre; taslak ders kitapları, eğitim araç-gereçleri ve Bakanlıkça yapılan sınavların sorularının hazırlatılması veya inceletilmesi karşılığı ödenecek <strong>bedel ve telif ücretleri döner sermaye hesabından (A şıkkı)</strong> karşılanır.<br><br>\n• <strong>A Şıkkı (Döner sermaye hesabından — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>B Şıkkı (Genel bütçe vergi gelirlerinden ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Sosyal etkinlikler hesabından ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (İl özel idaresi bütçesinden ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Okul aile birliği hesabından ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Madde 333 Şifresi:</strong> Ders kitabı ve sınav sorusu telif/inceleme ücretleri genel bütçeden değil, <strong>Döner Sermaye Hesabından</strong> ödenir (Usul ve esasları Hazine ve Maliye Bakanlığının görüşü alınarak MEB tarafından belirlenir).",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
-    "id": "mevzuat_1cbk_t4_2_q23",
-    "testId": "mevzuat_1cbk_t4_2",
+    "id": "mevzuat_1cbk_t4_3_q16",
+    "testId": "mevzuat_1cbk_t4_3",
     "topicId": "mevzuat_1cbk",
-    "topicName": "1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Madde 318-335)",
+    "topicName": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)",
     "category": "Mevzuat (Kanun & CBK)",
-    "questionNumber": 23,
+    "questionNumber": 16,
     "questionText": "Öğretmenlerin alanlarına göre aylık karşılığı okutacağı dersler hangi düzenleyici işlemle belirlenir?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "Kanunla"
-      },
-      {
-        "key": "B",
         "text": "Cumhurbaşkanlığı kararnamesiyle"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "Bakanlık tarafından yürürlüğe konulan yönetmelikle"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "İl millî eğitim müdürlüğü yönergesiyle"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Okul müdürleri kurulu kararıyla"
+      },
+      {
+        "key": "E",
+        "text": "Kanunla"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Bakanlık tarafından yürürlüğe konulan yönetmelikle)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 334/1 (Öğretmenlerin Aylık Karşılığı Okutacağı Dersler — 2025 YÖS Konusu)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 334/1'e göre: <em>\"Öğretmenlerin, alanlarına göre aylık karşılığı okutacağı dersler <strong>Bakanlık tarafından yürürlüğe konulan yönetmelikle</strong> (C şıkkı) belirlenir.\"</em><br><br>\n• <strong>A Şıkkı (Kanunla ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Cumhurbaşkanlığı kararnamesiyle ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>C Şıkkı (Bakanlık tarafından yürürlüğe konulan yönetmelikle — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>D Şıkkı (İl millî eğitim müdürlüğü yönergesiyle ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Okul müdürleri kurulu kararıyla ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Yönetmelik Ayrımı:</strong> <em>TTKB çalışma usulleri ve Norm Kadro</em> → <strong>Cumhurbaşkanı Yönetmeliği</strong>; <em>Öğretmenlerin aylık karşılığı okutacağı dersler</em> → <strong>Bakanlık Yönetmeliği</strong>!",
-    "testTitle": "1 Sayılı CBK Test 4 (2. Kısım • 23 Soru)"
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Bakanlık tarafından yürürlüğe konulan yönetmelikle)<br><br>\n📐 <strong>1 Sayılı CBK Resmî Mevzuat Koordinatı:</strong><br>\n1 Sayılı CBK Madde 334/1 (Öğretmenlerin Aylık Karşılığı Okutacağı Dersler — 2025 YÖS Konusu)<br><br>\n🔍 <strong>Detaylı Mevzuat ve Seçenek Analizi:</strong><br>\n1 Sayılı CBK m. 334/1'e göre: <em>\"Öğretmenlerin, alanlarına göre aylık karşılığı okutacağı dersler <strong>Bakanlık tarafından yürürlüğe konulan yönetmelikle</strong> (B şıkkı) belirlenir.\"</em><br><br>\n• <strong>A Şıkkı (Cumhurbaşkanlığı kararnamesiyle ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>B Şıkkı (Bakanlık tarafından yürürlüğe konulan yönetmelikle — Doğru Cevap ✔️):</strong> 1 Sayılı CBK hükmüne göre bu görev ve yetkinin asıl sahibi olan birim/düzenlemedir.<br>• <strong>C Şıkkı (İl millî eğitim müdürlüğü yönergesiyle ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>D Şıkkı (Okul müdürleri kurulu kararıyla ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br>• <strong>E Şıkkı (Kanunla ❌):</strong> Soru kökünde belirtilen görev veya yetki bu birime/düzenlemeye ait değildir.<br><br>\n💡 <strong>Gökhan Hoca Turnusol Şifre & EKYS Sınav Tüyosu:</strong><br>\n<strong>Yönetmelik Ayrımı:</strong> <em>TTKB çalışma usulleri ve Norm Kadro</em> → <strong>Cumhurbaşkanı Yönetmeliği</strong>; <em>Öğretmenlerin aylık karşılığı okutacağı dersler</em> → <strong>Bakanlık Yönetmeliği</strong>!",
+    "testTitle": "1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik (16 Soru)"
   },
   {
     "id": "egitim_guvenli_okul_q1",

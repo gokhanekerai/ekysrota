@@ -3065,27 +3065,27 @@ class EKYSApp {
           },
           {
             id: 'mevzuat_1cbk_t4_1',
-            name: '📜 1 Sayılı CBK Test 4.1: MEB Görevleri ve Öğretim / Hizmet Birimleri (Md. 301-318)',
+            name: '📜 1 Sayılı CBK Test 4.1: MEB Görevleri, Öğretim Birimleri, YEĞİTEK & ÖDSGM',
             icon: '🆕',
-            desc: 'On Birinci Bölüm Slayt Testi (Soru 1-24): Temel Eğitim, Ortaöğretim, Mesleki Eğitim, YEĞİTEK, Özel Öğretim, Hayat Boyu Öğrenme, Personel ve Destek Hizmetleri.',
+            desc: 'On Birinci Bölüm Test 4.1 (16 Soru): MEB Görevleri, Teşkilat Yapısı, Temel Eğitim, Ortaöğretim, Mesleki/Din/Özel Eğitim, YEĞİTEK ve Sınav Hizmetleri.',
             filterKey: 'mevzuat_1cbk_t4_1',
-            badge: '🔥 YENİ • 24 Soru • Test 4.1'
+            badge: '16 Soru • Test 4.1'
           },
           {
             id: 'mevzuat_1cbk_t4_2',
-            name: '📜 1 Sayılı CBK Test 4.2: Bilgi İşlem, İnşaat, TTKB, Teftiş, Taşra ve Emeklilik (Md. 318-335)',
+            name: '📜 1 Sayılı CBK Test 4.2: Dış İlişkiler, Personel, Akademi, Destek, Bilişim & TTKB',
             icon: '🆕',
-            desc: 'On Birinci Bölüm Slayt Testi (Soru 25-47): Bilgi İşlem, İnşaat ve Emlak, TTKB, Teftiş Kurulu, Milli Eğitim Şurası, Yurt Dışı/Taşra Teşkilatı ve Öğretmenlerin Emekliliği.',
+            desc: 'On Birinci Bölüm Test 4.2 (15 Soru): AB/Dış İlişkiler, Personel ve Milli Eğitim Akademisi, Hukuk, Destek Hizmetleri, Bilgi İşlem, İnşaat ve TTKB.',
             filterKey: 'mevzuat_1cbk_t4_2',
-            badge: '🔥 YENİ • 23 Soru • Test 4.2'
+            badge: '15 Soru • Test 4.2'
           },
           {
-            id: 'mevzuat_1cbk_t4_tam',
-            name: '🔥 1 Sayılı CBK On Birinci Bölüm (MEB) Slayt Soruları Tamamı (47 Soru)',
-            icon: '🏛️',
-            desc: 'EKYS On Birinci Bölüm 47 Soru PDF dosyasındaki tüm sorular (Madde 301-335) ve ders notu/mevzuat destekli pedagojik çözümleri.',
-            filterKey: 'mevzuat_1cbk_t4_tam',
-            badge: '🔥 YENİ • 47 Soru Tamamı'
+            id: 'mevzuat_1cbk_t4_3',
+            name: '📜 1 Sayılı CBK Test 4.3: Teftiş Kurulu, SGB, Taşra Teşkilatı & Emeklilik',
+            icon: '🆕',
+            desc: 'On Birinci Bölüm Test 4.3 (16 Soru): Teftiş Kurulu Başkanlığı, Strateji Geliştirme, Bilgi Edinme, Özel Kalem, İlçe MEM, Çalışma Grupları ve Öğretmen Emekliliği.',
+            filterKey: 'mevzuat_1cbk_t4_3',
+            badge: '16 Soru • Test 4.3'
           },
           {
             id: 'ekys_2026_mevzuat_1cbk',
@@ -3685,7 +3685,8 @@ class EKYSApp {
       if (filterKey === 'mevzuat_1cbk_quizizz_28' || filterKey === 'mevzuat_1cbk_quizizz') return q.testId === 'mevzuat_1cbk_quizizz_28';
       if (filterKey === 'mevzuat_1cbk_t4_1') return q.testId === 'mevzuat_1cbk_t4_1';
       if (filterKey === 'mevzuat_1cbk_t4_2') return q.testId === 'mevzuat_1cbk_t4_2';
-      if (filterKey === 'mevzuat_1cbk_t4_tam') return (q.testId === 'mevzuat_1cbk_t4_1' || q.testId === 'mevzuat_1cbk_t4_2');
+      if (filterKey === 'mevzuat_1cbk_t4_3') return q.testId === 'mevzuat_1cbk_t4_3';
+      if (filterKey === 'mevzuat_1cbk_t4_tam') return (q.testId === 'mevzuat_1cbk_t4_1' || q.testId === 'mevzuat_1cbk_t4_2' || q.testId === 'mevzuat_1cbk_t4_3');
       if (filterKey === 'mevzuat_4688_peki_1') return q.testId === 'mevzuat_4688_peki_1';
       if (filterKey === 'mevzuat_4688_peki_2') return q.testId === 'mevzuat_4688_peki_2';
       if (filterKey === 'mevzuat_4688_peki_3') return q.testId === 'mevzuat_4688_peki_3';
