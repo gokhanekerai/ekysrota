@@ -5473,8 +5473,12 @@ class EKYSApp {
 
       // 2. Madde madde şık analizlerini (• <strong>A) ...</strong> veya • <strong>A Şıkkı ...</strong>) yeniden eşle ve A-E sırala
       const remapProseLetters = (str) => str.replace(
-        /\(([A-E])\)|\b([A-E])(\s+[şŞ]ıkk)/g,
-        (m, g1, g2, g3) => (g1 ? `(${oldToNew[g1] || g1})` : `${oldToNew[g2] || g2}${g3}`)
+        /\(([A-E])(\s+(?:doğru\w*|yanlış\w*|[şŞ]ıkk\w*|[sS]eçene\w*))?\)|\b([A-E])(\s+ve\s+)([A-E])(?=\s+(?:[şŞ]ık|[sS]eçene)|\))|\b([A-E])(\s+(?:[şŞ]ıkk\w*|[sS]eçene\w*|doğrudur|yanlıştır))/g,
+        (m, p1, p2, v1, vMid, v2, s1, s2) => {
+          if (p1) return `(${oldToNew[p1] || p1}${p2 || ''})`;
+          if (v1 && v2) return `${oldToNew[v1] || v1}${vMid}${oldToNew[v2] || v2}`;
+          return `${oldToNew[s1] || s1}${s2}`;
+        }
       );
 
       const bulletRe = /((?:•\s*<strong>[A-E](?:\)|\s+Şıkkı)[\s\S]*?(?=<br>\s*(?:<br>|💡|$)|$))+)/;
