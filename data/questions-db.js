@@ -107189,33 +107189,33 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.5: Yüce Divan ve Anayasa Mahkemesi Kararları",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 14,
-    "questionText": "Yasama dokunulmazlığının kaldırılması kararına karşı Anayasa’nın 85. maddesi uyarınca hangi yol öngörülür?",
+    "questionText": "1982 Anayasası’na göre, yasama dokunulmazlığının kaldırılmasına ilişkin TBMM Genel Kurulu kararına karşı Anayasa Mahkemesine yapılacak iptal başvurusuyla ilgili aşağıdakilerden hangisi doğrudur?",
     "hasImage": false,
     "image": null,
     "options": [
       {
         "key": "A",
-        "text": "İlan tarihinden itibaren altmış gün içinde YSK’ye başvurma"
+        "text": "Kararın Resmî Gazete’de yayımından itibaren 7 gün içinde başvurulur; AYM 15 günde karar verir."
       },
       {
         "key": "B",
-        "text": "Karar tarihinden itibaren otuz gün içinde Sayıştaya başvurma"
+        "text": "Karar tarihinden itibaren 15 gün içinde başvurulur; AYM 7 günde karar verir."
       },
       {
         "key": "C",
-        "text": "Karar tarihinden başlayarak yedi gün içinde AYM’ye başvurma"
+        "text": "Karar tarihinden başlayarak 7 gün içinde ilgili milletvekili veya bir diğer milletvekili başvurabilir; AYM 15 gün içinde kesin karara bağlar."
       },
       {
         "key": "D",
-        "text": "Tebliğden itibaren on gün içinde Danıştaya başvurma"
+        "text": "Karar tarihinden itibaren 7 gün içinde yalnızca dokunulmazlığı kaldırılan milletvekili başvurabilir; AYM 30 günde karar verir."
       },
       {
         "key": "E",
-        "text": "Karar tarihinden itibaren on beş gün içinde Yargıtaya başvurma"
+        "text": "Tebliğ tarihinden itibaren 10 gün içinde başvurulur; AYM 15 günde karar verir."
       }
     ],
     "correctAnswer": "C",
-    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Karar tarihinden başlayarak yedi gün içinde AYM’ye başvurma)<br><br>📐 <strong>1982 Anayasası & Mevzuat Koordinatı:</strong><br>1982 Anayasası Madde 85 — İptal İstemi (Yasama Dokunulmazlığının Kaldırılması / Milletvekilliğinin Düşmesi)<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Anayasa’nın 85. maddesine göre, yasama dokunulmazlığının kaldırılmasına (veya 84. maddenin 1, 3 ve 4. fıkralarına göre milletvekilliğinin düşmesine) TBMM Genel Kurulunca karar verilmesi hâlinde, <strong>Meclis Genel Kurulu kararının alındığı tarihten başlayarak yedi gün içerisinde</strong> ilgili milletvekili veya bir diğer milletvekili, kararın Anayasa’ya, kanuna veya İçtüzüğe aykırılığı iddiasıyla iptali için <strong>Anayasa Mahkemesine</strong> başvurabilir. AYM bu iptal istemini <strong>on beş gün</strong> içerisinde kesin karara bağlar.<br><br>• <strong>A) İlan tarihinden itibaren altmış gün içinde YSK’ye başvurma ❌:</strong> Başvuru mercii YSK değil AYM’dir; süre de 60 gün değil 7 gündür.<br>• <strong>B) Karar tarihinden itibaren otuz gün içinde Sayıştaya başvurma ❌:</strong> Sayıştay mali denetim organıdır; yasama kararlarını denetleyemez.<br>• <strong>C) Karar tarihinden başlayarak yedi gün içinde AYM’ye başvurma (Doğru Cevap ✔️):</strong> Anayasa m. 85 uyarınca ilgili veya bir diğer milletvekili 7 gün içinde AYM’ye başvurabilir.<br>• <strong>D) Tebliğden itibaren on gün içinde Danıştaya başvurma ❌:</strong> TBMM Genel Kurulu kararları idari işlem değildir ve Danıştay denetimine tabi değildir.<br>• <strong>E) Karar tarihinden itibaren on beş gün içinde Yargıtaya başvurma ❌:</strong> 15 gün, başvuru süresi değil AYM’nin karar verme süresidir; yetkili mahkeme de Yargıtay değil AYM’dir.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Madde 85’in altın formülü: <strong>7 günde başvur, 15 günde karar al</strong>! Dikkat: Süre tebliğden veya Resmî Gazete’den değil, <strong>TBMM Genel Kurulu karar tarihinden</strong> başlar."
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Karar tarihinden başlayarak 7 gün içinde ilgili milletvekili veya bir diğer milletvekili başvurabilir; AYM 15 gün içinde kesin karara bağlar.)<br><br>📐 <strong>1982 Anayasası & Mevzuat Koordinatı:</strong><br>1982 Anayasası Madde 85 — İptal İstemi (Yasama Dokunulmazlığının Kaldırılması / Milletvekilliğinin Düşmesi)<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Anayasa’nın 85. maddesine göre, yasama dokunulmazlığının kaldırılmasına (veya m. 84/1, 3, 4 uyarınca milletvekilliğinin düşmesine) TBMM Genel Kurulunca karar verilmesi hâlinde, <strong>Meclis Genel Kurulu kararının alındığı tarihten başlayarak 7 gün içinde</strong> ilgili milletvekili <strong>veya bir diğer milletvekili</strong>, kararın Anayasa’ya, kanuna veya İçtüzüğe aykırılığı iddiasıyla iptali için <strong>Anayasa Mahkemesine</strong> başvurabilir. AYM bu iptal istemini <strong>15 gün içinde kesin karara bağlar</strong>.<br><br>• <strong>A) Kararın Resmî Gazete’de yayımından itibaren 7 gün içinde başvurulur; AYM 15 günde karar verir ❌:</strong> Süreler doğru görünse de başlangıç anı tuzaktır; 7 günlük süre Resmî Gazete’de yayımdan değil, <strong>TBMM Genel Kurulu karar tarihinden</strong> başlar.<br>• <strong>B) Karar tarihinden itibaren 15 gün içinde başvurulur; AYM 7 günde karar verir ❌:</strong> Süreler ters verilmiştir; başvuru süresi <strong>7 gün</strong>, AYM’nin karar verme süresi <strong>15 gündür</strong>.<br>• <strong>C) Karar tarihinden başlayarak 7 gün içinde ilgili milletvekili veya bir diğer milletvekili başvurabilir; AYM 15 gün içinde kesin karara bağlar (Doğru Cevap ✔️):</strong> Başlangıç anı (karar tarihi), başvuru süresi (7 gün), başvuru yetkisi (ilgili veya bir diğer milletvekili) ve karar süresi (15 gün) eksiksiz doğrudur.<br>• <strong>D) Karar tarihinden itibaren 7 gün içinde yalnızca dokunulmazlığı kaldırılan milletvekili başvurabilir; AYM 30 günde karar verir ❌:</strong> İki hata birden vardır: Başvuruyu <strong>bir diğer milletvekili de</strong> yapabilir ve AYM’nin karar süresi 30 gün değil <strong>15 gündür</strong>.<br>• <strong>E) Tebliğ tarihinden itibaren 10 gün içinde başvurulur; AYM 15 günde karar verir ❌:</strong> Süre tebliğden değil <strong>karar tarihinden</strong> başlar ve 10 gün değil <strong>7 gündür</strong>.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Madde 85’in 4 kritik kilidi: <strong>Karar tarihinden</strong> başlar (Resmî Gazete/tebliğ değil) • <strong>7 günde</strong> başvur • <strong>İlgili veya herhangi bir diğer milletvekili</strong> başvurabilir • AYM <strong>15 günde</strong> kesin karar verir!"
   },
   {
     "id": "anayasa_2027_test_8_5_q15",
