@@ -43110,23 +43110,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Boyuna - Enine - Enine - Dalmaçya - Boyuna"
+        "text": "I: Boyuna | II: Enine | III: Enine | IV: Dalmaçya | V: Boyuna"
       },
       {
         "key": "B",
-        "text": "Boyuna - Ria - Enine - Dalmaçya - Kalanklı"
+        "text": "I: Boyuna | II: Ria | III: Enine | IV: Dalmaçya | V: Kalanklı"
       },
       {
         "key": "C",
-        "text": "Enine - Boyuna - Ria - Ria - Boyuna"
+        "text": "I: Enine | II: Boyuna | III: Ria | IV: Ria | V: Boyuna"
       },
       {
         "key": "D",
-        "text": "Boyuna - Ria - Enine - Kalanklı - Dalmaçya"
+        "text": "I: Boyuna | II: Ria | III: Enine | IV: Kalanklı | V: Dalmaçya"
       },
       {
         "key": "E",
-        "text": "Enine - Ria - Enine - Dalmaçya - Kalanklı"
+        "text": "I: Enine | II: Ria | III: Enine | IV: Dalmaçya | V: Kalanklı"
       }
     ],
     "correctAnswer": "B",
@@ -43659,29 +43659,29 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "category": "Genel Kültür - Coğrafya",
     "icon": "☀️",
     "questionNumber": 13,
-    "questionText": "Yukarıdaki Türkiye haritasında numaralandırılarak oklarla gösterilen yerel rüzgarlar aşağıdakilerden hangisinde doğru olarak verilmiştir?<br><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong><u>I</u></strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong><u>II</u></strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong><u>III</u></strong>",
+    "questionText": "Yukarıdaki Türkiye haritasında numaralandırılarak oklarla gösterilen yerel rüzgarlar aşağıdakilerden hangisinde doğru olarak verilmiştir?",
     "hasImage": true,
     "image": "assets/questions/cogr_test_17_q13_clean.png",
     "options": [
       {
         "key": "A",
-        "text": "Karayel - Günbatısı - Lodos"
+        "text": "I: Karayel | II: Günbatısı | III: Lodos"
       },
       {
         "key": "B",
-        "text": "Yıldız - Günbatısı - Kıble"
+        "text": "I: Yıldız | II: Günbatısı | III: Kıble"
       },
       {
         "key": "C",
-        "text": "Poyraz - İmbat - Samyeli"
+        "text": "I: Poyraz | II: İmbat | III: Samyeli"
       },
       {
         "key": "D",
-        "text": "Yıldız - Lodos - Keşişleme"
+        "text": "I: Yıldız | II: Lodos | III: Keşişleme"
       },
       {
         "key": "E",
-        "text": "Karayel - İmbat - Kıble"
+        "text": "I: Karayel | II: İmbat | III: Kıble"
       }
     ],
     "correctAnswer": "B",
@@ -43992,29 +43992,29 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "category": "Genel Kültür - Coğrafya",
     "icon": "🌧️",
     "questionNumber": 4,
-    "questionText": "Yukarıdaki Türkiye haritasında numaralandırılarak gösterilen yerel rüzgârlar aşağıdakilerin hangisinde doğru olarak verilmiştir?<br><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong><u>I</u></strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong><u>II</u></strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong><u>III</u></strong>",
+    "questionText": "Yukarıdaki Türkiye haritasında numaralandırılarak gösterilen yerel rüzgârlar aşağıdakilerin hangisinde doğru olarak verilmiştir?",
     "hasImage": true,
     "image": "assets/questions/cogr_test_18_1_q4_clean.png",
     "options": [
       {
         "key": "A",
-        "text": "İmbat - Kıble - Sam yeli"
+        "text": "I: İmbat | II: Kıble | III: Sam yeli"
       },
       {
         "key": "B",
-        "text": "Etezyen - Lodos - Yıldız"
+        "text": "I: Etezyen | II: Lodos | III: Yıldız"
       },
       {
         "key": "C",
-        "text": "Karayel - Sam yeli - Poyraz"
+        "text": "I: Karayel | II: Sam yeli | III: Poyraz"
       },
       {
         "key": "D",
-        "text": "Etezyen - İmbat - Sam yeli"
+        "text": "I: Etezyen | II: İmbat | III: Sam yeli"
       },
       {
         "key": "E",
-        "text": "Lodos - Kıble - Sam yeli"
+        "text": "I: Lodos | II: Kıble | III: Sam yeli"
       }
     ],
     "correctAnswer": "E",
@@ -45990,33 +45990,33 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "category": "Genel Kültür - Coğrafya",
     "icon": "⚠️",
     "questionNumber": 4,
-    "questionText": "Türkiye'de görülen doğal afetlerin etkili olduğu yerler harita üzerinde işaretli alanlarda gösterilmiştir.\n\nBuna göre aşağıdaki seçeneklerde doğal afetlerin daha fazla etkili olduğu yer eşleştirmelerinden hangisi doğrudur?",
+    "questionText": "Türkiye'de görülen doğal afetlerin etkili olduğu yerler harita üzerinde I, II, III, IV ve V numaralı alanlarda gösterilmiştir.\n\nBuna göre haritadaki numaralı alanlarda daha fazla etkili olan doğal afet eşleştirmesi aşağıdakilerden hangisinde doğru verilmiştir?",
     "hasImage": true,
     "image": "assets/questions/cogr_test_13_q4.png",
     "options": [
       {
         "key": "A",
-        "text": "Heyelan - Çığ - Erozyon - Taşkın - Orman Yangını"
+        "text": "I: Heyelan | II: Çığ | III: Erozyon | IV: Taşkın | V: Orman Yangını"
       },
       {
         "key": "B",
-        "text": "Çığ - Heyelan - Erozyon - Taşkın - Orman Yangını"
+        "text": "I: Çığ | II: Heyelan | III: Erozyon | IV: Taşkın | V: Orman Yangını"
       },
       {
         "key": "C",
-        "text": "Heyelan - Sel - Erozyon - Çığ - Taşkın"
+        "text": "I: Heyelan | II: Sel | III: Erozyon | IV: Çığ | V: Taşkın"
       },
       {
         "key": "D",
-        "text": "Çığ - Sel - Erozyon - Çığ - Heyelan"
+        "text": "I: Çığ | II: Sel | III: Erozyon | IV: Çığ | V: Heyelan"
       },
       {
         "key": "E",
-        "text": "Heyelan - Çığ - Erozyon - Taşkın - Çığ"
+        "text": "I: Heyelan | II: Çığ | III: Erozyon | IV: Taşkın | V: Çığ"
       }
     ],
     "correctAnswer": "B",
-    "explanation": "✅ <strong>Doğru Cevap: B</strong>\n\n📌 <strong>Doğal Afet Bölgeleri Eşleştirmesi:</strong>\n• <strong>Hakkari/Van (I):</strong> Çığ felaketi,\n• <strong>Doğu Karadeniz (II):</strong> Heyelan,\n• <strong>İç/Güneydoğu Anadolu (III):</strong> Erozyon,\n• <strong>Ergene/Meriç Havzası (IV):</strong> Sel ve Taşkın,\n• <strong>Ege/Akdeniz kıyı kuşağı (V):</strong> Orman yangınları ile eşleşir."
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (I: Çığ | II: Heyelan | III: Erozyon | IV: Taşkın | V: Orman Yangını)<br><br>📐 <strong>Konu & Coğrafya Koordinatı:</strong><br>Türkiye’de Doğal Afetler ve Bölgesel Dağılışı (Çığ, Heyelan, Erozyon, Sel/Taşkın ve Orman Yangınları)<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Haritada numaralandırılan beş alanın iklim, yer şekli ve bitki örtüsüne göre öne çıkan doğal afetleri sırasıyla şöyledir:<br>• <strong>I (Hakkâri / Doğu Anadolu’nun güneydoğusu):</strong> Yüksek eğim, engebe ve yoğun kar yağışı nedeniyle <strong>Çığ</strong>.<br>• <strong>II (Doğu Karadeniz):</strong> Bol yağış, dik yamaçlar ve killi toprak yapısı nedeniyle <strong>Heyelan</strong>.<br>• <strong>III (İç Anadolu — Tuz Gölü çevresi):</strong> Kurak iklim ve cılız bitki örtüsü nedeniyle <strong>Erozyon</strong>.<br>• <strong>IV (Ergene / Meriç Havzası — Trakya):</strong> Düşük eğimli yatakta kar erimesi ve sağanak yağışlarla <strong>Taşkın</strong>.<br>• <strong>V (Akdeniz kıyı kuşağı — Antalya/Muğla):</strong> Yaz kuraklığı, yüksek sıcaklık ve kızılçam ormanları nedeniyle <strong>Orman Yangını</strong>.<br><br>• <strong>A) I: Heyelan | II: Çığ | III: Erozyon | IV: Taşkın | V: Orman Yangını ❌:</strong> I (Hakkâri) ve II (Doğu Karadeniz) yer değiştirmiştir.<br>• <strong>B) I: Çığ | II: Heyelan | III: Erozyon | IV: Taşkın | V: Orman Yangını (Doğru Cevap ✔️):</strong> Beş bölgenin tamamı haritadaki Romen rakamlarıyla birebir doğrudur.<br>• <strong>C) I: Heyelan | II: Sel | III: Erozyon | IV: Çığ | V: Taşkın ❌:</strong> Meriç Havzası (IV) düz olduğu için çığ bölgesi değildir.<br>• <strong>D) I: Çığ | II: Sel | III: Erozyon | IV: Çığ | V: Heyelan ❌:</strong> IV ve V numaralı alanlar yanlış eşleştirilmiştir.<br>• <strong>E) I: Heyelan | II: Çığ | III: Erozyon | IV: Taşkın | V: Çığ ❌:</strong> I ve II ters verilmiş, Akdeniz kıyısı (V) çığ olarak hatalı gösterilmiştir.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Haritada <strong>Doğu Karadeniz = Heyelan</strong>, <strong>Hakkâri/Van = Çığ</strong>, <strong>Tuz Gölü/İç Anadolu = Erozyon</strong>, <strong>Meriç/Ergene = Taşkın</strong>, <strong>Akdeniz/Ege Kıyısı = Orman Yangını</strong>!"
   },
   {
     "id": "cogr_test_13-q5",
