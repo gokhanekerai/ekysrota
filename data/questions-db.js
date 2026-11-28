@@ -20657,27 +20657,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Yalnız I"
-      },
-      {
-        "key": "B",
-        "text": "Yalnız II"
-      },
-      {
-        "key": "C",
-        "text": "I ve II"
-      },
-      {
-        "key": "D",
         "text": "II ve III"
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "D",
         "text": "I, II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I ve II"
       }
     ],
-    "correctAnswer": "E",
-    "explanation": "Doğru Cevap: <strong>E (I, II ve III)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> İslamiyet öncesi Türk devletlerinde kağanın eşi olan <strong>Katun (Hatun)</strong> devlet yönetiminde geniş yetkilere sahipti:<br>• <strong>I.</strong> Yabancı elçilerin kabul törenlerinde kağanın yanında yer alırdı (Doğru).<br>• <strong>II.</strong> Devlet işlerinin görüşüldüğü Kurultay (Toy) toplantılarına katılıp oy kullanabilirdi (Doğru).<br>• <strong>III.</strong> Kağan seferde olduğunda veya öldüğünde küçük yaştaki tigin büyüyene kadar devlete ve kurultaya naiplik (vekillik) ederek yönetirdi (Doğru).",
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D (I, II ve III)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> İslamiyet öncesi Türk devletlerinde kağanın eşi olan <strong>Katun (Hatun)</strong> devlet yönetiminde geniş yetkilere sahipti:<br>• <strong>I.</strong> Yabancı elçilerin kabul törenlerinde kağanın yanında yer alırdı (Doğru).<br>• <strong>II.</strong> Devlet işlerinin görüşüldüğü Kurultay (Toy) toplantılarına katılıp oy kullanabilirdi (Doğru).<br>• <strong>III.</strong> Kağan seferde olduğunda veya öldüğünde küçük yaştaki tigin büyüyene kadar devlete ve kurultaya naiplik (vekillik) ederek yönetirdi (Doğru).",
     "hasImage": false,
     "image": null,
     "category": "Genel Kültür - Tarih"
@@ -20693,15 +20693,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Nizamiye Medreseleri"
-      },
-      {
-        "key": "B",
         "text": "Sahn-ı Seman Medreseleri"
       },
       {
+        "key": "B",
+        "text": "Yağıbasan Medresesi"
+      },
+      {
         "key": "C",
-        "text": "Cacabey Medresesi"
+        "text": "Nizamiye Medreseleri"
       },
       {
         "key": "D",
@@ -20709,11 +20709,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Yağıbasan Medresesi"
+        "text": "Cacabey Medresesi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Nizamiye Medreseleri)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Büyük Selçuklu Devleti döneminde Sultan Alparslan ve Melikşah'ın ünlü veziri <strong>Nizamülmülk</strong> tarafından başta Bağdat olmak üzere Nişabur, Belh ve İsfahan'da kurulan <strong>Nizamiye Medreseleri</strong>, dönemin ilk üniversitesi niteliğindedir. Temel amacı devlet memuru/kadı yetiştirmek ve Batınilik/Şiilik faaliyetlerine karşı Sünni İslam düşüncesini ilmî olarak savunmaktır.<br>• <strong>Sahn-ı Seman (B):</strong> Fatih Sultan Mehmet'in İstanbul'da kurduğu Osmanlı medresesidir.<br>• <strong>Yağıbasan (E):</strong> Danişmentlilerin Tokat Niksar'da kurduğu Anadolu'nun ilk medresesidir.<br>• <strong>Cacabey (C) ve Karatay (D):</strong> Anadolu Selçuklu dönemi medreseleridir.",
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C (Nizamiye Medreseleri)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Büyük Selçuklu Devleti döneminde Sultan Alparslan ve Melikşah'ın ünlü veziri <strong>Nizamülmülk</strong> tarafından başta Bağdat olmak üzere Nişabur, Belh ve İsfahan'da kurulan <strong>Nizamiye Medreseleri</strong>, dönemin ilk üniversitesi niteliğindedir. Temel amacı devlet memuru/kadı yetiştirmek ve Batınilik/Şiilik faaliyetlerine karşı Sünni İslam düşüncesini ilmî olarak savunmaktır.<br>• <strong>Sahn-ı Seman (A):</strong> Fatih Sultan Mehmet'in İstanbul'da kurduğu Osmanlı medresesidir.<br>• <strong>Yağıbasan (B):</strong> Danişmentlilerin Tokat Niksar'da kurduğu Anadolu'nun ilk medresesidir.<br>• <strong>Cacabey (E) ve Karatay (D):</strong> Anadolu Selçuklu dönemi medreseleridir.",
     "hasImage": false,
     "image": null,
     "category": "Genel Kültür - Tarih"
@@ -20729,7 +20729,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Şehzade Mektebi"
+        "text": "Hendesehâne"
       },
       {
         "key": "B",
@@ -20737,19 +20737,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Hendesehâne"
-      },
-      {
-        "key": "D",
         "text": "Mekteb-i Mülkiye"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Darülmuallimin"
+      },
+      {
+        "key": "E",
+        "text": "Şehzade Mektebi"
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B (Enderun Mektebi)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Osmanlı Devleti'nde devşirme sistemiyle alınan zeki ve yetenekli çocukların Acemi Ocağı eğitiminden sonra sarayda üst düzey mülki ve askerî yönetici (sadrazam, vezir, sancakbeyi) ve sanatkâr olarak yetiştirildiği saray okulu <strong>Enderun Mektebi</strong>'dir. II. Murad döneminde Edirne Sarayı'nda temeli atılmış, Fatih Sultan Mehmet döneminde Topkapı Sarayı'nda kurumsallaşmıştır.<br>• <strong>Şehzade Mektebi (A):</strong> Şehzadelerin ilköğretim gördüğü saray okuludur.<br>• <strong>Hendesehâne (C):</strong> I. Mahmut döneminde açılan ilk Batı tarzı askerî teknik okuldur.<br>• <strong>Mekteb-i Mülkiye (D):</strong> 1859'da Abdülmecid döneminde sivil memur yetiştirmek için açılmıştır.<br>• <strong>Darülmuallimin (E):</strong> 1848'de açılan ilk erkek öğretmen okuludur.",
+    "explanation": "Doğru Cevap: <strong>B (Enderun Mektebi)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Osmanlı Devleti'nde devşirme sistemiyle alınan zeki ve yetenekli çocukların Acemi Ocağı eğitiminden sonra sarayda üst düzey mülki ve askerî yönetici (sadrazam, vezir, sancakbeyi) ve sanatkâr olarak yetiştirildiği saray okulu <strong>Enderun Mektebi</strong>'dir. II. Murad döneminde Edirne Sarayı'nda temeli atılmış, Fatih Sultan Mehmet döneminde Topkapı Sarayı'nda kurumsallaşmıştır.<br>• <strong>Şehzade Mektebi (E):</strong> Şehzadelerin ilköğretim gördüğü saray okuludur.<br>• <strong>Hendesehâne (A):</strong> I. Mahmut döneminde açılan ilk Batı tarzı askerî teknik okuldur.<br>• <strong>Mekteb-i Mülkiye (C):</strong> 1859'da Abdülmecid döneminde sivil memur yetiştirmek için açılmıştır.<br>• <strong>Darülmuallimin (D):</strong> 1848'de açılan ilk erkek öğretmen okuludur.",
     "hasImage": false,
     "image": null,
     "category": "Genel Kültür - Tarih"
@@ -20765,11 +20765,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Vakıf Arazi"
+        "text": "Mukataa Arazi"
       },
       {
         "key": "B",
-        "text": "Mukataa Arazi"
+        "text": "Ocaklık Arazi"
       },
       {
         "key": "C",
@@ -20777,15 +20777,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Ocaklık Arazi"
+        "text": "Vakıf Arazi"
       },
       {
         "key": "E",
         "text": "Paşmaklık Arazi"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B (Mukataa Arazi)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Osmanlı toprak düzeninde mirî arazinin bölümlerinden:<br>• <strong>Mukataa Arazi (B):</strong> Gelirleri hiçbir görevliye dirlik olarak verilmeyip doğrudan devlet hazinesine (Hazine-i Âmire) aktarılan ve vergileri <strong>iltizam usulüyle (açık artırma/ihale ile mültezimlere verilerek)</strong> toplanan arazilerdir.<br>• <strong>Vakıf (A):</strong> Geliri hayır ve sosyal kurumlara ayrılan arazidir.<br>• <strong>Yurtluk (C) ve Ocaklık (D):</strong> Geliri sınır boylarındaki beylere ve kale muhafızlarına/tersane giderlerine ayrılan arazidir.<br>• <strong>Paşmaklık (E):</strong> Geliri padişahın annesi, eşleri ve kızlarına ayrılan arazidir.",
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A (Mukataa Arazi)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Osmanlı toprak düzeninde mirî arazinin bölümlerinden:<br>• <strong>Mukataa Arazi (A):</strong> Gelirleri hiçbir görevliye dirlik olarak verilmeyip doğrudan devlet hazinesine (Hazine-i Âmire) aktarılan ve vergileri <strong>iltizam usulüyle (açık artırma/ihale ile mültezimlere verilerek)</strong> toplanan arazilerdir.<br>• <strong>Vakıf (D):</strong> Geliri hayır ve sosyal kurumlara ayrılan arazidir.<br>• <strong>Yurtluk (C) ve Ocaklık (B):</strong> Geliri sınır boylarındaki beylere ve kale muhafızlarına/tersane giderlerine ayrılan arazidir.<br>• <strong>Paşmaklık (E):</strong> Geliri padişahın annesi, eşleri ve kızlarına ayrılan arazidir.",
     "hasImage": false,
     "image": null,
     "category": "Genel Kültür - Tarih"
@@ -20801,11 +20801,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Padişahın ilk kez halk tarafından seçilmesi"
+        "text": "Tüm dirlik sisteminin kaldırılması"
       },
       {
         "key": "B",
-        "text": "Padişahın kendi yetkilerini sınırlandırarak kanun üstünlüğünü (hukukun üstünlüğü) resmen kabul etmesi"
+        "text": "Padişahın ilk kez halk tarafından seçilmesi"
       },
       {
         "key": "C",
@@ -20813,15 +20813,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Çok partili parlamenter sisteme geçilmesi"
+        "text": "Padişahın kendi yetkilerini sınırlandırarak kanun üstünlüğünü (hukukun üstünlüğü) resmen kabul etmesi"
       },
       {
         "key": "E",
-        "text": "Tüm dirlik sisteminin kaldırılması"
+        "text": "Çok partili parlamenter sisteme geçilmesi"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Padişahın kendi yetkilerini sınırlandırarak kanun üstünlüğünü (hukukun üstünlüğü) resmen kabul etmesi)",
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Padişahın kendi yetkilerini sınırlandırarak kanun üstünlüğünü (hukukun üstünlüğü) resmen kabul etmesi)",
     "hasImage": false,
     "image": null,
     "category": "Genel Kültür - Tarih"
@@ -20877,23 +20877,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Garig"
-      },
-      {
-        "key": "C",
         "text": "Psödömaki"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Antropojen Bozkır"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Tundra"
+      },
+      {
+        "key": "E",
+        "text": "Garig"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Maki)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Türkiye'de Akdeniz iklim kuşağının asli (klimaks) bitki örtüsü <strong>kızılçam ormanlarıdır</strong>. Kızılçam ormanlarının insanlar tarafından tahrip edilmesiyle ortaya çıkan, yaz kuraklığına dayanıklı, kısa boylu, cilalı/sert yapraklı ve her mevsim yeşil kalan çalı topluluğuna <strong>Maki</strong> (zeytin, defne, mersin, zakkum, keçiboynuzu, kocayemiş) denir.<br>• <strong>Garig / Frigana (B):</strong> Makilerin tahrip edilmesiyle oluşan dikenli küçük çalılardır (lavanta, kekik, süpürge çalısı).<br>• <strong>Psödömaki (C):</strong> Karadeniz kıyılarında ormanların tahribiyle oluşan yalancı makidir (fındık, şimşir, muşmula).<br>• <strong>Antropojen Bozkır (D):</strong> İç bölgelerde kurakçıl ormanların tahribiyle oluşan bozkırdır.",
+    "explanation": "Doğru Cevap: <strong>A (Maki)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Türkiye'de Akdeniz iklim kuşağının asli (klimaks) bitki örtüsü <strong>kızılçam ormanlarıdır</strong>. Kızılçam ormanlarının insanlar tarafından tahrip edilmesiyle ortaya çıkan, yaz kuraklığına dayanıklı, kısa boylu, cilalı/sert yapraklı ve her mevsim yeşil kalan çalı topluluğuna <strong>Maki</strong> (zeytin, defne, mersin, zakkum, keçiboynuzu, kocayemiş) denir.<br>• <strong>Garig / Frigana (E):</strong> Makilerin tahrip edilmesiyle oluşan dikenli küçük çalılardır (lavanta, kekik, süpürge çalısı).<br>• <strong>Psödömaki (B):</strong> Karadeniz kıyılarında ormanların tahribiyle oluşan yalancı makidir (fındık, şimşir, muşmula).<br>• <strong>Antropojen Bozkır (C):</strong> İç bölgelerde kurakçıl ormanların tahribiyle oluşan bozkırdır.",
     "hasImage": false,
     "image": null,
     "category": "Genel Kültür - Coğrafya"
@@ -20909,27 +20909,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Toplu Yerleşme"
-      },
-      {
-        "key": "B",
-        "text": "Dağınık Yerleşme"
-      },
-      {
-        "key": "C",
-        "text": "Çizgisel Yerleşme"
-      },
-      {
-        "key": "D",
         "text": "Dairesel Yerleşme"
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "Çizgisel Yerleşme"
+      },
+      {
+        "key": "C",
+        "text": "Toplu Yerleşme"
+      },
+      {
+        "key": "D",
         "text": "Dönemsel Yerleşme"
+      },
+      {
+        "key": "E",
+        "text": "Dağınık Yerleşme"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B (Dağınık Yerleşme)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Türkiye'de kırsal yerleşme dokusunu belirleyen iki temel etken <strong>arazinin engebe durumu</strong> ve <strong>su kaynaklarının bolluğudur</strong>:<br>• <strong>Dağınık Yerleşme (B):</strong> Arazinin dağlık ve engebeli, tarım alanlarının parçalı ve küçük, su kaynaklarının ise bol olduğu <strong>Doğu ve Batı Karadeniz</strong> kıyılarında evlerin birbirinden uzak kurulduğu yerleşme tipidir.<br>• <strong>Toplu Yerleşme (A):</strong> Düz arazilerin geniş, su kaynaklarının kısıtlı olduğu İç Anadolu ve Güneydoğu Anadolu'da evlerin su başında toplandığı yerleşme tipidir.",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E (Dağınık Yerleşme)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Türkiye'de kırsal yerleşme dokusunu belirleyen iki temel etken <strong>arazinin engebe durumu</strong> ve <strong>su kaynaklarının bolluğudur</strong>:<br>• <strong>Dağınık Yerleşme (E):</strong> Arazinin dağlık ve engebeli, tarım alanlarının parçalı ve küçük, su kaynaklarının ise bol olduğu <strong>Doğu ve Batı Karadeniz</strong> kıyılarında evlerin birbirinden uzak kurulduğu yerleşme tipidir.<br>• <strong>Toplu Yerleşme (C):</strong> Düz arazilerin geniş, su kaynaklarının kısıtlı olduğu İç Anadolu ve Güneydoğu Anadolu'da evlerin su başında toplandığı yerleşme tipidir.",
     "hasImage": false,
     "image": null,
     "category": "Genel Kültür - Coğrafya"
@@ -20945,27 +20945,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Boksit (Alüminyum) — Seydişehir (Konya)"
+        "text": "Demir — Batman"
       },
       {
         "key": "B",
-        "text": "Bakır — Murgul (Artvin)"
-      },
-      {
-        "key": "C",
-        "text": "Krom — Guleman (Elazığ)"
-      },
-      {
-        "key": "D",
         "text": "Bor Mineralleri — Seyitgazi (Eskişehir)"
       },
       {
+        "key": "C",
+        "text": "Boksit (Alüminyum) — Seydişehir (Konya)"
+      },
+      {
+        "key": "D",
+        "text": "Bakır — Murgul (Artvin)"
+      },
+      {
         "key": "E",
-        "text": "Demir — Batman"
+        "text": "Krom — Guleman (Elazığ)"
       }
     ],
-    "correctAnswer": "E",
-    "explanation": "Doğru Cevap: <strong>E (Demir — Batman)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Türkiye'de maden yatakları eşleştirmelerinde:<br>• <strong>Demir (E):</strong> Başlıca <strong>Sivas (Divriği) ve Malatya (Hekimhan - Hasançelebi)</strong>'de çıkarılır. <strong>Batman (Raman, Garzan)</strong> ise demir değil, Türkiye'de <strong>petrol</strong> çıkarımı ve rafinerisi ile öne çıkan ilimizdir.<br>• Diğer seçeneklerdeki <strong>Boksit — Konya Seydişehir (A)</strong>, <strong>Bakır — Artvin Murgul (B)</strong>, <strong>Krom — Elazığ Guleman (C)</strong> ve <strong>Bor — Eskişehir Seyitgazi/Kırka (D)</strong> eşleştirmeleri tamamen doğrudur.",
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A (Demir — Batman)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Türkiye'de maden yatakları eşleştirmelerinde:<br>• <strong>Demir (A):</strong> Başlıca <strong>Sivas (Divriği) ve Malatya (Hekimhan - Hasançelebi)</strong>'de çıkarılır. <strong>Batman (Raman, Garzan)</strong> ise demir değil, Türkiye'de <strong>petrol</strong> çıkarımı ve rafinerisi ile öne çıkan ilimizdir.<br>• Diğer seçeneklerdeki <strong>Boksit — Konya Seydişehir (C)</strong>, <strong>Bakır — Artvin Murgul (D)</strong>, <strong>Krom — Elazığ Guleman (E)</strong> ve <strong>Bor — Eskişehir Seyitgazi/Kırka (B)</strong> eşleştirmeleri tamamen doğrudur.",
     "hasImage": false,
     "image": null,
     "category": "Genel Kültür - Coğrafya"
@@ -20981,27 +20981,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kastamonu — Çankırı"
-      },
-      {
-        "key": "B",
         "text": "Trabzon — Gümüşhane"
       },
       {
-        "key": "C",
-        "text": "Rize — Erzurum"
+        "key": "B",
+        "text": "Sinop — Kastamonu"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Samsun — Amasya"
       },
       {
+        "key": "D",
+        "text": "Rize — Erzurum"
+      },
+      {
         "key": "E",
-        "text": "Sinop — Kastamonu"
+        "text": "Kastamonu — Çankırı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Kastamonu — Çankırı)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Batı Karadeniz'i İç Anadolu'ya bağlayan Ilgaz Dağları üzerinde inşa edilen <strong>Ilgaz 15 Temmuz İstiklal Tüneli</strong>, <strong>Kastamonu ile Çankırı</strong> illeri arasında yer almaktadır.<br>• <strong>Trabzon — Gümüşhane (B):</strong> Zigana Tüneli.<br>• <strong>Rize — Erzurum (C):</strong> Ovit Tüneli.<br>• <strong>Artvin Hopa — Borçka:</strong> Cankurtaran Tüneli.",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E (Kastamonu — Çankırı)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Batı Karadeniz'i İç Anadolu'ya bağlayan Ilgaz Dağları üzerinde inşa edilen <strong>Ilgaz 15 Temmuz İstiklal Tüneli</strong>, <strong>Kastamonu ile Çankırı</strong> illeri arasında yer almaktadır.<br>• <strong>Trabzon — Gümüşhane (A):</strong> Zigana Tüneli.<br>• <strong>Rize — Erzurum (D):</strong> Ovit Tüneli.<br>• <strong>Artvin Hopa — Borçka:</strong> Cankurtaran Tüneli.",
     "hasImage": false,
     "image": null,
     "category": "Genel Kültür - Coğrafya"
@@ -21017,15 +21017,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Yazılı olması"
+        "text": "Toplumda düzeni sağlaması"
       },
       {
         "key": "B",
-        "text": "Devlet gücüyle desteklenmiş maddi yaptırımlı (müeyyideli) olması"
+        "text": "Kişiden kişiye değişmemesi"
       },
       {
         "key": "C",
-        "text": "Toplumda düzeni sağlaması"
+        "text": "Devlet gücüyle desteklenmiş maddi yaptırımlı (müeyyideli) olması"
       },
       {
         "key": "D",
@@ -21033,11 +21033,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Kişiden kişiye değişmemesi"
+        "text": "Yazılı olması"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Devlet gücüyle desteklenmiş maddi yaptırımlı (müeyyideli) olması)",
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Devlet gücüyle desteklenmiş maddi yaptırımlı (müeyyideli) olması)",
     "hasImage": false,
     "image": null,
     "category": "Genel Kültür - Yurttaşlık"
@@ -21053,27 +21053,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Cumhurbaşkanı"
-      },
-      {
-        "key": "B",
-        "text": "Milletvekilleri"
-      },
-      {
-        "key": "C",
-        "text": "Bakanlar Kurulu"
-      },
-      {
-        "key": "D",
         "text": "Danıştay"
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "Bakanlar Kurulu"
+      },
+      {
+        "key": "C",
+        "text": "Cumhurbaşkanı"
+      },
+      {
+        "key": "D",
         "text": "Yüksek Seçim Kurulu"
+      },
+      {
+        "key": "E",
+        "text": "Milletvekilleri"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B (Milletvekilleri)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 88. maddesine göre (2017 Anayasa değişikliği sonrasında): <strong>Kanun teklif etmeye yalnız milletvekilleri yetkilidir.</strong><br>⚠️ <strong>Önemli Sınav Tuzağı:</strong> 2017 değişikliği ile Bakanlar Kurulu ve 'kanun tasarısı' kavramı kaldırılmıştır. Tek istisna olarak <strong>Bütçe ve Kesinhesap Kanun Tekliflerini</strong> TBMM'ye sunma yetkisi <strong>Cumhurbaşkanına</strong> aittir.",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E (Milletvekilleri)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 88. maddesine göre (2017 Anayasa değişikliği sonrasında): <strong>Kanun teklif etmeye yalnız milletvekilleri yetkilidir.</strong><br>⚠️ <strong>Önemli Sınav Tuzağı:</strong> 2017 değişikliği ile Bakanlar Kurulu ve 'kanun tasarısı' kavramı kaldırılmıştır. Tek istisna olarak <strong>Bütçe ve Kesinhesap Kanun Tekliflerini</strong> TBMM'ye sunma yetkisi <strong>Cumhurbaşkanına</strong> aittir.",
     "hasImage": false,
     "image": null,
     "category": "Genel Kültür - Yurttaşlık"
@@ -21089,27 +21089,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "13 üye — 2 daire"
+        "text": "11 üye — 3 daire"
       },
       {
         "key": "B",
-        "text": "15 üye — 3 daire"
+        "text": "13 üye — 2 daire"
       },
       {
         "key": "C",
-        "text": "12 üye — 2 daire"
+        "text": "15 üye — 3 daire"
       },
       {
         "key": "D",
-        "text": "17 üye — 2 daire"
+        "text": "12 üye — 2 daire"
       },
       {
         "key": "E",
-        "text": "11 üye — 3 daire"
+        "text": "17 üye — 2 daire"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (13 üye — 2 daire)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 159. maddesine (2017 değişikliği) göre <strong>Hâkimler ve Savcılar Kurulu (HSK)</strong>:<br>• <strong>13 üyeden</strong> oluşur ve <strong>2 daire</strong> halinde çalışır.<br>• Kurulun Başkanı <strong>Adalet Bakanıdır</strong>; Adalet Bakanlığı Müsteşarı (Bakan Yardımcısı) kurulun doğal üyesidir.<br>• Kalan 11 üyenin <strong>4'ünü Cumhurbaşkanı</strong>, <strong>7'sini TBMM</strong>4 yıl için seçer (süresi biten üye bir kez daha seçilebilir).",
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B (13 üye — 2 daire)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 159. maddesine (2017 değişikliği) göre <strong>Hâkimler ve Savcılar Kurulu (HSK)</strong>:<br>• <strong>13 üyeden</strong> oluşur ve <strong>2 daire</strong> halinde çalışır.<br>• Kurulun Başkanı <strong>Adalet Bakanıdır</strong>; Adalet Bakanlığı Müsteşarı (Bakan Yardımcısı) kurulun doğal üyesidir.<br>• Kalan 11 üyenin <strong>4'ünü Cumhurbaşkanı</strong>, <strong>7'sini TBMM</strong>4 yıl için seçer (süresi biten üye bir kez daha seçilebilir).",
     "hasImage": false,
     "image": null,
     "category": "Genel Kültür - Yurttaşlık"
@@ -21129,23 +21129,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Anayasa Mahkemesi (Sayıştay yardımıyla) — Anayasa Mahkemesi"
+        "text": "Maliye Bakanlığı — Yargıtay Cumhuriyet Başsavcılığı"
       },
       {
         "key": "C",
-        "text": "Danıştay — Yargıtay Ceza Genel Kurulu"
-      },
-      {
-        "key": "D",
         "text": "Yüksek Seçim Kurulu — Anayasa Mahkemesi"
       },
       {
+        "key": "D",
+        "text": "Danıştay — Yargıtay Ceza Genel Kurulu"
+      },
+      {
         "key": "E",
-        "text": "Maliye Bakanlığı — Yargıtay Cumhuriyet Başsavcılığı"
+        "text": "Anayasa Mahkemesi (Sayıştay yardımıyla) — Anayasa Mahkemesi"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Anayasa Mahkemesi (Sayıştay yardımıyla) — Anayasa Mahkemesi)",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Anayasa Mahkemesi (Sayıştay yardımıyla) — Anayasa Mahkemesi)",
     "hasImage": false,
     "image": null,
     "category": "Genel Kültür - Yurttaşlık"
@@ -21161,15 +21161,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "İnegöl"
+        "text": "Nilüfer"
       },
       {
         "key": "B",
-        "text": "Gemlik"
+        "text": "Mudanya"
       },
       {
         "key": "C",
-        "text": "Nilüfer"
+        "text": "Gemlik"
       },
       {
         "key": "D",
@@ -21177,11 +21177,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Mudanya"
+        "text": "İnegöl"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Gemlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Türkiye'nin ilk yerli elektrikli otomobili Togg'un seri üretiminin yapıldığı Togg Teknoloji Kampüsü, Bursa'nın <strong>Gemlik</strong> ilçesinde 29 Ekim 2022'de açılmıştır.<br><br>• <strong>Gemlik (Doğru Cevap ✔️):</strong> Togg Teknoloji Kampüsü'nün bulunduğu Bursa ilçesidir.<br>• <strong>İnegöl ❌:</strong> Mobilya ve köfte/sanayi ile öne çıkan Bursa ilçesidir; Togg tesisi burada değildir.<br>• <strong>Nilüfer / Osmangazi ❌:</strong> Bursa'nın merkez ilçeleridir.<br>• <strong>Mudanya ❌:</strong> Bursa'nın Marmara kıyısındaki tarihî (Mudanya Mütarekesi) ilçesidir.",
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Gemlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Türkiye'nin ilk yerli elektrikli otomobili Togg'un seri üretiminin yapıldığı Togg Teknoloji Kampüsü, Bursa'nın <strong>Gemlik</strong> ilçesinde 29 Ekim 2022'de açılmıştır.<br><br>• <strong>Gemlik (Doğru Cevap ✔️):</strong> Togg Teknoloji Kampüsü'nün bulunduğu Bursa ilçesidir.<br>• <strong>İnegöl ❌:</strong> Mobilya ve köfte/sanayi ile öne çıkan Bursa ilçesidir; Togg tesisi burada değildir.<br>• <strong>Nilüfer / Osmangazi ❌:</strong> Bursa'nın merkez ilçeleridir.<br>• <strong>Mudanya ❌:</strong> Bursa'nın Marmara kıyısındaki tarihî (Mudanya Mütarekesi) ilçesidir.",
     "hasImage": false,
     "image": null,
     "category": "Genel Kültür - Güncel"
@@ -21197,27 +21197,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "2021"
+        "text": "2024"
       },
       {
         "key": "B",
-        "text": "2022"
-      },
-      {
-        "key": "C",
         "text": "2023"
       },
       {
+        "key": "C",
+        "text": "2022"
+      },
+      {
         "key": "D",
-        "text": "2024"
+        "text": "2021"
       },
       {
         "key": "E",
         "text": "2025"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "Doğru Cevap: <strong>C</strong> (2023)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1273 yılında vefat eden Mevlânâ Celâleddîn-i Rûmî'nin vefatının 750. yıl dönümü olan <strong>2023</strong> yılı, Cumhurbaşkanlığı Genelgesi ile Türkiye'de 'Mevlânâ Yılı' ilan edilmiştir.<br><br>• <strong>2023 (Doğru Cevap ✔️):</strong> 1273 + 750 = 2023 yılıdır.<br>• <strong>2021 ❌:</strong> Yunus Emre ve Türkçe Yılı / Hacı Bektaş Veli / Ahi Evran Yılı olarak kutlanmıştır.<br>• <strong>2022 ❌:</strong> Süleyman Çelebi'nin vefatının 600. yılı olarak anılmıştır.<br>• <strong>2024 / 2025 ❌:</strong> 750. yıl dönümüne karşılık gelmez (2025 Aile Yılı ilan edilmiştir).",
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (2023)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1273 yılında vefat eden Mevlânâ Celâleddîn-i Rûmî'nin vefatının 750. yıl dönümü olan <strong>2023</strong> yılı, Cumhurbaşkanlığı Genelgesi ile Türkiye'de 'Mevlânâ Yılı' ilan edilmiştir.<br><br>• <strong>2023 (Doğru Cevap ✔️):</strong> 1273 + 750 = 2023 yılıdır.<br>• <strong>2021 ❌:</strong> Yunus Emre ve Türkçe Yılı / Hacı Bektaş Veli / Ahi Evran Yılı olarak kutlanmıştır.<br>• <strong>2022 ❌:</strong> Süleyman Çelebi'nin vefatının 600. yılı olarak anılmıştır.<br>• <strong>2024 / 2025 ❌:</strong> 750. yıl dönümüne karşılık gelmez (2025 Aile Yılı ilan edilmiştir).",
     "hasImage": false,
     "image": null,
     "category": "Genel Kültür - Güncel"
@@ -21233,27 +21233,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Erzurum"
-      },
-      {
-        "key": "B",
-        "text": "Van"
-      },
-      {
-        "key": "C",
-        "text": "Diyarbakır"
-      },
-      {
-        "key": "D",
         "text": "Trabzon"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Sivas"
+      },
+      {
+        "key": "C",
+        "text": "Erzurum"
+      },
+      {
+        "key": "D",
+        "text": "Van"
+      },
+      {
+        "key": "E",
+        "text": "Diyarbakır"
       }
     ],
-    "correctAnswer": "D",
-    "explanation": "Doğru Cevap: <strong>D</strong> (Trabzon)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Mondros Ateşkes Antlaşması'nın 24. maddesinde geçen <strong>Vilâyât-ı Sitte (Altı Doğu İli)</strong> şunlardır: <strong>B</strong>itlis, <strong>E</strong>rzurum, <strong>S</strong>ivas, <strong>D</strong>iyarbakır, <strong>E</strong>lazığ (Harput/Mamuretülaziz), <strong>V</strong>an (<strong>BESDEV</strong>).<br><br>• <strong>Trabzon (Doğru Cevap ✔️):</strong> Doğu Karadeniz'de yer alır; Vilâyât-ı Sitte içinde sayılan altı ilden biri değildir.<br>• <strong>Erzurum / Van / Diyarbakır / Sivas ❌:</strong> Tamamı Mondros m. 24'teki altı il arasında yer alır.",
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A</strong> (Trabzon)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Mondros Ateşkes Antlaşması'nın 24. maddesinde geçen <strong>Vilâyât-ı Sitte (Altı Doğu İli)</strong> şunlardır: <strong>B</strong>itlis, <strong>E</strong>rzurum, <strong>S</strong>ivas, <strong>D</strong>iyarbakır, <strong>E</strong>lazığ (Harput/Mamuretülaziz), <strong>V</strong>an (<strong>BESDEV</strong>).<br><br>• <strong>Trabzon (Doğru Cevap ✔️):</strong> Doğu Karadeniz'de yer alır; Vilâyât-ı Sitte içinde sayılan altı ilden biri değildir.<br>• <strong>Erzurum / Van / Diyarbakır / Sivas ❌:</strong> Tamamı Mondros m. 24'teki altı il arasında yer alır.",
     "hasImage": false,
     "image": null,
     "category": "İnkılap Tarihi"
@@ -21273,23 +21273,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Hem vatanın bağımsızlığını sağlamak hem de millet egemenliğine dayalı bir yönetim kurmak"
-      },
-      {
-        "key": "C",
-        "text": "İstanbul Hükûmeti ile koşulsuz uzlaşmak"
-      },
-      {
-        "key": "D",
         "text": "Yalnızca Doğu Anadolu'yu kurtarmak"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Saltanat şurasını genişletmek"
+      },
+      {
+        "key": "D",
+        "text": "Hem vatanın bağımsızlığını sağlamak hem de millet egemenliğine dayalı bir yönetim kurmak"
+      },
+      {
+        "key": "E",
+        "text": "İstanbul Hükûmeti ile koşulsuz uzlaşmak"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Hem vatanın bağımsızlığını sağlamak hem de millet egemenliğine dayalı bir yönetim kurmak)",
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Hem vatanın bağımsızlığını sağlamak hem de millet egemenliğine dayalı bir yönetim kurmak)",
     "hasImage": false,
     "image": null,
     "category": "İnkılap Tarihi"
@@ -21305,15 +21305,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti"
+        "text": "Milli Kongre Cemiyeti"
       },
       {
         "key": "B",
-        "text": "Kilikyalılar Cemiyeti"
+        "text": "Temsil Heyeti İcra Vekilleri"
       },
       {
         "key": "C",
-        "text": "Milli Kongre Cemiyeti"
+        "text": "Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti"
       },
       {
         "key": "D",
@@ -21321,11 +21321,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Temsil Heyeti İcra Vekilleri"
+        "text": "Kilikyalılar Cemiyeti"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>4–11 Eylül 1919 tarihleri arasında toplanan <strong>Sivas Kongresi</strong>nde, bölgesel kurtuluş amaçlı tüm millî cemiyetler <strong>Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti (ARMHC)</strong> adı altında tek çatı altında birleştirilmiştir.<br><br>• <strong>Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti (Doğru Cevap ✔️):</strong> Millî Mücadele'yi tek merkezden yönetmek üzere Sivas Kongresi'nde kurulmuştur.<br>• <strong>Kilikyalılar Cemiyeti ❌:</strong> Çukurova (Adana) bölgesini savunmak için kurulmuş bölgesel cemiyettir.<br>• <strong>Milli Kongre Cemiyeti ❌:</strong> Basın-yayın yoluyla haklı davamızı dünyaya duyurmak için İstanbul'da kurulmuştur.<br>• <strong>Karakol Cemiyeti ❌:</strong> İstanbul'dan Anadolu'ya silah ve subay kaçıran gizli teşkilattır.<br>• <strong>Temsil Heyeti İcra Vekilleri ❌:</strong> Kongre sonrası yürütme organı/hükûmet yapısıdır, cemiyet adı değildir.",
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>4–11 Eylül 1919 tarihleri arasında toplanan <strong>Sivas Kongresi</strong>nde, bölgesel kurtuluş amaçlı tüm millî cemiyetler <strong>Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti (ARMHC)</strong> adı altında tek çatı altında birleştirilmiştir.<br><br>• <strong>Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti (Doğru Cevap ✔️):</strong> Millî Mücadele'yi tek merkezden yönetmek üzere Sivas Kongresi'nde kurulmuştur.<br>• <strong>Kilikyalılar Cemiyeti ❌:</strong> Çukurova (Adana) bölgesini savunmak için kurulmuş bölgesel cemiyettir.<br>• <strong>Milli Kongre Cemiyeti ❌:</strong> Basın-yayın yoluyla haklı davamızı dünyaya duyurmak için İstanbul'da kurulmuştur.<br>• <strong>Karakol Cemiyeti ❌:</strong> İstanbul'dan Anadolu'ya silah ve subay kaçıran gizli teşkilattır.<br>• <strong>Temsil Heyeti İcra Vekilleri ❌:</strong> Kongre sonrası yürütme organı/hükûmet yapısıdır, cemiyet adı değildir.",
     "hasImage": false,
     "image": null,
     "category": "İnkılap Tarihi"
@@ -21341,27 +21341,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Moskova Antlaşması"
+        "text": "Brest-Litovsk Antlaşması"
       },
       {
         "key": "B",
-        "text": "Kars Antlaşması"
-      },
-      {
-        "key": "C",
         "text": "Gümrü Antlaşması"
       },
       {
+        "key": "C",
+        "text": "Kars Antlaşması"
+      },
+      {
         "key": "D",
-        "text": "Brest-Litovsk Antlaşması"
+        "text": "Moskova Antlaşması"
       },
       {
         "key": "E",
         "text": "Ankara Antlaşması"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "Doğru Cevap: <strong>C</strong> (Gümrü Antlaşması)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Kâzım Karabekir Paşa komutasındaki 15. Kolordu'nun Doğu Cephesi'nde Ermenilere karşı kazandığı zafer sonrasında 3 Aralık 1920'de imzalanan <strong>Gümrü Antlaşması</strong>, TBMM'nin uluslararası alandaki <strong>ilk askerî ve siyasi başarısıdır</strong>.<br><br>• <strong>Gümrü Antlaşması (Doğru Cevap ✔️):</strong> TBMM'yi tanıyan ilk devlet Ermenistan olmuş, Sevr Antlaşması'nın geçersizliği ilk kez kabul ettirilmiştir.<br>• <strong>Moskova Antlaşması ❌:</strong> I. İnönü Zaferi sonrası 16 Mart 1921'de Sovyet Rusya ile imzalanmıştır.<br>• <strong>Kars Antlaşması ❌:</strong> Sakarya Zaferi sonrası 13 Ekim 1921'de Kafkas cumhuriyetleriyle imzalanıp doğu sınırını kesinleştirmiştir.<br>• <strong>Brest-Litovsk Antlaşması ❌:</strong> I. Dünya Savaşı sırasında (1918) Osmanlı Devleti ile Sovyet Rusya arasında imzalanmıştır.<br>• <strong>Ankara Antlaşması ❌:</strong> 1921'de Fransa ile Güney Cephesi'ni kapatan (veya 1926'da İngiltere ile) antlaşmadır.",
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Gümrü Antlaşması)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Kâzım Karabekir Paşa komutasındaki 15. Kolordu'nun Doğu Cephesi'nde Ermenilere karşı kazandığı zafer sonrasında 3 Aralık 1920'de imzalanan <strong>Gümrü Antlaşması</strong>, TBMM'nin uluslararası alandaki <strong>ilk askerî ve siyasi başarısıdır</strong>.<br><br>• <strong>Gümrü Antlaşması (Doğru Cevap ✔️):</strong> TBMM'yi tanıyan ilk devlet Ermenistan olmuş, Sevr Antlaşması'nın geçersizliği ilk kez kabul ettirilmiştir.<br>• <strong>Moskova Antlaşması ❌:</strong> I. İnönü Zaferi sonrası 16 Mart 1921'de Sovyet Rusya ile imzalanmıştır.<br>• <strong>Kars Antlaşması ❌:</strong> Sakarya Zaferi sonrası 13 Ekim 1921'de Kafkas cumhuriyetleriyle imzalanıp doğu sınırını kesinleştirmiştir.<br>• <strong>Brest-Litovsk Antlaşması ❌:</strong> I. Dünya Savaşı sırasında (1918) Osmanlı Devleti ile Sovyet Rusya arasında imzalanmıştır.<br>• <strong>Ankara Antlaşması ❌:</strong> 1921'de Fransa ile Güney Cephesi'ni kapatan (veya 1926'da İngiltere ile) antlaşmadır.",
     "hasImage": false,
     "image": null,
     "category": "İnkılap Tarihi"
@@ -21377,11 +21377,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Hıyanet-i Vataniye Kanunu"
+        "text": "Men-i Müskirat Kanunu"
       },
       {
         "key": "B",
-        "text": "Tekâlif-i Milliye Emirleri"
+        "text": "Hıyanet-i Vataniye Kanunu"
       },
       {
         "key": "C",
@@ -21389,15 +21389,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Firariler Kanunu"
+        "text": "Tekâlif-i Milliye Emirleri"
       },
       {
         "key": "E",
-        "text": "Men-i Müskirat Kanunu"
+        "text": "Firariler Kanunu"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Tekâlif-i Milliye Emirleri)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Kütahya-Eskişehir Muharebeleri sonrası TBMM'den Başkomutanlık yetkisini alan Mustafa Kemal Paşa, Sakarya Meydan Muharebesi öncesinde ordunun acil ihtiyaçlarını halkın desteğiyle karşılamak için 7–8 Ağustos 1921'de 10 maddelik <strong>Tekâlif-i Milliye Emirleri</strong>ni yayımlamıştır.<br><br>• <strong>Tekâlif-i Milliye Emirleri (Doğru Cevap ✔️):</strong> Topyekûn seferberlik ve millî dayanışma örneğidir.<br>• <strong>Hıyanet-i Vataniye Kanunu ❌:</strong> 1920'de TBMM'ye karşı çıkan iç ayaklanmaları bastırmak için çıkarılmıştır.<br>• <strong>Teşkilat-ı Esasiye ❌:</strong> 20 Ocak 1921 tarihli ilk Anayasa'dır.<br>• <strong>Firariler Kanunu ❌:</strong> 1920'de ordudan kaçışları önlemek amacıyla çıkarılmıştır.<br>• <strong>Men-i Müskirat Kanunu ❌:</strong> 1920'de içki yasağına ilişkin çıkarılan TBMM kanunudur.",
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Tekâlif-i Milliye Emirleri)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Kütahya-Eskişehir Muharebeleri sonrası TBMM'den Başkomutanlık yetkisini alan Mustafa Kemal Paşa, Sakarya Meydan Muharebesi öncesinde ordunun acil ihtiyaçlarını halkın desteğiyle karşılamak için 7–8 Ağustos 1921'de 10 maddelik <strong>Tekâlif-i Milliye Emirleri</strong>ni yayımlamıştır.<br><br>• <strong>Tekâlif-i Milliye Emirleri (Doğru Cevap ✔️):</strong> Topyekûn seferberlik ve millî dayanışma örneğidir.<br>• <strong>Hıyanet-i Vataniye Kanunu ❌:</strong> 1920'de TBMM'ye karşı çıkan iç ayaklanmaları bastırmak için çıkarılmıştır.<br>• <strong>Teşkilat-ı Esasiye ❌:</strong> 20 Ocak 1921 tarihli ilk Anayasa'dır.<br>• <strong>Firariler Kanunu ❌:</strong> 1920'de ordudan kaçışları önlemek amacıyla çıkarılmıştır.<br>• <strong>Men-i Müskirat Kanunu ❌:</strong> 1920'de içki yasağına ilişkin çıkarılan TBMM kanunudur.",
     "hasImage": false,
     "image": null,
     "category": "İnkılap Tarihi"
@@ -21417,23 +21417,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "İsmet İnönü"
-      },
-      {
-        "key": "C",
-        "text": "Ali Fethi Okyar"
-      },
-      {
-        "key": "D",
         "text": "Bekir Sami Kunduh"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Yusuf Kemal Tengirşenk"
+      },
+      {
+        "key": "D",
+        "text": "Ali Fethi Okyar"
+      },
+      {
+        "key": "E",
+        "text": "İsmet İnönü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (İsmet İnönü)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Büyük Taarruz zaferinin ardından 3–11 Ekim 1922 tarihlerinde gerçekleşen <strong>Mudanya Ateşkes Antlaşması</strong> görüşmelerinde TBMM Hükûmeti'ni Batı Cephesi Komutanı <strong>İsmet (İnönü) Paşa</strong> temsil etmiş ve anlaşmayı imzalamıştır.<br><br>• <strong>İsmet İnönü (Doğru Cevap ✔️):</strong> Mudanya'daki diplomatik başarısı nedeniyle ardından Lozan Barış Konferansı'na da başdelege olarak gönderilmiştir.<br>• <strong>Rauf Orbay ❌:</strong> 1918 Mondros Ateşkes Antlaşması'nı Osmanlı adına imzalamıştır.<br>• <strong>Ali Fethi Okyar ❌:</strong> Serbest Cumhuriyet Fırkası kurucusu ve döneminin TBMM Başkanı/Başbakanıdır.<br>• <strong>Bekir Sami Kunduh / Yusuf Kemal Tengirşenk ❌:</strong> TBMM'nin ilk dönem Dışişleri Bakanlarıdır (Londra ve Moskova görüşmelerinde görev almışlardır).",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (İsmet İnönü)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Büyük Taarruz zaferinin ardından 3–11 Ekim 1922 tarihlerinde gerçekleşen <strong>Mudanya Ateşkes Antlaşması</strong> görüşmelerinde TBMM Hükûmeti'ni Batı Cephesi Komutanı <strong>İsmet (İnönü) Paşa</strong> temsil etmiş ve anlaşmayı imzalamıştır.<br><br>• <strong>İsmet İnönü (Doğru Cevap ✔️):</strong> Mudanya'daki diplomatik başarısı nedeniyle ardından Lozan Barış Konferansı'na da başdelege olarak gönderilmiştir.<br>• <strong>Rauf Orbay ❌:</strong> 1918 Mondros Ateşkes Antlaşması'nı Osmanlı adına imzalamıştır.<br>• <strong>Ali Fethi Okyar ❌:</strong> Serbest Cumhuriyet Fırkası kurucusu ve döneminin TBMM Başkanı/Başbakanıdır.<br>• <strong>Bekir Sami Kunduh / Yusuf Kemal Tengirşenk ❌:</strong> TBMM'nin ilk dönem Dışişleri Bakanlarıdır (Londra ve Moskova görüşmelerinde görev almışlardır).",
     "hasImage": false,
     "image": null,
     "category": "İnkılap Tarihi"
@@ -21449,15 +21449,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Suriye Sınırı (Hatay)"
+        "text": "Batı Trakya Sınırı"
       },
       {
         "key": "B",
-        "text": "Irak Sınırı (Musul Meselesi)"
+        "text": "Ege Adaları Sınırı"
       },
       {
         "key": "C",
-        "text": "Batı Trakya Sınırı"
+        "text": "Irak Sınırı (Musul Meselesi)"
       },
       {
         "key": "D",
@@ -21465,11 +21465,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Ege Adaları Sınırı"
+        "text": "Suriye Sınırı (Hatay)"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Irak Sınırı (Musul Meselesi))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>24 Temmuz 1923'te imzalanan <strong>Lozan Barış Antlaşması</strong>nda çözüme bağlanamayan tek sınır konusu <strong>Irak Sınırı (Musul Meselesi)</strong> olmuş; Türkiye ile İngiltere arasında 9 ay içinde ikili görüşmelerle çözülmesine karar verilmiştir.<br><br>• <strong>Irak Sınırı (Musul Meselesi) (Doğru Cevap ✔️):</strong> Lozan'da çözülemeyip sonraya bırakılan ve 1926 Ankara Antlaşması ile sonuçlanan meseledir.<br>• <strong>Suriye Sınırı (Hatay) ❌:</strong> Lozan'da 1921 Ankara Antlaşması esas alınarak çizilmiştir (Hatay meselesi 1936–1939'da yeniden gündeme gelmiştir).<br>• <strong>Batı Trakya Sınırı ❌:</strong> Meriç Nehri sınır kabul edilerek Lozan'da çizilmiştir.<br>• <strong>Sovyet Rusya Sınırı ❌:</strong> 1921 Moskova ve Kars Antlaşmalarıyla Lozan öncesinde kesinleşmiştir.<br>• <strong>Ege Adaları Sınırı ❌:</strong> Lozan'da karara bağlanmıştır.",
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Irak Sınırı (Musul Meselesi))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>24 Temmuz 1923'te imzalanan <strong>Lozan Barış Antlaşması</strong>nda çözüme bağlanamayan tek sınır konusu <strong>Irak Sınırı (Musul Meselesi)</strong> olmuş; Türkiye ile İngiltere arasında 9 ay içinde ikili görüşmelerle çözülmesine karar verilmiştir.<br><br>• <strong>Irak Sınırı (Musul Meselesi) (Doğru Cevap ✔️):</strong> Lozan'da çözülemeyip sonraya bırakılan ve 1926 Ankara Antlaşması ile sonuçlanan meseledir.<br>• <strong>Suriye Sınırı (Hatay) ❌:</strong> Lozan'da 1921 Ankara Antlaşması esas alınarak çizilmiştir (Hatay meselesi 1936–1939'da yeniden gündeme gelmiştir).<br>• <strong>Batı Trakya Sınırı ❌:</strong> Meriç Nehri sınır kabul edilerek Lozan'da çizilmiştir.<br>• <strong>Sovyet Rusya Sınırı ❌:</strong> 1921 Moskova ve Kars Antlaşmalarıyla Lozan öncesinde kesinleşmiştir.<br>• <strong>Ege Adaları Sınırı ❌:</strong> Lozan'da karara bağlanmıştır.",
     "hasImage": false,
     "image": null,
     "category": "İnkılap Tarihi"
@@ -21485,27 +21485,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Tek eşle evlilik zorunluluğu ve resmî nikâh"
-      },
-      {
-        "key": "B",
-        "text": "Miras ve mahkeme şahitliğinde kadın-erkek eşitliği"
-      },
-      {
-        "key": "C",
         "text": "Kadınlara boşanma hakkı tanınması"
       },
       {
+        "key": "B",
+        "text": "Milletvekili seçme ve seçilme hakkı"
+      },
+      {
+        "key": "C",
+        "text": "Miras ve mahkeme şahitliğinde kadın-erkek eşitliği"
+      },
+      {
         "key": "D",
-        "text": "Kadınlara istediği mesleği seçme hakkı"
+        "text": "Tek eşle evlilik zorunluluğu ve resmî nikâh"
       },
       {
         "key": "E",
-        "text": "Milletvekili seçme ve seçilme hakkı"
+        "text": "Kadınlara istediği mesleği seçme hakkı"
       }
     ],
-    "correctAnswer": "E",
-    "explanation": "Doğru Cevap: <strong>E</strong> (Milletvekili seçme ve seçilme hakkı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>17 Şubat 1926'da kabul edilen <strong>Türk Medeni Kanunu</strong> kadınlara aile, miras, boşanma, şahitlik ve meslek seçimi gibi <strong>sosyal ve hukuki</strong> hakları getirmiştir; <strong>siyasi haklar</strong> (1930 Belediye, 1933 Muhtarlık, <strong>1934 Milletvekili seçme ve seçilme</strong>) ise Medeni Kanun'la değil daha sonraki yasal/anayasal değişikliklerle verilmiştir.<br><br>• <strong>Milletvekili seçme ve seçilme hakkı (Doğru Cevap ✔️):</strong> 5 Aralık 1934 Anayasa değişikliğiyle tanınmıştır; 1926 Medeni Kanunu'nda yer almaz.<br>• <strong>Tek eşle evlilik, miras/şahitlik eşitliği, boşanma, meslek seçimi ❌:</strong> Tamamı 1926 Türk Medeni Kanunu ile sağlanan sosyal ve medeni haklardır.",
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Milletvekili seçme ve seçilme hakkı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>17 Şubat 1926'da kabul edilen <strong>Türk Medeni Kanunu</strong> kadınlara aile, miras, boşanma, şahitlik ve meslek seçimi gibi <strong>sosyal ve hukuki</strong> hakları getirmiştir; <strong>siyasi haklar</strong> (1930 Belediye, 1933 Muhtarlık, <strong>1934 Milletvekili seçme ve seçilme</strong>) ise Medeni Kanun'la değil daha sonraki yasal/anayasal değişikliklerle verilmiştir.<br><br>• <strong>Milletvekili seçme ve seçilme hakkı (Doğru Cevap ✔️):</strong> 5 Aralık 1934 Anayasa değişikliğiyle tanınmıştır; 1926 Medeni Kanunu'nda yer almaz.<br>• <strong>Tek eşle evlilik, miras/şahitlik eşitliği, boşanma, meslek seçimi ❌:</strong> Tamamı 1926 Türk Medeni Kanunu ile sağlanan sosyal ve medeni haklardır.",
     "hasImage": false,
     "image": null,
     "category": "İnkılap Tarihi"
@@ -21521,27 +21521,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Devletçilik"
-      },
-      {
-        "key": "B",
-        "text": "Cumhuriyetçilik"
-      },
-      {
-        "key": "C",
         "text": "Laiklik"
       },
       {
+        "key": "B",
+        "text": "Milliyetçilik"
+      },
+      {
+        "key": "C",
+        "text": "Cumhuriyetçilik"
+      },
+      {
         "key": "D",
-        "text": "İnkılapçılık"
+        "text": "Devletçilik"
       },
       {
         "key": "E",
-        "text": "Milliyetçilik"
+        "text": "İnkılapçılık"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Devletçilik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1929 Dünya Ekonomik Buhranı sonrasında özel sektörün sermaye ve teknik bilgi yetersizliği sebebiyle yapamadığı büyük sanayi, altyapı ve bankacılık yatırımlarının devlet eliyle gerçekleştirilmesi <strong>Devletçilik</strong> ilkesinin gereğidir.<br><br>• <strong>Devletçilik (Doğru Cevap ✔️):</strong> Karma ekonomi modeliyle devletin kalkınmada öncü yatırımcı rolü üstlenmesidir.<br>• <strong>Cumhuriyetçilik ❌:</strong> Millî egemenlik ve yönetim biçimi ilkesidir.<br>• <strong>Laiklik ❌:</strong> Din ve devlet işlerinin ayrılması ve akılcılık ilkesidir.<br>• <strong>İnkılapçılık ❌:</strong> Sürekli çağdaşlaşma ve yenileşme ilkesidir.<br>• <strong>Milliyetçilik ❌:</strong> Ulusal birlik, bağımsızlık ve millî kültür ilkesidir.",
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Devletçilik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1929 Dünya Ekonomik Buhranı sonrasında özel sektörün sermaye ve teknik bilgi yetersizliği sebebiyle yapamadığı büyük sanayi, altyapı ve bankacılık yatırımlarının devlet eliyle gerçekleştirilmesi <strong>Devletçilik</strong> ilkesinin gereğidir.<br><br>• <strong>Devletçilik (Doğru Cevap ✔️):</strong> Karma ekonomi modeliyle devletin kalkınmada öncü yatırımcı rolü üstlenmesidir.<br>• <strong>Cumhuriyetçilik ❌:</strong> Millî egemenlik ve yönetim biçimi ilkesidir.<br>• <strong>Laiklik ❌:</strong> Din ve devlet işlerinin ayrılması ve akılcılık ilkesidir.<br>• <strong>İnkılapçılık ❌:</strong> Sürekli çağdaşlaşma ve yenileşme ilkesidir.<br>• <strong>Milliyetçilik ❌:</strong> Ulusal birlik, bağımsızlık ve millî kültür ilkesidir.",
     "hasImage": false,
     "image": null,
     "category": "İnkılap Tarihi"
@@ -21557,27 +21557,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Balkan Antantı"
-      },
-      {
-        "key": "B",
         "text": "Sadabat Paktı"
       },
       {
-        "key": "C",
-        "text": "Akdeniz Paktı"
+        "key": "B",
+        "text": "Balkan Antantı"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Bağdat Paktı"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Kellogg-Briand Paktı"
+      },
+      {
+        "key": "E",
+        "text": "Akdeniz Paktı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Balkan Antantı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>9 Şubat 1934'te Atina'da Türkiye, Yunanistan, Yugoslavya ve Romanya arasında imzalanan <strong>Balkan Antantı</strong>, II. Dünya Savaşı öncesinde İtalya ve Almanya'nın yayılmacı politikalarına karşı batı sınırlarımızı güvence altına almıştır (<strong>TaYYaR</strong> şifresi: Türkiye, Yunanistan, Yugoslavya, Romanya).<br><br>• <strong>Balkan Antantı (Doğru Cevap ✔️):</strong> 1934'te batı sınırlarının güvenliği için imzalanan bölgesel pakttır.<br>• <strong>Sadabat Paktı ❌:</strong> 1937'de doğu sınırlarının güvenliği için Türkiye, İran, Irak ve Afganistan arasında imzalanmıştır.<br>• <strong>Akdeniz Paktı ❌:</strong> 1936'da İngiltere öncülüğünde Akdeniz güvenliği için oluşturulan paktı ifade eder.<br>• <strong>Bağdat Paktı ❌:</strong> 1955'te Soğuk Savaş döneminde (CENTO) kurulmuştur.<br>• <strong>Kellogg-Briand Paktı ❌:</strong> 1928'de savaşın uluslararası politika aracı olmaktan çıkarılması için imzalanan küresel pakttır.",
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Balkan Antantı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>9 Şubat 1934'te Atina'da Türkiye, Yunanistan, Yugoslavya ve Romanya arasında imzalanan <strong>Balkan Antantı</strong>, II. Dünya Savaşı öncesinde İtalya ve Almanya'nın yayılmacı politikalarına karşı batı sınırlarımızı güvence altına almıştır (<strong>TaYYaR</strong> şifresi: Türkiye, Yunanistan, Yugoslavya, Romanya).<br><br>• <strong>Balkan Antantı (Doğru Cevap ✔️):</strong> 1934'te batı sınırlarının güvenliği için imzalanan bölgesel pakttır.<br>• <strong>Sadabat Paktı ❌:</strong> 1937'de doğu sınırlarının güvenliği için Türkiye, İran, Irak ve Afganistan arasında imzalanmıştır.<br>• <strong>Akdeniz Paktı ❌:</strong> 1936'da İngiltere öncülüğünde Akdeniz güvenliği için oluşturulan paktı ifade eder.<br>• <strong>Bağdat Paktı ❌:</strong> 1955'te Soğuk Savaş döneminde (CENTO) kurulmuştur.<br>• <strong>Kellogg-Briand Paktı ❌:</strong> 1928'de savaşın uluslararası politika aracı olmaktan çıkarılması için imzalanan küresel pakttır.",
     "hasImage": false,
     "image": null,
     "category": "İnkılap Tarihi"
@@ -21593,27 +21593,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Nutuk"
-      },
-      {
-        "key": "B",
-        "text": "Zâbit ve Kumandan ile Hasbihal"
-      },
-      {
-        "key": "C",
         "text": "Vatandaş İçin Medeni Bilgiler"
       },
       {
-        "key": "D",
+        "key": "B",
+        "text": "Bölüğün Muharebe Eğitimi"
+      },
+      {
+        "key": "C",
         "text": "Geometri"
       },
       {
+        "key": "D",
+        "text": "Zâbit ve Kumandan ile Hasbihal"
+      },
+      {
         "key": "E",
-        "text": "Bölüğün Muharebe Eğitimi"
+        "text": "Nutuk"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Nutuk)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Mustafa Kemal Atatürk, 19 Mayıs 1919'da Samsun'a çıkışıyla başlayıp 1927'ye kadar uzanan Millî Mücadele ve inkılaplar dönemini belge ve yorumlarla anlattığı <strong>Nutuk</strong> adlı eserini, 15–20 Ekim 1927'de CHP II. Büyük Kurultayı'nda 6 gün (36 saat 31 dakika) boyunca okumuştur.<br><br>• <strong>Nutuk (Doğru Cevap ✔️):</strong> 1919–1927 dönemini kapsayan temel tarihî eserdir.<br>• <strong>Zâbit ve Kumandan ile Hasbihal ❌:</strong> 1914'te Sofya Ataşemiliterliği sırasında Nuri Conker'in eserine yanıt olarak yazdığı askerî eserdir.<br>• <strong>Vatandaş İçin Medeni Bilgiler ❌:</strong> Afet İnan imzasıyla yayımlanan yurttaşlık kitabıdır.<br>• <strong>Geometri ❌:</strong> 1936–1937'de Türkçe geometri terimlerini (üçgen, açı, boyut vb.) türettiği kitaptır.<br>• <strong>Bölüğün Muharebe Eğitimi ❌:</strong> Almancadan çevirdiği askerî talimname kitabıdır.",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Nutuk)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Mustafa Kemal Atatürk, 19 Mayıs 1919'da Samsun'a çıkışıyla başlayıp 1927'ye kadar uzanan Millî Mücadele ve inkılaplar dönemini belge ve yorumlarla anlattığı <strong>Nutuk</strong> adlı eserini, 15–20 Ekim 1927'de CHP II. Büyük Kurultayı'nda 6 gün (36 saat 31 dakika) boyunca okumuştur.<br><br>• <strong>Nutuk (Doğru Cevap ✔️):</strong> 1919–1927 dönemini kapsayan temel tarihî eserdir.<br>• <strong>Zâbit ve Kumandan ile Hasbihal ❌:</strong> 1914'te Sofya Ataşemiliterliği sırasında Nuri Conker'in eserine yanıt olarak yazdığı askerî eserdir.<br>• <strong>Vatandaş İçin Medeni Bilgiler ❌:</strong> Afet İnan imzasıyla yayımlanan yurttaşlık kitabıdır.<br>• <strong>Geometri ❌:</strong> 1936–1937'de Türkçe geometri terimlerini (üçgen, açı, boyut vb.) türettiği kitaptır.<br>• <strong>Bölüğün Muharebe Eğitimi ❌:</strong> Almancadan çevirdiği askerî talimname kitabıdır.",
     "hasImage": false,
     "image": null,
     "category": "İnkılap Tarihi"
@@ -21629,27 +21629,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Yayılmacılık ve sömürgecilik"
+        "text": "Tek taraflı askeri müdahalecilik"
       },
       {
         "key": "B",
-        "text": "Barışçılık ve uluslararası hukuka saygı"
-      },
-      {
-        "key": "C",
         "text": "Yalnızlık politikası (İzolasyonizm)"
       },
       {
+        "key": "C",
+        "text": "Yayılmacılık ve sömürgecilik"
+      },
+      {
         "key": "D",
-        "text": "Tek taraflı askeri müdahalecilik"
+        "text": "Barışçılık ve uluslararası hukuka saygı"
       },
       {
         "key": "E",
         "text": "İdeolojik bloklaşma"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Barışçılık ve uluslararası hukuka saygı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Atatürk'ün <em>\"Yurtta sulh, cihanda sulh\"</em> ilkesi, Türk dış politikasının temel ekseninin <strong>barışçılık, sorunları diplomasi ve uluslararası hukuk yoluyla çözme</strong> olduğunu ifade eder.<br><br>• <strong>Barışçılık ve uluslararası hukuka saygı (Doğru Cevap ✔️):</strong> Türkiye'nin Milletler Cemiyetine girişi, Balkan Antantı ve Sadabat Paktı bu ilkenin somut ürünleridir.<br>• <strong>Yayılmacılık / İzolasyonizm / Askerî müdahalecilik / İdeolojik bloklaşma ❌:</strong> Atatürk dönemi dış politikasının barışçı ve çok yönlü diplomasisiyle tamamen çelişir.",
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Barışçılık ve uluslararası hukuka saygı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Atatürk'ün <em>\"Yurtta sulh, cihanda sulh\"</em> ilkesi, Türk dış politikasının temel ekseninin <strong>barışçılık, sorunları diplomasi ve uluslararası hukuk yoluyla çözme</strong> olduğunu ifade eder.<br><br>• <strong>Barışçılık ve uluslararası hukuka saygı (Doğru Cevap ✔️):</strong> Türkiye'nin Milletler Cemiyetine girişi, Balkan Antantı ve Sadabat Paktı bu ilkenin somut ürünleridir.<br>• <strong>Yayılmacılık / İzolasyonizm / Askerî müdahalecilik / İdeolojik bloklaşma ❌:</strong> Atatürk dönemi dış politikasının barışçı ve çok yönlü diplomasisiyle tamamen çelişir.",
     "hasImage": false,
     "image": null,
     "category": "İnkılap Tarihi"
@@ -21669,19 +21669,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Saf Çıkarcı (Araçsal İlişkiler) Eğilimi"
-      },
-      {
-        "key": "C",
         "text": "İyi Çocuk (Kişilerarası Uyum) Eğilimi"
       },
       {
+        "key": "C",
+        "text": "Evrensel Ahlak İlkeleri"
+      },
+      {
         "key": "D",
-        "text": "Kanun ve Düzen Eğilimi"
+        "text": "Saf Çıkarcı (Araçsal İlişkiler) Eğilimi"
       },
       {
         "key": "E",
-        "text": "Evrensel Ahlak İlkeleri"
+        "text": "Kanun ve Düzen Eğilimi"
       }
     ],
     "correctAnswer": "A",
@@ -21705,23 +21705,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Kurum bütçesinden karşılanan ve tanıtım amacıyla dağıtılan kitap, ajanda, takvim ve plaketler"
-      },
-      {
-        "key": "C",
-        "text": "İş takibi yapan firmaların tahsis ettiği lüks araçlar"
-      },
-      {
-        "key": "D",
         "text": "Burs veya ücretsiz konaklama imkânları"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Borç para veya kredi kartı ödemeleri"
+      },
+      {
+        "key": "D",
+        "text": "İş takibi yapan firmaların tahsis ettiği lüks araçlar"
+      },
+      {
+        "key": "E",
+        "text": "Kurum bütçesinden karşılanan ve tanıtım amacıyla dağıtılan kitap, ajanda, takvim ve plaketler"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Kurum bütçesinden karşılanan ve tanıtım amacıyla dağıtılan kitap, ajanda, takvim ve plaketler)",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Kurum bütçesinden karşılanan ve tanıtım amacıyla dağıtılan kitap, ajanda, takvim ve plaketler)",
     "hasImage": false,
     "image": null,
     "category": "Değerler Eğitimi ve Etik"
@@ -21737,15 +21737,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Tanıdıklara ve yakınlara öncelik tanımayı"
+        "text": "Hizmet sunumunda zengin vatandaşlara özel ayrıcalık sağlamayı"
       },
       {
         "key": "B",
-        "text": "Herkese hak ettiği şekilde, liyakat, tarafsızlık ve eşitlik ilkeleriyle muamele etmeyi"
+        "text": "Kuralları duruma göre keyfi değiştirmeyi"
       },
       {
         "key": "C",
-        "text": "Hizmet sunumunda zengin vatandaşlara özel ayrıcalık sağlamayı"
+        "text": "Herkese hak ettiği şekilde, liyakat, tarafsızlık ve eşitlik ilkeleriyle muamele etmeyi"
       },
       {
         "key": "D",
@@ -21753,11 +21753,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Kuralları duruma göre keyfi değiştirmeyi"
+        "text": "Tanıdıklara ve yakınlara öncelik tanımayı"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Herkese hak ettiği şekilde, liyakat, tarafsızlık ve eşitlik ilkeleriyle muamele etmeyi)",
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Herkese hak ettiği şekilde, liyakat, tarafsızlık ve eşitlik ilkeleriyle muamele etmeyi)",
     "hasImage": false,
     "image": null,
     "category": "Değerler Eğitimi ve Etik"
@@ -21773,27 +21773,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Model Olma / Model Alma Yoluyla Değer Öğretimi"
-      },
-      {
-        "key": "B",
         "text": "Değer Açıklama"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "Değer Analizi"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Ahlaki İkilem Tartışması"
+      },
+      {
+        "key": "D",
+        "text": "Model Olma / Model Alma Yoluyla Değer Öğretimi"
       },
       {
         "key": "E",
         "text": "Doğrudan Telkin"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Model Olma / Model Alma Yoluyla Değer Öğretimi)",
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Model Olma / Model Alma Yoluyla Değer Öğretimi)",
     "hasImage": false,
     "image": null,
     "category": "Değerler Eğitimi ve Etik"
@@ -21809,27 +21809,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Bilginin öğretmen tarafından öğrenciye pasif olarak doğrudan aktarılması"
-      },
-      {
-        "key": "B",
         "text": "Öğrencinin bilgiyi önceki deneyimleriyle ilişkilendirerek aktif olarak kendisinin yapılandırması ve anlamlandırması"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "Yalnızca mekanik tekrar ve ezbere dayanması"
       },
       {
+        "key": "C",
+        "text": "Tüm öğrencilere tek tip test uygulanması"
+      },
+      {
         "key": "D",
-        "text": "Öğretmenin mutlak otorite olduğu geleneksel model"
+        "text": "Bilginin öğretmen tarafından öğrenciye pasif olarak doğrudan aktarılması"
       },
       {
         "key": "E",
-        "text": "Tüm öğrencilere tek tip test uygulanması"
+        "text": "Öğretmenin mutlak otorite olduğu geleneksel model"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Öğrencinin bilgiyi önceki deneyimleriyle ilişkilendirerek aktif olarak kendisinin yapılandırması ve anlamlandırması)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Yapılandırmacı (Konstrüktivist) Yaklaşım:</strong> Piaget, Vygotsky, Bruner ve Dewey'nin görüşlerine dayanan çağdaş öğrenme kuramıdır. Bu yaklaşıma göre bilgi bireyden bağımsız olarak dışarıdan zihne aktarılan nesnel bir kalıp değildir; aksine <strong>öğrenenin kendi ön bilgileri, zihinsel şemaları ve sosyal/fiziksel çevreyle girdiği birincil deneyimler aracılığıyla aktif olarak inşa ettiği (yapılandırdığı)</strong> öznel ve anlamlı bir süreçtir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>A, C, D ve E şıkları:</strong> Bilginin pasif aktarımı, mekanik ezber, öğretmenin mutlak otoritesi ve tek tip sonuç odaklı testler <em>geleneksel (davranışçı ve esasici)</em> eğitim anlayışının özellikleridir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Yapılandırmacılıkta <strong>birincil bilgi kaynakları</strong> (ham veriler, deney, gözlem), <strong>üst düzey düşünme</strong>, <strong>iş birlikli çalışma</strong> ve <strong>süreç + sonuç odaklı alternatif değerlendirme</strong> esastır.",
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A</strong> (Öğrencinin bilgiyi önceki deneyimleriyle ilişkilendirerek aktif olarak kendisinin yapılandırması ve anlamlandırması)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Yapılandırmacı (Konstrüktivist) Yaklaşım:</strong> Piaget, Vygotsky, Bruner ve Dewey'nin görüşlerine dayanan çağdaş öğrenme kuramıdır. Bu yaklaşıma göre bilgi bireyden bağımsız olarak dışarıdan zihne aktarılan nesnel bir kalıp değildir; aksine <strong>öğrenenin kendi ön bilgileri, zihinsel şemaları ve sosyal/fiziksel çevreyle girdiği birincil deneyimler aracılığıyla aktif olarak inşa ettiği (yapılandırdığı)</strong> öznel ve anlamlı bir süreçtir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>A, C, D ve E şıkları:</strong> Bilginin pasif aktarımı, mekanik ezber, öğretmenin mutlak otoritesi ve tek tip sonuç odaklı testler <em>geleneksel (davranışçı ve esasici)</em> eğitim anlayışının özellikleridir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Yapılandırmacılıkta <strong>birincil bilgi kaynakları</strong> (ham veriler, deney, gözlem), <strong>üst düzey düşünme</strong>, <strong>iş birlikli çalışma</strong> ve <strong>süreç + sonuç odaklı alternatif değerlendirme</strong> esastır.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Bilimleri"
@@ -21845,27 +21845,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Özedönük (İçsel) Zekâ"
-      },
-      {
-        "key": "B",
         "text": "Kişilerarası (Sosyal) Zekâ"
       },
       {
-        "key": "C",
-        "text": "Görsel-Uzamsal Zekâ"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "Mantıksal-Matematiksel Zekâ"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Bedensel-Kinestetik Zekâ"
+      },
+      {
+        "key": "D",
+        "text": "Görsel-Uzamsal Zekâ"
+      },
+      {
+        "key": "E",
+        "text": "Özedönük (İçsel) Zekâ"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Özedönük (İçsel) Zekâ)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Özedönük / İçsel (Intrapersonal) Zekâ:</strong> Howard Gardner'ın <em>Çoklu Zekâ Kuramı</em>'nda bireyin kendi iç dünyasını tanıması; duygularının, motivasyonlarının, güçlü ve zayıf yönlerinin farkında olması; <strong>öz değerlendirme, öz düzenleme ve bağımsız (bireysel) hedef belirleme</strong> kapasitesinin yüksek olmasıdır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Kişilerarası / Sosyal Zekâ (B):</strong> Başkalarının duygu, niyet ve davranışlarını anlama, empati kurma, grup çalışması ve liderlik becerisidir.<br>• <strong>Görsel-Uzamsal Zekâ (C):</strong> Üç boyutlu düşünme, harita, grafik, renk ve şekillerle öğrenme becerisidir.<br>• <strong>Mantıksal-Matematiksel Zekâ (D):</strong> Neden-sonuç ilişkisi kurma, sayılarla akıl yürütme ve analitik problem çözme becerisidir.<br>• <strong>Bedensel-Kinestetik Zekâ (E):</strong> Zihin ve beden koordinasyonunu kullanarak yaparak-yaşayarak, hareket ve jestlerle öğrenme becerisidir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> <em>'Kendini tanıma, öz değerlendirme, bireysel çalışma'</em> → <strong>Özedönük (İçsel) Zekâ</strong>; <em>'Empati, grup liderliği, ikna, iş birliği'</em> → <strong>Sosyal (Kişilerarası) Zekâ</strong>.",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Özedönük (İçsel) Zekâ)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Özedönük / İçsel (Intrapersonal) Zekâ:</strong> Howard Gardner'ın <em>Çoklu Zekâ Kuramı</em>'nda bireyin kendi iç dünyasını tanıması; duygularının, motivasyonlarının, güçlü ve zayıf yönlerinin farkında olması; <strong>öz değerlendirme, öz düzenleme ve bağımsız (bireysel) hedef belirleme</strong> kapasitesinin yüksek olmasıdır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Kişilerarası / Sosyal Zekâ (A):</strong> Başkalarının duygu, niyet ve davranışlarını anlama, empati kurma, grup çalışması ve liderlik becerisidir.<br>• <strong>Görsel-Uzamsal Zekâ (D):</strong> Üç boyutlu düşünme, harita, grafik, renk ve şekillerle öğrenme becerisidir.<br>• <strong>Mantıksal-Matematiksel Zekâ (B):</strong> Neden-sonuç ilişkisi kurma, sayılarla akıl yürütme ve analitik problem çözme becerisidir.<br>• <strong>Bedensel-Kinestetik Zekâ (C):</strong> Zihin ve beden koordinasyonunu kullanarak yaparak-yaşayarak, hareket ve jestlerle öğrenme becerisidir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> <em>'Kendini tanıma, öz değerlendirme, bireysel çalışma'</em> → <strong>Özedönük (İçsel) Zekâ</strong>; <em>'Empati, grup liderliği, ikna, iş birliği'</em> → <strong>Sosyal (Kişilerarası) Zekâ</strong>.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Bilimleri"
@@ -21881,15 +21881,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "David Ausubel (Anlamlı Öğrenme)"
+        "text": "B.F. Skinner (Edimsel Koşullanma)"
       },
       {
         "key": "B",
-        "text": "Jerome Bruner (Buluş Yolu)"
+        "text": "Benjamin Bloom (Tam Öğrenme)"
       },
       {
         "key": "C",
-        "text": "B.F. Skinner (Edimsel Koşullanma)"
+        "text": "David Ausubel (Anlamlı Öğrenme)"
       },
       {
         "key": "D",
@@ -21897,11 +21897,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Benjamin Bloom (Tam Öğrenme)"
+        "text": "Jerome Bruner (Buluş Yolu)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (David Ausubel (Anlamlı Öğrenme))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>David Ausubel (Sunuş Yoluyla Anlamlı Öğrenme):</strong> Ausubel'e göre öğrenmeyi etkileyen en önemli faktör öğrencinin mevcut bilgi birikimidir. Yeni bilgilerin öğrencinin zihnindeki mevcut şemalarla ilişkilendirilerek <strong>tümdengelim (bütünden parçaya / genelden özele)</strong> yöntemiyle anlamlandırılması için dersin başında <strong>Ön Organize Ediciler (Örgütleyiciler) ve Kavram Haritaları</strong> kullanılır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Jerome Bruner (B):</strong> <em>Buluş Yoluyla Öğretim</em> kuramcısıdır; tümevarım (örneklerden kurala ulaşma) ve sarmal programı savunur.<br>• <strong>B.F. Skinner (C):</strong> <em>Edimsel Koşullanma</em> ve <em>Programlı Öğretim</em> kuramcısıdır.<br>• <strong>Howard Gardner (D):</strong> <em>Çoklu Zekâ Kuramı</em>'nın kurucusudur.<br>• <strong>Benjamin Bloom (E):</strong> <em>Tam Öğrenme Modeli</em> ve <em>Bilişsel Alan Taksonomisi</em>'nin öncüsüdür.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Soruda <em>'Sunuş yolu, anlamlı öğrenme, ön organize ediciler (örgütleyiciler), tümdengelim, kavram haritaları'</em> kavramları bir arada verildiğinde doğru cevap her zaman <strong>David Ausubel</strong>'dir.",
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (David Ausubel (Anlamlı Öğrenme))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>David Ausubel (Sunuş Yoluyla Anlamlı Öğrenme):</strong> Ausubel'e göre öğrenmeyi etkileyen en önemli faktör öğrencinin mevcut bilgi birikimidir. Yeni bilgilerin öğrencinin zihnindeki mevcut şemalarla ilişkilendirilerek <strong>tümdengelim (bütünden parçaya / genelden özele)</strong> yöntemiyle anlamlandırılması için dersin başında <strong>Ön Organize Ediciler (Örgütleyiciler) ve Kavram Haritaları</strong> kullanılır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Jerome Bruner (E):</strong> <em>Buluş Yoluyla Öğretim</em> kuramcısıdır; tümevarım (örneklerden kurala ulaşma) ve sarmal programı savunur.<br>• <strong>B.F. Skinner (A):</strong> <em>Edimsel Koşullanma</em> ve <em>Programlı Öğretim</em> kuramcısıdır.<br>• <strong>Howard Gardner (D):</strong> <em>Çoklu Zekâ Kuramı</em>'nın kurucusudur.<br>• <strong>Benjamin Bloom (B):</strong> <em>Tam Öğrenme Modeli</em> ve <em>Bilişsel Alan Taksonomisi</em>'nin öncüsüdür.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Soruda <em>'Sunuş yolu, anlamlı öğrenme, ön organize ediciler (örgütleyiciler), tümdengelim, kavram haritaları'</em> kavramları bir arada verildiğinde doğru cevap her zaman <strong>David Ausubel</strong>'dir.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Bilimleri"
@@ -21917,11 +21917,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kaynaştırma / Bütünleştirme Eğitimi"
+        "text": "Ayrıştırma Eğitimi"
       },
       {
         "key": "B",
-        "text": "Ayrıştırma Eğitimi"
+        "text": "Kaynaştırma / Bütünleştirme Eğitimi"
       },
       {
         "key": "C",
@@ -21936,8 +21936,8 @@ window.EKYS_EXTRACTED_QUESTIONS = [
         "text": "Yatılı Bölge Okulu"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kaynaştırma / Bütünleştirme Eğitimi)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Kaynaştırma / Bütünleştirme Yoluyla Eğitim:</strong> Özel Eğitim Hizmetleri Yönetmeliği uyarınca, özel eğitim ihtiyacı olan bireylerin her tür ve kademede diğer bireylerle karşılıklı etkileşim içinde bulunmalarını ve eğitim amaçlarını en üst düzeyde gerçekleştirmelerini sağlamak amacıyla; <strong>destek eğitim hizmetleri de sunularak akranlarıyla birlikte genel eğitim sınıflarında tam zamanlı veya özel eğitim sınıflarında yarı zamanlı</strong> eğitim görmeleri uygulamasıdır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Ayrıştırma Eğitimi (B):</strong> Özel gereksinimli bireylerin tipik gelişim gösteren akranlarından tamamen ayrı özel eğitim okullarında veya kurumlarında eğitim almasıdır.<br>• <strong>Evde Eğitim (C):</strong> Sağlık problemi nedeniyle örgün eğitim kurumlarından doğrudan yararlanamayan öğrencilere evde sunulan eğitim hizmetidir.<br>• <strong>Özel Eğitim İş Okulu (D) ve Yatılı Bölge Okulu (E):</strong> Farklı kurumsal okul türleridir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Özel eğitimde temel ilke <strong>'En Az Kısıtlayıcı Eğitim Ortamı'</strong> ilkesidir; bu ilkenin birincil karşılığı öğrencinin akranlarıyla aynı sınıfta <strong>Bireyselleştirilmiş Eğitim Programı (BEP)</strong> desteğiyle aldığı <strong>Kaynaştırma/Bütünleştirme</strong> eğitimidir.",
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Kaynaştırma / Bütünleştirme Eğitimi)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Kaynaştırma / Bütünleştirme Yoluyla Eğitim:</strong> Özel Eğitim Hizmetleri Yönetmeliği uyarınca, özel eğitim ihtiyacı olan bireylerin her tür ve kademede diğer bireylerle karşılıklı etkileşim içinde bulunmalarını ve eğitim amaçlarını en üst düzeyde gerçekleştirmelerini sağlamak amacıyla; <strong>destek eğitim hizmetleri de sunularak akranlarıyla birlikte genel eğitim sınıflarında tam zamanlı veya özel eğitim sınıflarında yarı zamanlı</strong> eğitim görmeleri uygulamasıdır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Ayrıştırma Eğitimi (A):</strong> Özel gereksinimli bireylerin tipik gelişim gösteren akranlarından tamamen ayrı özel eğitim okullarında veya kurumlarında eğitim almasıdır.<br>• <strong>Evde Eğitim (C):</strong> Sağlık problemi nedeniyle örgün eğitim kurumlarından doğrudan yararlanamayan öğrencilere evde sunulan eğitim hizmetidir.<br>• <strong>Özel Eğitim İş Okulu (D) ve Yatılı Bölge Okulu (E):</strong> Farklı kurumsal okul türleridir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Özel eğitimde temel ilke <strong>'En Az Kısıtlayıcı Eğitim Ortamı'</strong> ilkesidir; bu ilkenin birincil karşılığı öğrencinin akranlarıyla aynı sınıfta <strong>Bireyselleştirilmiş Eğitim Programı (BEP)</strong> desteğiyle aldığı <strong>Kaynaştırma/Bütünleştirme</strong> eğitimidir.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Bilimleri"
@@ -21957,23 +21957,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Grubun homojen (benzer) olduğunu"
-      },
-      {
-        "key": "C",
         "text": "Testin tüm öğrencilere çok kolay geldiğini"
       },
       {
+        "key": "C",
+        "text": "Sınavın geçersiz olduğunu"
+      },
+      {
         "key": "D",
-        "text": "Öğrencilerin hepsinin aynı notu aldığını"
+        "text": "Grubun homojen (benzer) olduğunu"
       },
       {
         "key": "E",
-        "text": "Sınavın geçersiz olduğunu"
+        "text": "Öğrencilerin hepsinin aynı notu aldığını"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Grubun heterojen (farklılaşmış) olduğunu)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Standart Sapma ve Grup Yapısı:</strong> Standart sapma, bir gruptaki öğrenci puanlarının aritmetik ortalamadan ne kadar uzaklaştığını (yayıldığını) gösteren en güvenilir dağılım ölçüsüdür. <strong>Standart sapmanın büyük olması</strong>; puanların birbirinden uzaklaştığını, bilen ile bilmeyen arasındaki farkın açıldığını, yani <strong>grubun heterojen (farklılaşmış) olduğunu, testin ayırt ediciliğinin ve güvenirliğinin yüksek olduğunu</strong> gösterir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>B ve D şıkları:</strong> Standart sapmanın küçük (0'a yakın) olması grubun <em>homojen (benzer)</em> olduğunu gösterir; herkes aynı notu alırsa standart sapma $0$ olur.<br>• <strong>C şıkkı:</strong> Testin kolay veya zor olması standart sapmayla değil, aritmetik ortalama, mod, medyan (çarpıklık) ve madde güçlük indeksiyle anlaşılır.<br>• <strong>E şıkkı:</strong> Standart sapmanın yüksek olması sınavı geçersiz kılmaz; aksine norm dayanaklı seçme sınavlarında arzu edilen bir özelliktir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> <strong>Standart Sapma Büyükse</strong> → Grup <em>heterojen</em>, puan aralığı (ranj) geniş, ayırt edicilik ve güvenirlik <em>yüksek</em>.<br><strong>Standart Sapma Küçükse</strong> → Grup <em>homojen</em>, puanlar birbirine yakın, ayırt edicilik <em>düşük</em>.",
+    "explanation": "Doğru Cevap: <strong>A</strong> (Grubun heterojen (farklılaşmış) olduğunu)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Standart Sapma ve Grup Yapısı:</strong> Standart sapma, bir gruptaki öğrenci puanlarının aritmetik ortalamadan ne kadar uzaklaştığını (yayıldığını) gösteren en güvenilir dağılım ölçüsüdür. <strong>Standart sapmanın büyük olması</strong>; puanların birbirinden uzaklaştığını, bilen ile bilmeyen arasındaki farkın açıldığını, yani <strong>grubun heterojen (farklılaşmış) olduğunu, testin ayırt ediciliğinin ve güvenirliğinin yüksek olduğunu</strong> gösterir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>B ve D şıkları:</strong> Standart sapmanın küçük (0'a yakın) olması grubun <em>homojen (benzer)</em> olduğunu gösterir; herkes aynı notu alırsa standart sapma $0$ olur.<br>• <strong>B şıkkı:</strong> Testin kolay veya zor olması standart sapmayla değil, aritmetik ortalama, mod, medyan (çarpıklık) ve madde güçlük indeksiyle anlaşılır.<br>• <strong>C şıkkı:</strong> Standart sapmanın yüksek olması sınavı geçersiz kılmaz; aksine norm dayanaklı seçme sınavlarında arzu edilen bir özelliktir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> <strong>Standart Sapma Büyükse</strong> → Grup <em>heterojen</em>, puan aralığı (ranj) geniş, ayırt edicilik ve güvenirlik <em>yüksek</em>.<br><strong>Standart Sapma Küçükse</strong> → Grup <em>homojen</em>, puanlar birbirine yakın, ayırt edicilik <em>düşük</em>.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Bilimleri"
@@ -21989,27 +21989,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Bekleme Süresi (Wait Time)"
-      },
-      {
-        "key": "B",
         "text": "İpucu Verme"
       },
       {
-        "key": "C",
-        "text": "Dönüt Süresi"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "Pekiştirme Aralığı"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Güdüleme Evresi"
+      },
+      {
+        "key": "D",
+        "text": "Dönüt Süresi"
+      },
+      {
+        "key": "E",
+        "text": "Bekleme Süresi (Wait Time)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Bekleme Süresi (Wait Time))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Bekleme Süresi (Wait Time):</strong> Mary Budd Rowe tarafından geliştirilen etkili soru sorma ilkesidir. Öğretmenin sınıfa bir soru yönelttikten sonra hemen parmak kaldıran ilk öğrenciye söz vermeyip, tüm öğrencilerin soruyu zihinsel olarak işlemesi, üst düzey düşünmesi ve cevabı organize etmesi için tanıdığı <strong>3–5 saniyelik bilinçli sessizlik süresidir</strong>.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>İpucu Verme (B):</strong> Öğrenci soruya cevap veremediğinde doğru cevaba ulaşmasını kolaylaştıracak yönlendirici işaretler sunulmasıdır.<br>• <strong>Dönüt Süresi (C):</strong> Öğrencinin cevabının doğruluğu hakkında geri bildirim verilmesidir.<br>• <strong>Pekiştirme Aralığı (D):</strong> Davranışçı kuramda doğru davranışın ardından ödülün verilme sıklığı/zamanlamasıdır.<br>• <strong>Güdüleme Evresi (E):</strong> Dersin giriş aşamasında konunun ne işe yarayacağının açıklanarak istek uyandırılmasıdır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Etkili soru sorma sürecinde sıra şöyledir: <em>1) Soruyu tüm sınıfa sor → 2) 3–5 saniye Bekleme Süresi tanı → 3) Gönüllü/seçilen öğrenciye isimle söz ver → 4) Cevabı dinle ve dönüt ver.</em>",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Bekleme Süresi (Wait Time))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Bekleme Süresi (Wait Time):</strong> Mary Budd Rowe tarafından geliştirilen etkili soru sorma ilkesidir. Öğretmenin sınıfa bir soru yönelttikten sonra hemen parmak kaldıran ilk öğrenciye söz vermeyip, tüm öğrencilerin soruyu zihinsel olarak işlemesi, üst düzey düşünmesi ve cevabı organize etmesi için tanıdığı <strong>3–5 saniyelik bilinçli sessizlik süresidir</strong>.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>İpucu Verme (A):</strong> Öğrenci soruya cevap veremediğinde doğru cevaba ulaşmasını kolaylaştıracak yönlendirici işaretler sunulmasıdır.<br>• <strong>Dönüt Süresi (D):</strong> Öğrencinin cevabının doğruluğu hakkında geri bildirim verilmesidir.<br>• <strong>Pekiştirme Aralığı (B):</strong> Davranışçı kuramda doğru davranışın ardından ödülün verilme sıklığı/zamanlamasıdır.<br>• <strong>Güdüleme Evresi (C):</strong> Dersin giriş aşamasında konunun ne işe yarayacağının açıklanarak istek uyandırılmasıdır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Etkili soru sorma sürecinde sıra şöyledir: <em>1) Soruyu tüm sınıfa sor → 2) 3–5 saniye Bekleme Süresi tanı → 3) Gönüllü/seçilen öğrenciye isimle söz ver → 4) Cevabı dinle ve dönüt ver.</em>",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Bilimleri"
@@ -22025,27 +22025,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Konuların her yıl genişletilerek ve derinleştirilerek tekrar edilmesi"
-      },
-      {
-        "key": "B",
-        "text": "Konuların birbirinden tamamen bağımsız modüller halinde işlenmesi"
-      },
-      {
-        "key": "C",
-        "text": "Öğrencinin kendi seçeceği konuların işlenmesi"
-      },
-      {
-        "key": "D",
         "text": "Konuların tek bir kez anlatılıp bir daha hiç dönülmemesi"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Tüm konuların sadece ezberletilmesi"
+      },
+      {
+        "key": "C",
+        "text": "Konuların her yıl genişletilerek ve derinleştirilerek tekrar edilmesi"
+      },
+      {
+        "key": "D",
+        "text": "Öğrencinin kendi seçeceği konuların işlenmesi"
+      },
+      {
+        "key": "E",
+        "text": "Konuların birbirinden tamamen bağımsız modüller halinde işlenmesi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Konuların her yıl genişletilerek ve derinleştirilerek tekrar edilmesi)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Sarmal (Helezonik) Programlama Yaklaşımı:</strong> Jerome Bruner tarafından geliştirilmiştir. Temel ilkesi; konuların doğrusal bir çizgide bir kez işlenip bırakılması yerine, <strong>yıllar veya sınıf kademeleri ilerledikçe önceki öğrenmelerin üzerine bina edilerek kapsamının genişletilmesi ve derinleştirilerek tekrar edilmesi</strong>dir (örneğin Hayat Bilgisi, Sosyal Bilgiler ve Yabancı Dil öğretim programları).<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>B şıkkı:</strong> Konuların birbirinden bağımsız öbekler/üniteler halinde düzenlenmesi <em>Modüler Programlama</em> yaklaşımıdır.<br>• <strong>C şıkkı:</strong> İçeriğin süreç içinde öğrenciyle birlikte belirlenmesi <em>Sorgulama Merkezli / Çocuk Merkezli</em> yaklaşımdır.<br>• <strong>D şıkkı:</strong> Ardışık ve ön koşul ilişkisiyle tek seferde ilerleyen yapı <em>Doğrusal (Lineer) Programlama</em> yaklaşımıdır.<br>• <strong>E şıkkı:</strong> Çağdaş içerik düzenleme ilkelerine aykırıdır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> İçerik düzenleme yaklaşımları:<br>• <strong>Doğrusal:</strong> Ön koşul ilişkisi yüksek dersler (ardışık zincir).<br>• <strong>Sarmal:</strong> Yeri geldikçe kapsamı genişleyerek tekrar eden yapı.<br>• <strong>Modüler:</strong> Birbirinden bağımsız, sırası değiştirilebilen öbekler (örn. Beden Eğitimi spor branşları).<br>• <strong>Piramitsel:</strong> Geniş tabandan daralan uzmanlaşmaya doğru katı yapı.",
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Konuların her yıl genişletilerek ve derinleştirilerek tekrar edilmesi)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Sarmal (Helezonik) Programlama Yaklaşımı:</strong> Jerome Bruner tarafından geliştirilmiştir. Temel ilkesi; konuların doğrusal bir çizgide bir kez işlenip bırakılması yerine, <strong>yıllar veya sınıf kademeleri ilerledikçe önceki öğrenmelerin üzerine bina edilerek kapsamının genişletilmesi ve derinleştirilerek tekrar edilmesi</strong>dir (örneğin Hayat Bilgisi, Sosyal Bilgiler ve Yabancı Dil öğretim programları).<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>E şıkkı:</strong> Konuların birbirinden bağımsız öbekler/üniteler halinde düzenlenmesi <em>Modüler Programlama</em> yaklaşımıdır.<br>• <strong>D şıkkı:</strong> İçeriğin süreç içinde öğrenciyle birlikte belirlenmesi <em>Sorgulama Merkezli / Çocuk Merkezli</em> yaklaşımdır.<br>• <strong>A şıkkı:</strong> Ardışık ve ön koşul ilişkisiyle tek seferde ilerleyen yapı <em>Doğrusal (Lineer) Programlama</em> yaklaşımıdır.<br>• <strong>B şıkkı:</strong> Çağdaş içerik düzenleme ilkelerine aykırıdır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> İçerik düzenleme yaklaşımları:<br>• <strong>Doğrusal:</strong> Ön koşul ilişkisi yüksek dersler (ardışık zincir).<br>• <strong>Sarmal:</strong> Yeri geldikçe kapsamı genişleyerek tekrar eden yapı.<br>• <strong>Modüler:</strong> Birbirinden bağımsız, sırası değiştirilebilen öbekler (örn. Beden Eğitimi spor branşları).<br>• <strong>Piramitsel:</strong> Geniş tabandan daralan uzmanlaşmaya doğru katı yapı.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Bilimleri"
@@ -22061,11 +22061,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kuralların öğretmen tarafından tek başına belirlenip katı biçimde dikte edilmesi"
+        "text": "Kuralların öğrencilerle birlikte belirlenmesi, az sayıda, açık, net ve olumlu ifadelerle yazılması"
       },
       {
         "key": "B",
-        "text": "Kuralların öğrencilerle birlikte belirlenmesi, az sayıda, açık, net ve olumlu ifadelerle yazılması"
+        "text": "Kuralların öğretmen tarafından tek başına belirlenip katı biçimde dikte edilmesi"
       },
       {
         "key": "C",
@@ -22080,8 +22080,8 @@ window.EKYS_EXTRACTED_QUESTIONS = [
         "text": "Hiçbir kural konulmaması"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Kuralların öğrencilerle birlikte belirlenmesi, az sayıda, açık, net ve olumlu ifadelerle yazılması)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Çağdaş Sınıf Yönetimi ve Sınıf Kuralları:</strong> Demokratik ve gelişimsel sınıf yönetimi anlayışında kurallar, öğretmenin tek taraflı dayatması değil, <strong>öğrencilerin de katılımıyla (birlikte)</strong> dönem başında belirlenen ortak yaşam sözleşmeleridir. Kurallar öğrencilerin içselleştirebilmesi için <strong>az sayıda (genellikle 5-7 madde), açık, anlaşılır ve 'yapılmaması gerekeni' değil 'yapılması gerekeni' vurgulayan olumlu cümlelerle</strong> (örn. 'Çöp atma!' yerine 'Sınıfımızı temiz tutalım') ifade edilmelidir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>A ve C şıkları:</strong> Kuralların dikte edilmesi ve ağır cezalar içermesi <em>geleneksel, otoriter ve tepkisel</em> sınıf yönetimi anlayışıdır.<br>• <strong>D ve E şıkları:</strong> Kuralların gizli tutulması veya hiç kural olmaması (başıboş/serbest yönetim) sınıf düzenini ve öğrenme iklimini bozar.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Sınıf kuralları <strong>okulun ilk haftasında</strong>, <strong>öğrencilerle birlikte</strong>, <strong>gerekçeleri açıklanarak</strong> ve <strong>olumlu dil kalıplarıyla</strong> oluşturulmalıdır.",
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A</strong> (Kuralların öğrencilerle birlikte belirlenmesi, az sayıda, açık, net ve olumlu ifadelerle yazılması)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Çağdaş Sınıf Yönetimi ve Sınıf Kuralları:</strong> Demokratik ve gelişimsel sınıf yönetimi anlayışında kurallar, öğretmenin tek taraflı dayatması değil, <strong>öğrencilerin de katılımıyla (birlikte)</strong> dönem başında belirlenen ortak yaşam sözleşmeleridir. Kurallar öğrencilerin içselleştirebilmesi için <strong>az sayıda (genellikle 5-7 madde), açık, anlaşılır ve 'yapılmaması gerekeni' değil 'yapılması gerekeni' vurgulayan olumlu cümlelerle</strong> (örn. 'Çöp atma!' yerine 'Sınıfımızı temiz tutalım') ifade edilmelidir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>A ve C şıkları:</strong> Kuralların dikte edilmesi ve ağır cezalar içermesi <em>geleneksel, otoriter ve tepkisel</em> sınıf yönetimi anlayışıdır.<br>• <strong>D ve E şıkları:</strong> Kuralların gizli tutulması veya hiç kural olmaması (başıboş/serbest yönetim) sınıf düzenini ve öğrenme iklimini bozar.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Sınıf kuralları <strong>okulun ilk haftasında</strong>, <strong>öğrencilerle birlikte</strong>, <strong>gerekçeleri açıklanarak</strong> ve <strong>olumlu dil kalıplarıyla</strong> oluşturulmalıdır.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Bilimleri"
@@ -22097,7 +22097,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Çalışanların sosyal ve duygusal tatminini sağlamak"
+        "text": "Örgütte hiyerarşiyi tamamen kaldırmak"
       },
       {
         "key": "B",
@@ -22105,15 +22105,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Örgütte hiyerarşiyi tamamen kaldırmak"
+        "text": "Üretimi tamamen durdurmak"
       },
       {
         "key": "D",
-        "text": "Çalışanlara sınırsız serbestlik tanımak"
+        "text": "Çalışanların sosyal ve duygusal tatminini sağlamak"
       },
       {
         "key": "E",
-        "text": "Üretimi tamamen durdurmak"
+        "text": "Çalışanlara sınırsız serbestlik tanımak"
       }
     ],
     "correctAnswer": "B",
@@ -22137,23 +22137,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Neoklasik (İnsan İlişkileri) Yaklaşımı"
-      },
-      {
-        "key": "C",
-        "text": "Bürokrasi Kuramı"
-      },
-      {
-        "key": "D",
         "text": "Bilimsel Yönetim"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Sistem Yaklaşımı"
+      },
+      {
+        "key": "D",
+        "text": "Neoklasik (İnsan İlişkileri) Yaklaşımı"
+      },
+      {
+        "key": "E",
+        "text": "Bürokrasi Kuramı"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Neoklasik (İnsan İlişkileri) Yaklaşımı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Elton Mayo ve arkadaşlarının 1924–1932 yıllarında yürüttüğü <strong>Hawthorne Araştırmaları</strong>, verimliliğin yalnızca fiziksel şartlardan ve paradan değil; çalışanların moralinden, grup normlarından ve insan ilişkilerinden etkilendiğini ortaya koyarak <strong>Neoklasik (İnsan İlişkileri) Yaklaşımı</strong>nı başlatmıştır.<br><br>• <strong>Neoklasik (İnsan İlişkileri) Yaklaşımı (Doğru Cevap ✔️):</strong> Örgütlerde insan faktörünü, motivasyonu ve informel grupları merkeze alır.<br>• <strong>Klasik Yönetim / Bürokrasi Kuramı (Max Weber) / Bilimsel Yönetim (Taylor) ❌:</strong> İnsanı daha çok mekanik verimlilik, kural ve iş bölümü çerçevesinde ele alan klasik akımlardır.<br>• <strong>Sistem Yaklaşımı ❌:</strong> Örgütü girdi-süreç-çıktı bütünü olarak çevreyle etkileşim içinde inceleyen modern yaklaşımdır.",
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Neoklasik (İnsan İlişkileri) Yaklaşımı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Elton Mayo ve arkadaşlarının 1924–1932 yıllarında yürüttüğü <strong>Hawthorne Araştırmaları</strong>, verimliliğin yalnızca fiziksel şartlardan ve paradan değil; çalışanların moralinden, grup normlarından ve insan ilişkilerinden etkilendiğini ortaya koyarak <strong>Neoklasik (İnsan İlişkileri) Yaklaşımı</strong>nı başlatmıştır.<br><br>• <strong>Neoklasik (İnsan İlişkileri) Yaklaşımı (Doğru Cevap ✔️):</strong> Örgütlerde insan faktörünü, motivasyonu ve informel grupları merkeze alır.<br>• <strong>Klasik Yönetim / Bürokrasi Kuramı (Max Weber) / Bilimsel Yönetim (Taylor) ❌:</strong> İnsanı daha çok mekanik verimlilik, kural ve iş bölümü çerçevesinde ele alan klasik akımlardır.<br>• <strong>Sistem Yaklaşımı ❌:</strong> Örgütü girdi-süreç-çıktı bütünü olarak çevreyle etkileşim içinde inceleyen modern yaklaşımdır.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22169,27 +22169,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Açık Sistem Kuramı"
-      },
-      {
-        "key": "B",
-        "text": "Kapalı Sistem Kuramı"
-      },
-      {
-        "key": "C",
-        "text": "Geleneksel Yaklaşım"
-      },
-      {
-        "key": "D",
         "text": "Mekanik Model"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Otokratik Model"
+      },
+      {
+        "key": "C",
+        "text": "Açık Sistem Kuramı"
+      },
+      {
+        "key": "D",
+        "text": "Geleneksel Yaklaşım"
+      },
+      {
+        "key": "E",
+        "text": "Kapalı Sistem Kuramı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Açık Sistem Kuramı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Çevresiyle sürekli enerji, bilgi ve madde alışverişi (girdi → süreç → çıktı → dönüt) içinde bulunan, dinamik ve çevreye uyum sağlayan örgütleri açıklayan yaklaşım <strong>Açık Sistem Kuramı</strong>dır (okullar açık sistemlerdir).<br><br>• <strong>Açık Sistem Kuramı (Doğru Cevap ✔️):</strong> Çevreyle etkileşimi ve entropiye karşı dengeyi esas alır.<br>• <strong>Kapalı Sistem Kuramı ❌:</strong> Örgütü dış çevreden yalıtılmış, kendi içine kapalı bir yapı olarak görür.<br>• <strong>Geleneksel / Mekanik / Otokratik Model ❌:</strong> Çevre etkileşimi ve girdi-süreç-çıktı döngüsü yerine katı hiyerarşi ve emir-komutaya odaklanır.",
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Açık Sistem Kuramı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Çevresiyle sürekli enerji, bilgi ve madde alışverişi (girdi → süreç → çıktı → dönüt) içinde bulunan, dinamik ve çevreye uyum sağlayan örgütleri açıklayan yaklaşım <strong>Açık Sistem Kuramı</strong>dır (okullar açık sistemlerdir).<br><br>• <strong>Açık Sistem Kuramı (Doğru Cevap ✔️):</strong> Çevreyle etkileşimi ve entropiye karşı dengeyi esas alır.<br>• <strong>Kapalı Sistem Kuramı ❌:</strong> Örgütü dış çevreden yalıtılmış, kendi içine kapalı bir yapı olarak görür.<br>• <strong>Geleneksel / Mekanik / Otokratik Model ❌:</strong> Çevre etkileşimi ve girdi-süreç-çıktı döngüsü yerine katı hiyerarşi ve emir-komutaya odaklanır.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22205,11 +22205,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Liderin tarzı (İlişki veya Görev odaklı) ile Durumun uygunluk/elverişlilik derecesi"
+        "text": "Liderin yaşı ile cinsiyeti"
       },
       {
         "key": "B",
-        "text": "Liderin yaşı ile cinsiyeti"
+        "text": "Liderin tarzı (İlişki veya Görev odaklı) ile Durumun uygunluk/elverişlilik derecesi"
       },
       {
         "key": "C",
@@ -22224,8 +22224,8 @@ window.EKYS_EXTRACTED_QUESTIONS = [
         "text": "Ceza miktarı ile ödül sayısı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Liderin tarzı (İlişki veya Görev odaklı) ile Durumun uygunluk/elverişlilik derecesi)",
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Liderin tarzı (İlişki veya Görev odaklı) ile Durumun uygunluk/elverişlilik derecesi)",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22241,27 +22241,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Hizmetkâr Liderlik (Servant Leadership)"
-      },
-      {
-        "key": "B",
-        "text": "Otokratik Liderlik"
-      },
-      {
-        "key": "C",
         "text": "İşlemci (Sürdürümcü) Liderlik"
       },
       {
+        "key": "B",
+        "text": "Makyevelist Liderlik"
+      },
+      {
+        "key": "C",
+        "text": "Otokratik Liderlik"
+      },
+      {
         "key": "D",
-        "text": "Bürokratik Liderlik"
+        "text": "Hizmetkâr Liderlik (Servant Leadership)"
       },
       {
         "key": "E",
-        "text": "Makyevelist Liderlik"
+        "text": "Bürokratik Liderlik"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Hizmetkâr Liderlik (Servant Leadership))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1970'lerde <strong>Robert Greenleaf</strong> tarafından geliştirilen <strong>Hizmetkâr Liderlik</strong>, liderin kendi gücünü veya statüsünü değil, öncelikle takipçilerinin ihtiyaçlarını, gelişimini ve refahını öncelemesini savunur.<br><br>• <strong>Hizmetkâr Liderlik (Servant Leadership) (Doğru Cevap ✔️):</strong> 'Önce hizmet, sonra liderlik' ilkesine dayanır.<br>• <strong>Otokratik Liderlik ❌:</strong> Tüm yetkiyi liderde toplayan, çalışan görüşüne yer vermeyen baskıcı tarzdır.<br>• <strong>İşlemci (Sürdürümcü) Liderlik ❌:</strong> Ödül-ceza ve görev takası üzerinden mevcut düzeni sürdürür.<br>• <strong>Bürokratik Liderlik ❌:</strong> Katı kurallara ve yönetmeliklere sıkı bağlılığı esas alır.<br>• <strong>Makyevelist Liderlik ❌:</strong> Amaca ulaşmak için her yolu mübah gören çıkarcı/manipülatif yaklaşımdır.",
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Hizmetkâr Liderlik (Servant Leadership))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1970'lerde <strong>Robert Greenleaf</strong> tarafından geliştirilen <strong>Hizmetkâr Liderlik</strong>, liderin kendi gücünü veya statüsünü değil, öncelikle takipçilerinin ihtiyaçlarını, gelişimini ve refahını öncelemesini savunur.<br><br>• <strong>Hizmetkâr Liderlik (Servant Leadership) (Doğru Cevap ✔️):</strong> 'Önce hizmet, sonra liderlik' ilkesine dayanır.<br>• <strong>Otokratik Liderlik ❌:</strong> Tüm yetkiyi liderde toplayan, çalışan görüşüne yer vermeyen baskıcı tarzdır.<br>• <strong>İşlemci (Sürdürümcü) Liderlik ❌:</strong> Ödül-ceza ve görev takası üzerinden mevcut düzeni sürdürür.<br>• <strong>Bürokratik Liderlik ❌:</strong> Katı kurallara ve yönetmeliklere sıkı bağlılığı esas alır.<br>• <strong>Makyevelist Liderlik ❌:</strong> Amaca ulaşmak için her yolu mübah gören çıkarcı/manipülatif yaklaşımdır.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22277,11 +22277,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Fizyolojik İhtiyaçlar"
+        "text": "Kendini Gerçekleştirme"
       },
       {
         "key": "B",
-        "text": "Güvenlik İhtiyacı"
+        "text": "Fizyolojik İhtiyaçlar"
       },
       {
         "key": "C",
@@ -22293,11 +22293,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Kendini Gerçekleştirme"
+        "text": "Güvenlik İhtiyacı"
       }
     ],
-    "correctAnswer": "E",
-    "explanation": "Doğru Cevap: <strong>E</strong> (Kendini Gerçekleştirme)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Abraham Maslow'un İhtiyaçlar Hiyerarşisi piramidi aşağıdan yukarıya sırasıyla: 1) Fizyolojik → 2) Güvenlik → 3) Sevgi/Ait Olma → 4) Saygınlık (Statü) → 5) <strong>Kendini Gerçekleştirme</strong> şeklindedir.<br><br>• <strong>Kendini Gerçekleştirme (Doğru Cevap ✔️):</strong> Bireyin tüm potansiyelini ortaya koyduğu en üst gelişim basamağıdır.<br>• <strong>Fizyolojik / Güvenlik / Sevgi-Ait Olma / Saygınlık ❌:</strong> Piramidin daha alt basamaklarında yer alan ihtiyaç türleridir.",
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A</strong> (Kendini Gerçekleştirme)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Abraham Maslow'un İhtiyaçlar Hiyerarşisi piramidi aşağıdan yukarıya sırasıyla: 1) Fizyolojik → 2) Güvenlik → 3) Sevgi/Ait Olma → 4) Saygınlık (Statü) → 5) <strong>Kendini Gerçekleştirme</strong> şeklindedir.<br><br>• <strong>Kendini Gerçekleştirme (Doğru Cevap ✔️):</strong> Bireyin tüm potansiyelini ortaya koyduğu en üst gelişim basamağıdır.<br>• <strong>Fizyolojik / Güvenlik / Sevgi-Ait Olma / Saygınlık ❌:</strong> Piramidin daha alt basamaklarında yer alan ihtiyaç türleridir.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22313,11 +22313,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Beklenti (Çaba-Performans) × Araçsallık (Performans-Ödül) × Valans (Ödülün Değeri)"
+        "text": "Görev × Yetki × Sorumluluk"
       },
       {
         "key": "B",
-        "text": "Maaş × Ceza × Hiyerarşi"
+        "text": "Planlama × Örgütleme × Kontrol"
       },
       {
         "key": "C",
@@ -22325,15 +22325,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Görev × Yetki × Sorumluluk"
+        "text": "Beklenti (Çaba-Performans) × Araçsallık (Performans-Ödül) × Valans (Ödülün Değeri)"
       },
       {
         "key": "E",
-        "text": "Planlama × Örgütleme × Kontrol"
+        "text": "Maaş × Ceza × Hiyerarşi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Beklenti (Çaba-Performans) × Araçsallık (Performans-Ödül) × Valans (Ödülün Değeri))",
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Beklenti (Çaba-Performans) × Araçsallık (Performans-Ödül) × Valans (Ödülün Değeri))",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22349,11 +22349,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Açık İklim"
+        "text": "Kapalı İklim"
       },
       {
         "key": "B",
-        "text": "Kapalı İklim"
+        "text": "Açık İklim"
       },
       {
         "key": "C",
@@ -22368,8 +22368,8 @@ window.EKYS_EXTRACTED_QUESTIONS = [
         "text": "Kontrollü İklim"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Açık İklim)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Halpin ve Croft'un 6'lı Okul İklimi sınıflandırmasında en sağlıklı ve ideal iklim <strong>Açık İklim</strong>dir; müdür yüksek anlayış ve güven sergiler, öğretmenler yüksek moral ve iş birliği içindedir.<br><br>• <strong>Açık İklim (Doğru Cevap ✔️):</strong> Güven, samimiyet, yüksek moral ve destekleyici liderliğin bir arada olduğu en ideal iklimdir.<br>• <strong>Kapalı İklim ❌:</strong> En olumsuz iklimdir; moral ve samimiyet çok düşüktür, işler sadece göstermelik yapılır.<br>• <strong>Özerk İklim ❌:</strong> Öğretmenlere tam özgürlük tanınır ancak liderlik desteği ve yönlendirme zayıftır.<br>• <strong>Babacan İklim ❌:</strong> Müdür iyi niyetli ama aşırı kontrolcüdür; öğretmenlerin girişimciliği sınırlıdır.<br>• <strong>Kontrollü İklim ❌:</strong> Sosyal ilişkiler ikinci planda kalır, aşırı iş odaklı ve kuralcı bir ortam vardır.",
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Açık İklim)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Halpin ve Croft'un 6'lı Okul İklimi sınıflandırmasında en sağlıklı ve ideal iklim <strong>Açık İklim</strong>dir; müdür yüksek anlayış ve güven sergiler, öğretmenler yüksek moral ve iş birliği içindedir.<br><br>• <strong>Açık İklim (Doğru Cevap ✔️):</strong> Güven, samimiyet, yüksek moral ve destekleyici liderliğin bir arada olduğu en ideal iklimdir.<br>• <strong>Kapalı İklim ❌:</strong> En olumsuz iklimdir; moral ve samimiyet çok düşüktür, işler sadece göstermelik yapılır.<br>• <strong>Özerk İklim ❌:</strong> Öğretmenlere tam özgürlük tanınır ancak liderlik desteği ve yönlendirme zayıftır.<br>• <strong>Babacan İklim ❌:</strong> Müdür iyi niyetli ama aşırı kontrolcüdür; öğretmenlerin girişimciliği sınırlıdır.<br>• <strong>Kontrollü İklim ❌:</strong> Sosyal ilişkiler ikinci planda kalır, aşırı iş odaklı ve kuralcı bir ortam vardır.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22389,19 +22389,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Kör Alan"
-      },
-      {
-        "key": "C",
         "text": "Gizli Alan"
       },
       {
+        "key": "C",
+        "text": "Gölge Alan"
+      },
+      {
         "key": "D",
-        "text": "Bilinmeyen (Karanlık) Alan"
+        "text": "Kör Alan"
       },
       {
         "key": "E",
-        "text": "Gölge Alan"
+        "text": "Bilinmeyen (Karanlık) Alan"
       }
     ],
     "correctAnswer": "A",
@@ -22421,27 +22421,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Öğretmenlerin açıklarını ve hatalarını yakalayıp cezalandırmak"
-      },
-      {
-        "key": "B",
-        "text": "Öğretim süreçlerini geliştirmek, öğretmene rehberlik etmek ve mesleki gelişimi desteklemek"
-      },
-      {
-        "key": "C",
-        "text": "Sadece evrak ve imza kontrolleri yapmak"
-      },
-      {
-        "key": "D",
         "text": "Mevcut durumu değiştirmeden korumak"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Tüm yetkileri merkezi idarede toplamak"
+      },
+      {
+        "key": "C",
+        "text": "Öğretmenlerin açıklarını ve hatalarını yakalayıp cezalandırmak"
+      },
+      {
+        "key": "D",
+        "text": "Sadece evrak ve imza kontrolleri yapmak"
+      },
+      {
+        "key": "E",
+        "text": "Öğretim süreçlerini geliştirmek, öğretmene rehberlik etmek ve mesleki gelişimi desteklemek"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Öğretim süreçlerini geliştirmek, öğretmene rehberlik etmek ve mesleki gelişimi desteklemek)",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Öğretim süreçlerini geliştirmek, öğretmene rehberlik etmek ve mesleki gelişimi desteklemek)",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22457,27 +22457,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "İş Birliği Yapma (Entegrasyon / Problem Çözme)"
-      },
-      {
-        "key": "B",
-        "text": "Kaçınma"
-      },
-      {
-        "key": "C",
-        "text": "Zorlama"
-      },
-      {
-        "key": "D",
         "text": "Görmezden Gelme"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Teslim Olma"
+      },
+      {
+        "key": "C",
+        "text": "İş Birliği Yapma (Entegrasyon / Problem Çözme)"
+      },
+      {
+        "key": "D",
+        "text": "Zorlama"
+      },
+      {
+        "key": "E",
+        "text": "Kaçınma"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (İş Birliği Yapma (Entegrasyon / Problem Çözme))",
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (İş Birliği Yapma (Entegrasyon / Problem Çözme))",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22493,11 +22493,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kaizen"
+        "text": "Kanban"
       },
       {
         "key": "B",
-        "text": "Kanban"
+        "text": "Kaizen"
       },
       {
         "key": "C",
@@ -22512,8 +22512,8 @@ window.EKYS_EXTRACTED_QUESTIONS = [
         "text": "Benchmarking"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kaizen)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Japonca <em>kai</em> (değişim) ve <em>zen</em> (daha iyi) kelimelerinden oluşan <strong>Kaizen</strong>, Toplam Kalite Yönetimi'nde tüm çalışanların katılımıyla yürütülen <strong>sürekli iyileştirme</strong> felsefesidir.<br><br>• <strong>Kaizen (Doğru Cevap ✔️):</strong> Küçük ama kesintisiz adımlarla sürekli iyileştirmeyi ifade eder.<br>• <strong>Kanban ❌:</strong> Üretim/iş akışını görsel kartlarla yöneten tam zamanında (JIT) sistemdir.<br>• <strong>Poka-Yoke ❌:</strong> Süreçlerde insan hatasını önleyici/hata geçirmez düzenek tasarımıdır.<br>• <strong>Muda ❌:</strong> Japoncada 'israf' (katma değer yaratmayan faaliyet) anlamına gelir.<br>• <strong>Benchmarking ❌:</strong> En iyi uygulamaları örnek alarak kıyaslama yapma yöntemidir.",
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Kaizen)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Japonca <em>kai</em> (değişim) ve <em>zen</em> (daha iyi) kelimelerinden oluşan <strong>Kaizen</strong>, Toplam Kalite Yönetimi'nde tüm çalışanların katılımıyla yürütülen <strong>sürekli iyileştirme</strong> felsefesidir.<br><br>• <strong>Kaizen (Doğru Cevap ✔️):</strong> Küçük ama kesintisiz adımlarla sürekli iyileştirmeyi ifade eder.<br>• <strong>Kanban ❌:</strong> Üretim/iş akışını görsel kartlarla yöneten tam zamanında (JIT) sistemdir.<br>• <strong>Poka-Yoke ❌:</strong> Süreçlerde insan hatasını önleyici/hata geçirmez düzenek tasarımıdır.<br>• <strong>Muda ❌:</strong> Japoncada 'israf' (katma değer yaratmayan faaliyet) anlamına gelir.<br>• <strong>Benchmarking ❌:</strong> En iyi uygulamaları örnek alarak kıyaslama yapma yöntemidir.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22533,19 +22533,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Dış Kaynak Kullanımı (Outsourcing)"
-      },
-      {
-        "key": "C",
         "text": "Küçülme (Downsizing)"
       },
       {
+        "key": "C",
+        "text": "Beyin Fırtınası"
+      },
+      {
         "key": "D",
-        "text": "Süreç Yenileme (Reengineering)"
+        "text": "Dış Kaynak Kullanımı (Outsourcing)"
       },
       {
         "key": "E",
-        "text": "Beyin Fırtınası"
+        "text": "Süreç Yenileme (Reengineering)"
       }
     ],
     "correctAnswer": "A",
@@ -22565,27 +22565,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kararın kalitesi ve kararın astlar tarafından kabul edilme derecesi"
-      },
-      {
-        "key": "B",
-        "text": "Okul müdürünün yaşı"
-      },
-      {
-        "key": "C",
-        "text": "Haftalık ders saati"
-      },
-      {
-        "key": "D",
         "text": "Mevzuat sayısı"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Öğrenci mevcudu"
+      },
+      {
+        "key": "C",
+        "text": "Okul müdürünün yaşı"
+      },
+      {
+        "key": "D",
+        "text": "Haftalık ders saati"
+      },
+      {
+        "key": "E",
+        "text": "Kararın kalitesi ve kararın astlar tarafından kabul edilme derecesi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kararın kalitesi ve kararın astlar tarafından kabul edilme derecesi)",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Kararın kalitesi ve kararın astlar tarafından kabul edilme derecesi)",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22601,27 +22601,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Dağıtım Adaleti (Distributive Justice)"
-      },
-      {
-        "key": "B",
-        "text": "İşlemsel / Prosedürel Adalet"
-      },
-      {
-        "key": "C",
-        "text": "Etkileşimsel Adalet"
-      },
-      {
-        "key": "D",
         "text": "Bilgilendirme Adaleti"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Cezai Adalet"
+      },
+      {
+        "key": "C",
+        "text": "Dağıtım Adaleti (Distributive Justice)"
+      },
+      {
+        "key": "D",
+        "text": "Etkileşimsel Adalet"
+      },
+      {
+        "key": "E",
+        "text": "İşlemsel / Prosedürel Adalet"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Dağıtım Adaleti (Distributive Justice))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Örgütsel adalette; ücret, ödül, terfi, ders programı ve kaynakların çalışanlar arasında adil ve hakkaniyetli paylaşılmasını algılayan boyut <strong>Dağıtım Adaleti</strong>dir.<br><br>• <strong>Dağıtım Adaleti (Distributive Justice) (Doğru Cevap ✔️):</strong> Elde edilen sonuçların ve kaynakların adil paylaşımıyla ilgilidir.<br>• <strong>İşlemsel / Prosedürel Adalet ❌:</strong> Dağıtım kararlarının alındığı süreç ve kuralların tarafsız, tutarlı ve şeffaf olup olmamasıyla ilgilidir.<br>• <strong>Etkileşimsel Adalet ❌:</strong> Yöneticilerin kararları uygularken çalışanlara saygılı, nazik ve açık davranıp davranmamasıyla ilgilidir.<br>• <strong>Bilgilendirme Adaleti ❌:</strong> Kararların gerekçelerinin zamanında ve dürüstçe açıklanmasıdır (etkileşimsel adaletin alt boyutudur).<br>• <strong>Cezai Adalet ❌:</strong> Örgütsel adaletin üç temel boyutundan biri değildir.",
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Dağıtım Adaleti (Distributive Justice))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Örgütsel adalette; ücret, ödül, terfi, ders programı ve kaynakların çalışanlar arasında adil ve hakkaniyetli paylaşılmasını algılayan boyut <strong>Dağıtım Adaleti</strong>dir.<br><br>• <strong>Dağıtım Adaleti (Distributive Justice) (Doğru Cevap ✔️):</strong> Elde edilen sonuçların ve kaynakların adil paylaşımıyla ilgilidir.<br>• <strong>İşlemsel / Prosedürel Adalet ❌:</strong> Dağıtım kararlarının alındığı süreç ve kuralların tarafsız, tutarlı ve şeffaf olup olmamasıyla ilgilidir.<br>• <strong>Etkileşimsel Adalet ❌:</strong> Yöneticilerin kararları uygularken çalışanlara saygılı, nazik ve açık davranıp davranmamasıyla ilgilidir.<br>• <strong>Bilgilendirme Adaleti ❌:</strong> Kararların gerekçelerinin zamanında ve dürüstçe açıklanmasıdır (etkileşimsel adaletin alt boyutudur).<br>• <strong>Cezai Adalet ❌:</strong> Örgütsel adaletin üç temel boyutundan biri değildir.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22637,11 +22637,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Psikolojik Güvenlik (Psychological Safety)"
+        "text": "Örgütsel Sessizlik"
       },
       {
         "key": "B",
-        "text": "Örgütsel Sessizlik"
+        "text": "Psikolojik Güvenlik (Psychological Safety)"
       },
       {
         "key": "C",
@@ -22656,8 +22656,8 @@ window.EKYS_EXTRACTED_QUESTIONS = [
         "text": "Sosyal Kaytarma"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Psikolojik Güvenlik (Psychological Safety))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Amy Edmondson tarafından kavramsallaştırılan <strong>Psikolojik Güvenlik</strong>, çalışanların alay edilme, dışlanma veya cezalandırılma korkusu yaşamadan fikirlerini söyleyebildiği, soru sorabildiği ve yapıcı risk alabildiği iklimdir.<br><br>• <strong>Psikolojik Güvenlik (Doğru Cevap ✔️):</strong> Hata yapma ve yeni fikir üretme konusunda güvende hissetme durumudur.<br>• <strong>Örgütsel Sessizlik ❌:</strong> Çalışanların çekindikleri veya sonuç alamayacaklarını düşündükleri için fikirlerini saklamasıdır.<br>• <strong>Örgütsel Sinizm ❌:</strong> Kuruma karşı güvensizlik, alaycılık ve olumsuz tutum beslemektir.<br>• <strong>Tükenmişlik ❌:</strong> Yoğun iş stresi sonucu duygusal bitkinlik ve duyarsızlaşma yaşamaktır.<br>• <strong>Sosyal Kaytarma ❌:</strong> Grup çalışmasında bireyin tek başına çalışmaya göre daha az çaba göstermesidir.",
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Psikolojik Güvenlik (Psychological Safety))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Amy Edmondson tarafından kavramsallaştırılan <strong>Psikolojik Güvenlik</strong>, çalışanların alay edilme, dışlanma veya cezalandırılma korkusu yaşamadan fikirlerini söyleyebildiği, soru sorabildiği ve yapıcı risk alabildiği iklimdir.<br><br>• <strong>Psikolojik Güvenlik (Doğru Cevap ✔️):</strong> Hata yapma ve yeni fikir üretme konusunda güvende hissetme durumudur.<br>• <strong>Örgütsel Sessizlik ❌:</strong> Çalışanların çekindikleri veya sonuç alamayacaklarını düşündükleri için fikirlerini saklamasıdır.<br>• <strong>Örgütsel Sinizm ❌:</strong> Kuruma karşı güvensizlik, alaycılık ve olumsuz tutum beslemektir.<br>• <strong>Tükenmişlik ❌:</strong> Yoğun iş stresi sonucu duygusal bitkinlik ve duyarsızlaşma yaşamaktır.<br>• <strong>Sosyal Kaytarma ❌:</strong> Grup çalışmasında bireyin tek başına çalışmaya göre daha az çaba göstermesidir.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22673,7 +22673,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Uzmanlık Gücü ve Karizmatik (Referent) Güç"
+        "text": "Ödül Gücü ve Baskı Gücü"
       },
       {
         "key": "B",
@@ -22681,7 +22681,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Ödül Gücü ve Baskı Gücü"
+        "text": "Bürokratik Güç"
       },
       {
         "key": "D",
@@ -22689,11 +22689,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Bürokratik Güç"
+        "text": "Uzmanlık Gücü ve Karizmatik (Referent) Güç"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Uzmanlık Gücü ve Karizmatik (Referent) Güç)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>French ve Raven'ın güç kaynakları sınıflandırmasında güçler <em>makam (örgütsel) kaynaklı</em> (yasal, ödül, zorlayıcı) ve <em>kişisel kaynaklı</em> (<strong>uzmanlık ve karizmatik/özdeşlik</strong>) olarak ikiye ayrılır.<br><br>• <strong>Uzmanlık Gücü ve Karizmatik (Referent) Güç (Doğru Cevap ✔️):</strong> Yöneticinin makamından değil, mesleki bilgi/becerisinden ve saygın kişiliğinden doğan kişisel güçlerdir.<br>• <strong>Yasal Güç, Zorlayıcı Güç, Ödül Gücü, Baskı Gücü, Bürokratik Güç ❌:</strong> Yöneticinin şahsından değil, doğrudan bulunduğu resmî makam ve hiyerarşik yetkiden kaynaklanan güçlerdir.",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Uzmanlık Gücü ve Karizmatik (Referent) Güç)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>French ve Raven'ın güç kaynakları sınıflandırmasında güçler <em>makam (örgütsel) kaynaklı</em> (yasal, ödül, zorlayıcı) ve <em>kişisel kaynaklı</em> (<strong>uzmanlık ve karizmatik/özdeşlik</strong>) olarak ikiye ayrılır.<br><br>• <strong>Uzmanlık Gücü ve Karizmatik (Referent) Güç (Doğru Cevap ✔️):</strong> Yöneticinin makamından değil, mesleki bilgi/becerisinden ve saygın kişiliğinden doğan kişisel güçlerdir.<br>• <strong>Yasal Güç, Zorlayıcı Güç, Ödül Gücü, Baskı Gücü, Bürokratik Güç ❌:</strong> Yöneticinin şahsından değil, doğrudan bulunduğu resmî makam ve hiyerarşik yetkiden kaynaklanan güçlerdir.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22709,27 +22709,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Etkin / Empatik Dinleme"
-      },
-      {
-        "key": "B",
-        "text": "Seçici Dinleme"
-      },
-      {
-        "key": "C",
-        "text": "Görünüşte Dinleme"
-      },
-      {
-        "key": "D",
         "text": "Tuzak Kurucu Dinleme"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Savunmacı Dinleme"
+      },
+      {
+        "key": "C",
+        "text": "Seçici Dinleme"
+      },
+      {
+        "key": "D",
+        "text": "Etkin / Empatik Dinleme"
+      },
+      {
+        "key": "E",
+        "text": "Görünüşte Dinleme"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Etkin / Empatik Dinleme)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Konuşmacının yalnızca kelimelerini değil, beden dilini, duygularını ve vermek istediği asıl mesajı anlayarak geri bildirimde bulunma sürecine <strong>Etkin (Aktif / Empatik) Dinleme</strong> denir.<br><br>• <strong>Etkin / Empatik Dinleme (Doğru Cevap ✔️):</strong> Bütünsel odaklanma ve duygudaşlıkla dinleme biçimidir.<br>• <strong>Seçici Dinleme ❌:</strong> Konuşmanın sadece kendi ilgisini çeken kısımlarını dinlemektir.<br>• <strong>Görünüşte Dinleme ❌:</strong> Dinliyormuş gibi baş sallayıp zihnen başka yerde olmaktır.<br>• <strong>Tuzak Kurucu Dinleme ❌:</strong> Karşıdakinin açığını veya hatasını yakalamak için dinlemektir.<br>• <strong>Savunmacı Dinleme ❌:</strong> Her sözü kendine yönelik bir eleştiri/saldırı gibi algılayarak dinlemektir.",
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Etkin / Empatik Dinleme)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Konuşmacının yalnızca kelimelerini değil, beden dilini, duygularını ve vermek istediği asıl mesajı anlayarak geri bildirimde bulunma sürecine <strong>Etkin (Aktif / Empatik) Dinleme</strong> denir.<br><br>• <strong>Etkin / Empatik Dinleme (Doğru Cevap ✔️):</strong> Bütünsel odaklanma ve duygudaşlıkla dinleme biçimidir.<br>• <strong>Seçici Dinleme ❌:</strong> Konuşmanın sadece kendi ilgisini çeken kısımlarını dinlemektir.<br>• <strong>Görünüşte Dinleme ❌:</strong> Dinliyormuş gibi baş sallayıp zihnen başka yerde olmaktır.<br>• <strong>Tuzak Kurucu Dinleme ❌:</strong> Karşıdakinin açığını veya hatasını yakalamak için dinlemektir.<br>• <strong>Savunmacı Dinleme ❌:</strong> Her sözü kendine yönelik bir eleştiri/saldırı gibi algılayarak dinlemektir.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22745,27 +22745,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Çalışanın resmî görev tanımında yer almayan, zorunlu olmayan, tamamen gönüllü olarak kurum yararına fazladan çaba göstermesi"
-      },
-      {
-        "key": "B",
-        "text": "Sadece maaş karşılığı çalışması"
-      },
-      {
-        "key": "C",
-        "text": "Mesai saatini doldurur doldurmaz okulu terk etmesi"
-      },
-      {
-        "key": "D",
         "text": "Kurum kurallarına isteksizce uyması"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Ödül verilmedikçe hiçbir işe el sürmemesi"
+      },
+      {
+        "key": "C",
+        "text": "Çalışanın resmî görev tanımında yer almayan, zorunlu olmayan, tamamen gönüllü olarak kurum yararına fazladan çaba göstermesi"
+      },
+      {
+        "key": "D",
+        "text": "Mesai saatini doldurur doldurmaz okulu terk etmesi"
+      },
+      {
+        "key": "E",
+        "text": "Sadece maaş karşılığı çalışması"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Çalışanın resmî görev tanımında yer almayan, zorunlu olmayan, tamamen gönüllü olarak kurum yararına fazladan çaba göstermesi)",
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Çalışanın resmî görev tanımında yer almayan, zorunlu olmayan, tamamen gönüllü olarak kurum yararına fazladan çaba göstermesi)",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22781,11 +22781,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Bilinmezlik korkusu, alışkanlıkların bozulması ve yetkinlik kaybı endişesi"
+        "text": "Maaşların çok yüksek olması"
       },
       {
         "key": "B",
-        "text": "Maaşların çok yüksek olması"
+        "text": "Bilinmezlik korkusu, alışkanlıkların bozulması ve yetkinlik kaybı endişesi"
       },
       {
         "key": "C",
@@ -22800,8 +22800,8 @@ window.EKYS_EXTRACTED_QUESTIONS = [
         "text": "Ders kitaplarının değişmesi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Bilinmezlik korkusu, alışkanlıkların bozulması ve yetkinlik kaybı endişesi)",
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Bilinmezlik korkusu, alışkanlıkların bozulması ve yetkinlik kaybı endişesi)",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22853,27 +22853,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Örgütsel Sessizlik (Organizational Silence)"
-      },
-      {
-        "key": "B",
-        "text": "Örgütsel Muhalefet"
-      },
-      {
-        "key": "C",
-        "text": "Girişimcilik"
-      },
-      {
-        "key": "D",
         "text": "Dönüşümcü Eylem"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Takım Çalışması"
+      },
+      {
+        "key": "C",
+        "text": "Örgütsel Muhalefet"
+      },
+      {
+        "key": "D",
+        "text": "Girişimcilik"
+      },
+      {
+        "key": "E",
+        "text": "Örgütsel Sessizlik (Organizational Silence)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Örgütsel Sessizlik (Organizational Silence))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Çalışanların örgütsel sorunlar veya iyileştirme önerileri hakkında bilgi ve fikir sahibi olmalarına rağmen, korku, güvensizlik veya 'söylesem de değişmez' inancıyla düşüncelerini bilinçli olarak kendilerine saklamalarına <strong>Örgütsel Sessizlik</strong> denir.<br><br>• <strong>Örgütsel Sessizlik (Doğru Cevap ✔️):</strong> Sorunlara dair fikir ve kaygıların kasıtlı olarak ifade edilmemesi durumudur.<br>• <strong>Örgütsel Muhalefet ❌:</strong> Tam tersine, çalışanların yanlış gördükleri uygulamalara karşı açıkça itirazlarını dile getirmesidir.<br>• <strong>Girişimcilik / Dönüşümcü Eylem / Takım Çalışması ❌:</strong> Aktif katılım ve üretim içeren olumlu davranışlardır; çekinip susmayı ifade etmez.",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Örgütsel Sessizlik (Organizational Silence))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Çalışanların örgütsel sorunlar veya iyileştirme önerileri hakkında bilgi ve fikir sahibi olmalarına rağmen, korku, güvensizlik veya 'söylesem de değişmez' inancıyla düşüncelerini bilinçli olarak kendilerine saklamalarına <strong>Örgütsel Sessizlik</strong> denir.<br><br>• <strong>Örgütsel Sessizlik (Doğru Cevap ✔️):</strong> Sorunlara dair fikir ve kaygıların kasıtlı olarak ifade edilmemesi durumudur.<br>• <strong>Örgütsel Muhalefet ❌:</strong> Tam tersine, çalışanların yanlış gördükleri uygulamalara karşı açıkça itirazlarını dile getirmesidir.<br>• <strong>Girişimcilik / Dönüşümcü Eylem / Takım Çalışması ❌:</strong> Aktif katılım ve üretim içeren olumlu davranışlardır; çekinip susmayı ifade etmez.",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22893,19 +22893,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Öğretmenleri bireysel yarışa sokmak"
-      },
-      {
-        "key": "C",
-        "text": "Okulu dış çevreye kapatmak"
-      },
-      {
-        "key": "D",
         "text": "Sadece sınav notlarını yükseltmek için ezber yaptırmak"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Bürokratik yazışmaları artırmak"
+      },
+      {
+        "key": "D",
+        "text": "Okulu dış çevreye kapatmak"
+      },
+      {
+        "key": "E",
+        "text": "Öğretmenleri bireysel yarışa sokmak"
       }
     ],
     "correctAnswer": "A",
@@ -22925,11 +22925,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kaynakların israf edilmesini önler ve paydaşların kuruma olan güvenini artırır"
+        "text": "Okul müdürünün harcamaları gizlemesini sağlar"
       },
       {
         "key": "B",
-        "text": "Okul müdürünün harcamaları gizlemesini sağlar"
+        "text": "Denetimleri gereksiz hale getirir"
       },
       {
         "key": "C",
@@ -22937,15 +22937,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Denetimleri gereksiz hale getirir"
+        "text": "Kaynakların israf edilmesini önler ve paydaşların kuruma olan güvenini artırır"
       },
       {
         "key": "E",
         "text": "Okul Aile Birliğini kapatır"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kaynakların israf edilmesini önler ve paydaşların kuruma olan güvenini artırır)",
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Kaynakların israf edilmesini önler ve paydaşların kuruma olan güvenini artırır)",
     "hasImage": false,
     "image": null,
     "category": "Eğitim Yönetimi ve Denetimi"
@@ -22961,27 +22961,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "1"
-      },
-      {
-        "key": "B",
         "text": "2"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "3"
       },
       {
+        "key": "C",
+        "text": "1"
+      },
+      {
         "key": "D",
-        "text": "4"
+        "text": "5"
       },
       {
         "key": "E",
-        "text": "5"
+        "text": "4"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B (2)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 94. maddesine göre; <strong>TBMM Başkanlık Divanı için bir yasama döneminde (5 yılda) 2 defa seçim yapılır.</strong> İlk seçilenlerin görev süresi <strong>2 yıl</strong>, ikinci devre için seçilenlerin görev süresi ise <strong>o yasama döneminin sonuna kadardır (3 yıl)</strong>.",
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A (2)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 94. maddesine göre; <strong>TBMM Başkanlık Divanı için bir yasama döneminde (5 yılda) 2 defa seçim yapılır.</strong> İlk seçilenlerin görev süresi <strong>2 yıl</strong>, ikinci devre için seçilenlerin görev süresi ise <strong>o yasama döneminin sonuna kadardır (3 yıl)</strong>.",
     "hasImage": false,
     "image": null,
     "category": "Mevzuat"
@@ -22997,27 +22997,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Cumhurbaşkanı Yardımcısı"
-      },
-      {
-        "key": "B",
-        "text": "TBMM Başkanı"
-      },
-      {
-        "key": "C",
-        "text": "Millî Savunma Bakanı"
-      },
-      {
-        "key": "D",
         "text": "Genelkurmay Başkanı"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "İçişleri Bakanı"
+      },
+      {
+        "key": "C",
+        "text": "TBMM Başkanı"
+      },
+      {
+        "key": "D",
+        "text": "Millî Savunma Bakanı"
+      },
+      {
+        "key": "E",
+        "text": "Cumhurbaşkanı Yardımcısı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Cumhurbaşkanı Yardımcısı)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 118. maddesine göre; <strong>Millî Güvenlik Kurulu (MGK)</strong> iki ayda bir <strong>Cumhurbaşkanının başkanlığında</strong> toplanır. Cumhurbaşkanının katılamadığı zamanlarda MGK'ya <strong>Cumhurbaşkanı Yardımcısı</strong> başkanlık eder. *(Not: MGK Genel Sekreteri toplantılara katılır ancak kurul üyesi değildir ve oy hakkı yoktur).* ",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E (Cumhurbaşkanı Yardımcısı)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 118. maddesine göre; <strong>Millî Güvenlik Kurulu (MGK)</strong> iki ayda bir <strong>Cumhurbaşkanının başkanlığında</strong> toplanır. Cumhurbaşkanının katılamadığı zamanlarda MGK'ya <strong>Cumhurbaşkanı Yardımcısı</strong> başkanlık eder. *(Not: MGK Genel Sekreteri toplantılara katılır ancak kurul üyesi değildir ve oy hakkı yoktur).* ",
     "hasImage": false,
     "image": null,
     "category": "Mevzuat"
@@ -23033,7 +23033,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "15 gün"
+        "text": "30 gün"
       },
       {
         "key": "B",
@@ -23041,15 +23041,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "25 gün"
+        "text": "35 gün"
       },
       {
         "key": "D",
-        "text": "30 gün"
+        "text": "25 gün"
       },
       {
         "key": "E",
-        "text": "35 gün"
+        "text": "15 gün"
       }
     ],
     "correctAnswer": "B",
@@ -23073,23 +23073,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "İl Disiplin Kurulu"
+        "text": "Vali"
       },
       {
         "key": "C",
-        "text": "Yüksek Disiplin Kurulu"
+        "text": "İl Disiplin Kurulu"
       },
       {
         "key": "D",
-        "text": "Vali"
+        "text": "Yüksek Disiplin Kurulu"
       },
       {
         "key": "E",
         "text": "Kaymakam"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "Doğru Cevap: <strong>C</strong> (Yüksek Disiplin Kurulu)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Kanun'un 126. maddesine göre:<br>• Uyarma, kınama ve aylıktan kesme → <strong>Disiplin amirleri</strong>,<br>• Kademe ilerlemesinin durdurulması → Disiplin kurulunun kararı alındıktan sonra <strong>atamaya yetkili amir</strong> (veya il disiplin kurulları kararına dayalı vali),<br>• <strong>Devlet memurluğundan çıkarma</strong> → Amirlerin isteği üzerine memurun bağlı bulunduğu kurumun <strong>Yüksek Disiplin Kurulu</strong> kararıyla verilir.<br><br>• <strong>Yüksek Disiplin Kurulu (Doğru Cevap ✔️):</strong> Memurluktan çıkarma cezasını vermeye tek yetkili kuruldur.<br>• <strong>Disiplin Amiri / İl Disiplin Kurulu / Vali / Kaymakam ❌:</strong> Devlet memurluğundan çıkarma cezası verme yetkisine sahip değildir.",
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Yüksek Disiplin Kurulu)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Kanun'un 126. maddesine göre:<br>• Uyarma, kınama ve aylıktan kesme → <strong>Disiplin amirleri</strong>,<br>• Kademe ilerlemesinin durdurulması → Disiplin kurulunun kararı alındıktan sonra <strong>atamaya yetkili amir</strong> (veya il disiplin kurulları kararına dayalı vali),<br>• <strong>Devlet memurluğundan çıkarma</strong> → Amirlerin isteği üzerine memurun bağlı bulunduğu kurumun <strong>Yüksek Disiplin Kurulu</strong> kararıyla verilir.<br><br>• <strong>Yüksek Disiplin Kurulu (Doğru Cevap ✔️):</strong> Memurluktan çıkarma cezasını vermeye tek yetkili kuruldur.<br>• <strong>Disiplin Amiri / İl Disiplin Kurulu / Vali / Kaymakam ❌:</strong> Devlet memurluğundan çıkarma cezası verme yetkisine sahip değildir.",
     "hasImage": false,
     "image": null,
     "category": "Mevzuat"
@@ -23109,19 +23109,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Genellik ve Eşitlik"
-      },
-      {
-        "key": "C",
         "text": "Eğitim Hakkı"
       },
       {
+        "key": "C",
+        "text": "Genellik ve Eşitlik"
+      },
+      {
         "key": "D",
-        "text": "Yöneltme"
+        "text": "Demokrasi Eğitimi"
       },
       {
         "key": "E",
-        "text": "Demokrasi Eğitimi"
+        "text": "Yöneltme"
       }
     ],
     "correctAnswer": "A",
@@ -23141,27 +23141,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Örgün Eğitim ve Yaygın Eğitim"
-      },
-      {
-        "key": "B",
-        "text": "İlköğretim ve Ortaöğretim"
-      },
-      {
-        "key": "C",
-        "text": "Okul Öncesi ve Yükseköğretim"
-      },
-      {
-        "key": "D",
         "text": "Mesleki Eğitim ve Genel Eğitim"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Resmî Eğitim ve Özel Eğitim"
+      },
+      {
+        "key": "C",
+        "text": "İlköğretim ve Ortaöğretim"
+      },
+      {
+        "key": "D",
+        "text": "Okul Öncesi ve Yükseköğretim"
+      },
+      {
+        "key": "E",
+        "text": "Örgün Eğitim ve Yaygın Eğitim"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Örgün Eğitim ve Yaygın Eğitim)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1739 sayılı Millî Eğitim Temel Kanunu'nun 18. maddesine göre Türk Millî Eğitim Sistemi <strong>Örgün Eğitim</strong> ve <strong>Yaygın Eğitim</strong> olmak üzere iki ana bölümden oluşur.<br><br>• <strong>Örgün Eğitim ve Yaygın Eğitim (Doğru Cevap ✔️):</strong> Örgün eğitim (okul öncesi, ilköğretim, ortaöğretim, yükseköğretim) ile yaygın eğitim (halk eğitimi, kurslar vb.) iki ana bölümdür.<br>• <strong>İlköğretim ve Ortaöğretim / Okul Öncesi ve Yükseköğretim ❌:</strong> Bunlar yalnızca Örgün Eğitimin alt kademeleridir.<br>• <strong>Mesleki-Genel / Resmî-Özel Eğitim ❌:</strong> Sistemin Kanun'da tanımlanan iki ana bölümü değildir.",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Örgün Eğitim ve Yaygın Eğitim)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1739 sayılı Millî Eğitim Temel Kanunu'nun 18. maddesine göre Türk Millî Eğitim Sistemi <strong>Örgün Eğitim</strong> ve <strong>Yaygın Eğitim</strong> olmak üzere iki ana bölümden oluşur.<br><br>• <strong>Örgün Eğitim ve Yaygın Eğitim (Doğru Cevap ✔️):</strong> Örgün eğitim (okul öncesi, ilköğretim, ortaöğretim, yükseköğretim) ile yaygın eğitim (halk eğitimi, kurslar vb.) iki ana bölümdür.<br>• <strong>İlköğretim ve Ortaöğretim / Okul Öncesi ve Yükseköğretim ❌:</strong> Bunlar yalnızca Örgün Eğitimin alt kademeleridir.<br>• <strong>Mesleki-Genel / Resmî-Özel Eğitim ❌:</strong> Sistemin Kanun'da tanımlanan iki ana bölümü değildir.",
     "hasImage": false,
     "image": null,
     "category": "Mevzuat"
@@ -23177,27 +23177,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "500 Türk Lirası"
-      },
-      {
-        "key": "B",
-        "text": "1.000 Türk Lirası"
-      },
-      {
-        "key": "C",
         "text": "2.000 Türk Lirası"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "5.000 Türk Lirası"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "10.000 Türk Lirası"
+      },
+      {
+        "key": "D",
+        "text": "500 Türk Lirası"
+      },
+      {
+        "key": "E",
+        "text": "1.000 Türk Lirası"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (500 Türk Lirası)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>222 sayılı İlköğretim ve Eğitim Kanunu'nun 56. maddesine göre çocuğunu özürsüz okula göndermeyen veliye her gün için 15 TL idari para cezası verilir; buna rağmen çocuğu okula göndermemekte <strong>ısrar edenlere 500 Türk Lirası</strong> idari para cezası uygulanır.<br><br>• <strong>500 Türk Lirası (Doğru Cevap ✔️):</strong> 222 sayılı Kanun m. 56'da ısrar hâlinde uygulanan idari para cezası tutarıdır.<br>• <strong>1.000 / 2.000 / 5.000 / 10.000 TL ❌:</strong> Kanun metninde yer almayan çeldirici tutarlardır.",
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (500 Türk Lirası)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>222 sayılı İlköğretim ve Eğitim Kanunu'nun 56. maddesine göre çocuğunu özürsüz okula göndermeyen veliye her gün için 15 TL idari para cezası verilir; buna rağmen çocuğu okula göndermemekte <strong>ısrar edenlere 500 Türk Lirası</strong> idari para cezası uygulanır.<br><br>• <strong>500 Türk Lirası (Doğru Cevap ✔️):</strong> 222 sayılı Kanun m. 56'da ısrar hâlinde uygulanan idari para cezası tutarıdır.<br>• <strong>1.000 / 2.000 / 5.000 / 10.000 TL ❌:</strong> Kanun metninde yer almayan çeldirici tutarlardır.",
     "hasImage": false,
     "image": null,
     "category": "Mevzuat"
@@ -23217,7 +23217,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "160 gün"
+        "text": "200 gün"
       },
       {
         "key": "C",
@@ -23225,7 +23225,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "200 gün"
+        "text": "160 gün"
       },
       {
         "key": "E",
@@ -23253,19 +23253,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Sayıştay Denetçisi"
-      },
-      {
-        "key": "C",
         "text": "Harcama Yetkilisi"
       },
       {
+        "key": "C",
+        "text": "Sayıştay Denetçisi"
+      },
+      {
         "key": "D",
-        "text": "Gerçekleştirme Görevlisi"
+        "text": "Muhasebe Yetkilisi"
       },
       {
         "key": "E",
-        "text": "Muhasebe Yetkilisi"
+        "text": "Gerçekleştirme Görevlisi"
       }
     ],
     "correctAnswer": "A",
@@ -23285,27 +23285,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "7 gün"
-      },
-      {
-        "key": "B",
-        "text": "10 gün"
-      },
-      {
-        "key": "C",
-        "text": "15 gün"
-      },
-      {
-        "key": "D",
         "text": "30 gün"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "60 gün"
+      },
+      {
+        "key": "C",
+        "text": "7 gün"
+      },
+      {
+        "key": "D",
+        "text": "15 gün"
+      },
+      {
+        "key": "E",
+        "text": "10 gün"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (10 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un 9. maddesine göre yetkili merciin soruşturma izni verilmesine veya verilmemesine ilişkin kararına karşı, kararın tebliğinden itibaren <strong>10 gün</strong> içinde itiraz edilebilir.<br><br>• <strong>10 gün (Doğru Cevap ✔️):</strong> 4483 sayılı Kanun m. 9'daki kesin itiraz süresidir.<br>• <strong>7 gün ❌:</strong> 657 sayılı Kanun'da uyarma/kınama/aylıktan kesme disiplin cezalarına itiraz süresidir (4483'te 10 gündür!).<br>• <strong>15 gün / 30 gün / 60 gün ❌:</strong> İdari başvuru ve dava süreleriyle karıştırılan çeldiricilerdir.",
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (10 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un 9. maddesine göre yetkili merciin soruşturma izni verilmesine veya verilmemesine ilişkin kararına karşı, kararın tebliğinden itibaren <strong>10 gün</strong> içinde itiraz edilebilir.<br><br>• <strong>10 gün (Doğru Cevap ✔️):</strong> 4483 sayılı Kanun m. 9'daki kesin itiraz süresidir.<br>• <strong>7 gün ❌:</strong> 657 sayılı Kanun'da uyarma/kınama/aylıktan kesme disiplin cezalarına itiraz süresidir (4483'te 10 gündür!).<br>• <strong>15 gün / 30 gün / 60 gün ❌:</strong> İdari başvuru ve dava süreleriyle karıştırılan çeldiricilerdir.",
     "hasImage": false,
     "image": null,
     "category": "Mevzuat"
@@ -23321,27 +23321,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Hizmet süresi şartı yoktur (kamu görevlisi olmak yeterlidir)"
-      },
-      {
-        "key": "B",
-        "text": "En az 1 yıl"
-      },
-      {
-        "key": "C",
         "text": "En az 2 yıl"
       },
       {
-        "key": "D",
+        "key": "B",
+        "text": "Hizmet süresi şartı yoktur (kamu görevlisi olmak yeterlidir)"
+      },
+      {
+        "key": "C",
         "text": "En az 3 yıl"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "En az 5 yıl"
+      },
+      {
+        "key": "E",
+        "text": "En az 1 yıl"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Hizmet süresi şartı yoktur (kamu görevlisi olmak yeterlidir))",
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Hizmet süresi şartı yoktur (kamu görevlisi olmak yeterlidir))",
     "hasImage": false,
     "image": null,
     "category": "Mevzuat"
@@ -23357,11 +23357,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kanun ile"
+        "text": "Cumhurbaşkanlığı Kararnamesi ile"
       },
       {
         "key": "B",
-        "text": "Cumhurbaşkanlığı Kararnamesi ile"
+        "text": "İl İdare Kurulu Kararı ile"
       },
       {
         "key": "C",
@@ -23369,15 +23369,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "İl İdare Kurulu Kararı ile"
+        "text": "Kanun ile"
       },
       {
         "key": "E",
         "text": "Vali Kararı ile"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kanun ile)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>5442 sayılı İl İdaresi Kanunu'nun 2. maddesine göre; il ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi, adlarının değiştirilmesi ve bir ilçenin başka bir ile bağlanması <strong>Kanun ile</strong> olur (bucak kurulması ve köy/kasaba bağlanması gibi işlemler ise idari kararla yapılır).<br><br>• <strong>Kanun ile (Doğru Cevap ✔️):</strong> İl ve ilçe statüsündeki temel değişiklikler TBMM'nin çıkaracağı kanunla gerçekleşir.<br>• <strong>Cumhurbaşkanlığı Kararnamesi ile ❌:</strong> Bakanlıklar CBK ile kurulur, ancak il ve ilçeler Kanun ile kurulur.<br>• <strong>İçişleri Bakanlığı Onayı / İl İdare Kurulu / Vali Kararı ❌:</strong> İlçe kurma veya kaldırma yetkisine sahip değildir.",
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Kanun ile)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>5442 sayılı İl İdaresi Kanunu'nun 2. maddesine göre; il ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi, adlarının değiştirilmesi ve bir ilçenin başka bir ile bağlanması <strong>Kanun ile</strong> olur (bucak kurulması ve köy/kasaba bağlanması gibi işlemler ise idari kararla yapılır).<br><br>• <strong>Kanun ile (Doğru Cevap ✔️):</strong> İl ve ilçe statüsündeki temel değişiklikler TBMM'nin çıkaracağı kanunla gerçekleşir.<br>• <strong>Cumhurbaşkanlığı Kararnamesi ile ❌:</strong> Bakanlıklar CBK ile kurulur, ancak il ve ilçeler Kanun ile kurulur.<br>• <strong>İçişleri Bakanlığı Onayı / İl İdare Kurulu / Vali Kararı ❌:</strong> İlçe kurma veya kaldırma yetkisine sahip değildir.",
     "hasImage": false,
     "image": null,
     "category": "Mevzuat"
@@ -23393,27 +23393,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "15 gün"
-      },
-      {
-        "key": "B",
         "text": "30 gün"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "60 gün"
       },
       {
+        "key": "C",
+        "text": "15 gün"
+      },
+      {
         "key": "D",
-        "text": "90 gün"
+        "text": "120 gün"
       },
       {
         "key": "E",
-        "text": "120 gün"
+        "text": "90 gün"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "Doğru Cevap: <strong>C</strong> (60 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 8. maddesine göre TBMM'ye gönderilen dilekçelerin Dilekçe Komisyonu'nda incelenip karara bağlanması <strong>60 gün</strong> içinde sonuçlandırılır (idareye verilen dilekçelerde cevap süresi ise m. 7 gereği <strong>30 gün</strong>dür).<br><br>• <strong>60 gün (Doğru Cevap ✔️):</strong> TBMM Dilekçe Komisyonu'nun inceleme ve karara bağlama süresidir.<br>• <strong>30 gün ❌:</strong> Yetkili idari makamların dilekçe sahibine gerekçeli cevap verme süresidir (m. 7); TBMM Komisyonu için süre 60 gündür.<br>• <strong>15 gün / 90 gün / 120 gün ❌:</strong> 3071 sayılı Kanun'da yer alan süreler değildir.",
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (60 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 8. maddesine göre TBMM'ye gönderilen dilekçelerin Dilekçe Komisyonu'nda incelenip karara bağlanması <strong>60 gün</strong> içinde sonuçlandırılır (idareye verilen dilekçelerde cevap süresi ise m. 7 gereği <strong>30 gün</strong>dür).<br><br>• <strong>60 gün (Doğru Cevap ✔️):</strong> TBMM Dilekçe Komisyonu'nun inceleme ve karara bağlama süresidir.<br>• <strong>30 gün ❌:</strong> Yetkili idari makamların dilekçe sahibine gerekçeli cevap verme süresidir (m. 7); TBMM Komisyonu için süre 60 gündür.<br>• <strong>15 gün / 90 gün / 120 gün ❌:</strong> 3071 sayılı Kanun'da yer alan süreler değildir.",
     "hasImage": false,
     "image": null,
     "category": "Mevzuat"
@@ -23429,27 +23429,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Personel Genel Müdürlüğü"
-      },
-      {
-        "key": "B",
         "text": "Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü"
       },
       {
-        "key": "C",
-        "text": "Strateji Geliştirme Başkanlığı"
+        "key": "B",
+        "text": "Destek Hizmetleri Genel Müdürlüğü"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Hukuk Hizmetleri Genel Müdürlüğü"
       },
       {
+        "key": "D",
+        "text": "Personel Genel Müdürlüğü"
+      },
+      {
         "key": "E",
-        "text": "Destek Hizmetleri Genel Müdürlüğü"
+        "text": "Strateji Geliştirme Başkanlığı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Personel Genel Müdürlüğü)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 315 - Personel GM):</strong><br>\nMadde 315 uyarınca Bakanlık personelinin (öğretmenler dahil) <strong>atama, nakil, terfi, emeklilik ve benzeri özlük işlemlerini</strong> yürütmek <strong>Personel Genel Müdürlüğü</strong>'nün asli görevidir.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) Personel GM (DOĞRU ✔️):</strong> Atama, yer değiştirme, emeklilik, kadro ve özlük işlemlerini yürütür.<br>\n• <strong>B) Öğretmen Yetiştirme ve Geliştirme GM:</strong> Öğretmenlerin mesleki gelişim ve hizmet içi eğitimleriyle ilgilenir.<br>\n• <strong>C) Strateji Geliştirme Başkanlığı:</strong> Mali ve stratejik yönetimden sorumludur.<br>\n• <strong>D) Hukuk Hizmetleri GM:</strong> Dava, icra ve hukuki görüş işlerini yürütür (m.316).<br>\n• <strong>E) Destek Hizmetleri GM:</strong> Taşınır-taşınmaz, evrak-arşiv ve satın alma işlerini yürütür (m.317).",
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Personel Genel Müdürlüğü)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 315 - Personel GM):</strong><br>\nMadde 315 uyarınca Bakanlık personelinin (öğretmenler dahil) <strong>atama, nakil, terfi, emeklilik ve benzeri özlük işlemlerini</strong> yürütmek <strong>Personel Genel Müdürlüğü</strong>'nün asli görevidir.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) Öğretmen Yetiştirme ve Geliştirme GM:</strong> Öğretmenlerin mesleki gelişim ve hizmet içi eğitimleriyle ilgilenir.<br>\n• <strong>B) Destek Hizmetleri GM:</strong> Taşınır-taşınmaz, evrak-arşiv ve satın alma işlerini yürütür (m.317).<br>\n• <strong>C) Hukuk Hizmetleri GM:</strong> Dava, icra ve hukuki görüş işlerini yürütür (m.316).<br>\n• <strong>D) Personel GM (DOĞRU ✔️):</strong> Atama, yer değiştirme, emeklilik, kadro ve özlük işlemlerini yürütür.<br>\n• <strong>E) Strateji Geliştirme Başkanlığı:</strong> Mali ve stratejik yönetimden sorumludur.",
     "hasImage": false,
     "image": null,
     "category": "Mevzuat"
@@ -23465,27 +23465,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Teftiş Kurulu Başkanlığı"
-      },
-      {
-        "key": "B",
-        "text": "İç Denetim Birimi Başkanlığı"
-      },
-      {
-        "key": "C",
         "text": "Strateji Geliştirme Başkanlığı"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Destek Hizmetleri Genel Müdürlüğü"
       },
       {
-        "key": "E",
+        "key": "C",
+        "text": "Teftiş Kurulu Başkanlığı"
+      },
+      {
+        "key": "D",
         "text": "Hukuk Hizmetleri Genel Müdürlüğü"
+      },
+      {
+        "key": "E",
+        "text": "İç Denetim Birimi Başkanlığı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Teftiş Kurulu Başkanlığı)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 322 - Teftiş Kurulu Başkanlığı):</strong><br>\nMadde 322 uyarınca Bakanın emri veya onayı üzerine Bakanlık merkez ve taşra teşkilatı ile her derece ve türdeki okul ve kurumlarda <strong>inceleme, araştırma, rehberlik, denetim ve soruşturma</strong> işlemlerini yürütmek <strong>Teftiş Kurulu Başkanlığı</strong>'nın görevidir.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) Teftiş Kurulu Başkanlığı (DOĞRU ✔️):</strong> Rehberlik, denetim, inceleme ve soruşturma görevini yürütür.<br>\n• <strong>B) İç Denetim Birimi Başkanlığı:</strong> 5018 sayılı Kanun kapsamında sistem/mali iç denetim ve danışmanlık yapar.<br>\n• <strong>C) Strateji Geliştirme Başkanlığı:</strong> Bütçe ve performans programlarını hazırlar.<br>\n• <strong>D) Destek Hizmetleri GM:</strong> Lojistik, evrak ve taşınır-taşınmaz işlerine bakar.<br>\n• <strong>E) Hukuk Hizmetleri GM:</strong> Adli/idari davalarda Bakanlığı temsil eder.",
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Teftiş Kurulu Başkanlığı)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 322 - Teftiş Kurulu Başkanlığı):</strong><br>\nMadde 322 uyarınca Bakanın emri veya onayı üzerine Bakanlık merkez ve taşra teşkilatı ile her derece ve türdeki okul ve kurumlarda <strong>inceleme, araştırma, rehberlik, denetim ve soruşturma</strong> işlemlerini yürütmek <strong>Teftiş Kurulu Başkanlığı</strong>'nın görevidir.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) Strateji Geliştirme Başkanlığı:</strong> Bütçe ve performans programlarını hazırlar.<br>\n• <strong>B) Destek Hizmetleri GM:</strong> Lojistik, evrak ve taşınır-taşınmaz işlerine bakar.<br>\n• <strong>C) Teftiş Kurulu Başkanlığı (DOĞRU ✔️):</strong> Rehberlik, denetim, inceleme ve soruşturma görevini yürütür.<br>\n• <strong>D) Hukuk Hizmetleri GM:</strong> Adli/idari davalarda Bakanlığı temsil eder.<br>\n• <strong>E) İç Denetim Birimi Başkanlığı:</strong> 5018 sayılı Kanun kapsamında sistem/mali iç denetim ve danışmanlık yapar.",
     "hasImage": false,
     "image": null,
     "category": "Mevzuat"
@@ -23505,23 +23505,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Kınama"
+        "text": "Kademe İlerlemesinin Durdurulması"
       },
       {
         "key": "C",
-        "text": "Aylıktan Kesme"
+        "text": "Kınama"
       },
       {
         "key": "D",
-        "text": "Kademe İlerlemesinin Durdurulması"
+        "text": "Aylıktan Kesme"
       },
       {
         "key": "E",
         "text": "Memurluktan Çıkarma"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Kınama)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Devlet Memurları Kanunu'nun 125/B maddesine göre; görev sırasında amirine hal ve hareketi ile saygısız davranmak, eşinin/çocuğunun kazanç getiren faaliyetlerini bildirmemek veya kanun, tüzük ve yönetmeliklerde belirtilen esaslara uymada <strong>kusurlu davranmak</strong> gibi fiiller <strong>Kınama</strong> cezasını gerektirir.<br><br>• <strong>Kınama (Doğru Cevap ✔️):</strong> 657 m. 125/B kapsamında 'kusurlu davranmak' anahtar kelimesiyle tanımlanan disiplin cezasıdır.<br>• <strong>Uyarma ❌:</strong> m. 125/A kapsamında 'kayıtsızlık göstermek veya düzensiz davranmak' gibi daha hafif fiillerde verilir.<br>• <strong>Aylıktan Kesme / Kademe İlerlemesinin Durdurulması / Memurluktan Çıkarma ❌:</strong> Daha ağır (ör. devamsızlık, kasıtlı ihlal vb.) fiillerde uygulanan üst cezalardır.",
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Kınama)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Devlet Memurları Kanunu'nun 125/B maddesine göre; görev sırasında amirine hal ve hareketi ile saygısız davranmak, eşinin/çocuğunun kazanç getiren faaliyetlerini bildirmemek veya kanun, tüzük ve yönetmeliklerde belirtilen esaslara uymada <strong>kusurlu davranmak</strong> gibi fiiller <strong>Kınama</strong> cezasını gerektirir.<br><br>• <strong>Kınama (Doğru Cevap ✔️):</strong> 657 m. 125/B kapsamında 'kusurlu davranmak' anahtar kelimesiyle tanımlanan disiplin cezasıdır.<br>• <strong>Uyarma ❌:</strong> m. 125/A kapsamında 'kayıtsızlık göstermek veya düzensiz davranmak' gibi daha hafif fiillerde verilir.<br>• <strong>Aylıktan Kesme / Kademe İlerlemesinin Durdurulması / Memurluktan Çıkarma ❌:</strong> Daha ağır (ör. devamsızlık, kasıtlı ihlal vb.) fiillerde uygulanan üst cezalardır.",
     "hasImage": false,
     "image": null,
     "category": "Mevzuat"
@@ -23544,23 +23544,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Mete Han tarafından onlu teşkilat sistemi kurulmuştur."
-      },
-      {
-        "key": "C",
         "text": "Savaşlarda sahte ricat ve hilal taktiği uygulanmıştır."
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Hükümdarın güvenliği ücretli askerlerden oluşan daimi muhafız kıtalarıyla sağlanmıştır."
+      },
+      {
+        "key": "D",
+        "text": "Mete Han tarafından onlu teşkilat sistemi kurulmuştur."
       },
       {
         "key": "E",
         "text": "Ordu-millet anlayışı hâkim olup kadınlar da gerektiğinde savaşa katılmıştır."
       }
     ],
-    "correctAnswer": "D",
-    "explanation": "Doğru Cevap: <strong>D</strong> (Hükümdarın güvenliği ücretli askerlerden oluşan daimi muhafız kıtalarıyla sağlanmıştır.)"
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Hükümdarın güvenliği ücretli askerlerden oluşan daimi muhafız kıtalarıyla sağlanmıştır.)"
   },
   {
     "id": "ekys_2022_q2",
@@ -23576,7 +23576,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Gazneliler"
+        "text": "Büyük Selçuklular"
       },
       {
         "key": "B",
@@ -23584,19 +23584,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Büyük Selçuklular"
+        "text": "Gazneliler"
       },
       {
         "key": "D",
-        "text": "Tolunoğulları"
+        "text": "İhşidîler"
       },
       {
         "key": "E",
-        "text": "İhşidîler"
+        "text": "Tolunoğulları"
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B (Karahanlılar)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 840 yılında Karluk, Yağma, Çiğil ve Tuhsi boyları tarafından kurulan <strong>Karahanlılar</strong>, Satuk Buğra Han (Abdülkerim) döneminde <strong>Orta Asya'da İslamiyet'i resmî din olarak kabul eden ilk Türk devletidir</strong>.<br>• <strong>İtil (Volga) Bulgarları:</strong> Doğu Avrupa'da İslamiyet'i kabul eden ilk Türk devletidir (Orta Asya'da değildir).<br>• <strong>Tolunoğulları (D) ve İhşidîler (E):</strong> Mısır'da kurulan Türk-İslam devletleridir.<br>• <strong>Gazneliler (A):</strong> Afganistan/Gazne merkezli kurulmuş olup Sultan Mahmut döneminde Hindistan'a İslamiyet'i yaymıştır."
+    "explanation": "Doğru Cevap: <strong>B (Karahanlılar)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 840 yılında Karluk, Yağma, Çiğil ve Tuhsi boyları tarafından kurulan <strong>Karahanlılar</strong>, Satuk Buğra Han (Abdülkerim) döneminde <strong>Orta Asya'da İslamiyet'i resmî din olarak kabul eden ilk Türk devletidir</strong>.<br>• <strong>İtil (Volga) Bulgarları:</strong> Doğu Avrupa'da İslamiyet'i kabul eden ilk Türk devletidir (Orta Asya'da değildir).<br>• <strong>Tolunoğulları (E) ve İhşidîler (D):</strong> Mısır'da kurulan Türk-İslam devletleridir.<br>• <strong>Gazneliler (C):</strong> Afganistan/Gazne merkezli kurulmuş olup Sultan Mahmut döneminde Hindistan'a İslamiyet'i yaymıştır."
   },
   {
     "id": "ekys_2022_q3",
@@ -23612,15 +23612,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Gayrimüslim halkı zorla Müslümanlaştırmak"
-      },
-      {
-        "key": "B",
         "text": "Fethedilen bölgelerde kalıcı egemenlik ve asayişi sağlamak"
       },
       {
+        "key": "B",
+        "text": "Gayrimüslim halkı zorla Müslümanlaştırmak"
+      },
+      {
         "key": "C",
-        "text": "Anadolu'daki tüm Türk nüfusunu Balkanlara nakletmek"
+        "text": "Kapitülasyon gelirlerini artırmak"
       },
       {
         "key": "D",
@@ -23628,11 +23628,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Kapitülasyon gelirlerini artırmak"
+        "text": "Anadolu'daki tüm Türk nüfusunu Balkanlara nakletmek"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Fethedilen bölgelerde kalıcı egemenlik ve asayişi sağlamak)"
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A</strong> (Fethedilen bölgelerde kalıcı egemenlik ve asayişi sağlamak)"
   },
   {
     "id": "ekys_2022_q4",
@@ -23648,27 +23648,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "İbrahim Müteferrika ve Sait Efendi öncülüğünde ilk sivil matbaanın kurulması"
-      },
-      {
-        "key": "B",
-        "text": "Yeniçeri Ocağı'nın kaldırılması"
-      },
-      {
-        "key": "C",
         "text": "Tulumbarcılar Ocağı'nın kurulması"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "İlk kez çiçek aşısının uygulanması"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Yalova'da kâğıt imalathanesinin açılması"
+      },
+      {
+        "key": "D",
+        "text": "İbrahim Müteferrika ve Sait Efendi öncülüğünde ilk sivil matbaanın kurulması"
+      },
+      {
+        "key": "E",
+        "text": "Yeniçeri Ocağı'nın kaldırılması"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (İbrahim Müteferrika ve Sait Efendi öncülüğünde ilk sivil matbaanın kurulması)"
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (İbrahim Müteferrika ve Sait Efendi öncülüğünde ilk sivil matbaanın kurulması)"
   },
   {
     "id": "ekys_2022_q5",
@@ -23684,27 +23684,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Divan-ı Hümayun'un kaldırılarak yerine Nezaretlerin (Bakanlıkların) kurulması"
-      },
-      {
-        "key": "B",
         "text": "Sened-i İttifak'ın imzalanmasıyla ayanların yetkilerinin artırılması"
       },
       {
+        "key": "B",
+        "text": "Mecelle'nin yürürlüğe konulması"
+      },
+      {
         "key": "C",
-        "text": "İlk anayasa olan Kanun-i Esasi'nin ilan edilmesi"
+        "text": "Divan-ı Hümayun'un kaldırılarak yerine Nezaretlerin (Bakanlıkların) kurulması"
       },
       {
         "key": "D",
-        "text": "Mecelle'nin yürürlüğe konulması"
+        "text": "İlk anayasa olan Kanun-i Esasi'nin ilan edilmesi"
       },
       {
         "key": "E",
         "text": "Düyun-ı Umumiye İdaresi'nin açılması"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Divan-ı Hümayun'un kaldırılarak yerine Nezaretlerin (Bakanlıkların) kurulması)"
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Divan-ı Hümayun'un kaldırılarak yerine Nezaretlerin (Bakanlıkların) kurulması)"
   },
   {
     "id": "ekys_2022_q6",
@@ -23756,27 +23756,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Yalnız I"
-      },
-      {
-        "key": "B",
         "text": "Yalnız II"
       },
       {
-        "key": "C",
-        "text": "Yalnız III"
+        "key": "B",
+        "text": "II ve III"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "I ve II"
       },
       {
+        "key": "D",
+        "text": "Yalnız III"
+      },
+      {
         "key": "E",
-        "text": "II ve III"
+        "text": "Yalnız I"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Yalnız I)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> <strong>Jeotermal enerji</strong> (sıcak su ve buhar kaynakları), yer kabuğundaki kırık (fay) hatlarından sızan suların yerin derinliklerindeki mağma ısısıyla ısınıp yüzeye çıkmasıyla oluşur. Dolayısıyla bir ülkenin jeotermal potansiyelinin yüksek olması doğrudan <strong>I. genç oluşumlu ve aktif bir tektonik (deprem/fay) kuşağı üzerinde yer almasıyla</strong> ilgilidir. Masif (eski/sert) araziler (II) ve kayaç çeşitliliği (III) jeotermal enerji oluşumunu sağlamaz."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E (Yalnız I)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> <strong>Jeotermal enerji</strong> (sıcak su ve buhar kaynakları), yer kabuğundaki kırık (fay) hatlarından sızan suların yerin derinliklerindeki mağma ısısıyla ısınıp yüzeye çıkmasıyla oluşur. Dolayısıyla bir ülkenin jeotermal potansiyelinin yüksek olması doğrudan <strong>I. genç oluşumlu ve aktif bir tektonik (deprem/fay) kuşağı üzerinde yer almasıyla</strong> ilgilidir. Masif (eski/sert) araziler (II) ve kayaç çeşitliliği (III) jeotermal enerji oluşumunu sağlamaz."
   },
   {
     "id": "ekys_2022_q8",
@@ -23792,7 +23792,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kom"
+        "text": "Dalyan"
       },
       {
         "key": "B",
@@ -23804,15 +23804,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Dalyan"
+        "text": "Yayla"
       },
       {
         "key": "E",
-        "text": "Yayla"
+        "text": "Kom"
       }
     ],
-    "correctAnswer": "D",
-    "explanation": "Doğru Cevap: <strong>D (Dalyan)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Köy altı yerleşmelerinden:<br>• <strong>Kom (A)</strong> (Doğu Anadolu), <strong>Ağıl (B)</strong> (İç ve Güneydoğu Anadolu), <strong>Oba (C)</strong> (Toroslar ve Karadeniz) ve <strong>Yayla (E)</strong>: Temel ekonomik faaliyeti <strong>hayvancılık</strong> olan geçici yerleşmelerdir.<br>• <strong>Dalyan (D):</strong> Ege ve Akdeniz kıyılarında (özellikle Muğla-Köyceğiz çevresinde) <strong>balıkçılık (kültür balıkçılığı / su ürünleri avcılığı)</strong> amacıyla kurulan geçici yerleşmedir."
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A (Dalyan)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Köy altı yerleşmelerinden:<br>• <strong>Kom (E)</strong> (Doğu Anadolu), <strong>Ağıl (B)</strong> (İç ve Güneydoğu Anadolu), <strong>Oba (C)</strong> (Toroslar ve Karadeniz) ve <strong>Yayla (D)</strong>: Temel ekonomik faaliyeti <strong>hayvancılık</strong> olan geçici yerleşmelerdir.<br>• <strong>Dalyan (A):</strong> Ege ve Akdeniz kıyılarında (özellikle Muğla-Köyceğiz çevresinde) <strong>balıkçılık (kültür balıkçılığı / su ürünleri avcılığı)</strong> amacıyla kurulan geçici yerleşmedir."
   },
   {
     "id": "ekys_2022_q9",
@@ -23864,15 +23864,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kız Kalesi – Mersin"
+        "text": "İshak Paşa Sarayı – Ağrı"
       },
       {
         "key": "B",
-        "text": "Selimiye Camii – Edirne"
+        "text": "Kız Kalesi – Mersin"
       },
       {
         "key": "C",
-        "text": "Sümela Manastırı – Trabzon"
+        "text": "Selimiye Camii – Edirne"
       },
       {
         "key": "D",
@@ -23880,7 +23880,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "İshak Paşa Sarayı – Ağrı"
+        "text": "Sümela Manastırı – Trabzon"
       }
     ],
     "correctAnswer": "D",
@@ -23900,15 +23900,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Zigana Geçidi"
-      },
-      {
-        "key": "B",
         "text": "Gülek Geçidi"
       },
       {
+        "key": "B",
+        "text": "Ilgaz Geçidi"
+      },
+      {
         "key": "C",
-        "text": "Belen Geçidi"
+        "text": "Zigana Geçidi"
       },
       {
         "key": "D",
@@ -23916,11 +23916,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Ilgaz Geçidi"
+        "text": "Belen Geçidi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Zigana Geçidi)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Doğu Karadeniz kıyısındaki <strong>Trabzon Limanı'nı Gümüşhane üzerinden Erzurum'a ve İran'a (tarihî İpek Yolu'na)</strong> bağlayan en önemli geçit <strong>Zigana (Kalkanlı) Geçidi</strong>'dir.<br>• <strong>Gülek Geçidi (B):</strong> Çukurova'yı (Adana) İç Anadolu'ya (Niğde) bağlar.<br>• <strong>Belen Geçidi (C):</strong> Çukurova'yı Hatay/İskenderun'a bağlar.<br>• <strong>Çubuk Geçidi (D):</strong> Antalya'yı Göller Yöresi'ne (Burdur-Isparta) bağlar.<br>• <strong>Ilgaz Geçidi (E):</strong> Kastamonu'yu Çankırı'ya bağlar."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C (Zigana Geçidi)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Doğu Karadeniz kıyısındaki <strong>Trabzon Limanı'nı Gümüşhane üzerinden Erzurum'a ve İran'a (tarihî İpek Yolu'na)</strong> bağlayan en önemli geçit <strong>Zigana (Kalkanlı) Geçidi</strong>'dir.<br>• <strong>Gülek Geçidi (A):</strong> Çukurova'yı (Adana) İç Anadolu'ya (Niğde) bağlar.<br>• <strong>Belen Geçidi (E):</strong> Çukurova'yı Hatay/İskenderun'a bağlar.<br>• <strong>Çubuk Geçidi (D):</strong> Antalya'yı Göller Yöresi'ne (Burdur-Isparta) bağlar.<br>• <strong>Ilgaz Geçidi (B):</strong> Kastamonu'yu Çankırı'ya bağlar."
   },
   {
     "id": "ekys_2022_q12",
@@ -23936,27 +23936,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Doğu Karadeniz Bölümü"
-      },
-      {
-        "key": "B",
-        "text": "Ergene Bölümü"
-      },
-      {
-        "key": "C",
         "text": "Konya Bölümü"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Güneydoğu Anadolu Bölgesi"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Kıyı Ege Bölümü"
+      },
+      {
+        "key": "D",
+        "text": "Doğu Karadeniz Bölümü"
+      },
+      {
+        "key": "E",
+        "text": "Ergene Bölümü"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Doğu Karadeniz Bölümü)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> <strong>Heyelan (toprak kayması)</strong> oluşumu için 4 temel koşul gerekir: <strong>1. Kuvvetli eğim ve engebe, 2. Bol yağış ve kar erimeleri, 3. Suyu tutarak kayganlaşan killi toprak yapısı, 4. Tabakaların eğim yönünde uzanması.</strong> Türkiye'de bu koşulların tamamının bir arada bulunduğu ve heyelanın en fazla görüldüğü yer <strong>Doğu Karadeniz Bölümü</strong>'dür (özellikle ilkbahar aylarında kar erimeleriyle zirveye ulaşır)."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D (Doğu Karadeniz Bölümü)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> <strong>Heyelan (toprak kayması)</strong> oluşumu için 4 temel koşul gerekir: <strong>1. Kuvvetli eğim ve engebe, 2. Bol yağış ve kar erimeleri, 3. Suyu tutarak kayganlaşan killi toprak yapısı, 4. Tabakaların eğim yönünde uzanması.</strong> Türkiye'de bu koşulların tamamının bir arada bulunduğu ve heyelanın en fazla görüldüğü yer <strong>Doğu Karadeniz Bölümü</strong>'dür (özellikle ilkbahar aylarında kar erimeleriyle zirveye ulaşır)."
   },
   {
     "id": "ekys_2022_q13",
@@ -23976,23 +23976,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Cumhurbaşkanlığı Kararnamesi"
-      },
-      {
-        "key": "C",
         "text": "Anayasa"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Yönetmelik"
+      },
+      {
+        "key": "D",
+        "text": "Cumhurbaşkanlığı Kararnamesi"
       },
       {
         "key": "E",
         "text": "Genelge"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "Doğru Cevap: <strong>C (Anayasa)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 11. maddesine ('Anayasanın bağlayıcılığı ve üstünlüğü') göre; <strong>Anayasa hükümleri</strong>, yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri bağlayan <strong>temel hukuk kurallarıdır</strong>. Kanunlar, Cumhurbaşkanlığı kararnameleri, yönetmelikler ve genelgeler normlar hiyerarşisinde en üstte yer alan <strong>Anayasa'ya aykırı olamaz</strong>."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B (Anayasa)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 11. maddesine ('Anayasanın bağlayıcılığı ve üstünlüğü') göre; <strong>Anayasa hükümleri</strong>, yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri bağlayan <strong>temel hukuk kurallarıdır</strong>. Kanunlar, Cumhurbaşkanlığı kararnameleri, yönetmelikler ve genelgeler normlar hiyerarşisinde en üstte yer alan <strong>Anayasa'ya aykırı olamaz</strong>."
   },
   {
     "id": "ekys_2022_q14",
@@ -24008,19 +24008,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Temel hak ve hürriyetler ancak kanunla sınırlanabilir."
+        "text": "Sınırlamalarda ölçülülük ilkesine uyulması zorunludur."
       },
       {
         "key": "B",
-        "text": "Sınırlama Anayasanın sözüne ve ruhuna aykırı olamaz."
+        "text": "Temel hak ve hürriyetler ancak kanunla sınırlanabilir."
       },
       {
         "key": "C",
-        "text": "Sınırlamalar demokratik toplum düzeninin gereklerine uygun olmalıdır."
+        "text": "Sınırlama Anayasanın sözüne ve ruhuna aykırı olamaz."
       },
       {
         "key": "D",
-        "text": "Sınırlamalarda ölçülülük ilkesine uyulması zorunludur."
+        "text": "Sınırlamalar demokratik toplum düzeninin gereklerine uygun olmalıdır."
       },
       {
         "key": "E",
@@ -24044,15 +24044,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Türk Keneşi (Türk Konseyi)"
-      },
-      {
-        "key": "B",
         "text": "TÜRKSOY"
       },
       {
+        "key": "B",
+        "text": "Şanghay İşbirliği Örgütü"
+      },
+      {
         "key": "C",
-        "text": "TÜRKPA"
+        "text": "Türk Keneşi (Türk Konseyi)"
       },
       {
         "key": "D",
@@ -24060,11 +24060,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Şanghay İşbirliği Örgütü"
+        "text": "TÜRKPA"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Türk Keneşi (Türk Konseyi))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>2009 Nahçıvan Anlaşması ile kurulan <strong>Türk Dili Konuşan Ülkeler İşbirliği Konseyi (Türk Keneşi / Türk Konseyi)</strong>, 12 Kasım 2021'de İstanbul'da yapılan 8. Zirve'de adını <strong>Türk Devletleri Teşkilatı (TDT)</strong> olarak değiştirmiştir.<br><br>• <strong>Türk Keneşi (Türk Konseyi) (Doğru Cevap ✔️):</strong> Kasım 2021 İstanbul Zirvesi ile Türk Devletleri Teşkilatı adını almıştır.<br>• <strong>TÜRKSOY ❌:</strong> 1993'te kurulan Uluslararası Türk Kültürü Teşkilatıdır (kültür-sanat odaklıdır).<br>• <strong>TÜRKPA ❌:</strong> Türk Devletleri Parlamenter Asamblesidir.<br>• <strong>Ekonomik İşbirliği Teşkilatı ❌:</strong> Türkiye, İran ve Pakistan öncülüğünde kurulan bölgesel ekonomik örgüttür.<br>• <strong>Şanghay İşbirliği Örgütü ❌:</strong> Çin ve Rusya öncülüğündeki Avrasya güvenlik/iş birliği örgütüdür."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Türk Keneşi (Türk Konseyi))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>2009 Nahçıvan Anlaşması ile kurulan <strong>Türk Dili Konuşan Ülkeler İşbirliği Konseyi (Türk Keneşi / Türk Konseyi)</strong>, 12 Kasım 2021'de İstanbul'da yapılan 8. Zirve'de adını <strong>Türk Devletleri Teşkilatı (TDT)</strong> olarak değiştirmiştir.<br><br>• <strong>Türk Keneşi (Türk Konseyi) (Doğru Cevap ✔️):</strong> Kasım 2021 İstanbul Zirvesi ile Türk Devletleri Teşkilatı adını almıştır.<br>• <strong>TÜRKSOY ❌:</strong> 1993'te kurulan Uluslararası Türk Kültürü Teşkilatıdır (kültür-sanat odaklıdır).<br>• <strong>TÜRKPA ❌:</strong> Türk Devletleri Parlamenter Asamblesidir.<br>• <strong>Ekonomik İşbirliği Teşkilatı ❌:</strong> Türkiye, İran ve Pakistan öncülüğünde kurulan bölgesel ekonomik örgüttür.<br>• <strong>Şanghay İşbirliği Örgütü ❌:</strong> Çin ve Rusya öncülüğündeki Avrasya güvenlik/iş birliği örgütüdür."
   },
   {
     "id": "ekys_2022_q16",
@@ -24080,7 +24080,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Osmangazi Köprüsü"
+        "text": "Yavuz Sultan Selim Köprüsü"
       },
       {
         "key": "B",
@@ -24088,15 +24088,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Yavuz Sultan Selim Köprüsü"
-      },
-      {
-        "key": "D",
         "text": "15 Temmuz Şehitler Köprüsü"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Fatih Sultan Mehmet Köprüsü"
+      },
+      {
+        "key": "E",
+        "text": "Osmangazi Köprüsü"
       }
     ],
     "correctAnswer": "B",
@@ -24116,27 +24116,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Uşi Antlaşması (1912)"
+        "text": "Atina Antlaşması (1913)"
       },
       {
         "key": "B",
-        "text": "Londra Antlaşması (1913)"
-      },
-      {
-        "key": "C",
         "text": "Bükreş Antlaşması (1913)"
       },
       {
+        "key": "C",
+        "text": "Londra Antlaşması (1913)"
+      },
+      {
         "key": "D",
-        "text": "Atina Antlaşması (1913)"
+        "text": "Uşi Antlaşması (1912)"
       },
       {
         "key": "E",
         "text": "İstanbul Antlaşması (1913)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Uşi Antlaşması (1912))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1911–1912 Trablusgarp Savaşı sonunda İtalya ile imzalanan <strong>Uşi (Ouchy) Antlaşması (18 Ekim 1912)</strong> ile Osmanlı Devleti, Kuzey Afrika'daki son toprak parçası olan Trablusgarp ve Bingazi'yi İtalya'ya bırakmıştır.<br><br>• <strong>Uşi Antlaşması (1912) (Doğru Cevap ✔️):</strong> Trablusgarp ve Bingazi'nin kaybedildiği, On İki Ada'nın geçici olarak İtalya'ya bırakıldığı antlaşmadır.<br>• <strong>Londra Antlaşması (1913) ❌:</strong> I. Balkan Savaşı'nı bitiren antlaşmadır (Midye-Enez hattı).<br>• <strong>Bükreş Antlaşması (1913) ❌:</strong> II. Balkan Savaşı sonunda Balkan devletlerinin kendi aralarında imzaladığı antlaşmadır.<br>• <strong>Atina Antlaşması (1913) ❌:</strong> II. Balkan Savaşı sonrası Osmanlı–Yunanistan antlaşmasıdır.<br>• <strong>İstanbul Antlaşması (1913) ❌:</strong> II. Balkan Savaşı sonrası Osmanlı–Bulgaristan antlaşmasıdır."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Uşi Antlaşması (1912))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1911–1912 Trablusgarp Savaşı sonunda İtalya ile imzalanan <strong>Uşi (Ouchy) Antlaşması (18 Ekim 1912)</strong> ile Osmanlı Devleti, Kuzey Afrika'daki son toprak parçası olan Trablusgarp ve Bingazi'yi İtalya'ya bırakmıştır.<br><br>• <strong>Uşi Antlaşması (1912) (Doğru Cevap ✔️):</strong> Trablusgarp ve Bingazi'nin kaybedildiği, On İki Ada'nın geçici olarak İtalya'ya bırakıldığı antlaşmadır.<br>• <strong>Londra Antlaşması (1913) ❌:</strong> I. Balkan Savaşı'nı bitiren antlaşmadır (Midye-Enez hattı).<br>• <strong>Bükreş Antlaşması (1913) ❌:</strong> II. Balkan Savaşı sonunda Balkan devletlerinin kendi aralarında imzaladığı antlaşmadır.<br>• <strong>Atina Antlaşması (1913) ❌:</strong> II. Balkan Savaşı sonrası Osmanlı–Yunanistan antlaşmasıdır.<br>• <strong>İstanbul Antlaşması (1913) ❌:</strong> II. Balkan Savaşı sonrası Osmanlı–Bulgaristan antlaşmasıdır."
   },
   {
     "id": "ekys_2022_q18",
@@ -24152,11 +24152,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "1. Madde"
+        "text": "19. Madde"
       },
       {
         "key": "B",
-        "text": "7. Madde"
+        "text": "1. Madde"
       },
       {
         "key": "C",
@@ -24168,11 +24168,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "19. Madde"
+        "text": "7. Madde"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (7. Madde)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>30 Ekim 1918'de imzalanan Mondros Ateşkes Antlaşması'nın en tehlikeli maddesi olan <strong>7. Madde</strong>, İtilaf Devletleri'ne güvenliklerini tehdit altında gördükleri herhangi bir stratejik noktayı işgal etme hakkı tanıyarak Anadolu'nun işgaline hukuki zemin hazırlamıştır.<br><br>• <strong>7. Madde (Doğru Cevap ✔️):</strong> Bütün Anadolu'yu işgale açık hâle getiren en ağır maddedir.<br>• <strong>24. Madde ❌:</strong> Vilâyât-ı Sitte'de (6 Doğu ili) karışıklık çıkarsa işgal hakkını düzenler (doğuda Ermeni devleti kurma amacı taşır).<br>• <strong>1., 12. ve 19. Maddeler ❌:</strong> Boğazların açılması, haberleşme/telsiz kontrolü ve Alman-Avusturya subaylarının ayrılması gibi diğer teknik maddelerdir."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (7. Madde)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>30 Ekim 1918'de imzalanan Mondros Ateşkes Antlaşması'nın en tehlikeli maddesi olan <strong>7. Madde</strong>, İtilaf Devletleri'ne güvenliklerini tehdit altında gördükleri herhangi bir stratejik noktayı işgal etme hakkı tanıyarak Anadolu'nun işgaline hukuki zemin hazırlamıştır.<br><br>• <strong>7. Madde (Doğru Cevap ✔️):</strong> Bütün Anadolu'yu işgale açık hâle getiren en ağır maddedir.<br>• <strong>24. Madde ❌:</strong> Vilâyât-ı Sitte'de (6 Doğu ili) karışıklık çıkarsa işgal hakkını düzenler (doğuda Ermeni devleti kurma amacı taşır).<br>• <strong>1., 12. ve 19. Maddeler ❌:</strong> Boğazların açılması, haberleşme/telsiz kontrolü ve Alman-Avusturya subaylarının ayrılması gibi diğer teknik maddelerdir."
   },
   {
     "id": "ekys_2022_q19",
@@ -24188,15 +24188,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Gerekçesini, amacını ve yöntemini"
-      },
-      {
-        "key": "B",
         "text": "Saltanat ve hilafetin mutlak gücünü"
       },
       {
+        "key": "B",
+        "text": "İtilaf Devletleri ile derhal barış yapılacağını"
+      },
+      {
         "key": "C",
-        "text": "Yalnızca bölgesel savunma yapılacağını"
+        "text": "Gerekçesini, amacını ve yöntemini"
       },
       {
         "key": "D",
@@ -24204,11 +24204,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "İtilaf Devletleri ile derhal barış yapılacağını"
+        "text": "Yalnızca bölgesel savunma yapılacağını"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Gerekçesini, amacını ve yöntemini)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>22 Haziran 1919 tarihli <strong>Amasya Genelgesi</strong>nde yer alan <em>\"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.\"</em> maddesi, Millî Mücadele'nin hem <strong>amacını</strong> (milletin bağımsızlığı) hem <strong>yöntemini</strong> (milletin azim ve kararı) belirtirken; genelgenin bütünündeki tehlike vurgusuyla birlikte mücadelenin <strong>gerekçe, amaç ve yöntemini</strong> ortaya koyar.<br><br>• <strong>Gerekçesini, amacını ve yöntemini (Doğru Cevap ✔️):</strong> Millî Mücadele'nin yol haritasını çizen ihtilal niteliğindeki temel hükümdür.<br>• <strong>Saltanat ve hilafetin mutlak gücünü ❌:</strong> Tam tersine, 'milletin azim ve kararı' ifadesiyle ilk kez ulusal egemenliğe işaret edilmiştir.<br>• <strong>Yalnızca bölgesel savunma / Manda ve himaye / Derhal barış ❌:</strong> Amasya Genelgesi'nin tam bağımsızlık ve topyekûn millî mücadele ruhuna tamamen aykırıdır."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Gerekçesini, amacını ve yöntemini)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>22 Haziran 1919 tarihli <strong>Amasya Genelgesi</strong>nde yer alan <em>\"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.\"</em> maddesi, Millî Mücadele'nin hem <strong>amacını</strong> (milletin bağımsızlığı) hem <strong>yöntemini</strong> (milletin azim ve kararı) belirtirken; genelgenin bütünündeki tehlike vurgusuyla birlikte mücadelenin <strong>gerekçe, amaç ve yöntemini</strong> ortaya koyar.<br><br>• <strong>Gerekçesini, amacını ve yöntemini (Doğru Cevap ✔️):</strong> Millî Mücadele'nin yol haritasını çizen ihtilal niteliğindeki temel hükümdür.<br>• <strong>Saltanat ve hilafetin mutlak gücünü ❌:</strong> Tam tersine, 'milletin azim ve kararı' ifadesiyle ilk kez ulusal egemenliğe işaret edilmiştir.<br>• <strong>Yalnızca bölgesel savunma / Manda ve himaye / Derhal barış ❌:</strong> Amasya Genelgesi'nin tam bağımsızlık ve topyekûn millî mücadele ruhuna tamamen aykırıdır."
   },
   {
     "id": "ekys_2022_q20",
@@ -24224,11 +24224,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kapitülasyonların kaldırılması"
+        "text": "Boğazların dünya ticaretine açılması ve güvenliği"
       },
       {
         "key": "B",
-        "text": "Boğazların dünya ticaretine açılması ve güvenliği"
+        "text": "Cumhuriyet rejimine geçilerek halifeliğin kaldırılması"
       },
       {
         "key": "C",
@@ -24240,11 +24240,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Cumhuriyet rejimine geçilerek halifeliğin kaldırılması"
+        "text": "Kapitülasyonların kaldırılması"
       }
     ],
-    "correctAnswer": "E",
-    "explanation": "Doğru Cevap: <strong>E</strong> (Cumhuriyet rejimine geçilerek halifeliğin kaldırılması)"
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Cumhuriyet rejimine geçilerek halifeliğin kaldırılması)"
   },
   {
     "id": "ekys_2022_q21",
@@ -24260,7 +24260,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Güçler birliği ilkesini benimsemiştir."
+        "text": "Kurucu ve ihtilalci bir meclistir."
       },
       {
         "key": "B",
@@ -24268,19 +24268,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Kurucu ve ihtilalci bir meclistir."
+        "text": "Güçler birliği ilkesini benimsemiştir."
       },
       {
         "key": "D",
-        "text": "Çok partili parlamenter sisteme geçerek ilk muhalefet partisini kurmuştur."
+        "text": "Milli egemenliği ve vatanın kurtuluşunu esas almıştır."
       },
       {
         "key": "E",
-        "text": "Milli egemenliği ve vatanın kurtuluşunu esas almıştır."
+        "text": "Çok partili parlamenter sisteme geçerek ilk muhalefet partisini kurmuştur."
       }
     ],
-    "correctAnswer": "D",
-    "explanation": "Doğru Cevap: <strong>D</strong> (Çok partili parlamenter sisteme geçerek ilk muhalefet partisini kurmuştur.)"
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Çok partili parlamenter sisteme geçerek ilk muhalefet partisini kurmuştur.)"
   },
   {
     "id": "ekys_2022_q22",
@@ -24296,27 +24296,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "I. İnönü Muharebesi"
+        "text": "Büyük Taarruz"
       },
       {
         "key": "B",
-        "text": "II. İnönü Muharebesi"
+        "text": "I. İnönü Muharebesi"
       },
       {
         "key": "C",
-        "text": "Sakarya Meydan Muharebesi"
+        "text": "II. İnönü Muharebesi"
       },
       {
         "key": "D",
-        "text": "Kütahya-Eskişehir Muharebeleri"
+        "text": "Sakarya Meydan Muharebesi"
       },
       {
         "key": "E",
-        "text": "Büyük Taarruz"
+        "text": "Kütahya-Eskişehir Muharebeleri"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "Doğru Cevap: <strong>C</strong> (Sakarya Meydan Muharebesi)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Başkomutan Mustafa Kemal Paşa, 23 Ağustos–13 Eylül 1921'deki <strong>Sakarya Meydan Muharebesi</strong>nde klasik hat savunması yerine topyekûn alan savunmasını (<em>\"Hatt-ı müdafaa yoktur, sath-ı müdafaa vardır...\"</em>) uygulayarak Yunan ilerleyişini durdurmuştur.<br><br>• <strong>Sakarya Meydan Muharebesi (Doğru Cevap ✔️):</strong> Subaylar Savaşı / Melhame-i Kübra olarak da anılan dönüm noktasıdır.<br>• <strong>I. ve II. İnönü Muharebeleri ❌:</strong> Düzenli ordunun Batı Cephesi'ndeki ilk iki savunma zaferidir.<br>• <strong>Kütahya-Eskişehir Muharebeleri ❌:</strong> Türk ordusunun Sakarya Nehri doğusuna çekildiği geri çekilme muharebesidir.<br>• <strong>Büyük Taarruz ❌:</strong> 26 Ağustos 1922'de başlayan ve kesin zaferle sonuçlanan taarruz harekâtıdır."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Sakarya Meydan Muharebesi)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Başkomutan Mustafa Kemal Paşa, 23 Ağustos–13 Eylül 1921'deki <strong>Sakarya Meydan Muharebesi</strong>nde klasik hat savunması yerine topyekûn alan savunmasını (<em>\"Hatt-ı müdafaa yoktur, sath-ı müdafaa vardır...\"</em>) uygulayarak Yunan ilerleyişini durdurmuştur.<br><br>• <strong>Sakarya Meydan Muharebesi (Doğru Cevap ✔️):</strong> Subaylar Savaşı / Melhame-i Kübra olarak da anılan dönüm noktasıdır.<br>• <strong>I. ve II. İnönü Muharebeleri ❌:</strong> Düzenli ordunun Batı Cephesi'ndeki ilk iki savunma zaferidir.<br>• <strong>Kütahya-Eskişehir Muharebeleri ❌:</strong> Türk ordusunun Sakarya Nehri doğusuna çekildiği geri çekilme muharebesidir.<br>• <strong>Büyük Taarruz ❌:</strong> 26 Ağustos 1922'de başlayan ve kesin zaferle sonuçlanan taarruz harekâtıdır."
   },
   {
     "id": "ekys_2022_q23",
@@ -24340,7 +24340,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Kars, Ardahan ve Batum"
+        "text": "Musul ve Kerkük"
       },
       {
         "key": "D",
@@ -24348,7 +24348,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Musul ve Kerkük"
+        "text": "Kars, Ardahan ve Batum"
       }
     ],
     "correctAnswer": "A",
@@ -24368,15 +24368,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Dış borçların tamamı"
+        "text": "Gümrük tarifelerinin tümü"
       },
       {
         "key": "B",
-        "text": "Kapitülasyonlar"
+        "text": "Boğazlar Komisyonu"
       },
       {
         "key": "C",
-        "text": "Gümrük tarifelerinin tümü"
+        "text": "Kapitülasyonlar"
       },
       {
         "key": "D",
@@ -24384,11 +24384,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Boğazlar Komisyonu"
+        "text": "Dış borçların tamamı"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Kapitülasyonlar)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Lozan Barış Antlaşması'nda Türk heyetinin en tavizsiz durduğu iki konudan biri Ermeni yurdu, diğeri <strong>Kapitülasyonlar</strong>dır. Osmanlı'nın ekonomik, mali ve adli bağımsızlığını felç eden kapitülasyonlar Lozan'da <strong>kesin ve şartsız olarak</strong> kaldırılmıştır.<br><br>• <strong>Kapitülasyonlar (Doğru Cevap ✔️):</strong> Tam ekonomik bağımsızlığı sağlayan kesin kazanımdır.<br>• <strong>Dış borçların tamamı ❌:</strong> Dış borçlar silinmemiş, Osmanlı'dan ayrılan devletler arasında paylaştırılarak taksitle ödenmesi kararlaştırılmıştır.<br>• <strong>Gümrük tarifelerinin tümü ❌:</strong> Türkiye'nin gümrük tarifelerini 1929'a kadar (5 yıl) sabit tutması kararlaştırılmıştır.<br>• <strong>Yabancı okulların tümü ❌:</strong> Kapatılmamış, Türk kanunlarına ve MEB denetimine tabi olarak faaliyetlerine devam etmiştir.<br>• <strong>Boğazlar Komisyonu ❌:</strong> Lozan'da kaldırılamamış, 1936 Montrö Boğazlar Sözleşmesiyle kaldırılmıştır."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Kapitülasyonlar)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Lozan Barış Antlaşması'nda Türk heyetinin en tavizsiz durduğu iki konudan biri Ermeni yurdu, diğeri <strong>Kapitülasyonlar</strong>dır. Osmanlı'nın ekonomik, mali ve adli bağımsızlığını felç eden kapitülasyonlar Lozan'da <strong>kesin ve şartsız olarak</strong> kaldırılmıştır.<br><br>• <strong>Kapitülasyonlar (Doğru Cevap ✔️):</strong> Tam ekonomik bağımsızlığı sağlayan kesin kazanımdır.<br>• <strong>Dış borçların tamamı ❌:</strong> Dış borçlar silinmemiş, Osmanlı'dan ayrılan devletler arasında paylaştırılarak taksitle ödenmesi kararlaştırılmıştır.<br>• <strong>Gümrük tarifelerinin tümü ❌:</strong> Türkiye'nin gümrük tarifelerini 1929'a kadar (5 yıl) sabit tutması kararlaştırılmıştır.<br>• <strong>Yabancı okulların tümü ❌:</strong> Kapatılmamış, Türk kanunlarına ve MEB denetimine tabi olarak faaliyetlerine devam etmiştir.<br>• <strong>Boğazlar Komisyonu ❌:</strong> Lozan'da kaldırılamamış, 1936 Montrö Boğazlar Sözleşmesiyle kaldırılmıştır."
   },
   {
     "id": "ekys_2022_q25",
@@ -24408,7 +24408,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Yabancı okulların tamamını kapatmak"
+        "text": "Latin harflerine geçişi derhal başlatmak"
       },
       {
         "key": "C",
@@ -24416,7 +24416,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Latin harflerine geçişi derhal başlatmak"
+        "text": "Yabancı okulların tamamını kapatmak"
       },
       {
         "key": "E",
@@ -24440,11 +24440,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Devletçilik"
+        "text": "Laiklik"
       },
       {
         "key": "B",
-        "text": "Halkçılık"
+        "text": "Devletçilik"
       },
       {
         "key": "C",
@@ -24452,15 +24452,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Cumhuriyetçilik"
+        "text": "Halkçılık"
       },
       {
         "key": "E",
-        "text": "Laiklik"
+        "text": "Cumhuriyetçilik"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Halkçılık)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Köylünün üzerindeki ağır yük olan Aşar vergisinin kaldırılması (1925), Medeni Kanun'la kadın-erkek eşitliğinin sağlanması ve sınıf/zümre ayrıcalıklarının reddedilmesi doğrudan <strong>Halkçılık</strong> ilkesinin sonucudur.<br><br>• <strong>Halkçılık (Doğru Cevap ✔️):</strong> Kanun önünde eşitlik, sosyal adalet ve halk yararına düzenlemeleri esas alır.<br>• <strong>Devletçilik ❌:</strong> Devletin ekonomik yatırımlarda öncü rol almasıyla ilgilidir.<br>• <strong>İnkılapçılık ❌:</strong> Sürekli çağdaşlaşma ve yenilikçiliktir.<br>• <strong>Cumhuriyetçilik ❌:</strong> Egemenliğin millete ait olması ve seçimle yönetimdir.<br>• <strong>Laiklik ❌:</strong> Din ve devlet işlerinin ayrılması ve akıl-bilim rehberliğidir."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Halkçılık)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Köylünün üzerindeki ağır yük olan Aşar vergisinin kaldırılması (1925), Medeni Kanun'la kadın-erkek eşitliğinin sağlanması ve sınıf/zümre ayrıcalıklarının reddedilmesi doğrudan <strong>Halkçılık</strong> ilkesinin sonucudur.<br><br>• <strong>Halkçılık (Doğru Cevap ✔️):</strong> Kanun önünde eşitlik, sosyal adalet ve halk yararına düzenlemeleri esas alır.<br>• <strong>Devletçilik ❌:</strong> Devletin ekonomik yatırımlarda öncü rol almasıyla ilgilidir.<br>• <strong>İnkılapçılık ❌:</strong> Sürekli çağdaşlaşma ve yenilikçiliktir.<br>• <strong>Cumhuriyetçilik ❌:</strong> Egemenliğin millete ait olması ve seçimle yönetimdir.<br>• <strong>Laiklik ❌:</strong> Din ve devlet işlerinin ayrılması ve akıl-bilim rehberliğidir."
   },
   {
     "id": "ekys_2022_q27",
@@ -24476,15 +24476,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Uluslararası Boğazlar Komisyonu'nun kaldırılarak Boğazların yönetim ve savunmasının tamamen Türkiye'ye verilmesi"
-      },
-      {
-        "key": "B",
         "text": "Boğazların tüm yabancı savaş gemilerine süresiz açılması"
       },
       {
+        "key": "B",
+        "text": "Uluslararası Boğazlar Komisyonu'nun kaldırılarak Boğazların yönetim ve savunmasının tamamen Türkiye'ye verilmesi"
+      },
+      {
         "key": "C",
-        "text": "Boğazlar çevresinin silahsızlandırılması"
+        "text": "Milletler Cemiyeti denetiminin artırılması"
       },
       {
         "key": "D",
@@ -24492,11 +24492,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Milletler Cemiyeti denetiminin artırılması"
+        "text": "Boğazlar çevresinin silahsızlandırılması"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Uluslararası Boğazlar Komisyonu'nun kaldırılarak Boğazların yönetim ve savunmasının tamamen Türkiye'ye verilmesi)"
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Uluslararası Boğazlar Komisyonu'nun kaldırılarak Boğazların yönetim ve savunmasının tamamen Türkiye'ye verilmesi)"
   },
   {
     "id": "ekys_2022_q28",
@@ -24512,27 +24512,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Balkan Antantı"
-      },
-      {
-        "key": "B",
-        "text": "Sadabat Paktı"
-      },
-      {
-        "key": "C",
         "text": "Bağdat Paktı"
       },
       {
-        "key": "D",
+        "key": "B",
+        "text": "Akdeniz Paktı"
+      },
+      {
+        "key": "C",
         "text": "CENTO"
       },
       {
+        "key": "D",
+        "text": "Balkan Antantı"
+      },
+      {
         "key": "E",
-        "text": "Akdeniz Paktı"
+        "text": "Sadabat Paktı"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Sadabat Paktı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>8 Temmuz 1937'de Tahran'daki Sadabat Sarayı'nda Türkiye, İran, Irak ve Afganistan arasında imzalanan <strong>Sadabat Paktı</strong>, İtalya'nın Habeşistan'ı işgali sonrası Orta Doğu ve doğu sınırlarımızın güvenliğini sağlamayı amaçlamıştır (<strong>ATİİ</strong> şifresi).<br><br>• <strong>Sadabat Paktı (Doğru Cevap ✔️):</strong> 1937'de doğu sınırlarımızın güvenliği için kurulan bölgesel pakttır.<br>• <strong>Balkan Antantı ❌:</strong> 1934'te batı sınırlarının güvenliği için Türkiye, Yunanistan, Yugoslavya ve Romanya arasında imzalanmıştır.<br>• <strong>Bağdat Paktı / CENTO ❌:</strong> 1955'te Soğuk Savaş döneminde Sovyet tehdidine karşı kurulmuştur.<br>• <strong>Akdeniz Paktı ❌:</strong> 1936'da İngiltere öncülüğünde Akdeniz güvenliği için yapılan ittifaktır."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Sadabat Paktı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>8 Temmuz 1937'de Tahran'daki Sadabat Sarayı'nda Türkiye, İran, Irak ve Afganistan arasında imzalanan <strong>Sadabat Paktı</strong>, İtalya'nın Habeşistan'ı işgali sonrası Orta Doğu ve doğu sınırlarımızın güvenliğini sağlamayı amaçlamıştır (<strong>ATİİ</strong> şifresi).<br><br>• <strong>Sadabat Paktı (Doğru Cevap ✔️):</strong> 1937'de doğu sınırlarımızın güvenliği için kurulan bölgesel pakttır.<br>• <strong>Balkan Antantı ❌:</strong> 1934'te batı sınırlarının güvenliği için Türkiye, Yunanistan, Yugoslavya ve Romanya arasında imzalanmıştır.<br>• <strong>Bağdat Paktı / CENTO ❌:</strong> 1955'te Soğuk Savaş döneminde Sovyet tehdidine karşı kurulmuştur.<br>• <strong>Akdeniz Paktı ❌:</strong> 1936'da İngiltere öncülüğünde Akdeniz güvenliği için yapılan ittifaktır."
   },
   {
     "id": "ekys_2022_q29",
@@ -24548,11 +24548,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Değer Aşılama (Telkin)"
+        "text": "Ahlaki Muhakeme (Kohlberg Yaklaşımı)"
       },
       {
         "key": "B",
-        "text": "Ahlaki Muhakeme (Kohlberg Yaklaşımı)"
+        "text": "Doğrudan Öğretim"
       },
       {
         "key": "C",
@@ -24560,15 +24560,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Doğrudan Öğretim"
+        "text": "Değer Aşılama (Telkin)"
       },
       {
         "key": "E",
         "text": "Değer Koşullandırması"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Ahlaki Muhakeme (Kohlberg Yaklaşımı))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Öğrencilere gerçek veya kurgusal <strong>ahlaki ikilem hikâyeleri</strong> sunarak onların kendi akıl yürütme ve gerekçelendirme becerilerini geliştirmeyi amaçlayan değerler eğitimi yaklaşımı <strong>Ahlaki Muhakeme (Kohlberg Yaklaşımı)</strong>dır.<br><br>• <strong>Ahlaki Muhakeme (Kohlberg Yaklaşımı) (Doğru Cevap ✔️):</strong> İkilem tartışmalarıyla üst düzey ahlaki yargıya ulaşmayı hedefler.<br>• <strong>Değer Aşılama (Telkin) ❌:</strong> Değerlerin tartışma olmaksızın doğrudan öğretici tarafından aktarılması/telkin edilmesidir.<br>• <strong>Örtük Program ❌:</strong> Resmî müfredat dışında okul iklimi ve rol modellerle dolaylı kazanılan değerlerdir.<br>• <strong>Doğrudan Öğretim / Değer Koşullandırması ❌:</strong> Öğrencinin kendi akıl yürütmesine değil, tek yönlü aktarım veya ödül-ceza koşullandırmasına dayanır."
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A</strong> (Ahlaki Muhakeme (Kohlberg Yaklaşımı))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Öğrencilere gerçek veya kurgusal <strong>ahlaki ikilem hikâyeleri</strong> sunarak onların kendi akıl yürütme ve gerekçelendirme becerilerini geliştirmeyi amaçlayan değerler eğitimi yaklaşımı <strong>Ahlaki Muhakeme (Kohlberg Yaklaşımı)</strong>dır.<br><br>• <strong>Ahlaki Muhakeme (Kohlberg Yaklaşımı) (Doğru Cevap ✔️):</strong> İkilem tartışmalarıyla üst düzey ahlaki yargıya ulaşmayı hedefler.<br>• <strong>Değer Aşılama (Telkin) ❌:</strong> Değerlerin tartışma olmaksızın doğrudan öğretici tarafından aktarılması/telkin edilmesidir.<br>• <strong>Örtük Program ❌:</strong> Resmî müfredat dışında okul iklimi ve rol modellerle dolaylı kazanılan değerlerdir.<br>• <strong>Doğrudan Öğretim / Değer Koşullandırması ❌:</strong> Öğrencinin kendi akıl yürütmesine değil, tek yönlü aktarım veya ödül-ceza koşullandırmasına dayanır."
   },
   {
     "id": "ekys_2022_q30",
@@ -24584,27 +24584,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "İtaat ve Ceza Eğilimi"
+        "text": "Evrensel Ahlak İlkeleri"
       },
       {
         "key": "B",
-        "text": "Saf Çıkarcı (Bireysel Araç) Eğilim"
+        "text": "İtaat ve Ceza Eğilimi"
       },
       {
         "key": "C",
-        "text": "İyi Çocuk (Kişilerarası Uyum) Eğilimi"
+        "text": "Saf Çıkarcı (Bireysel Araç) Eğilim"
       },
       {
         "key": "D",
-        "text": "Kanun ve Düzen Eğilimi"
+        "text": "İyi Çocuk (Kişilerarası Uyum) Eğilimi"
       },
       {
         "key": "E",
-        "text": "Evrensel Ahlak İlkeleri"
+        "text": "Kanun ve Düzen Eğilimi"
       }
     ],
-    "correctAnswer": "D",
-    "explanation": "Doğru Cevap: <strong>D</strong> (Kanun ve Düzen Eğilimi)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Kohlberg'in Geleneksel Düzey'deki 4. evresi olan <strong>Kanun ve Düzen Eğilimi</strong>nde birey, toplumsal düzeni korumak ve kaosu önlemek için yasalara ve kurallara harfiyen uyulması gerektiğine inanır.<br><br>• <strong>Kanun ve Düzen Eğilimi (Doğru Cevap ✔️):</strong> Kuralları toplumsal düzenin teminatı olarak gören 4. evredir.<br>• <strong>İtaat ve Ceza Eğilimi ❌:</strong> 1. evredir; sadece cezadan korkulduğu için kurallara uyulur.<br>• <strong>Saf Çıkarcı Eğilim ❌:</strong> 2. evredir; 'kazan-kazan / kendi çıkarım' odaklıdır.<br>• <strong>İyi Çocuk Eğilimi ❌:</strong> 3. evredir; başkalarının onayını ve sevgisini kazanmak için uyulur.<br>• <strong>Evrensel Ahlak İlkeleri ❌:</strong> 6. evredir; yasalar adaletsizse insan hakları ve vicdan yasanın da üstünde tutulur."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Kanun ve Düzen Eğilimi)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Kohlberg'in Geleneksel Düzey'deki 4. evresi olan <strong>Kanun ve Düzen Eğilimi</strong>nde birey, toplumsal düzeni korumak ve kaosu önlemek için yasalara ve kurallara harfiyen uyulması gerektiğine inanır.<br><br>• <strong>Kanun ve Düzen Eğilimi (Doğru Cevap ✔️):</strong> Kuralları toplumsal düzenin teminatı olarak gören 4. evredir.<br>• <strong>İtaat ve Ceza Eğilimi ❌:</strong> 1. evredir; sadece cezadan korkulduğu için kurallara uyulur.<br>• <strong>Saf Çıkarcı Eğilim ❌:</strong> 2. evredir; 'kazan-kazan / kendi çıkarım' odaklıdır.<br>• <strong>İyi Çocuk Eğilimi ❌:</strong> 3. evredir; başkalarının onayını ve sevgisini kazanmak için uyulur.<br>• <strong>Evrensel Ahlak İlkeleri ❌:</strong> 6. evredir; yasalar adaletsizse insan hakları ve vicdan yasanın da üstünde tutulur."
   },
   {
     "id": "ekys_2022_q31",
@@ -24620,27 +24620,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Dürüstlük ve Tarafsızlık"
-      },
-      {
-        "key": "B",
         "text": "Gizlilik"
       },
       {
-        "key": "C",
-        "text": "Hiyerarşik İtaat"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "Tasarruf İlkesi"
       },
       {
-        "key": "E",
+        "key": "C",
+        "text": "Dürüstlük ve Tarafsızlık"
+      },
+      {
+        "key": "D",
         "text": "Nezaket ve Saygı"
+      },
+      {
+        "key": "E",
+        "text": "Hiyerarşik İtaat"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Dürüstlük ve Tarafsızlık)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>5176 sayılı Kanun ve Kamu Görevlileri Etik Davranış İlkeleri Yönetmeliği'ne göre kamu görevlilerinin görevlerini yerine getirirken dil, ırk, siyasi düşünce ayrımı yapmadan adil, tarafsız ve hakkaniyetli davranmaları ile çıkar çatışmasından uzak durmaları <strong>Dürüstlük ve Tarafsızlık</strong> ilkesinin gereğidir.<br><br>• <strong>Dürüstlük ve Tarafsızlık (Doğru Cevap ✔️):</strong> Tarafsızlık, hakkaniyet ve çıkar çatışmasından kaçınmayı doğrudan kapsar.<br>• <strong>Gizlilik / Hiyerarşik İtaat / Tasarruf / Nezaket ve Saygı ❌:</strong> Kamu etiğinin veya idarenin farklı kurallarını ifade eder; tarafsızlık ve çıkar çatışmasıyla doğrudan örtüşmez."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Dürüstlük ve Tarafsızlık)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>5176 sayılı Kanun ve Kamu Görevlileri Etik Davranış İlkeleri Yönetmeliği'ne göre kamu görevlilerinin görevlerini yerine getirirken dil, ırk, siyasi düşünce ayrımı yapmadan adil, tarafsız ve hakkaniyetli davranmaları ile çıkar çatışmasından uzak durmaları <strong>Dürüstlük ve Tarafsızlık</strong> ilkesinin gereğidir.<br><br>• <strong>Dürüstlük ve Tarafsızlık (Doğru Cevap ✔️):</strong> Tarafsızlık, hakkaniyet ve çıkar çatışmasından kaçınmayı doğrudan kapsar.<br>• <strong>Gizlilik / Hiyerarşik İtaat / Tasarruf / Nezaket ve Saygı ❌:</strong> Kamu etiğinin veya idarenin farklı kurallarını ifade eder; tarafsızlık ve çıkar çatışmasıyla doğrudan örtüşmez."
   },
   {
     "id": "ekys_2022_q32",
@@ -24656,15 +24656,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Adalet ve Eşitlik"
+        "text": "Tutumluluk"
       },
       {
         "key": "B",
-        "text": "Sır Saklama"
+        "text": "Adalet ve Eşitlik"
       },
       {
         "key": "C",
-        "text": "Tutumluluk"
+        "text": "Esneklik"
       },
       {
         "key": "D",
@@ -24672,11 +24672,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Esneklik"
+        "text": "Sır Saklama"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Adalet ve Eşitlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Okul yöneticisinin görev, ders yükü veya ödül dağıtımında kayırmacılık yapmadan çalışanların yetenek, kıdem ve liyakatini esas alarak hakkaniyetli davranması <strong>Adalet ve Eşitlik</strong> etik ilkesinin doğrudan karşılığıdır.<br><br>• <strong>Adalet ve Eşitlik (Doğru Cevap ✔️):</strong> Herkese hak ettiği ölçüde, liyakat ve hakkaniyetle davranmayı gerektirir.<br>• <strong>Sır Saklama / Tutumluluk / Sadakat / Esneklik ❌:</strong> Bilgilerin korunması, kaynak israfından kaçınma veya kuruma bağlılık gibi farklı boyutları ifade eder."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Adalet ve Eşitlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Okul yöneticisinin görev, ders yükü veya ödül dağıtımında kayırmacılık yapmadan çalışanların yetenek, kıdem ve liyakatini esas alarak hakkaniyetli davranması <strong>Adalet ve Eşitlik</strong> etik ilkesinin doğrudan karşılığıdır.<br><br>• <strong>Adalet ve Eşitlik (Doğru Cevap ✔️):</strong> Herkese hak ettiği ölçüde, liyakat ve hakkaniyetle davranmayı gerektirir.<br>• <strong>Sır Saklama / Tutumluluk / Sadakat / Esneklik ❌:</strong> Bilgilerin korunması, kaynak israfından kaçınma veya kuruma bağlılık gibi farklı boyutları ifade eder."
   },
   {
     "id": "ekys_2022_q33",
@@ -24692,11 +24692,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Konu Merkezli Tasarım"
+        "text": "Öğrenen (Çocuk) Merkezli Tasarım"
       },
       {
         "key": "B",
-        "text": "Öğrenen (Çocuk) Merkezli Tasarım"
+        "text": "Disiplin Tasarımı"
       },
       {
         "key": "C",
@@ -24704,15 +24704,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Disiplin Tasarımı"
+        "text": "Konu Merkezli Tasarım"
       },
       {
         "key": "E",
         "text": "Geniş Alanlı Tasarım"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Öğrenen (Çocuk) Merkezli Tasarım)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Öğrenen (Çocuk) Merkezli Program Tasarımları:</strong> İlerlemecilik eğitim felsefesine (John Dewey) dayanır. Programın merkezine konuyu değil <strong>öğrenciyi</strong> alır. İçerik ve öğrenme yaşantıları öğrencinin <strong>ilgi, ihtiyaç, hazırbulunuşluk ve gelişimsel özelliklerine</strong> göre şekillendirilir; yaparak-yaşayarak öğrenme esastır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Konu Merkezli (A), Disiplin (D) ve Geniş Alanlı Tasarım (E):</strong> Esasicilik ve daimicilik felsefesine dayanan <em>Konu Merkezli Tasarımlar</em> grubundadır; merkeze akademik bilgiyi ve uzmanların önceden hazırladığı içeriği alır.<br>• <strong>Sorun Merkezli Tasarım (C):</strong> Yeniden kurmacılık ve ilerlemeciliğe dayanır; merkeze toplumsal sorunların çözümünü ve yaşam şartlarını alır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Eğitim programı tasarımları 3 ana başlıkta toplanır:<br>1. <strong>Konu Merkezli:</strong> Konu, Disiplin, Geniş Alan, Korelasyonel, Süreç.<br>2. <strong>Öğrenen Merkezli:</strong> Çocuk Merkezli, Yaşantı Merkezli, Romantik (Radikal), Hümanistik.<br>3. <strong>Sorun Merkezli:</strong> Yaşam Şartları, Çekirdek (Core), Toplumsal Sorunlar ve Yeniden Kurmacılık."
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A</strong> (Öğrenen (Çocuk) Merkezli Tasarım)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Öğrenen (Çocuk) Merkezli Program Tasarımları:</strong> İlerlemecilik eğitim felsefesine (John Dewey) dayanır. Programın merkezine konuyu değil <strong>öğrenciyi</strong> alır. İçerik ve öğrenme yaşantıları öğrencinin <strong>ilgi, ihtiyaç, hazırbulunuşluk ve gelişimsel özelliklerine</strong> göre şekillendirilir; yaparak-yaşayarak öğrenme esastır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Konu Merkezli (D), Disiplin (B) ve Geniş Alanlı Tasarım (E):</strong> Esasicilik ve daimicilik felsefesine dayanan <em>Konu Merkezli Tasarımlar</em> grubundadır; merkeze akademik bilgiyi ve uzmanların önceden hazırladığı içeriği alır.<br>• <strong>Sorun Merkezli Tasarım (C):</strong> Yeniden kurmacılık ve ilerlemeciliğe dayanır; merkeze toplumsal sorunların çözümünü ve yaşam şartlarını alır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Eğitim programı tasarımları 3 ana başlıkta toplanır:<br>1. <strong>Konu Merkezli:</strong> Konu, Disiplin, Geniş Alan, Korelasyonel, Süreç.<br>2. <strong>Öğrenen Merkezli:</strong> Çocuk Merkezli, Yaşantı Merkezli, Romantik (Radikal), Hümanistik.<br>3. <strong>Sorun Merkezli:</strong> Yaşam Şartları, Çekirdek (Core), Toplumsal Sorunlar ve Yeniden Kurmacılık."
   },
   {
     "id": "ekys_2022_q34",
@@ -24728,11 +24728,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Açıklık (Ayanilik)"
+        "text": "Somuttan Soyuta"
       },
       {
         "key": "B",
-        "text": "Hayatilik (Yaşama Yakınlık)"
+        "text": "Açıklık (Ayanilik)"
       },
       {
         "key": "C",
@@ -24744,11 +24744,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Somuttan Soyuta"
+        "text": "Hayatilik (Yaşama Yakınlık)"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Hayatilik (Yaşama Yakınlık))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Hayatilik (Yaşama Yakınlık / İşevurukluk) İlkesi:</strong> Okulun hayattan kopuk olmaması, bizzat hayatın kendisi olması gerektiğini (John Dewey) savunur. Öğretmenin derste işlediği konunun <strong>günlük yaşamda öğrencinin ne işine yarayacağını açıklaması ve gerçek yaşam becerileriyle/problemleriyle ilişkilendirmesi</strong> doğrudan Hayatilik ilkesinin gereğidir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Açıklık / Ayanilik (A):</strong> Öğretmenin kullandığı dilin net olması ve birden fazla duyu organına hitap eden materyaller kullanılmasıdır.<br>• <strong>Tasarruf / Ekonomiklik (C):</strong> En az zaman, emek ve maliyetle en yüksek verimin (birden fazla kazanımın) elde edilmesidir.<br>• <strong>Bilinenden Bilinmeyene (D):</strong> Yeni konunun öğrencinin önceki öğrenmeleri (ön bilgileri) üzerine inşa edilmesidir.<br>• <strong>Somuttan Soyuta (E):</strong> Soyut kavramların gerçek eşya, model veya görsellerle somutlaştırılarak öğretilmesidir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> <em>'Öğrendiği bilgiyi günlük hayatta kullanma, gerçek yaşamla ilişkilendirme, ne işe yarayacağını bilme'</em> = <strong>Hayatilik (Yaşama Yakınlık)</strong>."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Hayatilik (Yaşama Yakınlık))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Hayatilik (Yaşama Yakınlık / İşevurukluk) İlkesi:</strong> Okulun hayattan kopuk olmaması, bizzat hayatın kendisi olması gerektiğini (John Dewey) savunur. Öğretmenin derste işlediği konunun <strong>günlük yaşamda öğrencinin ne işine yarayacağını açıklaması ve gerçek yaşam becerileriyle/problemleriyle ilişkilendirmesi</strong> doğrudan Hayatilik ilkesinin gereğidir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Açıklık / Ayanilik (B):</strong> Öğretmenin kullandığı dilin net olması ve birden fazla duyu organına hitap eden materyaller kullanılmasıdır.<br>• <strong>Tasarruf / Ekonomiklik (C):</strong> En az zaman, emek ve maliyetle en yüksek verimin (birden fazla kazanımın) elde edilmesidir.<br>• <strong>Bilinenden Bilinmeyene (D):</strong> Yeni konunun öğrencinin önceki öğrenmeleri (ön bilgileri) üzerine inşa edilmesidir.<br>• <strong>Somuttan Soyuta (A):</strong> Soyut kavramların gerçek eşya, model veya görsellerle somutlaştırılarak öğretilmesidir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> <em>'Öğrendiği bilgiyi günlük hayatta kullanma, gerçek yaşamla ilişkilendirme, ne işe yarayacağını bilme'</em> = <strong>Hayatilik (Yaşama Yakınlık)</strong>."
   },
   {
     "id": "ekys_2022_q35",
@@ -24768,7 +24768,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "%60"
+        "text": "%85"
       },
       {
         "key": "C",
@@ -24776,15 +24776,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "%85"
+        "text": "%100"
       },
       {
         "key": "E",
-        "text": "%100"
+        "text": "%60"
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Doğru Cevap: <strong>C</strong> (%70)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Bloom'un Tam Öğrenme Modeli ve Başarı Ölçütü:</strong> Benjamin Bloom'un <em>Okulda Öğrenme (Tam Öğrenme)</em> modelinde öğretim ünitelere ayrılır ve bir ünitedeki kazanımlar tam öğrenilmeden bir sonraki üniteye geçilmez. Ünite sonunda yapılan <em>izleme testi (formatif değerlendirme)</em> sonucunda öğrencilerin bir üst üniteye geçebilmesi için ulaşması gereken <strong>asgari tam öğrenme ölçütü (mutlak ölçüt) en az %70</strong> (literatürde %70–%90 aralığı, taban değer %70) olarak kabul edilir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>%50 (A) ve %60 (B):</strong> Tam öğrenme standardının altında kalan, tamamlayıcı (ek) öğretim gerektiren düzeylerdir.<br>• <strong>%85 (D) ve %100 (E):</strong> Modelin asgari alt sınırını (%70) temsil etmez.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Tam Öğrenme Modeli'nde %70 ölçütüne ulaşamayan öğrencilere <strong>farklı yöntem ve tekniklerle tamamlayıcı ek öğretim</strong> (birebir öğretim, küçük grup çalışması, eğitsel oyun vb.) uygulanır; asla aynı yöntemle tekrar anlatım yapılmaz!"
+    "explanation": "Doğru Cevap: <strong>C</strong> (%70)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Bloom'un Tam Öğrenme Modeli ve Başarı Ölçütü:</strong> Benjamin Bloom'un <em>Okulda Öğrenme (Tam Öğrenme)</em> modelinde öğretim ünitelere ayrılır ve bir ünitedeki kazanımlar tam öğrenilmeden bir sonraki üniteye geçilmez. Ünite sonunda yapılan <em>izleme testi (formatif değerlendirme)</em> sonucunda öğrencilerin bir üst üniteye geçebilmesi için ulaşması gereken <strong>asgari tam öğrenme ölçütü (mutlak ölçüt) en az %70</strong> (literatürde %70–%90 aralığı, taban değer %70) olarak kabul edilir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>%50 (A) ve %60 (E):</strong> Tam öğrenme standardının altında kalan, tamamlayıcı (ek) öğretim gerektiren düzeylerdir.<br>• <strong>%85 (B) ve %100 (D):</strong> Modelin asgari alt sınırını (%70) temsil etmez.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Tam Öğrenme Modeli'nde %70 ölçütüne ulaşamayan öğrencilere <strong>farklı yöntem ve tekniklerle tamamlayıcı ek öğretim</strong> (birebir öğretim, küçük grup çalışması, eğitsel oyun vb.) uygulanır; asla aynı yöntemle tekrar anlatım yapılmaz!"
   },
   {
     "id": "ekys_2022_q36",
@@ -24800,15 +24800,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Giriş (Engage)"
+        "text": "Açıklama (Explain)"
       },
       {
         "key": "B",
-        "text": "Keşfetme (Explore)"
+        "text": "Giriş (Engage)"
       },
       {
         "key": "C",
-        "text": "Açıklama (Explain)"
+        "text": "Değerlendirme (Evaluate)"
       },
       {
         "key": "D",
@@ -24816,11 +24816,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Değerlendirme (Evaluate)"
+        "text": "Keşfetme (Explore)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Giriş (Engage))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>5E Öğretim Modeli - Giriş (Engage) Basamağı:</strong> Roger Bybee tarafından geliştirilen yapılandırmacı 5E modelinin ilk basamağı <strong>Giriş (Engage / Dikkat Çekme ve Ön Bilgileri Yoklama)</strong> aşamasıdır. Bu aşamada öğretmen ilginç bir soru, olay, hikâye veya problem durumu sunarak <strong>öğrencilerin merakını uyandırır, dikkatini çeker ve konuyla ilgili ön bilgilerini/kavram yanılgılarını harekete geçirir</strong>.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Keşfetme (Explore) (B):</strong> 2. aşamadır; öğrencilerin deney, gözlem ve grup çalışması yaparak kavramı bizzat keşfettiği en aktif öğrenci aşamasıdır.<br>• <strong>Açıklama (Explain) (C):</strong> 3. aşamadır; öğrencilerin bulgularını paylaştığı ve öğretmenin bilimsel terimleri/tanımları resmî olarak açıkladığı aşamadır.<br>• <strong>Derinleştirme (Elaborate) (D):</strong> 4. aşamadır; öğrenilen kavramların yeni ve farklı durumlara uyarlandığı (transfer edildiği) aşamadır.<br>• <strong>Değerlendirme (Evaluate) (E):</strong> 5. aşamadır; hem süreç hem sonuç odaklı öz/akran/öğretmen değerlendirmesinin yapıldığı aşamadır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> 5E Modelinin sırasını <strong>G-K-A-D-D</strong> (<em>Giriş → Keşfetme → Açıklama → Derinleştirme → Değerlendirme</em>) kodlamasıyla kolayca hatırlayabilirsiniz."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Giriş (Engage))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>5E Öğretim Modeli - Giriş (Engage) Basamağı:</strong> Roger Bybee tarafından geliştirilen yapılandırmacı 5E modelinin ilk basamağı <strong>Giriş (Engage / Dikkat Çekme ve Ön Bilgileri Yoklama)</strong> aşamasıdır. Bu aşamada öğretmen ilginç bir soru, olay, hikâye veya problem durumu sunarak <strong>öğrencilerin merakını uyandırır, dikkatini çeker ve konuyla ilgili ön bilgilerini/kavram yanılgılarını harekete geçirir</strong>.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Keşfetme (Explore) (E):</strong> 2. aşamadır; öğrencilerin deney, gözlem ve grup çalışması yaparak kavramı bizzat keşfettiği en aktif öğrenci aşamasıdır.<br>• <strong>Açıklama (Explain) (A):</strong> 3. aşamadır; öğrencilerin bulgularını paylaştığı ve öğretmenin bilimsel terimleri/tanımları resmî olarak açıkladığı aşamadır.<br>• <strong>Derinleştirme (Elaborate) (D):</strong> 4. aşamadır; öğrenilen kavramların yeni ve farklı durumlara uyarlandığı (transfer edildiği) aşamadır.<br>• <strong>Değerlendirme (Evaluate) (C):</strong> 5. aşamadır; hem süreç hem sonuç odaklı öz/akran/öğretmen değerlendirmesinin yapıldığı aşamadır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> 5E Modelinin sırasını <strong>G-K-A-D-D</strong> (<em>Giriş → Keşfetme → Açıklama → Derinleştirme → Değerlendirme</em>) kodlamasıyla kolayca hatırlayabilirsiniz."
   },
   {
     "id": "ekys_2022_q37",
@@ -24840,7 +24840,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Yordama Geçerliği"
+        "text": "Puanlayıcı Güvenirliği"
       },
       {
         "key": "C",
@@ -24848,7 +24848,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Puanlayıcı Güvenirliği"
+        "text": "Yordama Geçerliği"
       },
       {
         "key": "E",
@@ -24856,7 +24856,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kapsam Geçerliği)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Kapsam Geçerliği:</strong> Özellikle <strong>başarı (erişi) testlerinde</strong> aranan en önemli geçerlik türüdür. Hazırlanan sınavdaki soruların, öğretim programında yer alan <strong>konu ve kazanım (hedef davranış) evrenini dengeli, eksiksiz ve yeterli bir biçimde temsil etme</strong> derecesidir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Yordama Geçerliği (B):</strong> Ölçme aracından alınan puanların bireylerin gelecekteki başarılarını doğru tahmin etme (öngörme) gücüdür.<br>• <strong>Yapı Geçerliği (C):</strong> Psikolojik ve soyut yapıların (zekâ, tutum, kaygı) kuramsal temeline uygun olarak ölçülebilme derecesidir.<br>• <strong>Puanlayıcı Güvenirliği (D):</strong> Farklı puanlayıcıların aynı cevaba verdikleri puanlar arasındaki tutarlılıktır.<br>• <strong>Görünüş Geçerliği (E):</strong> Bir testin dışarıdan bakıldığında neyi ölçüyor gibi göründüğüdür (kapağı, soru biçimi).<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Bir başarı testinde <strong>Kapsam Geçerliğini</strong> sağlamanın en bilimsel ve pratik yolu, ünite kazanımlarını ve bilişsel taksonomi basamaklarını eşleştiren <strong>Belirtke Tablosu</strong> hazırlamaktır."
+    "explanation": "Doğru Cevap: <strong>A</strong> (Kapsam Geçerliği)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Kapsam Geçerliği:</strong> Özellikle <strong>başarı (erişi) testlerinde</strong> aranan en önemli geçerlik türüdür. Hazırlanan sınavdaki soruların, öğretim programında yer alan <strong>konu ve kazanım (hedef davranış) evrenini dengeli, eksiksiz ve yeterli bir biçimde temsil etme</strong> derecesidir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Yordama Geçerliği (D):</strong> Ölçme aracından alınan puanların bireylerin gelecekteki başarılarını doğru tahmin etme (öngörme) gücüdür.<br>• <strong>Yapı Geçerliği (C):</strong> Psikolojik ve soyut yapıların (zekâ, tutum, kaygı) kuramsal temeline uygun olarak ölçülebilme derecesidir.<br>• <strong>Puanlayıcı Güvenirliği (B):</strong> Farklı puanlayıcıların aynı cevaba verdikleri puanlar arasındaki tutarlılıktır.<br>• <strong>Görünüş Geçerliği (E):</strong> Bir testin dışarıdan bakıldığında neyi ölçüyor gibi göründüğüdür (kapağı, soru biçimi).<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Bir başarı testinde <strong>Kapsam Geçerliğini</strong> sağlamanın en bilimsel ve pratik yolu, ünite kazanımlarını ve bilişsel taksonomi basamaklarını eşleştiren <strong>Belirtke Tablosu</strong> hazırlamaktır."
   },
   {
     "id": "ekys_2022_q38",
@@ -24872,15 +24872,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Doğrudan Ölçme - Dolaylı Ölçme"
+        "text": "Türetilmiş Ölçme - Doğrudan Ölçme"
       },
       {
         "key": "B",
-        "text": "Dolaylı Ölçme - Türetilmiş Ölçme"
+        "text": "Doğrudan Ölçme - Türetilmiş Ölçme"
       },
       {
         "key": "C",
-        "text": "Türetilmiş Ölçme - Doğrudan Ölçme"
+        "text": "Dolaylı Ölçme - Türetilmiş Ölçme"
       },
       {
         "key": "D",
@@ -24888,11 +24888,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Doğrudan Ölçme - Türetilmiş Ölçme"
+        "text": "Doğrudan Ölçme - Dolaylı Ölçme"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Doğrudan Ölçme - Dolaylı Ölçme)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Doğrudan (Temel) Ölçme:</strong> Ölçülmek istenen özelliğin, kendisiyle aynı cinsten bir araçla veya doğrudan gözlenerek araya başka bir değişken sokulmadan ölçülmesidir. Öğrencinin <strong>boyunun mezura ile ölçülmesi</strong> (uzunluğun uzunlukla karşılaştırılması) veya sınıftaki öğrenci sayısının sayılması doğrudan ölçmedir.<br>• <strong>Dolaylı (Göstergeyle) Ölçme:</strong> Doğrudan gözlenemeyen soyut özelliklerin (zekâ, başarı, tutum, kaygı, sıcaklık), o özelliğin bir göstergesi/etkisi aracılığıyla ölçülmesidir. <strong>Zekâ düzeyinin bir testteki sorulara verilen cevaplar üzerinden ölçülmesi</strong> dolaylı ölçmedir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Türetilmiş Ölçme (B, C, E):</strong> En az iki farklı ölçme sonucunun matematiksel bir formülle birleştirilmesiyle elde edilen ölçmedir (örneğin: $\\text{Hız} = \\text{Yol} / \\text{Zaman}$, $\\text{Yoğunluk} = \\text{Kütle} / \\text{Hacim}$).<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Eğitimde ve psikolojide kullanılan tüm test, ölçek ve sınavlar (başarı, zekâ, ilgi, tutum) <strong>Dolaylı Ölçme</strong> ve <strong>İzafi (Bağıl) Sıfır / Eşit Aralıklı Ölçek</strong> kapsamındadır."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Doğrudan Ölçme - Dolaylı Ölçme)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Doğrudan (Temel) Ölçme:</strong> Ölçülmek istenen özelliğin, kendisiyle aynı cinsten bir araçla veya doğrudan gözlenerek araya başka bir değişken sokulmadan ölçülmesidir. Öğrencinin <strong>boyunun mezura ile ölçülmesi</strong> (uzunluğun uzunlukla karşılaştırılması) veya sınıftaki öğrenci sayısının sayılması doğrudan ölçmedir.<br>• <strong>Dolaylı (Göstergeyle) Ölçme:</strong> Doğrudan gözlenemeyen soyut özelliklerin (zekâ, başarı, tutum, kaygı, sıcaklık), o özelliğin bir göstergesi/etkisi aracılığıyla ölçülmesidir. <strong>Zekâ düzeyinin bir testteki sorulara verilen cevaplar üzerinden ölçülmesi</strong> dolaylı ölçmedir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Türetilmiş Ölçme (B, C, E):</strong> En az iki farklı ölçme sonucunun matematiksel bir formülle birleştirilmesiyle elde edilen ölçmedir (örneğin: $\\text{Hız} = \\text{Yol} / \\text{Zaman}$, $\\text{Yoğunluk} = \\text{Kütle} / \\text{Hacim}$).<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Eğitimde ve psikolojide kullanılan tüm test, ölçek ve sınavlar (başarı, zekâ, ilgi, tutum) <strong>Dolaylı Ölçme</strong> ve <strong>İzafi (Bağıl) Sıfır / Eşit Aralıklı Ölçek</strong> kapsamındadır."
   },
   {
     "id": "ekys_2022_q39",
@@ -24908,27 +24908,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Oryantasyon (Duruma Alıştırma)"
-      },
-      {
-        "key": "B",
         "text": "Psikolojik Danışma"
       },
       {
-        "key": "C",
-        "text": "Sevk (Konsültasyon)"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "İzleme ve Değerlendirme"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Yöneltme ve Yerleştirme"
+      },
+      {
+        "key": "D",
+        "text": "Oryantasyon (Duruma Alıştırma)"
+      },
+      {
+        "key": "E",
+        "text": "Sevk (Konsültasyon)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Oryantasyon (Duruma Alıştırma))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Oryantasyon (Duruma Alıştırma / Yeni Ortama Uyum) Hizmeti:</strong> Okula yeni kayıt olan veya bir üst kademeye geçen öğrencilerin; okulun fiziksel birimlerini (kütüphane, laboratuvar, kantin, rehberlik servisi), okul kurallarını, yönetici ve öğretmenleri tanımaları ve <strong>yeni eğitim ortamına kısa sürede uyum sağlamaları</strong> amacıyla özellikle eğitim-öğretim yılının başında sunulan doğrudan rehberlik hizmetidir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Psikolojik Danışma (B):</strong> Uzman psikolojik danışmanın bireyin duygusal/kişisel sorunlarını çözmesine yönelik yürüttüğü profesyonel yardım sürecidir.<br>• <strong>Müşavirlik / Konsültasyon (C):</strong> Öğretmen, yönetici ve velilere ortak bir rehberlik anlayışı kazandırmak için sunulan dolaylı hizmettir.<br>• <strong>İzleme ve Değerlendirme (D):</strong> Sunulan rehberlik hizmetlerinin veya yönlendirilen öğrencilerin durumunun takip edilmesidir.<br>• <strong>Yöneltme ve Yerleştirme (E):</strong> Öğrencinin ilgi ve yeteneklerine uygun seçmeli ders, kulüp, üst okul veya mesleğe yönlendirilmesidir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Oryantasyon hizmeti sadece dönem başında değil, dönem ortasında okula <strong>nakil gelen bir öğrenciye de</strong> bireysel olarak sunulmalıdır."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Oryantasyon (Duruma Alıştırma))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Oryantasyon (Duruma Alıştırma / Yeni Ortama Uyum) Hizmeti:</strong> Okula yeni kayıt olan veya bir üst kademeye geçen öğrencilerin; okulun fiziksel birimlerini (kütüphane, laboratuvar, kantin, rehberlik servisi), okul kurallarını, yönetici ve öğretmenleri tanımaları ve <strong>yeni eğitim ortamına kısa sürede uyum sağlamaları</strong> amacıyla özellikle eğitim-öğretim yılının başında sunulan doğrudan rehberlik hizmetidir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Psikolojik Danışma (A):</strong> Uzman psikolojik danışmanın bireyin duygusal/kişisel sorunlarını çözmesine yönelik yürüttüğü profesyonel yardım sürecidir.<br>• <strong>Müşavirlik / Konsültasyon (E):</strong> Öğretmen, yönetici ve velilere ortak bir rehberlik anlayışı kazandırmak için sunulan dolaylı hizmettir.<br>• <strong>İzleme ve Değerlendirme (B):</strong> Sunulan rehberlik hizmetlerinin veya yönlendirilen öğrencilerin durumunun takip edilmesidir.<br>• <strong>Yöneltme ve Yerleştirme (C):</strong> Öğrencinin ilgi ve yeteneklerine uygun seçmeli ders, kulüp, üst okul veya mesleğe yönlendirilmesidir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Oryantasyon hizmeti sadece dönem başında değil, dönem ortasında okula <strong>nakil gelen bir öğrenciye de</strong> bireysel olarak sunulmalıdır."
   },
   {
     "id": "ekys_2022_q40",
@@ -24944,7 +24944,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Tepkisel Model"
+        "text": "Gelişimsel Model"
       },
       {
         "key": "B",
@@ -24952,7 +24952,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Gelişimsel Model"
+        "text": "Geleneksel Model"
       },
       {
         "key": "D",
@@ -24960,11 +24960,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Geleneksel Model"
+        "text": "Tepkisel Model"
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Önleyici (Proaktif) Model)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Önleyici (Proaktif) Sınıf Yönetimi Modeli:</strong> Sınıf içinde disiplin sorunları ve istenmeyen davranışlar <strong>henüz ortaya çıkmadan önce</strong> olası riskleri öngörerek kuralları belirleyen, fiziksel düzenlemeleri yapan ve öğretim sürecini dikkatle planlayarak <strong>sorunun oluşmasını baştan engelleyen</strong> ileri görüşlü sınıf yönetimi yaklaşımıdır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Tepkisel Model (A):</strong> İstenmeyen davranış ortaya çıktıktan sonra ödül-ceza veya uyarıyla anlık tepki verme modelidir (en zayıf modeldir).<br>• <strong>Gelişimsel Model (C):</strong> Sınıf yönetimi uygulamalarını öğrencilerin fiziksel, bilişsel ve duygusal gelişim dönemlerine/yaş özelliklerine uygun olarak düzenleyen modeldir.<br>• <strong>Baskıcı (D) ve Geleneksel Model (E):</strong> Öğretmen otoritesine ve katı disipline dayanan yaklaşımlardır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Çağdaş sınıf yönetimi modellerinin dördünü (<em>Tepkisel + Önleyici + Gelişimsel</em>) duruma göre bir arada kullanan yaklaşıma <strong>Bütünsel (Sistem) Sınıf Yönetimi Modeli</strong> denir."
+    "explanation": "Doğru Cevap: <strong>B</strong> (Önleyici (Proaktif) Model)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Önleyici (Proaktif) Sınıf Yönetimi Modeli:</strong> Sınıf içinde disiplin sorunları ve istenmeyen davranışlar <strong>henüz ortaya çıkmadan önce</strong> olası riskleri öngörerek kuralları belirleyen, fiziksel düzenlemeleri yapan ve öğretim sürecini dikkatle planlayarak <strong>sorunun oluşmasını baştan engelleyen</strong> ileri görüşlü sınıf yönetimi yaklaşımıdır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Tepkisel Model (E):</strong> İstenmeyen davranış ortaya çıktıktan sonra ödül-ceza veya uyarıyla anlık tepki verme modelidir (en zayıf modeldir).<br>• <strong>Gelişimsel Model (A):</strong> Sınıf yönetimi uygulamalarını öğrencilerin fiziksel, bilişsel ve duygusal gelişim dönemlerine/yaş özelliklerine uygun olarak düzenleyen modeldir.<br>• <strong>Baskıcı (D) ve Geleneksel Model (C):</strong> Öğretmen otoritesine ve katı disipline dayanan yaklaşımlardır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Çağdaş sınıf yönetimi modellerinin dördünü (<em>Tepkisel + Önleyici + Gelişimsel</em>) duruma göre bir arada kullanan yaklaşıma <strong>Bütünsel (Sistem) Sınıf Yönetimi Modeli</strong> denir."
   },
   {
     "id": "ekys_2022_q41",
@@ -24984,7 +24984,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Üretim - Pazarlama - Finans - Muhasebe - İnsan Kaynakları"
+        "text": "Amaç - Kriter - Değerlendirme - Raporlama"
       },
       {
         "key": "C",
@@ -24992,7 +24992,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Amaç - Kriter - Değerlendirme - Raporlama"
+        "text": "Üretim - Pazarlama - Finans - Muhasebe - İnsan Kaynakları"
       },
       {
         "key": "E",
@@ -25016,15 +25016,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Görev ve yetkilerin hiyerarşik kademelere göre dağıtılması"
-      },
-      {
-        "key": "B",
         "text": "İşe alım ve terfilerde liyakat ve mesleki uzmanlığın esas alınması"
       },
       {
+        "key": "B",
+        "text": "Görevlerin ifasında gayrişahsilik (nesnellik) ilkesi"
+      },
+      {
         "key": "C",
-        "text": "Yazılı kural ve prosedürlere mutlak bağlılık"
+        "text": "Görev ve yetkilerin hiyerarşik kademelere göre dağıtılması"
       },
       {
         "key": "D",
@@ -25032,7 +25032,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Görevlerin ifasında gayrişahsilik (nesnellik) ilkesi"
+        "text": "Yazılı kural ve prosedürlere mutlak bağlılık"
       }
     ],
     "correctAnswer": "D",
@@ -25056,23 +25056,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Y Kuramı"
-      },
-      {
-        "key": "C",
-        "text": "Z Kuramı"
-      },
-      {
-        "key": "D",
         "text": "Klasik Kuram"
       },
       {
-        "key": "E",
+        "key": "C",
+        "text": "Y Kuramı"
+      },
+      {
+        "key": "D",
         "text": "Bilimsel Yönetim Kuramı"
+      },
+      {
+        "key": "E",
+        "text": "Z Kuramı"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Y Kuramı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Douglas McGregor'un <strong>X ve Y Kuramları</strong>nda: X Kuramı insanı tembel ve sorumluluktan kaçan görürken; <strong>Y Kuramı</strong> insanın çalışmayı oyun/dinlenme kadar doğal gördüğünü, uygun ortamda sorumluluk aradığını ve yaratıcı olduğunu savunur.<br><br>• <strong>Y Kuramı (Doğru Cevap ✔️):</strong> İnsana güvenen, içsel motivasyon ve öz-denetimi esas alan iyimser yaklaşımdır.<br>• <strong>X Kuramı ❌:</strong> Çalışanların işten kaçtığını ve sıkı denetim/ceza gerektiğini savunan geleneksel görüştür.<br>• <strong>Z Kuramı ❌:</strong> William Ouchi'nin Japon yönetim tarzıyla ABD tarzını birleştirdiği ömür boyu istihdam/takım odaklı modelidir.<br>• <strong>Klasik / Bilimsel Yönetim Kuramı ❌:</strong> Taylor ve Fayol'un verimlilik ve iş bölümü odaklı erken dönem yönetim kuramlarıdır."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Y Kuramı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Douglas McGregor'un <strong>X ve Y Kuramları</strong>nda: X Kuramı insanı tembel ve sorumluluktan kaçan görürken; <strong>Y Kuramı</strong> insanın çalışmayı oyun/dinlenme kadar doğal gördüğünü, uygun ortamda sorumluluk aradığını ve yaratıcı olduğunu savunur.<br><br>• <strong>Y Kuramı (Doğru Cevap ✔️):</strong> İnsana güvenen, içsel motivasyon ve öz-denetimi esas alan iyimser yaklaşımdır.<br>• <strong>X Kuramı ❌:</strong> Çalışanların işten kaçtığını ve sıkı denetim/ceza gerektiğini savunan geleneksel görüştür.<br>• <strong>Z Kuramı ❌:</strong> William Ouchi'nin Japon yönetim tarzıyla ABD tarzını birleştirdiği ömür boyu istihdam/takım odaklı modelidir.<br>• <strong>Klasik / Bilimsel Yönetim Kuramı ❌:</strong> Taylor ve Fayol'un verimlilik ve iş bölümü odaklı erken dönem yönetim kuramlarıdır."
   },
   {
     "id": "ekys_2022_q44",
@@ -25088,27 +25088,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Otoriter (Görev) Liderlik (9.1)"
-      },
-      {
-        "key": "B",
         "text": "Kır Kulübü Liderliği (1.9)"
       },
       {
-        "key": "C",
-        "text": "Zayıf / Fakirleşmiş Liderlik (1.1)"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "Takım (Ekip) Liderliği (9.9)"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Orta Yolcu Liderlik (5.5)"
+      },
+      {
+        "key": "D",
+        "text": "Zayıf / Fakirleşmiş Liderlik (1.1)"
+      },
+      {
+        "key": "E",
+        "text": "Otoriter (Görev) Liderlik (9.1)"
       }
     ],
-    "correctAnswer": "D",
-    "explanation": "Doğru Cevap: <strong>D</strong> (Takım (Ekip) Liderliği (9.9))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Blake ve Mouton'un Yönetsel Izgara (Managerial Grid) Modeli'nde yatay eksen <em>üretime/göreve ilgiyi</em>, dikey eksen <em>insana ilgiyi</em> (1–9 arası) ölçer. Her ikisine de en üst düzeyde önem veren <strong>(9.9) Takım (Ekip) Liderliği</strong> en ideal stildir.<br><br>• <strong>Takım (Ekip) Liderliği (9.9) (Doğru Cevap ✔️):</strong> Hem yüksek verimlilik hem yüksek çalışan bağlılığı sağlar.<br>• <strong>Otoriter (Görev) Liderlik (9.1) ❌:</strong> Üretime maksimum (9), insana minimum (1) önem verir.<br>• <strong>Kır Kulübü Liderliği (1.9) ❌:</strong> İnsana/ilişkilere maksimum (9), üretime minimum (1) önem verir.<br>• <strong>Zayıf / Fakirleşmiş Liderlik (1.1) ❌:</strong> Hem işe hem insana minimum ilgi gösterir.<br>• <strong>Orta Yolcu Liderlik (5.5) ❌:</strong> İkisi arasında orta düzeyde denge kurmaya çalışır."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Takım (Ekip) Liderliği (9.9))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Blake ve Mouton'un Yönetsel Izgara (Managerial Grid) Modeli'nde yatay eksen <em>üretime/göreve ilgiyi</em>, dikey eksen <em>insana ilgiyi</em> (1–9 arası) ölçer. Her ikisine de en üst düzeyde önem veren <strong>(9.9) Takım (Ekip) Liderliği</strong> en ideal stildir.<br><br>• <strong>Takım (Ekip) Liderliği (9.9) (Doğru Cevap ✔️):</strong> Hem yüksek verimlilik hem yüksek çalışan bağlılığı sağlar.<br>• <strong>Otoriter (Görev) Liderlik (9.1) ❌:</strong> Üretime maksimum (9), insana minimum (1) önem verir.<br>• <strong>Kır Kulübü Liderliği (1.9) ❌:</strong> İnsana/ilişkilere maksimum (9), üretime minimum (1) önem verir.<br>• <strong>Zayıf / Fakirleşmiş Liderlik (1.1) ❌:</strong> Hem işe hem insana minimum ilgi gösterir.<br>• <strong>Orta Yolcu Liderlik (5.5) ❌:</strong> İkisi arasında orta düzeyde denge kurmaya çalışır."
   },
   {
     "id": "ekys_2022_q45",
@@ -25124,11 +25124,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Etkileşimci (İşlemci) Liderlik"
+        "text": "Dönüşümcü (Transformasyonel) Liderlik"
       },
       {
         "key": "B",
-        "text": "Dönüşümcü (Transformasyonel) Liderlik"
+        "text": "Etkileşimci (İşlemci) Liderlik"
       },
       {
         "key": "C",
@@ -25143,8 +25143,8 @@ window.EKYS_EXTRACTED_QUESTIONS = [
         "text": "Bürokratik Liderlik"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Dönüşümcü (Transformasyonel) Liderlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Burns ve Bass tarafından geliştirilen <strong>Dönüşümcü (Transformasyonel) Liderlik</strong>; ideal etki (karizma), ilham verici motivasyon, entelektüel uyarım ve bireysel ilgi boyutlarıyla okulda köklü değişim ve vizyon yaratır.<br><br>• <strong>Dönüşümcü (Transformasyonel) Liderlik (Doğru Cevap ✔️):</strong> İlham, vizyon ve entelektüel uyarım bu liderliğin temel bileşenleridir.<br>• <strong>Etkileşimci (İşlemci) Liderlik ❌:</strong> Değişimden çok ödül-ceza takasıyla mevcut düzenin sürdürülmesine odaklanır.<br>• <strong>Otokratik / Serbest Bırakıcı / Bürokratik Liderlik ❌:</strong> Tek adam yönetimi, ilgisizlik veya katı kuralcılık sergiler; ilham ve dönüşüm sağlamaz."
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A</strong> (Dönüşümcü (Transformasyonel) Liderlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Burns ve Bass tarafından geliştirilen <strong>Dönüşümcü (Transformasyonel) Liderlik</strong>; ideal etki (karizma), ilham verici motivasyon, entelektüel uyarım ve bireysel ilgi boyutlarıyla okulda köklü değişim ve vizyon yaratır.<br><br>• <strong>Dönüşümcü (Transformasyonel) Liderlik (Doğru Cevap ✔️):</strong> İlham, vizyon ve entelektüel uyarım bu liderliğin temel bileşenleridir.<br>• <strong>Etkileşimci (İşlemci) Liderlik ❌:</strong> Değişimden çok ödül-ceza takasıyla mevcut düzenin sürdürülmesine odaklanır.<br>• <strong>Otokratik / Serbest Bırakıcı / Bürokratik Liderlik ❌:</strong> Tek adam yönetimi, ilgisizlik veya katı kuralcılık sergiler; ilham ve dönüşüm sağlamaz."
   },
   {
     "id": "ekys_2022_q46",
@@ -25160,27 +25160,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Dağıtımcı (Paylaşılan) Liderlik"
-      },
-      {
-        "key": "B",
-        "text": "Karizmatik Liderlik"
-      },
-      {
-        "key": "C",
         "text": "Geleneksel Liderlik"
       },
       {
+        "key": "B",
+        "text": "Baskıcı Liderlik"
+      },
+      {
+        "key": "C",
+        "text": "Karizmatik Liderlik"
+      },
+      {
         "key": "D",
-        "text": "Hiyerarşik Liderlik"
+        "text": "Dağıtımcı (Paylaşılan) Liderlik"
       },
       {
         "key": "E",
-        "text": "Baskıcı Liderlik"
+        "text": "Hiyerarşik Liderlik"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Dağıtımcı (Paylaşılan) Liderlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br><strong>Dağıtımcı (Paylaşılan / Dağıtılmış) Liderlik</strong> yaklaşımına göre liderlik yalnızca okul müdürünün tekelinde değildir; öğretmenler, zümre başkanları ve diğer paydaşlar arasında duruma ve uzmanlığa göre paylaşılır.<br><br>• <strong>Dağıtımcı (Paylaşılan) Liderlik (Doğru Cevap ✔️):</strong> Liderlik sorumluluğunun okul genelinde kolektif biçimde paylaşılmasıdır.<br>• <strong>Karizmatik / Geleneksel / Hiyerarşik / Baskıcı Liderlik ❌:</strong> Liderliği tek bir bireyin veya üst makamın gücünde toplar."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Dağıtımcı (Paylaşılan) Liderlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br><strong>Dağıtımcı (Paylaşılan / Dağıtılmış) Liderlik</strong> yaklaşımına göre liderlik yalnızca okul müdürünün tekelinde değildir; öğretmenler, zümre başkanları ve diğer paydaşlar arasında duruma ve uzmanlığa göre paylaşılır.<br><br>• <strong>Dağıtımcı (Paylaşılan) Liderlik (Doğru Cevap ✔️):</strong> Liderlik sorumluluğunun okul genelinde kolektif biçimde paylaşılmasıdır.<br>• <strong>Karizmatik / Geleneksel / Hiyerarşik / Baskıcı Liderlik ❌:</strong> Liderliği tek bir bireyin veya üst makamın gücünde toplar."
   },
   {
     "id": "ekys_2022_q47",
@@ -25196,27 +25196,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Gözlemlenebilir Yapay Öğeler (Artefaktlar)"
-      },
-      {
-        "key": "B",
         "text": "Benimsenen Değerler"
       },
       {
-        "key": "C",
-        "text": "Temel Sayıtlılar (Varsayımlar)"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "Gizil Amaçlar"
       },
       {
-        "key": "E",
+        "key": "C",
+        "text": "Gözlemlenebilir Yapay Öğeler (Artefaktlar)"
+      },
+      {
+        "key": "D",
         "text": "Normatif Kurallar"
+      },
+      {
+        "key": "E",
+        "text": "Temel Sayıtlılar (Varsayımlar)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Gözlemlenebilir Yapay Öğeler (Artefaktlar))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Edgar Schein'ın Örgüt Kültürü Modeli 3 katmandan oluşur: En dışta gözlemlenebilen <strong>Yapay Öğeler (Artefaktlar)</strong> (törenler, semboller, kıyafet, bina düzeni), ortada <strong>Benimsenen Değerler</strong> ve en derinde bilinçdışı <strong>Temel Sayıtlılar (Varsayımlar)</strong>.<br><br>• <strong>Gözlemlenebilir Yapay Öğeler (Artefaktlar) (Doğru Cevap ✔️):</strong> Kurum kültürünün dışarıdan doğrudan görülebilen fiziksel ve törensel katmanıdır.<br>• <strong>Benimsenen Değerler ❌:</strong> Kurumun yazılı hedefleri, stratejileri ve normlarıdır (orta katman).<br>• <strong>Temel Sayıtlılar (Varsayımlar) ❌:</strong> Zamanla kanıksanmış, sorgulanmayan en derin bilinçdışı inançlardır.<br>• <strong>Gizil Amaçlar / Normatif Kurallar ❌:</strong> Schein'ın 3 katmanlı kültür modelinin başlıkları değildir."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Gözlemlenebilir Yapay Öğeler (Artefaktlar))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Edgar Schein'ın Örgüt Kültürü Modeli 3 katmandan oluşur: En dışta gözlemlenebilen <strong>Yapay Öğeler (Artefaktlar)</strong> (törenler, semboller, kıyafet, bina düzeni), ortada <strong>Benimsenen Değerler</strong> ve en derinde bilinçdışı <strong>Temel Sayıtlılar (Varsayımlar)</strong>.<br><br>• <strong>Gözlemlenebilir Yapay Öğeler (Artefaktlar) (Doğru Cevap ✔️):</strong> Kurum kültürünün dışarıdan doğrudan görülebilen fiziksel ve törensel katmanıdır.<br>• <strong>Benimsenen Değerler ❌:</strong> Kurumun yazılı hedefleri, stratejileri ve normlarıdır (orta katman).<br>• <strong>Temel Sayıtlılar (Varsayımlar) ❌:</strong> Zamanla kanıksanmış, sorgulanmayan en derin bilinçdışı inançlardır.<br>• <strong>Gizil Amaçlar / Normatif Kurallar ❌:</strong> Schein'ın 3 katmanlı kültür modelinin başlıkları değildir."
   },
   {
     "id": "ekys_2022_q48",
@@ -25232,27 +25232,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Açık İklim"
-      },
-      {
-        "key": "B",
-        "text": "Kapalı İklim"
-      },
-      {
-        "key": "C",
         "text": "Babacan İklim"
       },
       {
-        "key": "D",
+        "key": "B",
+        "text": "Kontrollü İklim"
+      },
+      {
+        "key": "C",
         "text": "Özerk İklim"
       },
       {
+        "key": "D",
+        "text": "Kapalı İklim"
+      },
+      {
         "key": "E",
-        "text": "Kontrollü İklim"
+        "text": "Açık İklim"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Açık İklim)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Halpin ve Croft'un Okul İklimi sınıflandırmasında öğretmenlerin kendilerini güvende hissettiği, görüşlerini rahatça paylaştığı ve yüksek moral/samimiyetin hâkim olduğu en sağlıklı iklim <strong>Açık İklim</strong>dir.<br><br>• <strong>Açık İklim (Doğru Cevap ✔️):</strong> Güven, şeffaflık ve iş birliğinin en yüksek olduğu iklimdir.<br>• <strong>Kapalı İklim ❌:</strong> Güven ve samimiyetin en düşük olduğu, iletişimin tıkandığı iklimdir.<br>• <strong>Babacan İklim ❌:</strong> Yönetici baskın ve korumacıdır; özgür tartışma sınırlıdır.<br>• <strong>Özerk İklim ❌:</strong> Bağımsızlık yüksektir ancak yönetici desteği ve bütünleşme zayıftır.<br>• <strong>Kontrollü İklim ❌:</strong> Aşırı kural ve iş odaklıdır; sosyal destek zayıftır."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Açık İklim)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Halpin ve Croft'un Okul İklimi sınıflandırmasında öğretmenlerin kendilerini güvende hissettiği, görüşlerini rahatça paylaştığı ve yüksek moral/samimiyetin hâkim olduğu en sağlıklı iklim <strong>Açık İklim</strong>dir.<br><br>• <strong>Açık İklim (Doğru Cevap ✔️):</strong> Güven, şeffaflık ve iş birliğinin en yüksek olduğu iklimdir.<br>• <strong>Kapalı İklim ❌:</strong> Güven ve samimiyetin en düşük olduğu, iletişimin tıkandığı iklimdir.<br>• <strong>Babacan İklim ❌:</strong> Yönetici baskın ve korumacıdır; özgür tartışma sınırlıdır.<br>• <strong>Özerk İklim ❌:</strong> Bağımsızlık yüksektir ancak yönetici desteği ve bütünleşme zayıftır.<br>• <strong>Kontrollü İklim ❌:</strong> Aşırı kural ve iş odaklıdır; sosyal destek zayıftır."
   },
   {
     "id": "ekys_2022_q49",
@@ -25268,11 +25268,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Yalnızca eksik ve hataları bularak cezalandırmak"
+        "text": "Öğretmene rehberlik etmek ve öğretim sürecini geliştirmeye destek olmak"
       },
       {
         "key": "B",
-        "text": "Öğretmene rehberlik etmek ve öğretim sürecini geliştirmeye destek olmak"
+        "text": "Yalnızca eksik ve hataları bularak cezalandırmak"
       },
       {
         "key": "C",
@@ -25287,8 +25287,8 @@ window.EKYS_EXTRACTED_QUESTIONS = [
         "text": "Sınıfta sessizliği mutlak biçimde sağlamak"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Öğretmene rehberlik etmek ve öğretim sürecini geliştirmeye destek olmak)"
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A</strong> (Öğretmene rehberlik etmek ve öğretim sürecini geliştirmeye destek olmak)"
   },
   {
     "id": "ekys_2022_q50",
@@ -25304,15 +25304,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Klinik Denetim"
+        "text": "Geleneksel Denetim"
       },
       {
         "key": "B",
-        "text": "Bürokratik Denetim"
+        "text": "Otomatik Denetim"
       },
       {
         "key": "C",
-        "text": "Geleneksel Denetim"
+        "text": "Bürokratik Denetim"
       },
       {
         "key": "D",
@@ -25320,11 +25320,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Otomatik Denetim"
+        "text": "Klinik Denetim"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Klinik Denetim)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Goldhammer ve Cogan tarafından geliştirilen <strong>Klinik Denetim</strong>, sınıf içi öğretimi iyileştirmek için denetmen ve öğretmenin eşit ortak olarak çalıştığı; <em>gözlem öncesi görüşme → sınıf gözlemi → analiz ve strateji → gözlem sonrası görüşme → değerlendirme</em> döngüsüne dayanan modeldir.<br><br>• <strong>Klinik Denetim (Doğru Cevap ✔️):</strong> Yüz yüze iş birliğine ve ders gözlemi döngüsüne dayalı çağdaş denetim modelidir.<br>• <strong>Bürokratik / Geleneksel Denetim ❌:</strong> Eksik/hata aramaya ve üstten kontrole odaklanır.<br>• <strong>Mali Denetim ❌:</strong> Bütçe ve harcamaların mevzuata uygunluğunu inceler.<br>• <strong>Otomatik Denetim ❌:</strong> Literatürde yer alan bir eğitim denetimi modeli değildir."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Klinik Denetim)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Goldhammer ve Cogan tarafından geliştirilen <strong>Klinik Denetim</strong>, sınıf içi öğretimi iyileştirmek için denetmen ve öğretmenin eşit ortak olarak çalıştığı; <em>gözlem öncesi görüşme → sınıf gözlemi → analiz ve strateji → gözlem sonrası görüşme → değerlendirme</em> döngüsüne dayanan modeldir.<br><br>• <strong>Klinik Denetim (Doğru Cevap ✔️):</strong> Yüz yüze iş birliğine ve ders gözlemi döngüsüne dayalı çağdaş denetim modelidir.<br>• <strong>Bürokratik / Geleneksel Denetim ❌:</strong> Eksik/hata aramaya ve üstten kontrole odaklanır.<br>• <strong>Mali Denetim ❌:</strong> Bütçe ve harcamaların mevzuata uygunluğunu inceler.<br>• <strong>Otomatik Denetim ❌:</strong> Literatürde yer alan bir eğitim denetimi modeli değildir."
   },
   {
     "id": "ekys_2022_q51",
@@ -25340,27 +25340,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "İş Birliği Yapma (Problem Çözme)"
-      },
-      {
-        "key": "B",
         "text": "Kaçınma"
       },
       {
-        "key": "C",
-        "text": "Uyma (Ödün Verme)"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "Hükmetme (Zorlama)"
       },
       {
-        "key": "E",
+        "key": "C",
+        "text": "İş Birliği Yapma (Problem Çözme)"
+      },
+      {
+        "key": "D",
         "text": "Uzlaşma (Yarı Yarıya Paylaşma)"
+      },
+      {
+        "key": "E",
+        "text": "Uyma (Ödün Verme)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (İş Birliği Yapma (Problem Çözme))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Çatışma yönetimi stratejilerinde hem kendi çıkarına hem de karşı tarafın çıkarına en yüksek düzeyde önem veren, tarafların tüm ihtiyaçlarını karşılayarak <strong>kazan-kazan (win-win)</strong> sonucu üreten strateji <strong>İş Birliği Yapma (Problem Çözme / Tümleştirme)</strong>dir.<br><br>• <strong>İş Birliği Yapma (Problem Çözme) (Doğru Cevap ✔️):</strong> Tarafların ödün vermeden yaratıcı ortak çözüm ürettiği kazan-kazan stratejisidir.<br>• <strong>Kaçınma ❌:</strong> Kaybet-kaybet; sorun ertelenir.<br>• <strong>Uyma (Ödün Verme) ❌:</strong> Kaybet-kazan; bir taraf tamamen geri çekilir.<br>• <strong>Hükmetme (Zorlama) ❌:</strong> Kazan-kaybet; güç kullanılarak tek taraf kazanır.<br>• <strong>Uzlaşma (Yarı Yarıya Paylaşma) ❌:</strong> İki taraf da kısmen ödün vererek orta noktada buluşur (tam kazan-kazan değildir)."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (İş Birliği Yapma (Problem Çözme))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Çatışma yönetimi stratejilerinde hem kendi çıkarına hem de karşı tarafın çıkarına en yüksek düzeyde önem veren, tarafların tüm ihtiyaçlarını karşılayarak <strong>kazan-kazan (win-win)</strong> sonucu üreten strateji <strong>İş Birliği Yapma (Problem Çözme / Tümleştirme)</strong>dir.<br><br>• <strong>İş Birliği Yapma (Problem Çözme) (Doğru Cevap ✔️):</strong> Tarafların ödün vermeden yaratıcı ortak çözüm ürettiği kazan-kazan stratejisidir.<br>• <strong>Kaçınma ❌:</strong> Kaybet-kaybet; sorun ertelenir.<br>• <strong>Uyma (Ödün Verme) ❌:</strong> Kaybet-kazan; bir taraf tamamen geri çekilir.<br>• <strong>Hükmetme (Zorlama) ❌:</strong> Kazan-kaybet; güç kullanılarak tek taraf kazanır.<br>• <strong>Uzlaşma (Yarı Yarıya Paylaşma) ❌:</strong> İki taraf da kısmen ödün vererek orta noktada buluşur (tam kazan-kazan değildir)."
   },
   {
     "id": "ekys_2022_q52",
@@ -25376,27 +25376,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "SWOT (GZFT) Analizi"
-      },
-      {
-        "key": "B",
-        "text": "Balık Kılçığı Diyagramı"
-      },
-      {
-        "key": "C",
-        "text": "Pareto Analizi"
-      },
-      {
-        "key": "D",
         "text": "Gantt Şeması"
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "SWOT (GZFT) Analizi"
+      },
+      {
+        "key": "C",
         "text": "Histogram"
+      },
+      {
+        "key": "D",
+        "text": "Pareto Analizi"
+      },
+      {
+        "key": "E",
+        "text": "Balık Kılçığı Diyagramı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (SWOT (GZFT) Analizi)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Stratejik planlamada durum analizi yaparken kurumun iç çevresindeki <strong>G</strong>üçlü ve <strong>Z</strong>ayıf yönler ile dış çevresindeki <strong>F</strong>ırsat ve <strong>T</strong>ehditlerin belirlendiği teknik <strong>SWOT (GZFT) Analizi</strong>dir.<br><br>• <strong>SWOT (GZFT) Analizi (Doğru Cevap ✔️):</strong> Strengths, Weaknesses, Opportunities, Threats boyutlarını inceler.<br>• <strong>Balık Kılçığı Diyagramı ❌:</strong> Bir sorunun kök nedenlerini analiz etmek için kullanılır (Ishikawa).<br>• <strong>Pareto Analizi ❌:</strong> Sorunların %80'inin nedenlerin %20'sinden kaynaklandığını gösteren önceliklendirme tekniğidir.<br>• <strong>Gantt Şeması ❌:</strong> Proje faaliyetlerinin zaman çizelgesini gösterir.<br>• <strong>Histogram ❌:</strong> Sayısal verilerin frekans dağılımını gösteren sütun grafiğidir."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (SWOT (GZFT) Analizi)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Stratejik planlamada durum analizi yaparken kurumun iç çevresindeki <strong>G</strong>üçlü ve <strong>Z</strong>ayıf yönler ile dış çevresindeki <strong>F</strong>ırsat ve <strong>T</strong>ehditlerin belirlendiği teknik <strong>SWOT (GZFT) Analizi</strong>dir.<br><br>• <strong>SWOT (GZFT) Analizi (Doğru Cevap ✔️):</strong> Strengths, Weaknesses, Opportunities, Threats boyutlarını inceler.<br>• <strong>Balık Kılçığı Diyagramı ❌:</strong> Bir sorunun kök nedenlerini analiz etmek için kullanılır (Ishikawa).<br>• <strong>Pareto Analizi ❌:</strong> Sorunların %80'inin nedenlerin %20'sinden kaynaklandığını gösteren önceliklendirme tekniğidir.<br>• <strong>Gantt Şeması ❌:</strong> Proje faaliyetlerinin zaman çizelgesini gösterir.<br>• <strong>Histogram ❌:</strong> Sayısal verilerin frekans dağılımını gösteren sütun grafiğidir."
   },
   {
     "id": "ekys_2022_q53",
@@ -25412,27 +25412,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Sürekli İyileştirme (Kaizen)"
-      },
-      {
-        "key": "B",
         "text": "Sonuç Odaklılık"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "Hiyerarşik Kontrol"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Katı Standartlaşma"
+      },
+      {
+        "key": "D",
+        "text": "Sürekli İyileştirme (Kaizen)"
       },
       {
         "key": "E",
         "text": "Bölümlere Ayırma"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Sürekli İyileştirme (Kaizen))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Toplam Kalite Yönetimi (TKY) hataları sonradan ayıklamayı değil, <strong>sıfır hata</strong> hedefiyle tüm süreçleri her aşamada kesintisiz geliştirmeyi esas alır; buna <strong>Sürekli İyileştirme (Kaizen)</strong> ilkesi denir.<br><br>• <strong>Sürekli İyileştirme (Kaizen) (Doğru Cevap ✔️):</strong> Önleyici yaklaşım ve kesintisiz kalite gelişimini ifade eder.<br>• <strong>Sonuç Odaklılık / Hiyerarşik Kontrol / Katı Standartlaşma / Bölümlere Ayırma ❌:</strong> TKY'nin süreç odaklı sürekli gelişim felsefesini değil, klasik kontrol veya dar sonuç odaklılığı yansıtır."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Sürekli İyileştirme (Kaizen))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Toplam Kalite Yönetimi (TKY) hataları sonradan ayıklamayı değil, <strong>sıfır hata</strong> hedefiyle tüm süreçleri her aşamada kesintisiz geliştirmeyi esas alır; buna <strong>Sürekli İyileştirme (Kaizen)</strong> ilkesi denir.<br><br>• <strong>Sürekli İyileştirme (Kaizen) (Doğru Cevap ✔️):</strong> Önleyici yaklaşım ve kesintisiz kalite gelişimini ifade eder.<br>• <strong>Sonuç Odaklılık / Hiyerarşik Kontrol / Katı Standartlaşma / Bölümlere Ayırma ❌:</strong> TKY'nin süreç odaklı sürekli gelişim felsefesini değil, klasik kontrol veya dar sonuç odaklılığı yansıtır."
   },
   {
     "id": "ekys_2022_q54",
@@ -25448,15 +25448,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Örgütsel Vatandaşlık Davranışı (ÖVD)"
+        "text": "Örgütsel Sessizlik"
       },
       {
         "key": "B",
-        "text": "Örgütsel Sinizm"
+        "text": "Yabancılaşma"
       },
       {
         "key": "C",
-        "text": "Örgütsel Sessizlik"
+        "text": "Örgütsel Sinizm"
       },
       {
         "key": "D",
@@ -25464,11 +25464,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Yabancılaşma"
+        "text": "Örgütsel Vatandaşlık Davranışı (ÖVD)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Örgütsel Vatandaşlık Davranışı (ÖVD))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Denis Organ tarafından tanımlanan <strong>Örgütsel Vatandaşlık Davranışı (ÖVD)</strong>; çalışanın resmî görev tanımında ve ödül sisteminde zorunlu olmadığı hâlde tamamen gönüllü olarak kurumuna ve iş arkadaşlarına fayda sağlayan (diğerkâmlık, vicdanlılık, sivil erdem vb.) davranışlardır.<br><br>• <strong>Örgütsel Vatandaşlık Davranışı (ÖVD) (Doğru Cevap ✔️):</strong> Görev tanımı ötesindeki gönüllü ekstra rol davranışlarıdır.<br>• <strong>Örgütsel Sinizm ❌:</strong> Kuruma karşı güvensizlik ve olumsuz tutumdur.<br>• <strong>Örgütsel Sessizlik ❌:</strong> Fikir ve sorunları bilerek paylaşmamaktır.<br>• <strong>Tükenmişlik / Yabancılaşma ❌:</strong> İşten soğuma, duygusal bitkinlik ve kopuş durumlarıdır."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Örgütsel Vatandaşlık Davranışı (ÖVD))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Denis Organ tarafından tanımlanan <strong>Örgütsel Vatandaşlık Davranışı (ÖVD)</strong>; çalışanın resmî görev tanımında ve ödül sisteminde zorunlu olmadığı hâlde tamamen gönüllü olarak kurumuna ve iş arkadaşlarına fayda sağlayan (diğerkâmlık, vicdanlılık, sivil erdem vb.) davranışlardır.<br><br>• <strong>Örgütsel Vatandaşlık Davranışı (ÖVD) (Doğru Cevap ✔️):</strong> Görev tanımı ötesindeki gönüllü ekstra rol davranışlarıdır.<br>• <strong>Örgütsel Sinizm ❌:</strong> Kuruma karşı güvensizlik ve olumsuz tutumdur.<br>• <strong>Örgütsel Sessizlik ❌:</strong> Fikir ve sorunları bilerek paylaşmamaktır.<br>• <strong>Tükenmişlik / Yabancılaşma ❌:</strong> İşten soğuma, duygusal bitkinlik ve kopuş durumlarıdır."
   },
   {
     "id": "ekys_2022_q55",
@@ -25484,27 +25484,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Örgütsel Sessizlik"
-      },
-      {
-        "key": "B",
         "text": "Örgütsel Bağlılık"
       },
       {
-        "key": "C",
-        "text": "Örgütsel Sosyalleşme"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "İş Doyumu"
       },
       {
-        "key": "E",
+        "key": "C",
+        "text": "Örgütsel Sessizlik"
+      },
+      {
+        "key": "D",
         "text": "Yönetsel Şeffaflık"
+      },
+      {
+        "key": "E",
+        "text": "Örgütsel Sosyalleşme"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Örgütsel Sessizlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Çalışanların örgütsel karar süreçlerinde görüşlerinin dikkate alınmayacağına inanarak veya olumsuz tepkiden çekinerek düşünce, öneri ve kaygılarını kasıtlı biçimde saklamaları <strong>Örgütsel Sessizlik</strong>tir.<br><br>• <strong>Örgütsel Sessizlik (Doğru Cevap ✔️):</strong> Çalışanların bilinçli olarak fikir beyan etmeme durumudur.<br>• <strong>Örgütsel Bağlılık ❌:</strong> Çalışanın kuruma duyduğu sadakat ve özdeşleşme düzeyidir.<br>• <strong>Örgütsel Sosyalleşme ❌:</strong> Yeni çalışanın kurum kültürünü ve normlarını öğrenme sürecidir.<br>• <strong>İş Doyumu ❌:</strong> Çalışanın işinden duyduğu genel memnuniyettir.<br>• <strong>Yönetsel Şeffaflık ❌:</strong> Yönetimin karar ve süreçleri açık biçimde paylaşmasıdır."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Örgütsel Sessizlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Çalışanların örgütsel karar süreçlerinde görüşlerinin dikkate alınmayacağına inanarak veya olumsuz tepkiden çekinerek düşünce, öneri ve kaygılarını kasıtlı biçimde saklamaları <strong>Örgütsel Sessizlik</strong>tir.<br><br>• <strong>Örgütsel Sessizlik (Doğru Cevap ✔️):</strong> Çalışanların bilinçli olarak fikir beyan etmeme durumudur.<br>• <strong>Örgütsel Bağlılık ❌:</strong> Çalışanın kuruma duyduğu sadakat ve özdeşleşme düzeyidir.<br>• <strong>Örgütsel Sosyalleşme ❌:</strong> Yeni çalışanın kurum kültürünü ve normlarını öğrenme sürecidir.<br>• <strong>İş Doyumu ❌:</strong> Çalışanın işinden duyduğu genel memnuniyettir.<br>• <strong>Yönetsel Şeffaflık ❌:</strong> Yönetimin karar ve süreçleri açık biçimde paylaşmasıdır."
   },
   {
     "id": "ekys_2022_q56",
@@ -25520,27 +25520,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Mesleki Öğrenme Toplulukları (PLC)"
-      },
-      {
-        "key": "B",
-        "text": "Disiplin Kurulu"
-      },
-      {
-        "key": "C",
-        "text": "Satın Alma Komisyonu"
-      },
-      {
-        "key": "D",
         "text": "Geleneksel Bürokrasi"
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "Mesleki Öğrenme Toplulukları (PLC)"
+      },
+      {
+        "key": "C",
         "text": "Kriz Masası"
+      },
+      {
+        "key": "D",
+        "text": "Satın Alma Komisyonu"
+      },
+      {
+        "key": "E",
+        "text": "Disiplin Kurulu"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Mesleki Öğrenme Toplulukları (PLC))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Öğretmenlerin ortak bir vizyon etrafında bir araya gelerek ders planlarını paylaştığı, öğrenci verilerini incelediği ve öğretimi geliştirmek için sürekli iş birliği yaptığı okul içi yapılara <strong>Mesleki Öğrenme Toplulukları (PLC)</strong> denir.<br><br>• <strong>Mesleki Öğrenme Toplulukları (PLC) (Doğru Cevap ✔️):</strong> Öğrenen okul kültürünün temel iş birliği mekanizmasıdır.<br>• <strong>Disiplin Kurulu / Satın Alma Komisyonu ❌:</strong> İdari/disiplin veya mali işleri yürüten resmî kurullardır.<br>• <strong>Geleneksel Bürokrasi / Kriz Masası ❌:</strong> Mesleki paylaşım ve öğretim geliştirme topluluğunu ifade etmez."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Mesleki Öğrenme Toplulukları (PLC))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Öğretmenlerin ortak bir vizyon etrafında bir araya gelerek ders planlarını paylaştığı, öğrenci verilerini incelediği ve öğretimi geliştirmek için sürekli iş birliği yaptığı okul içi yapılara <strong>Mesleki Öğrenme Toplulukları (PLC)</strong> denir.<br><br>• <strong>Mesleki Öğrenme Toplulukları (PLC) (Doğru Cevap ✔️):</strong> Öğrenen okul kültürünün temel iş birliği mekanizmasıdır.<br>• <strong>Disiplin Kurulu / Satın Alma Komisyonu ❌:</strong> İdari/disiplin veya mali işleri yürüten resmî kurullardır.<br>• <strong>Geleneksel Bürokrasi / Kriz Masası ❌:</strong> Mesleki paylaşım ve öğretim geliştirme topluluğunu ifade etmez."
   },
   {
     "id": "ekys_2022_q57",
@@ -25556,27 +25556,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Uzmanlık Gücü"
-      },
-      {
-        "key": "B",
         "text": "Yasal (Makam) Güç"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "Ödül Gücü"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Zorlayıcı (Cezalandırma) Güç"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Karizma Gücü"
+      },
+      {
+        "key": "E",
+        "text": "Uzmanlık Gücü"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Uzmanlık Gücü)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>French ve Raven'ın güç kaynakları içinde yöneticinin makamından değil, doğrudan sahip olduğu <strong>mesleki bilgi, birikim, deneyim ve yetkinlikten</strong> aldığı güç <strong>Uzmanlık Gücü</strong>dür.<br><br>• <strong>Uzmanlık Gücü (Doğru Cevap ✔️):</strong> Bilgi ve teknik yetkinliğe dayalı kişisel güç kaynağıdır.<br>• <strong>Yasal (Makam) Güç ❌:</strong> Doğrudan resmî unvan ve hiyerarşik konumdan gelir.<br>• <strong>Ödül Gücü ❌:</strong> Ödül ve teşvik verebilme yetkisinden doğar.<br>• <strong>Zorlayıcı (Cezalandırma) Güç ❌:</strong> Yaptırım ve ceza uygulama yetkisinden doğar.<br>• <strong>Karizma Gücü ❌:</strong> Bilgi/uzmanlıktan çok kişisel çekicilik, hayranlık ve özdeşleşmeden kaynaklanır."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Uzmanlık Gücü)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>French ve Raven'ın güç kaynakları içinde yöneticinin makamından değil, doğrudan sahip olduğu <strong>mesleki bilgi, birikim, deneyim ve yetkinlikten</strong> aldığı güç <strong>Uzmanlık Gücü</strong>dür.<br><br>• <strong>Uzmanlık Gücü (Doğru Cevap ✔️):</strong> Bilgi ve teknik yetkinliğe dayalı kişisel güç kaynağıdır.<br>• <strong>Yasal (Makam) Güç ❌:</strong> Doğrudan resmî unvan ve hiyerarşik konumdan gelir.<br>• <strong>Ödül Gücü ❌:</strong> Ödül ve teşvik verebilme yetkisinden doğar.<br>• <strong>Zorlayıcı (Cezalandırma) Güç ❌:</strong> Yaptırım ve ceza uygulama yetkisinden doğar.<br>• <strong>Karizma Gücü ❌:</strong> Bilgi/uzmanlıktan çok kişisel çekicilik, hayranlık ve özdeşleşmeden kaynaklanır."
   },
   {
     "id": "ekys_2022_q58",
@@ -25592,27 +25592,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Öğretmenleri karar ve planlama süreçlerine katarak iletişimi açık tutmak"
-      },
-      {
-        "key": "B",
-        "text": "Yeniliği katı bir emirle uygulamaya zorlamak"
-      },
-      {
-        "key": "C",
         "text": "Karşı çıkan öğretmenleri idari ceza ile tehdit etmek"
       },
       {
+        "key": "B",
+        "text": "Tüm yetkileri tek elde toplamak"
+      },
+      {
+        "key": "C",
+        "text": "Yeniliği katı bir emirle uygulamaya zorlamak"
+      },
+      {
         "key": "D",
-        "text": "Yeniliği gizli tutarak aniden yürürlüğe koymak"
+        "text": "Öğretmenleri karar ve planlama süreçlerine katarak iletişimi açık tutmak"
       },
       {
         "key": "E",
-        "text": "Tüm yetkileri tek elde toplamak"
+        "text": "Yeniliği gizli tutarak aniden yürürlüğe koymak"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Öğretmenleri karar ve planlama süreçlerine katarak iletişimi açık tutmak)"
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Öğretmenleri karar ve planlama süreçlerine katarak iletişimi açık tutmak)"
   },
   {
     "id": "ekys_2022_q59",
@@ -25628,27 +25628,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Akıcılık ve İlerleme (Momentum)"
-      },
-      {
-        "key": "B",
-        "text": "Farkında Oluş (Withitness)"
-      },
-      {
-        "key": "C",
-        "text": "Grup Odağı"
-      },
-      {
-        "key": "D",
         "text": "Aşırı Tepki"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Bölünme"
+      },
+      {
+        "key": "C",
+        "text": "Akıcılık ve İlerleme (Momentum)"
+      },
+      {
+        "key": "D",
+        "text": "Farkında Oluş (Withitness)"
+      },
+      {
+        "key": "E",
+        "text": "Grup Odağı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Akıcılık ve İlerleme (Momentum))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Jacob Kounin'in sınıf yönetimi modelinde öğretmenin dersi kesintiye uğratmadan, geçişleri pürüzsüz yaparak ve zamanı etkili kullanarak dersi canlı ve kesintisiz sürdürmesi <strong>Akıcılık ve İlerleme (Momentum / Smoothness)</strong> kavramıyla açıklanır.<br><br>• <strong>Akıcılık ve İlerleme (Momentum) (Doğru Cevap ✔️):</strong> Ders akışının hızını ve sürekliliğini koruma becerisidir.<br>• <strong>Farkında Oluş (Withitness) ❌:</strong> Öğretmenin sınıfta olup biten her şeyden aynı anda haberdar olmasıdır ('ense gözü').<br>• <strong>Grup Odağı ❌:</strong> Tüm sınıfın dikkatini aktif olarak derste tutma becerisidir.<br>• <strong>Aşırı Tepki / Bölünme ❌:</strong> Olumsuz sınıf yönetimi hatalarıdır (ör. gereksiz uzatma, ders akışını kesme)."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Akıcılık ve İlerleme (Momentum))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Jacob Kounin'in sınıf yönetimi modelinde öğretmenin dersi kesintiye uğratmadan, geçişleri pürüzsüz yaparak ve zamanı etkili kullanarak dersi canlı ve kesintisiz sürdürmesi <strong>Akıcılık ve İlerleme (Momentum / Smoothness)</strong> kavramıyla açıklanır.<br><br>• <strong>Akıcılık ve İlerleme (Momentum) (Doğru Cevap ✔️):</strong> Ders akışının hızını ve sürekliliğini koruma becerisidir.<br>• <strong>Farkında Oluş (Withitness) ❌:</strong> Öğretmenin sınıfta olup biten her şeyden aynı anda haberdar olmasıdır ('ense gözü').<br>• <strong>Grup Odağı ❌:</strong> Tüm sınıfın dikkatini aktif olarak derste tutma becerisidir.<br>• <strong>Aşırı Tepki / Bölünme ❌:</strong> Olumsuz sınıf yönetimi hatalarıdır (ör. gereksiz uzatma, ders akışını kesme)."
   },
   {
     "id": "ekys_2022_q60",
@@ -25664,27 +25664,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Can güvenliğini sağlamak ve kriz masasını toplayarak doğru bilgi akışını yönetmek"
-      },
-      {
-        "key": "B",
-        "text": "Medyaya acele ve doğrulanmamış açıklamalar yapmak"
-      },
-      {
-        "key": "C",
-        "text": "Olayı gizlemeye çalışarak derslere devam etmek"
-      },
-      {
-        "key": "D",
         "text": "Tüm personeli derhal suçlamak"
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "Can güvenliğini sağlamak ve kriz masasını toplayarak doğru bilgi akışını yönetmek"
+      },
+      {
+        "key": "C",
         "text": "Okul binasını süresiz tatil etmek"
+      },
+      {
+        "key": "D",
+        "text": "Olayı gizlemeye çalışarak derslere devam etmek"
+      },
+      {
+        "key": "E",
+        "text": "Medyaya acele ve doğrulanmamış açıklamalar yapmak"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Can güvenliğini sağlamak ve kriz masasını toplayarak doğru bilgi akışını yönetmek)"
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Can güvenliğini sağlamak ve kriz masasını toplayarak doğru bilgi akışını yönetmek)"
   },
   {
     "id": "ekys_2022_q61",
@@ -25700,27 +25700,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Öğretim Liderliği"
-      },
-      {
-        "key": "B",
         "text": "Mali Yönetim"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "Ayniyat Yönetimi"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Halkla İlişkiler"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Protokol Yönetimi"
+      },
+      {
+        "key": "E",
+        "text": "Öğretim Liderliği"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Öğretim Liderliği)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Okul müdürünün yalnızca idari/bürokratik işlerle değil; doğrudan öğrenme-öğretme süreçleriyle, öğrenci başarısını izlemeyle, müfredat koordinasyonuyla ve telafi programlarıyla ilgilenmesi <strong>Öğretim Liderliği (Instructional Leadership)</strong> kapsamındadır.<br><br>• <strong>Öğretim Liderliği (Doğru Cevap ✔️):</strong> Odak noktası doğrudan öğrenci öğrenmesi ve öğretim kalitesidir.<br>• <strong>Mali Yönetim / Ayniyat Yönetimi ❌:</strong> Bütçe, para ve taşınır mal/demirbaş işleriyle ilgilidir.<br>• <strong>Halkla İlişkiler / Protokol Yönetimi ❌:</strong> Çevreyle iletişim ve resmî tören/temsil işleriyle ilgilidir."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Öğretim Liderliği)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Okul müdürünün yalnızca idari/bürokratik işlerle değil; doğrudan öğrenme-öğretme süreçleriyle, öğrenci başarısını izlemeyle, müfredat koordinasyonuyla ve telafi programlarıyla ilgilenmesi <strong>Öğretim Liderliği (Instructional Leadership)</strong> kapsamındadır.<br><br>• <strong>Öğretim Liderliği (Doğru Cevap ✔️):</strong> Odak noktası doğrudan öğrenci öğrenmesi ve öğretim kalitesidir.<br>• <strong>Mali Yönetim / Ayniyat Yönetimi ❌:</strong> Bütçe, para ve taşınır mal/demirbaş işleriyle ilgilidir.<br>• <strong>Halkla İlişkiler / Protokol Yönetimi ❌:</strong> Çevreyle iletişim ve resmî tören/temsil işleriyle ilgilidir."
   },
   {
     "id": "ekys_2022_q62",
@@ -25736,27 +25736,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Mali (Finansal) Hesap Verebilirlik"
-      },
-      {
-        "key": "B",
-        "text": "Pedagojik Hesap Verebilirlik"
-      },
-      {
-        "key": "C",
         "text": "Siyasal Hesap Verebilirlik"
       },
       {
+        "key": "B",
+        "text": "Yasal Olmayan Hesap Verebilirlik"
+      },
+      {
+        "key": "C",
+        "text": "Pedagojik Hesap Verebilirlik"
+      },
+      {
         "key": "D",
-        "text": "Mesleki Hesap Verebilirlik"
+        "text": "Mali (Finansal) Hesap Verebilirlik"
       },
       {
         "key": "E",
-        "text": "Yasal Olmayan Hesap Verebilirlik"
+        "text": "Mesleki Hesap Verebilirlik"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Mali (Finansal) Hesap Verebilirlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Okul bütçesinin hazırlanmasında ve harcamaların yapılmasında kaynakların hukuka uygun, verimli ve şeffaf kullanıldığının belgelerle açıklanması <strong>Mali (Finansal) Hesap Verebilirlik</strong>tir.<br><br>• <strong>Mali (Finansal) Hesap Verebilirlik (Doğru Cevap ✔️):</strong> Bütçe ve harcama süreçlerinde şeffaflık ve hesap verme yükümlülüğüdür.<br>• <strong>Pedagojik Hesap Verebilirlik ❌:</strong> Öğrenci başarısı ve eğitim-öğretim kalitesine ilişkin sorumluluktur.<br>• <strong>Siyasal Hesap Verebilirlik ❌:</strong> Seçilmiş yöneticilerin halka/seçmene karşı sorumluluğudur.<br>• <strong>Mesleki Hesap Verebilirlik ❌:</strong> Meslek standartlarına ve etik ilkelere uygun davranma sorumluluğudur.<br>• <strong>Yasal Olmayan Hesap Verebilirlik ❌:</strong> Geçerli bir hesap verebilirlik türü değildir."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Mali (Finansal) Hesap Verebilirlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Okul bütçesinin hazırlanmasında ve harcamaların yapılmasında kaynakların hukuka uygun, verimli ve şeffaf kullanıldığının belgelerle açıklanması <strong>Mali (Finansal) Hesap Verebilirlik</strong>tir.<br><br>• <strong>Mali (Finansal) Hesap Verebilirlik (Doğru Cevap ✔️):</strong> Bütçe ve harcama süreçlerinde şeffaflık ve hesap verme yükümlülüğüdür.<br>• <strong>Pedagojik Hesap Verebilirlik ❌:</strong> Öğrenci başarısı ve eğitim-öğretim kalitesine ilişkin sorumluluktur.<br>• <strong>Siyasal Hesap Verebilirlik ❌:</strong> Seçilmiş yöneticilerin halka/seçmene karşı sorumluluğudur.<br>• <strong>Mesleki Hesap Verebilirlik ❌:</strong> Meslek standartlarına ve etik ilkelere uygun davranma sorumluluğudur.<br>• <strong>Yasal Olmayan Hesap Verebilirlik ❌:</strong> Geçerli bir hesap verebilirlik türü değildir."
   },
   {
     "id": "ekys_2022_q63",
@@ -25776,19 +25776,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Yüzeysel Dinleme"
-      },
-      {
-        "key": "C",
-        "text": "Seçici Dinleme"
-      },
-      {
-        "key": "D",
         "text": "Savunmacı Dinleme"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Tuzak Kurucu Dinleme"
+      },
+      {
+        "key": "D",
+        "text": "Yüzeysel Dinleme"
+      },
+      {
+        "key": "E",
+        "text": "Seçici Dinleme"
       }
     ],
     "correctAnswer": "A",
@@ -25808,27 +25808,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Mentorluk (Akıl Hocalığı)"
-      },
-      {
-        "key": "B",
-        "text": "Bürokratik Denetim"
-      },
-      {
-        "key": "C",
-        "text": "Rotasyon"
-      },
-      {
-        "key": "D",
         "text": "Akreditasyon"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Stratejik Değerlendirme"
+      },
+      {
+        "key": "C",
+        "text": "Mentorluk (Akıl Hocalığı)"
+      },
+      {
+        "key": "D",
+        "text": "Rotasyon"
+      },
+      {
+        "key": "E",
+        "text": "Bürokratik Denetim"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Mentorluk (Akıl Hocalığı))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Kıdemli ve deneyimli bir öğretmenin, mesleğe yeni başlayan veya uyum sürecindeki bir meslektaşına bilgi, deneyim ve rehberlik desteği sunması <strong>Mentorluk (Akıl Hocalığı)</strong> sürecidir.<br><br>• <strong>Mentorluk (Akıl Hocalığı) (Doğru Cevap ✔️):</strong> Mesleki gelişim ve aday öğretmen yetiştirmede temel rehberlik modelidir.<br>• <strong>Bürokratik Denetim ❌:</strong> Resmî evrak ve kural denetimidir.<br>• <strong>Rotasyon ❌:</strong> Görev yeri değişikliğidir.<br>• <strong>Akreditasyon ❌:</strong> Bir kurum veya programın kalite standartlarına uygunluğunun tescil edilmesidir.<br>• <strong>Stratejik Değerlendirme ❌:</strong> Kurumsal hedeflerin gerçekleşme düzeyinin analizidir."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Mentorluk (Akıl Hocalığı))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Kıdemli ve deneyimli bir öğretmenin, mesleğe yeni başlayan veya uyum sürecindeki bir meslektaşına bilgi, deneyim ve rehberlik desteği sunması <strong>Mentorluk (Akıl Hocalığı)</strong> sürecidir.<br><br>• <strong>Mentorluk (Akıl Hocalığı) (Doğru Cevap ✔️):</strong> Mesleki gelişim ve aday öğretmen yetiştirmede temel rehberlik modelidir.<br>• <strong>Bürokratik Denetim ❌:</strong> Resmî evrak ve kural denetimidir.<br>• <strong>Rotasyon ❌:</strong> Görev yeri değişikliğidir.<br>• <strong>Akreditasyon ❌:</strong> Bir kurum veya programın kalite standartlarına uygunluğunun tescil edilmesidir.<br>• <strong>Stratejik Değerlendirme ❌:</strong> Kurumsal hedeflerin gerçekleşme düzeyinin analizidir."
   },
   {
     "id": "ekys_2022_q65",
@@ -25844,27 +25844,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "450"
+        "text": "600"
       },
       {
         "key": "B",
-        "text": "500"
+        "text": "450"
       },
       {
         "key": "C",
-        "text": "550"
+        "text": "500"
       },
       {
         "key": "D",
-        "text": "600"
+        "text": "550"
       },
       {
         "key": "E",
         "text": "650"
       }
     ],
-    "correctAnswer": "D",
-    "explanation": "Doğru Cevap: <strong>D (600)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 75. maddesine göre; 2017 Anayasa değişikliği ile Türkiye Büyük Millet Meclisi (TBMM) üye tamsayısı 550'den <strong>600 milletvekiline</strong> çıkarılmıştır. *(TBMM'de toplantı yeter sayısı üye tamsayısının üçte biri olan 200; karar yeter sayısı ise kural olarak katılanların salt çoğunluğudur, ancak üye tamsayısının dörtte birinin bir fazlası olan 151'den az olamaz).* "
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A (600)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 75. maddesine göre; 2017 Anayasa değişikliği ile Türkiye Büyük Millet Meclisi (TBMM) üye tamsayısı 550'den <strong>600 milletvekiline</strong> çıkarılmıştır. *(TBMM'de toplantı yeter sayısı üye tamsayısının üçte biri olan 200; karar yeter sayısı ise kural olarak katılanların salt çoğunluğudur, ancak üye tamsayısının dörtte birinin bir fazlası olan 151'den az olamaz).* "
   },
   {
     "id": "ekys_2022_q66",
@@ -25880,15 +25880,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Anayasa'da münhasıran kanunla düzenlenmesi öngörülen konularda CBK çıkarılamaz."
-      },
-      {
-        "key": "B",
         "text": "Kanunda açıkça düzenlenen konularda CBK çıkarılamaz."
       },
       {
+        "key": "B",
+        "text": "Olağan dönem CBK'larının Anayasa'ya uygunluk denetimini Anayasa Mahkemesi yapar."
+      },
+      {
         "key": "C",
-        "text": "CBK ile kanunlarda farklı hükümler bulunması halinde kanun hükümleri uygulanır."
+        "text": "Anayasa'da münhasıran kanunla düzenlenmesi öngörülen konularda CBK çıkarılamaz."
       },
       {
         "key": "D",
@@ -25896,7 +25896,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Olağan dönem CBK'larının Anayasa'ya uygunluk denetimini Anayasa Mahkemesi yapar."
+        "text": "CBK ile kanunlarda farklı hükümler bulunması halinde kanun hükümleri uygulanır."
       }
     ],
     "correctAnswer": "D",
@@ -25916,11 +25916,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "3 gün"
+        "text": "20 gün"
       },
       {
         "key": "B",
-        "text": "5 gün"
+        "text": "30 gün"
       },
       {
         "key": "C",
@@ -25928,11 +25928,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "20 gün"
+        "text": "3 gün"
       },
       {
         "key": "E",
-        "text": "30 gün"
+        "text": "5 gün"
       }
     ],
     "correctAnswer": "C",
@@ -25952,27 +25952,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "3 gün"
-      },
-      {
-        "key": "B",
-        "text": "5 gün"
-      },
-      {
-        "key": "C",
         "text": "7 gün"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "10 gün"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "15 gün"
+      },
+      {
+        "key": "D",
+        "text": "5 gün"
+      },
+      {
+        "key": "E",
+        "text": "3 gün"
       }
     ],
-    "correctAnswer": "D",
-    "explanation": "Doğru Cevap: <strong>D</strong> (10 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Devlet Memurları Kanunu'nun 104/B maddesine göre memura, eşinin doğum yapması hâlinde isteği üzerine <strong>10 gün</strong> babalık izni verilir.<br><br>• <strong>10 gün (Doğru Cevap ✔️):</strong> 657 m. 104/B gereği babalık izni süresidir.<br>• <strong>3 gün / 5 gün / 15 gün ❌:</strong> Kanunda yer alan babalık izni süresi değildir.<br>• <strong>7 gün ❌:</strong> Evlenme veya ölüm hâllerinde verilen mazeret izni süresidir."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (10 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Devlet Memurları Kanunu'nun 104/B maddesine göre memura, eşinin doğum yapması hâlinde isteği üzerine <strong>10 gün</strong> babalık izni verilir.<br><br>• <strong>10 gün (Doğru Cevap ✔️):</strong> 657 m. 104/B gereği babalık izni süresidir.<br>• <strong>3 gün / 5 gün / 15 gün ❌:</strong> Kanunda yer alan babalık izni süresi değildir.<br>• <strong>7 gün ❌:</strong> Evlenme veya ölüm hâllerinde verilen mazeret izni süresidir."
   },
   {
     "id": "ekys_2022_q69",
@@ -25988,27 +25988,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Genellik ve Eşitlik"
-      },
-      {
-        "key": "B",
         "text": "Fırsat ve İmkân Eşitliği"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "Eğitim Hakkı"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Süreklilik"
+      },
+      {
+        "key": "D",
+        "text": "Genellik ve Eşitlik"
       },
       {
         "key": "E",
         "text": "Demokrasi Eğitimi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Genellik ve Eşitlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1739 sayılı Millî Eğitim Temel Kanunu'nun 4. maddesi uyarınca eğitim kurumlarının hiçbir ayrım gözetilmeksizin herkese açık olması ve kimseye imtiyaz tanınmaması <strong>Genellik ve Eşitlik</strong> ilkesidir.<br><br>• <strong>Genellik ve Eşitlik (Doğru Cevap ✔️):</strong> Ayrımcılık yasağı ve eşit erişim ilkesidir (m. 4).<br>• <strong>Fırsat ve İmkân Eşitliği ❌:</strong> Maddi durumu yetersiz başarılı öğrencilere burs, kredi ve yatılılık desteği sağlanmasıdır (m. 8).<br>• <strong>Eğitim Hakkı ❌:</strong> İlköğretimin her Türk vatandaşının hakkı olduğunu belirtir (m. 7).<br>• <strong>Süreklilik ❌:</strong> Eğitimin yaşam boyu sürmesidir (m. 9).<br>• <strong>Demokrasi Eğitimi ❌:</strong> Demokrasi bilincinin verilmesidir (m. 11)."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Genellik ve Eşitlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1739 sayılı Millî Eğitim Temel Kanunu'nun 4. maddesi uyarınca eğitim kurumlarının hiçbir ayrım gözetilmeksizin herkese açık olması ve kimseye imtiyaz tanınmaması <strong>Genellik ve Eşitlik</strong> ilkesidir.<br><br>• <strong>Genellik ve Eşitlik (Doğru Cevap ✔️):</strong> Ayrımcılık yasağı ve eşit erişim ilkesidir (m. 4).<br>• <strong>Fırsat ve İmkân Eşitliği ❌:</strong> Maddi durumu yetersiz başarılı öğrencilere burs, kredi ve yatılılık desteği sağlanmasıdır (m. 8).<br>• <strong>Eğitim Hakkı ❌:</strong> İlköğretimin her Türk vatandaşının hakkı olduğunu belirtir (m. 7).<br>• <strong>Süreklilik ❌:</strong> Eğitimin yaşam boyu sürmesidir (m. 9).<br>• <strong>Demokrasi Eğitimi ❌:</strong> Demokrasi bilincinin verilmesidir (m. 11)."
   },
   {
     "id": "ekys_2022_q70",
@@ -26024,15 +26024,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Öğretmenlik, Devletin eğitim, öğretim ve bununla ilgili yönetim görevlerini üzerine alan özel bir ihtisas mesleğidir."
-      },
-      {
-        "key": "B",
         "text": "Öğretmenler genel kültür, özel alan eğitimi ve pedagojik formasyon ile yetiştirilir."
       },
       {
+        "key": "B",
+        "text": "Öğretmenlik, Devletin eğitim, öğretim ve bununla ilgili yönetim görevlerini üzerine alan özel bir ihtisas mesleğidir."
+      },
+      {
         "key": "C",
-        "text": "Öğretmenlik formasyonu sadece lise düzeyinde mesleki derslerle verilir."
+        "text": "Öğretmenlerin hizmet içi eğitimi MEB tarafından planlanır."
       },
       {
         "key": "D",
@@ -26040,11 +26040,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Öğretmenlerin hizmet içi eğitimi MEB tarafından planlanır."
+        "text": "Öğretmenlik formasyonu sadece lise düzeyinde mesleki derslerle verilir."
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "Doğru Cevap: <strong>C</strong> (Öğretmenlik formasyonu sadece lise düzeyinde mesleki derslerle verilir.)"
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Öğretmenlik formasyonu sadece lise düzeyinde mesleki derslerle verilir.)"
   },
   {
     "id": "ekys_2022_q71",
@@ -26060,27 +26060,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "5 yaşını bitirdiği yılın eylül ayı sonundan 12 yaşına kadar"
-      },
-      {
-        "key": "B",
         "text": "6 yaşını bitirdiği yılın eylül ayı sonundan 14 yaşını bitirip 15 yaşına bastığı yılın öğretim yılı sonuna kadar"
       },
       {
-        "key": "C",
-        "text": "7 yaşından 15 yaşına kadar"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "6 yaşından 18 yaşına kadar"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "4 yaşından 14 yaşına kadar"
+      },
+      {
+        "key": "D",
+        "text": "5 yaşını bitirdiği yılın eylül ayı sonundan 12 yaşına kadar"
+      },
+      {
+        "key": "E",
+        "text": "7 yaşından 15 yaşına kadar"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (6 yaşını bitirdiği yılın eylül ayı sonundan 14 yaşını bitirip 15 yaşına bastığı yılın öğretim yılı sonuna kadar)"
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A</strong> (6 yaşını bitirdiği yılın eylül ayı sonundan 14 yaşını bitirip 15 yaşına bastığı yılın öğretim yılı sonuna kadar)"
   },
   {
     "id": "ekys_2022_q72",
@@ -26096,11 +26096,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "150 iş günü"
+        "text": "200 iş günü"
       },
       {
         "key": "B",
-        "text": "160 iş günü"
+        "text": "220 iş günü"
       },
       {
         "key": "C",
@@ -26108,11 +26108,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "200 iş günü"
+        "text": "160 iş günü"
       },
       {
         "key": "E",
-        "text": "220 iş günü"
+        "text": "150 iş günü"
       }
     ],
     "correctAnswer": "C",
@@ -26168,15 +26168,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "İlçe Millî Eğitim Müdürü"
+        "text": "Vali"
       },
       {
         "key": "B",
-        "text": "Kaymakam"
+        "text": "İlçe Millî Eğitim Müdürü"
       },
       {
         "key": "C",
-        "text": "Vali"
+        "text": "Bölge İdare Mahkemesi Başkanı"
       },
       {
         "key": "D",
@@ -26184,11 +26184,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Bölge İdare Mahkemesi Başkanı"
+        "text": "Kaymakam"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Kaymakam)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>4483 sayılı Kanun'un 3/a maddesine göre ilçede görevli memurlar ve diğer kamu görevlileri (öğretmenler, okul müdürleri vb.) hakkında soruşturma izni vermeye yetkili merci <strong>Kaymakam</strong>dır.<br><br>• <strong>Kaymakam (Doğru Cevap ✔️):</strong> İlçe düzeyindeki tüm memurlar için yetkili soruşturma izni merciidir.<br>• <strong>İlçe Millî Eğitim Müdürü ❌:</strong> 4483 sayılı Kanun kapsamında soruşturma izni verme yetkisi yoktur.<br>• <strong>Vali ❌:</strong> İlde ve merkez ilçede görevli memurlar hakkında yetkilidir.<br>• <strong>Cumhuriyet Başsavcısı ❌:</strong> Soruşturma izni talep eden adli makamdır.<br>• <strong>Bölge İdare Mahkemesi Başkanı ❌:</strong> İtirazları inceleyen yargı merciidir (izin veren merci değil)."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Kaymakam)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>4483 sayılı Kanun'un 3/a maddesine göre ilçede görevli memurlar ve diğer kamu görevlileri (öğretmenler, okul müdürleri vb.) hakkında soruşturma izni vermeye yetkili merci <strong>Kaymakam</strong>dır.<br><br>• <strong>Kaymakam (Doğru Cevap ✔️):</strong> İlçe düzeyindeki tüm memurlar için yetkili soruşturma izni merciidir.<br>• <strong>İlçe Millî Eğitim Müdürü ❌:</strong> 4483 sayılı Kanun kapsamında soruşturma izni verme yetkisi yoktur.<br>• <strong>Vali ❌:</strong> İlde ve merkez ilçede görevli memurlar hakkında yetkilidir.<br>• <strong>Cumhuriyet Başsavcısı ❌:</strong> Soruşturma izni talep eden adli makamdır.<br>• <strong>Bölge İdare Mahkemesi Başkanı ❌:</strong> İtirazları inceleyen yargı merciidir (izin veren merci değil)."
   },
   {
     "id": "ekys_2022_q75",
@@ -26204,27 +26204,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "2 yılda bir"
-      },
-      {
-        "key": "B",
-        "text": "3 yılda bir"
-      },
-      {
-        "key": "C",
-        "text": "4 yılda bir"
-      },
-      {
-        "key": "D",
         "text": "5 yılda bir"
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "4 yılda bir"
+      },
+      {
+        "key": "C",
         "text": "Her yıl"
+      },
+      {
+        "key": "D",
+        "text": "2 yılda bir"
+      },
+      {
+        "key": "E",
+        "text": "3 yılda bir"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "Doğru Cevap: <strong>C</strong> (4 yılda bir)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 10. maddesine göre sendika, şube ve konfederasyonların olağan genel kurulları <strong>4 yılda bir</strong> toplanır.<br><br>• <strong>4 yılda bir (Doğru Cevap ✔️):</strong> 4688 sayılı Kanun m. 10 gereği olağan genel kurul periyodudur.<br>• <strong>2 yılda bir / 3 yılda bir / 5 yılda bir / Her yıl ❌:</strong> 4688 sayılı Kanun'da öngörülen olağan genel kurul süresi değildir."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (4 yılda bir)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 10. maddesine göre sendika, şube ve konfederasyonların olağan genel kurulları <strong>4 yılda bir</strong> toplanır.<br><br>• <strong>4 yılda bir (Doğru Cevap ✔️):</strong> 4688 sayılı Kanun m. 10 gereği olağan genel kurul periyodudur.<br>• <strong>2 yılda bir / 3 yılda bir / 5 yılda bir / Her yıl ❌:</strong> 4688 sayılı Kanun'da öngörülen olağan genel kurul süresi değildir."
   },
   {
     "id": "ekys_2022_q76",
@@ -26240,27 +26240,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "İl Genel Meclisi Başkanı"
-      },
-      {
-        "key": "B",
-        "text": "Büyükşehir Belediye Başkanı"
-      },
-      {
-        "key": "C",
         "text": "Vali"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "İl Emniyet Müdürü"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "İl İdare Kurulu Müdürü"
+      },
+      {
+        "key": "D",
+        "text": "Büyükşehir Belediye Başkanı"
+      },
+      {
+        "key": "E",
+        "text": "İl Genel Meclisi Başkanı"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "Doğru Cevap: <strong>C</strong> (Vali)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>5442 sayılı İl İdaresi Kanunu'nun 4. ve 9. maddelerine göre; ilde genel idarenin başı ve mercii, Devletin ve Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası <strong>Vali</strong>dir.<br><br>• <strong>Vali (Doğru Cevap ✔️):</strong> 5442 sayılı Kanun'un il yönetimindeki en yetkili mülki idare amiridir.<br>• <strong>İl Genel Meclisi Başkanı ❌:</strong> İl özel idaresinin karar organının başkanıdır.<br>• <strong>Büyükşehir Belediye Başkanı ❌:</strong> Mahalli idare (yerel yönetim) organının başıdır.<br>• <strong>İl Emniyet Müdürü ❌:</strong> Valiye bağlı kolluk birim amiridir.<br>• <strong>İl İdare Kurulu Müdürü ❌:</strong> Böyle bir unvan il genel idaresinin başı değildir."
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A</strong> (Vali)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>5442 sayılı İl İdaresi Kanunu'nun 4. ve 9. maddelerine göre; ilde genel idarenin başı ve mercii, Devletin ve Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası <strong>Vali</strong>dir.<br><br>• <strong>Vali (Doğru Cevap ✔️):</strong> 5442 sayılı Kanun'un il yönetimindeki en yetkili mülki idare amiridir.<br>• <strong>İl Genel Meclisi Başkanı ❌:</strong> İl özel idaresinin karar organının başkanıdır.<br>• <strong>Büyükşehir Belediye Başkanı ❌:</strong> Mahalli idare (yerel yönetim) organının başıdır.<br>• <strong>İl Emniyet Müdürü ❌:</strong> Valiye bağlı kolluk birim amiridir.<br>• <strong>İl İdare Kurulu Müdürü ❌:</strong> Böyle bir unvan il genel idaresinin başı değildir."
   },
   {
     "id": "ekys_2022_q77",
@@ -26280,7 +26280,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "30 gün"
+        "text": "60 gün"
       },
       {
         "key": "C",
@@ -26288,15 +26288,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "60 gün"
+        "text": "90 gün"
       },
       {
         "key": "E",
-        "text": "90 gün"
+        "text": "30 gün"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (30 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 7. maddesine göre yetkili makamlar, kendilerine yapılan dilekçe başvurularına yapılan işlemin sonucunu en geç <strong>30 gün</strong> içinde gerekçeli olarak bildirmek zorundadır.<br><br>• <strong>30 gün (Doğru Cevap ✔️):</strong> 3071 sayılı Kanun m. 7 gereği genel cevap verme süresidir.<br>• <strong>15 gün ❌:</strong> 4982 sayılı Bilgi Edinme Kanunu'ndaki temel süredir.<br>• <strong>45 gün / 90 gün ❌:</strong> Kanunda yer almayan çeldiricilerdir.<br>• <strong>60 gün ❌:</strong> TBMM Dilekçe Komisyonu'nun inceleme süresidir (m. 8)."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (30 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 7. maddesine göre yetkili makamlar, kendilerine yapılan dilekçe başvurularına yapılan işlemin sonucunu en geç <strong>30 gün</strong> içinde gerekçeli olarak bildirmek zorundadır.<br><br>• <strong>30 gün (Doğru Cevap ✔️):</strong> 3071 sayılı Kanun m. 7 gereği genel cevap verme süresidir.<br>• <strong>15 gün ❌:</strong> 4982 sayılı Bilgi Edinme Kanunu'ndaki temel süredir.<br>• <strong>45 gün / 90 gün ❌:</strong> Kanunda yer almayan çeldiricilerdir.<br>• <strong>60 gün ❌:</strong> TBMM Dilekçe Komisyonu'nun inceleme süresidir (m. 8)."
   },
   {
     "id": "ekys_2022_q78",
@@ -26312,7 +26312,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Talim ve Terbiye Kurulu Başkanlığı"
+        "text": "Strateji Geliştirme Başkanlığı"
       },
       {
         "key": "B",
@@ -26320,19 +26320,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Strateji Geliştirme Başkanlığı"
+        "text": "Personel Genel Müdürlüğü"
       },
       {
         "key": "D",
-        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
+        "text": "Talim ve Terbiye Kurulu Başkanlığı"
       },
       {
         "key": "E",
-        "text": "Personel Genel Müdürlüğü"
+        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Talim ve Terbiye Kurulu Başkanlığı)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 320):</strong><br>\n1 Sayılı Kararname Madde 320'ye göre <strong>Talim ve Terbiye Kurulu Başkanlığı</strong>, Bakanlığın <strong>bilimsel danışma ve inceleme organıdır</strong>; öğretim programlarını ve ders kitaplarını inceleyerek karara bağlar.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) Talim ve Terbiye Kurulu Başkanlığı (DOĞRU ✔️):</strong> Bilimsel danışma ve inceleme organıdır.<br>\n• <strong>B) Teftiş Kurulu Başkanlığı:</strong> Denetim ve soruşturma organıdır (m.322).<br>\n• <strong>C) Strateji Geliştirme Başkanlığı:</strong> Mali planlama ve bütçe birimidir.<br>\n• <strong>D) Ölçme, Değerlendirme ve Sınav Hizmetleri GM:</strong> Merkezî sınavları yürütür.<br>\n• <strong>E) Personel GM:</strong> Atama ve özlük işlerini yürütür."
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Talim ve Terbiye Kurulu Başkanlığı)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 320):</strong><br>\n1 Sayılı Kararname Madde 320'ye göre <strong>Talim ve Terbiye Kurulu Başkanlığı</strong>, Bakanlığın <strong>bilimsel danışma ve inceleme organıdır</strong>; öğretim programlarını ve ders kitaplarını inceleyerek karara bağlar.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) Strateji Geliştirme Başkanlığı:</strong> Mali planlama ve bütçe birimidir.<br>\n• <strong>B) Teftiş Kurulu Başkanlığı:</strong> Denetim ve soruşturma organıdır (m.322).<br>\n• <strong>C) Personel GM:</strong> Atama ve özlük işlerini yürütür.<br>\n• <strong>D) Talim ve Terbiye Kurulu Başkanlığı (DOĞRU ✔️):</strong> Bilimsel danışma ve inceleme organıdır.<br>\n• <strong>E) Ölçme, Değerlendirme ve Sınav Hizmetleri GM:</strong> Merkezî sınavları yürütür."
   },
   {
     "id": "ekys_2022_q79",
@@ -26348,27 +26348,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Temel Eğitim Genel Müdürlüğü"
-      },
-      {
-        "key": "B",
-        "text": "Ortaöğretim Genel Müdürlüğü"
-      },
-      {
-        "key": "C",
-        "text": "Meslekî ve Teknik Eğitim Genel Müdürlüğü"
-      },
-      {
-        "key": "D",
         "text": "Özel Öğretim Kurumları Genel Müdürlüğü"
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "Temel Eğitim Genel Müdürlüğü"
+      },
+      {
+        "key": "C",
         "text": "Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü"
+      },
+      {
+        "key": "D",
+        "text": "Ortaöğretim Genel Müdürlüğü"
+      },
+      {
+        "key": "E",
+        "text": "Meslekî ve Teknik Eğitim Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Temel Eğitim Genel Müdürlüğü)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 304):</strong><br>\nResmî ve özel <strong>okul öncesi, ilköğretim (ilkokul ve ortaokul)</strong> kurumlarının eğitim ve öğretim programlarını, ders kitaplarını ve eğitim araç-gereçlerini hazırlamak veya hazırlatmak <strong>Temel Eğitim Genel Müdürlüğü</strong>'nün görevidir.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) Temel Eğitim GM (DOĞRU ✔️):</strong> Okul öncesi + ilkokul + ortaokul kademeleri.<br>\n• <strong>B) Ortaöğretim GM:</strong> Genel liseler.<br>\n• <strong>C) Meslekî ve Teknik Eğitim GM:</strong> Meslek liseleri.<br>\n• <strong>D) Özel Öğretim Kurumları GM:</strong> Özel okulların açılış, izin ve denetim işlemleri (müfredatlarını değil, kurum işleyişini 5580 kapsamında yürütür).<br>\n• <strong>E) Öğretmen Yetiştirme ve Geliştirme GM:</strong> Öğretmenlerin mesleki gelişimi."
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Temel Eğitim Genel Müdürlüğü)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 304):</strong><br>\nResmî ve özel <strong>okul öncesi, ilköğretim (ilkokul ve ortaokul)</strong> kurumlarının eğitim ve öğretim programlarını, ders kitaplarını ve eğitim araç-gereçlerini hazırlamak veya hazırlatmak <strong>Temel Eğitim Genel Müdürlüğü</strong>'nün görevidir.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) Özel Öğretim Kurumları GM:</strong> Özel okulların açılış, izin ve denetim işlemleri (müfredatlarını değil, kurum işleyişini 5580 kapsamında yürütür).<br>\n• <strong>B) Temel Eğitim GM (DOĞRU ✔️):</strong> Okul öncesi + ilkokul + ortaokul kademeleri.<br>\n• <strong>C) Öğretmen Yetiştirme ve Geliştirme GM:</strong> Öğretmenlerin mesleki gelişimi.<br>\n• <strong>D) Ortaöğretim GM:</strong> Genel liseler.<br>\n• <strong>E) Meslekî ve Teknik Eğitim GM:</strong> Meslek liseleri."
   },
   {
     "id": "ekys_2022_q80",
@@ -26384,27 +26384,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Uyarma ve Kınama"
-      },
-      {
-        "key": "B",
-        "text": "Aylıktan Kesme"
-      },
-      {
-        "key": "C",
-        "text": "Kademe İlerlemesinin Durdurulması ve Devlet Memurluğundan Çıkarma"
-      },
-      {
-        "key": "D",
         "text": "Sadece Kınama"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Yıllık iznin iptali"
+      },
+      {
+        "key": "C",
+        "text": "Aylıktan Kesme"
+      },
+      {
+        "key": "D",
+        "text": "Kademe İlerlemesinin Durdurulması ve Devlet Memurluğundan Çıkarma"
+      },
+      {
+        "key": "E",
+        "text": "Uyarma ve Kınama"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "Doğru Cevap: <strong>C</strong> (Kademe İlerlemesinin Durdurulması ve Devlet Memurluğundan Çıkarma)"
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Kademe İlerlemesinin Durdurulması ve Devlet Memurluğundan Çıkarma)"
   },
   {
     "id": "ekys_2021_q1",
@@ -26418,27 +26418,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kut Anlayışı"
-      },
-      {
-        "key": "B",
-        "text": "Veraset Sistemi"
-      },
-      {
-        "key": "C",
-        "text": "Töre Geleneği"
-      },
-      {
-        "key": "D",
         "text": "Kurultay Hukuku"
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "Kut Anlayışı"
+      },
+      {
+        "key": "C",
         "text": "Toy Meclisi"
+      },
+      {
+        "key": "D",
+        "text": "Töre Geleneği"
+      },
+      {
+        "key": "E",
+        "text": "Veraset Sistemi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Kut Anlayışı)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> İlk Türk devletlerinde hükümdara (Kağan/Han) devleti yönetme yetkisinin <strong>Gök Tanrı tarafından verildiğine</strong> ve bu yetkinin kan yoluyla hükümdar ailesinin (hanedanın) erkek üyelerine geçtiğine inanılan siyasi meşruiyet anlayışına <strong>Kut Anlayışı</strong> denir. Kut, hükümdara sınırsız keyfilik vermez; kağan töreye uymak ve halkı doyurup giydirmek zorundadır."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B (Kut Anlayışı)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> İlk Türk devletlerinde hükümdara (Kağan/Han) devleti yönetme yetkisinin <strong>Gök Tanrı tarafından verildiğine</strong> ve bu yetkinin kan yoluyla hükümdar ailesinin (hanedanın) erkek üyelerine geçtiğine inanılan siyasi meşruiyet anlayışına <strong>Kut Anlayışı</strong> denir. Kut, hükümdara sınırsız keyfilik vermez; kağan töreye uymak ve halkı doyurup giydirmek zorundadır."
   },
   {
     "id": "ekys_2021_q2",
@@ -26452,27 +26452,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Pasinler Savaşı"
-      },
-      {
-        "key": "B",
         "text": "Malazgirt Meydan Muharebesi"
       },
       {
+        "key": "B",
+        "text": "Pasinler Savaşı"
+      },
+      {
         "key": "C",
-        "text": "Miryokefalon Savaşı"
+        "text": "Dandanakan Savaşı"
       },
       {
         "key": "D",
-        "text": "Dandanakan Savaşı"
+        "text": "Miryokefalon Savaşı"
       },
       {
         "key": "E",
         "text": "Katvan Savaşı"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B (Malazgirt Meydan Muharebesi)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Türk-İslam tarihinin dönüm noktası olan savaşların kodlaması (<strong>Y-A-T</strong>):<br>• <strong>1048 Pasinler Savaşı (A):</strong> Büyük Selçuklu ile Bizans arasındaki ilk büyük savaştır (Anadolu'yu <strong>Y</strong>oklama).<br>• <strong>1071 Malazgirt Meydan Muharebesi (B):</strong> Sultan Alparslan'ın Bizans İmparatoru Romen Diyojen'i mağlup ederek Anadolu'nun kapılarını Türklere <strong>A</strong>çtığı savaştır (Yurt Açan).<br>• <strong>1176 Miryokefalon Savaşı (C):</strong> II. Kılıç Arslan döneminde Anadolu'nun kesin Türk yurdu olduğunu <strong>T</strong>apu'layan savaştır (Yurt Tutan)."
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A (Malazgirt Meydan Muharebesi)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Türk-İslam tarihinin dönüm noktası olan savaşların kodlaması (<strong>Y-A-T</strong>):<br>• <strong>1048 Pasinler Savaşı (B):</strong> Büyük Selçuklu ile Bizans arasındaki ilk büyük savaştır (Anadolu'yu <strong>Y</strong>oklama).<br>• <strong>1071 Malazgirt Meydan Muharebesi (A):</strong> Sultan Alparslan'ın Bizans İmparatoru Romen Diyojen'i mağlup ederek Anadolu'nun kapılarını Türklere <strong>A</strong>çtığı savaştır (Yurt Açan).<br>• <strong>1176 Miryokefalon Savaşı (D):</strong> II. Kılıç Arslan döneminde Anadolu'nun kesin Türk yurdu olduğunu <strong>T</strong>apu'layan savaştır (Yurt Tutan)."
   },
   {
     "id": "ekys_2021_q3",
@@ -26486,7 +26486,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Has"
+        "text": "Tımar"
       },
       {
         "key": "B",
@@ -26494,19 +26494,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Tımar"
+        "text": "Has"
       },
       {
         "key": "D",
-        "text": "Vakıf"
+        "text": "Yurtluk"
       },
       {
         "key": "E",
-        "text": "Yurtluk"
+        "text": "Vakıf"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Has)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Osmanlı Devleti'nde mirî arazinin en önemli kolu olan <strong>Dirlik (Tımar)</strong> toprakları yıllık gelir miktarına göre 3'e ayrılır:<br>1. <strong>Has (A):</strong> Yıllık geliri <strong>100.000 akçeden fazla</strong> olan, padişah, hanedan üyeleri, veziriazam, vezirler, beylerbeyi ve sancakbeylerine ayrılan topraklardır.<br>2. <strong>Zeamet (B):</strong> Yıllık geliri <strong>20.000 ile 100.000 akçe</strong> arasında olan, orta dereceli memurlara (kadı, subaşı, alaybeyi, divan kâtipleri) verilen topraklardır.<br>3. <strong>Tımar (C):</strong> Yıllık geliri <strong>3.000 ile 20.000 akçe</strong> arasında olan, savaşta yararlılık gösteren sipahilere verilen topraklardır."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C (Has)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Osmanlı Devleti'nde mirî arazinin en önemli kolu olan <strong>Dirlik (Tımar)</strong> toprakları yıllık gelir miktarına göre 3'e ayrılır:<br>1. <strong>Has (C):</strong> Yıllık geliri <strong>100.000 akçeden fazla</strong> olan, padişah, hanedan üyeleri, veziriazam, vezirler, beylerbeyi ve sancakbeylerine ayrılan topraklardır.<br>2. <strong>Zeamet (B):</strong> Yıllık geliri <strong>20.000 ile 100.000 akçe</strong> arasında olan, orta dereceli memurlara (kadı, subaşı, alaybeyi, divan kâtipleri) verilen topraklardır.<br>3. <strong>Tımar (A):</strong> Yıllık geliri <strong>3.000 ile 20.000 akçe</strong> arasında olan, savaşta yararlılık gösteren sipahilere verilen topraklardır."
   },
   {
     "id": "ekys_2021_q4",
@@ -26520,27 +26520,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Padişahın yetkilerini kendi isteğiyle sınırlandırarak kanun üstünlüğünü tanıması"
-      },
-      {
-        "key": "B",
-        "text": "Halkın ilk kez Meclis-i Mebusan yoluyla yönetime katılması"
-      },
-      {
-        "key": "C",
-        "text": "Yabancı devletlere ilk kez ekonomik ve siyasi kapitülasyonların verilmesi"
-      },
-      {
-        "key": "D",
         "text": "Yeniçeri Ocağı'nın kaldırılarak yerine Asakir-i Mansure-i Muhammediye'nin kurulması"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Gayrimüslimlerin ilk kez devlet memurluğuna atanma hakkı elde etmesi"
+      },
+      {
+        "key": "C",
+        "text": "Halkın ilk kez Meclis-i Mebusan yoluyla yönetime katılması"
+      },
+      {
+        "key": "D",
+        "text": "Padişahın yetkilerini kendi isteğiyle sınırlandırarak kanun üstünlüğünü tanıması"
+      },
+      {
+        "key": "E",
+        "text": "Yabancı devletlere ilk kez ekonomik ve siyasi kapitülasyonların verilmesi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Padişahın yetkilerini kendi isteğiyle sınırlandırarak kanun üstünlüğünü tanıması)"
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Padişahın yetkilerini kendi isteğiyle sınırlandırarak kanun üstünlüğünü tanıması)"
   },
   {
     "id": "ekys_2021_q5",
@@ -26554,27 +26554,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Malikâne Sistemi"
-      },
-      {
-        "key": "B",
-        "text": "Müsadere Sistemi"
-      },
-      {
-        "key": "C",
         "text": "Gedik Sistemi"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Narz Sistemi"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "İane-i Cihadiye"
+      },
+      {
+        "key": "D",
+        "text": "Müsadere Sistemi"
+      },
+      {
+        "key": "E",
+        "text": "Malikâne Sistemi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Malikâne Sistemi)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Osmanlı Devleti'nde hazinenin nakit ihtiyacını karşılamak için mukataa gelirlerinin önce 1–3 yıllığına açık artırmayla mültezimlere kiralandığı <strong>İltizam Sistemi</strong> uygulanmış; XVII. yüzyıl sonlarında (1695) bütçe açıklarının büyümesi üzerine bu mukataaların <strong>mültezimlere 'kaydıhayat' (ömür boyu) şartıyla satılması/kiralanması</strong> usulü olan <strong>Malikâne Sistemi</strong>'ne geçilmiştir. Bu sistem taşrada âyanların güçlenmesine zemin hazırlamıştır."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E (Malikâne Sistemi)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Osmanlı Devleti'nde hazinenin nakit ihtiyacını karşılamak için mukataa gelirlerinin önce 1–3 yıllığına açık artırmayla mültezimlere kiralandığı <strong>İltizam Sistemi</strong> uygulanmış; XVII. yüzyıl sonlarında (1695) bütçe açıklarının büyümesi üzerine bu mukataaların <strong>mültezimlere 'kaydıhayat' (ömür boyu) şartıyla satılması/kiralanması</strong> usulü olan <strong>Malikâne Sistemi</strong>'ne geçilmiştir. Bu sistem taşrada âyanların güçlenmesine zemin hazırlamıştır."
   },
   {
     "id": "ekys_2021_q6",
@@ -26596,11 +26596,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Yalnız III"
+        "text": "I ve II"
       },
       {
         "key": "D",
-        "text": "I ve II"
+        "text": "Yalnız III"
       },
       {
         "key": "E",
@@ -26622,15 +26622,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Erçek Gölü"
+        "text": "Nazik Gölü"
       },
       {
         "key": "B",
-        "text": "Seyfe Gölü"
+        "text": "Erçek Gölü"
       },
       {
         "key": "C",
-        "text": "Nazik Gölü"
+        "text": "Haçlı Gölü"
       },
       {
         "key": "D",
@@ -26638,11 +26638,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Haçlı Gölü"
+        "text": "Seyfe Gölü"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B (Seyfe Gölü)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Van Gölü Havzası'nda (Doğu Anadolu) yer alan başlıca göller <strong>Van, Erçek (A), Nazik (C), Arin (D), Haçlı (E), Nemrut ve Çıldır/Balık</strong> gölleridir.<br>• <strong>Seyfe Gölü (B):</strong> Doğu Anadolu'da değil, <strong>İç Anadolu Bölgesi'nde Kırşehir</strong> sınırları içerisinde yer alan tektonik kökenli bir göldür ve önemli bir kuş cennetidir."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E (Seyfe Gölü)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Van Gölü Havzası'nda (Doğu Anadolu) yer alan başlıca göller <strong>Van, Erçek (B), Nazik (A), Arin (D), Haçlı (C), Nemrut ve Çıldır/Balık</strong> gölleridir.<br>• <strong>Seyfe Gölü (E):</strong> Doğu Anadolu'da değil, <strong>İç Anadolu Bölgesi'nde Kırşehir</strong> sınırları içerisinde yer alan tektonik kökenli bir göldür ve önemli bir kuş cennetidir."
   },
   {
     "id": "ekys_2021_q8",
@@ -26656,27 +26656,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Edremit - Havran Oluğu"
-      },
-      {
-        "key": "B",
-        "text": "Hatay - Maraş Grabeni"
-      },
-      {
-        "key": "C",
         "text": "Bakırçay Grabeni"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Gediz Grabeni"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Çoruh - Kelkit Oluğu"
+      },
+      {
+        "key": "D",
+        "text": "Edremit - Havran Oluğu"
+      },
+      {
+        "key": "E",
+        "text": "Hatay - Maraş Grabeni"
       }
     ],
-    "correctAnswer": "E",
-    "explanation": "Doğru Cevap: <strong>E (Çoruh - Kelkit Oluğu)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Batı Anadolu'daki <strong>Edremit-Havran (A), Bakırçay (C), Gediz (D)</strong> grabenleri ile Güneydeki <strong>Hatay-Maraş (Amik) Grabeni (B)</strong> hem ılıman iklime hem de geniş alüvyal ovalara ve ulaşım kolaylığına sahip oldukları için yoğun nüfuslanmıştır.<br>• Buna karşılık Kuzey Anadolu Fay Hattı üzerinde yer alan <strong>Çoruh - Kelkit Oluğu (E)</strong>, vadilerin çok dar ve derin olması, engebenin fazlalığı ve ana ulaşım/sanayi hatlarına uzaklığı nedeniyle <strong>seyrek nüfuslanmıştır</strong>."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C (Çoruh - Kelkit Oluğu)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Batı Anadolu'daki <strong>Edremit-Havran (D), Bakırçay (A), Gediz (B)</strong> grabenleri ile Güneydeki <strong>Hatay-Maraş (Amik) Grabeni (E)</strong> hem ılıman iklime hem de geniş alüvyal ovalara ve ulaşım kolaylığına sahip oldukları için yoğun nüfuslanmıştır.<br>• Buna karşılık Kuzey Anadolu Fay Hattı üzerinde yer alan <strong>Çoruh - Kelkit Oluğu (C)</strong>, vadilerin çok dar ve derin olması, engebenin fazlalığı ve ana ulaşım/sanayi hatlarına uzaklığı nedeniyle <strong>seyrek nüfuslanmıştır</strong>."
   },
   {
     "id": "ekys_2021_q9",
@@ -26762,7 +26762,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Cumhurbaşkanı"
+        "text": "Millî Güvenlik Kurulu Genel Sekreteri"
       },
       {
         "key": "B",
@@ -26770,7 +26770,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Millî Güvenlik Kurulu Genel Sekreteri"
+        "text": "İçişleri Bakanı"
       },
       {
         "key": "D",
@@ -26778,11 +26778,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "İçişleri Bakanı"
+        "text": "Cumhurbaşkanı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Cumhurbaşkanı)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 118. maddesine göre; <strong>Millî Güvenlik Kurulu (MGK)</strong>, <strong>Cumhurbaşkanının başkanlığında</strong>; Cumhurbaşkanı yardımcıları, Adalet, Millî Savunma, İçişleri, Dışişleri Bakanları, Genelkurmay Başkanı, Kara, Deniz ve Hava Kuvvetleri komutanlarından kurulur. Cumhurbaşkanı katılamadığında MGK'ya Cumhurbaşkanı Yardımcısı başkanlık eder."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E (Cumhurbaşkanı)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 118. maddesine göre; <strong>Millî Güvenlik Kurulu (MGK)</strong>, <strong>Cumhurbaşkanının başkanlığında</strong>; Cumhurbaşkanı yardımcıları, Adalet, Millî Savunma, İçişleri, Dışişleri Bakanları, Genelkurmay Başkanı, Kara, Deniz ve Hava Kuvvetleri komutanlarından kurulur. Cumhurbaşkanı katılamadığında MGK'ya Cumhurbaşkanı Yardımcısı başkanlık eder."
   },
   {
     "id": "ekys_2021_q12",
@@ -26800,11 +26800,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "13"
+        "text": "22"
       },
       {
         "key": "C",
-        "text": "15"
+        "text": "13"
       },
       {
         "key": "D",
@@ -26812,11 +26812,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "22"
+        "text": "15"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B (13)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 159. maddesine göre (2017 Anayasa değişikliği ile); <strong>Hâkimler ve Savcılar Kurulu (HSK) 13 üyeden oluşur</strong> ve 2 daire halinde çalışır (Adalet Bakanı + Adalet Bakanlığı Bakan Yardımcısı/Müsteşarı + Cumhurbaşkanının seçtiği 4 üye + TBMM'nin seçtiği 7 üye = 13 üye)."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C (13)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 159. maddesine göre (2017 Anayasa değişikliği ile); <strong>Hâkimler ve Savcılar Kurulu (HSK) 13 üyeden oluşur</strong> ve 2 daire halinde çalışır (Adalet Bakanı + Adalet Bakanlığı Bakan Yardımcısı/Müsteşarı + Cumhurbaşkanının seçtiği 4 üye + TBMM'nin seçtiği 7 üye = 13 üye)."
   },
   {
     "id": "ekys_2021_q13",
@@ -26830,27 +26830,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Vatan Hizmeti (Askerlik)"
-      },
-      {
-        "key": "B",
-        "text": "Mülkiyet Hakkı"
-      },
-      {
-        "key": "C",
         "text": "Çalışma ve Sözleşme Hürriyeti"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Konut Dokunulmazlığı"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Sağlık ve Çevre Hakkı"
+      },
+      {
+        "key": "D",
+        "text": "Vatan Hizmeti (Askerlik)"
+      },
+      {
+        "key": "E",
+        "text": "Mülkiyet Hakkı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Vatan Hizmeti (Askerlik))</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nda temel hak ve ödevler 3 gruba ayrılır:<br>1. <strong>Kişinin Hakları ve Ödevleri (Negatif Statü):</strong> Mülkiyet hakkı (B), Konut dokunulmazlığı (D), Kişi dokunulmazlığı, Özel hayatın gizliliği.<br>2. <strong>Sosyal ve Ekonomik Haklar ve Ödevler (Pozitif Statü):</strong> Çalışma ve sözleşme hürriyeti (C), Sağlık ve çevre hakkı (E), Eğitim hakkı, Sendika kurma.<br>3. <strong>Siyasi Haklar ve Ödevler (Aktif Statü):</strong> Türk vatandaşlığı, Seçme-seçilme hakkı, Kamu hizmetlerine girme, <strong>Vatan hizmeti (A)</strong>, Vergi ödevi, Dilekçe ve bilgi edinme hakkı."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D (Vatan Hizmeti (Askerlik))</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nda temel hak ve ödevler 3 gruba ayrılır:<br>1. <strong>Kişinin Hakları ve Ödevleri (Negatif Statü):</strong> Mülkiyet hakkı (E), Konut dokunulmazlığı (B), Kişi dokunulmazlığı, Özel hayatın gizliliği.<br>2. <strong>Sosyal ve Ekonomik Haklar ve Ödevler (Pozitif Statü):</strong> Çalışma ve sözleşme hürriyeti (A), Sağlık ve çevre hakkı (C), Eğitim hakkı, Sendika kurma.<br>3. <strong>Siyasi Haklar ve Ödevler (Aktif Statü):</strong> Türk vatandaşlığı, Seçme-seçilme hakkı, Kamu hizmetlerine girme, <strong>Vatan hizmeti (D)</strong>, Vergi ödevi, Dilekçe ve bilgi edinme hakkı."
   },
   {
     "id": "ekys_2021_q14",
@@ -26864,27 +26864,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Mevzu Hukuk (Mevzuat)"
-      },
-      {
-        "key": "B",
         "text": "Pozitif Hukuk (Müspet Hukuk)"
       },
       {
+        "key": "B",
+        "text": "Tarihî Hukuk"
+      },
+      {
         "key": "C",
-        "text": "İdeal Hukuk (Tabii Hukuk)"
+        "text": "Mevzu Hukuk (Mevzuat)"
       },
       {
         "key": "D",
-        "text": "Tarihî Hukuk"
+        "text": "İdeal Hukuk (Tabii Hukuk)"
       },
       {
         "key": "E",
         "text": "Örf ve Âdet Hukuku"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Mevzu Hukuk (Mevzuat))</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Hukuk türleri arasındaki temel ayrım şöyledir:<br>• <strong>Mevzu Hukuk / Mevzuat (A):</strong> Bir ülkede <em>yetkili bir makam tarafından konulmuş</em> ve yürürlükte olan <strong>sadece yazılı hukuk kurallarının</strong> (Anayasa, Kanun, CBK, Yönetmelik) bütünüdür.<br>• <strong>Pozitif / Müspet Hukuk (B):</strong> Bir ülkede belli bir dönemde yürürlükte olan <strong>hem yazılı hem de yazısız (örf ve âdet hukuku dahil)</strong> tüm hukuk kurallarıdır.<br>• <strong>İdeal / Tabii Hukuk (C):</strong> Olanı değil, ulaşılması hedeflenen en adil hukuku ifade eder.<br>• <strong>Tarihî Hukuk (D):</strong> Yürürlükten kalkmış hukuktur."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C (Mevzu Hukuk (Mevzuat))</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Hukuk türleri arasındaki temel ayrım şöyledir:<br>• <strong>Mevzu Hukuk / Mevzuat (C):</strong> Bir ülkede <em>yetkili bir makam tarafından konulmuş</em> ve yürürlükte olan <strong>sadece yazılı hukuk kurallarının</strong> (Anayasa, Kanun, CBK, Yönetmelik) bütünüdür.<br>• <strong>Pozitif / Müspet Hukuk (A):</strong> Bir ülkede belli bir dönemde yürürlükte olan <strong>hem yazılı hem de yazısız (örf ve âdet hukuku dahil)</strong> tüm hukuk kurallarıdır.<br>• <strong>İdeal / Tabii Hukuk (D):</strong> Olanı değil, ulaşılması hedeflenen en adil hukuku ifade eder.<br>• <strong>Tarihî Hukuk (B):</strong> Yürürlükten kalkmış hukuktur."
   },
   {
     "id": "ekys_2021_q15",
@@ -26898,27 +26898,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Yunus Emre"
-      },
-      {
-        "key": "B",
-        "text": "Hacı Bektaş-ı Veli"
-      },
-      {
-        "key": "C",
         "text": "Ahi Evran"
       },
       {
+        "key": "B",
+        "text": "Yunus Emre"
+      },
+      {
+        "key": "C",
+        "text": "Hacı Bektaş-ı Veli"
+      },
+      {
         "key": "D",
-        "text": "Mevlânâ Celâleddîn-i Rûmî"
+        "text": "Fuzûlî"
       },
       {
         "key": "E",
-        "text": "Fuzûlî"
+        "text": "Mevlânâ Celâleddîn-i Rûmî"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Yunus Emre)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Yunus Emre'nin vefatının 700. yıl dönümü (1321–2021) vesilesiyle UNESCO'nun 2021 anma programına alınmasının ardından, 2021 yılı Cumhurbaşkanlığı Genelgesi ile Türkiye'de <strong>'Yunus Emre ve Türkçe Yılı'</strong> ilan edilmiştir.<br><br>• <strong>Yunus Emre (Doğru Cevap ✔️):</strong> 2021 yılı vefatının 700. yılı dolayısıyla 'Yunus Emre ve Türkçe Yılı' olarak kutlanmıştır.<br>• <strong>Hacı Bektaş-ı Veli ❌:</strong> 2021 yılı aynı zamanda vefatının 750. yılı sebebiyle 'Hacı Bektaş Veli Yılı' olarak anılmıştır; ancak 'Türkçe Yılı' başlığı Yunus Emre ile özdeşleşmiştir.<br>• <strong>Ahi Evran ❌:</strong> 2021 yılı doğumunun 850. yılı dolayısıyla 'Ahi Evran Yılı' olarak da anılmıştır.<br>• <strong>Mevlânâ Celâleddîn-i Rûmî ❌:</strong> Vefatının 750. yılı olan 2023 yılı 'Mevlânâ Yılı' ilan edilmiştir.<br>• <strong>Fuzûlî ❌:</strong> XVI. yüzyıl Divan şairidir; 2021 genelgesi kapsamında değildir."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Yunus Emre)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Yunus Emre'nin vefatının 700. yıl dönümü (1321–2021) vesilesiyle UNESCO'nun 2021 anma programına alınmasının ardından, 2021 yılı Cumhurbaşkanlığı Genelgesi ile Türkiye'de <strong>'Yunus Emre ve Türkçe Yılı'</strong> ilan edilmiştir.<br><br>• <strong>Yunus Emre (Doğru Cevap ✔️):</strong> 2021 yılı vefatının 700. yılı dolayısıyla 'Yunus Emre ve Türkçe Yılı' olarak kutlanmıştır.<br>• <strong>Hacı Bektaş-ı Veli ❌:</strong> 2021 yılı aynı zamanda vefatının 750. yılı sebebiyle 'Hacı Bektaş Veli Yılı' olarak anılmıştır; ancak 'Türkçe Yılı' başlığı Yunus Emre ile özdeşleşmiştir.<br>• <strong>Ahi Evran ❌:</strong> 2021 yılı doğumunun 850. yılı dolayısıyla 'Ahi Evran Yılı' olarak da anılmıştır.<br>• <strong>Mevlânâ Celâleddîn-i Rûmî ❌:</strong> Vefatının 750. yılı olan 2023 yılı 'Mevlânâ Yılı' ilan edilmiştir.<br>• <strong>Fuzûlî ❌:</strong> XVI. yüzyıl Divan şairidir; 2021 genelgesi kapsamında değildir."
   },
   {
     "id": "ekys_2021_q16",
@@ -26932,27 +26932,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "İMECE"
-      },
-      {
-        "key": "B",
         "text": "TÜRKSAT 5A"
       },
       {
-        "key": "C",
-        "text": "GÖKTÜRK-2"
+        "key": "B",
+        "text": "BİLSAT"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "RASAT"
       },
       {
+        "key": "D",
+        "text": "İMECE"
+      },
+      {
         "key": "E",
-        "text": "BİLSAT"
+        "text": "GÖKTÜRK-2"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (İMECE)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>TÜBİTAK UZAY tarafından geliştirilen <strong>İMECE</strong>, metre altı yüksek çözünürlüklü elektro-optik kameraya sahip Türkiye'nin ilk yerli ve millî yer gözlem uydusudur (Nisan 2023'te uzaya fırlatılmıştır).<br><br>• <strong>İMECE (Doğru Cevap ✔️):</strong> İlk yerli ve millî yüksek çözünürlüklü (metre altı) yer gözlem uydumuzdur.<br>• <strong>TÜRKSAT 5A ❌:</strong> Yer gözlem değil, haberleşme uydusudur.<br>• <strong>GÖKTÜRK-2 ❌:</strong> 2012'de fırlatılan askerî/sivil gözlem uydusudur (2,5 m çözünürlüklü; yüksek/metre altı çözünürlüklü ilk yerli uydu İMECE'dir).<br>• <strong>RASAT ❌:</strong> 2011'de fırlatılan ilk yerli gözlem uydusudur (7,5 m çözünürlük, yüksek çözünürlüklü değil).<br>• <strong>BİLSAT ❌:</strong> 2003'te İngiltere'de teknoloji transferiyle üretilen ilk küçük gözlem uydumuzdur."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (İMECE)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>TÜBİTAK UZAY tarafından geliştirilen <strong>İMECE</strong>, metre altı yüksek çözünürlüklü elektro-optik kameraya sahip Türkiye'nin ilk yerli ve millî yer gözlem uydusudur (Nisan 2023'te uzaya fırlatılmıştır).<br><br>• <strong>İMECE (Doğru Cevap ✔️):</strong> İlk yerli ve millî yüksek çözünürlüklü (metre altı) yer gözlem uydumuzdur.<br>• <strong>TÜRKSAT 5A ❌:</strong> Yer gözlem değil, haberleşme uydusudur.<br>• <strong>GÖKTÜRK-2 ❌:</strong> 2012'de fırlatılan askerî/sivil gözlem uydusudur (2,5 m çözünürlüklü; yüksek/metre altı çözünürlüklü ilk yerli uydu İMECE'dir).<br>• <strong>RASAT ❌:</strong> 2011'de fırlatılan ilk yerli gözlem uydusudur (7,5 m çözünürlük, yüksek çözünürlüklü değil).<br>• <strong>BİLSAT ❌:</strong> 2003'te İngiltere'de teknoloji transferiyle üretilen ilk küçük gözlem uydumuzdur."
   },
   {
     "id": "ekys_2021_q17",
@@ -26966,27 +26966,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kafkas Cephesi"
-      },
-      {
-        "key": "B",
-        "text": "Kanal Cephesi"
-      },
-      {
-        "key": "C",
         "text": "Çanakkale Cephesi"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Hicaz-Yemen Cephesi"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Irak Cephesi"
+      },
+      {
+        "key": "D",
+        "text": "Kanal Cephesi"
+      },
+      {
+        "key": "E",
+        "text": "Kafkas Cephesi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kafkas Cephesi)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>I. Dünya Savaşı'nda Osmanlı Devleti'nin açtığı iki taarruz cephesi vardır (Kafkas ve Kanal). Bunlar içinde Çarlık Rusya'sına karşı savaşılan ve Bolşevik İhtilali sonrası 1918 Brest-Litovsk Antlaşması ile Kars, Ardahan ve Batum'un geri alınarak <strong>toprak kazanılan tek cephe Kafkas Cephesi</strong>dir.<br><br>• <strong>Kafkas Cephesi (Doğru Cevap ✔️):</strong> Rusya'ya karşı açılan taarruz cephesidir ve Brest-Litovsk ile toprak kazanılan tek cephedir.<br>• <strong>Kanal Cephesi ❌:</strong> Süveyş Kanalı'nı almak için İngiltere'ye karşı açılan diğer taarruz cephesidir; başarısız olmuştur.<br>• <strong>Çanakkale / Hicaz-Yemen / Irak Cephesi ❌:</strong> Osmanlı Devleti'nin taarruz değil, savunma cepheleridir."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Kafkas Cephesi)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>I. Dünya Savaşı'nda Osmanlı Devleti'nin açtığı iki taarruz cephesi vardır (Kafkas ve Kanal). Bunlar içinde Çarlık Rusya'sına karşı savaşılan ve Bolşevik İhtilali sonrası 1918 Brest-Litovsk Antlaşması ile Kars, Ardahan ve Batum'un geri alınarak <strong>toprak kazanılan tek cephe Kafkas Cephesi</strong>dir.<br><br>• <strong>Kafkas Cephesi (Doğru Cevap ✔️):</strong> Rusya'ya karşı açılan taarruz cephesidir ve Brest-Litovsk ile toprak kazanılan tek cephedir.<br>• <strong>Kanal Cephesi ❌:</strong> Süveyş Kanalı'nı almak için İngiltere'ye karşı açılan diğer taarruz cephesidir; başarısız olmuştur.<br>• <strong>Çanakkale / Hicaz-Yemen / Irak Cephesi ❌:</strong> Osmanlı Devleti'nin taarruz değil, savunma cepheleridir."
   },
   {
     "id": "ekys_2021_q18",
@@ -27000,27 +27000,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Sivas Kongresi"
-      },
-      {
-        "key": "B",
         "text": "Erzurum Kongresi"
       },
       {
+        "key": "B",
+        "text": "Havza Genelgesi"
+      },
+      {
         "key": "C",
-        "text": "Amasya Genelgesi"
+        "text": "Sivas Kongresi"
       },
       {
         "key": "D",
-        "text": "Havza Genelgesi"
+        "text": "Amasya Genelgesi"
       },
       {
         "key": "E",
         "text": "Misakımillî Kararları"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Sivas Kongresi)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>4–11 Eylül 1919'da toplanan <strong>Sivas Kongresi</strong>nde, o zamana kadar bölgesel kurtuluş amacıyla faaliyet gösteren tüm millî cemiyetler <strong>Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti</strong> adı altında tek çatı altında birleştirilmiştir.<br><br>• <strong>Sivas Kongresi (Doğru Cevap ✔️):</strong> Millî Mücadele'nin tek merkezden yönetilmesini sağlayan ulusal kongredir.<br>• <strong>Erzurum Kongresi ❌:</strong> Yalnızca Doğu Anadolu'daki cemiyetleri (Şarkî Anadolu Müdafaa-i Hukuk Cemiyeti) birleştirmiştir.<br>• <strong>Amasya Genelgesi ❌:</strong> Sivas Kongresi'nin toplanma çağrısını yapan ihtilal beyannamesidir.<br>• <strong>Havza Genelgesi ❌:</strong> İşgallere karşı miting ve protesto çağrısı yapan genelgedir.<br>• <strong>Misakımillî Kararları ❌:</strong> Son Osmanlı Mebusan Meclisi'nde (1920) kabul edilen barış şartlarıdır."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Sivas Kongresi)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>4–11 Eylül 1919'da toplanan <strong>Sivas Kongresi</strong>nde, o zamana kadar bölgesel kurtuluş amacıyla faaliyet gösteren tüm millî cemiyetler <strong>Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti</strong> adı altında tek çatı altında birleştirilmiştir.<br><br>• <strong>Sivas Kongresi (Doğru Cevap ✔️):</strong> Millî Mücadele'nin tek merkezden yönetilmesini sağlayan ulusal kongredir.<br>• <strong>Erzurum Kongresi ❌:</strong> Yalnızca Doğu Anadolu'daki cemiyetleri (Şarkî Anadolu Müdafaa-i Hukuk Cemiyeti) birleştirmiştir.<br>• <strong>Amasya Genelgesi ❌:</strong> Sivas Kongresi'nin toplanma çağrısını yapan ihtilal beyannamesidir.<br>• <strong>Havza Genelgesi ❌:</strong> İşgallere karşı miting ve protesto çağrısı yapan genelgedir.<br>• <strong>Misakımillî Kararları ❌:</strong> Son Osmanlı Mebusan Meclisi'nde (1920) kabul edilen barış şartlarıdır."
   },
   {
     "id": "ekys_2021_q19",
@@ -27034,27 +27034,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Amaç, Gerekçe ve Yöntemi"
+        "text": "Bölgesel Kurtuluş Planını"
       },
       {
         "key": "B",
-        "text": "Sadece Askerî Hedefini"
+        "text": "Amaç, Gerekçe ve Yöntemi"
       },
       {
         "key": "C",
-        "text": "Saltanatın Yetkilerini"
+        "text": "Sadece Askerî Hedefini"
       },
       {
         "key": "D",
-        "text": "Manda ve Himaye Fikrını"
+        "text": "Saltanatın Yetkilerini"
       },
       {
         "key": "E",
-        "text": "Bölgesel Kurtuluş Planını"
+        "text": "Manda ve Himaye Fikrını"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Amaç, Gerekçe ve Yöntemi)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>22 Haziran 1919 tarihli <strong>Amasya Genelgesi</strong>nde yer alan <em>\"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.\"</em> maddesi, Millî Mücadele'nin <strong>amacını</strong> (bağımsızlık) ve <strong>yöntemini</strong> (milletin azim ve kararı) ortaya koyarken, genelgenin bütünündeki tehlike vurgusuyla birlikte <strong>amaç, gerekçe ve yöntemi</strong> belirleyen temel belgedir.<br><br>• <strong>Amaç, Gerekçe ve Yöntemi (Doğru Cevap ✔️):</strong> Millî Mücadele'nin temel yol haritasını ve ulusal egemenlik ilkesini ortaya koyar.<br>• <strong>Sadece Askerî Hedefini / Saltanatın Yetkilerini / Manda ve Himaye Fikrini / Bölgesel Kurtuluş Planını ❌:</strong> Amasya Genelgesi tam bağımsızlığı, ulusal egemenliği ve topyekûn kurtuluşu savunur; manda ve bölgeselciliği reddeder."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Amaç, Gerekçe ve Yöntemi)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>22 Haziran 1919 tarihli <strong>Amasya Genelgesi</strong>nde yer alan <em>\"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.\"</em> maddesi, Millî Mücadele'nin <strong>amacını</strong> (bağımsızlık) ve <strong>yöntemini</strong> (milletin azim ve kararı) ortaya koyarken, genelgenin bütünündeki tehlike vurgusuyla birlikte <strong>amaç, gerekçe ve yöntemi</strong> belirleyen temel belgedir.<br><br>• <strong>Amaç, Gerekçe ve Yöntemi (Doğru Cevap ✔️):</strong> Millî Mücadele'nin temel yol haritasını ve ulusal egemenlik ilkesini ortaya koyar.<br>• <strong>Sadece Askerî Hedefini / Saltanatın Yetkilerini / Manda ve Himaye Fikrini / Bölgesel Kurtuluş Planını ❌:</strong> Amasya Genelgesi tam bağımsızlığı, ulusal egemenliği ve topyekûn kurtuluşu savunur; manda ve bölgeselciliği reddeder."
   },
   {
     "id": "ekys_2021_q20",
@@ -27076,7 +27076,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Teşkilat-ı Esasiye"
+        "text": "Mudanya Mütarekesi"
       },
       {
         "key": "D",
@@ -27084,7 +27084,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Mudanya Mütarekesi"
+        "text": "Teşkilat-ı Esasiye"
       }
     ],
     "correctAnswer": "A",
@@ -27102,27 +27102,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "1921 Anayasası'nı (Teşkilat-ı Esasiye Kanunu) kabul etmesi"
-      },
-      {
-        "key": "B",
-        "text": "İstiklal Mahkemelerini kurması"
-      },
-      {
-        "key": "C",
         "text": "Hıyanet-i Vataniye Kanunu'nu çıkarması"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Düzenli orduyu kurması"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Hükümet üyelerini seçmesi"
+      },
+      {
+        "key": "D",
+        "text": "İstiklal Mahkemelerini kurması"
+      },
+      {
+        "key": "E",
+        "text": "1921 Anayasası'nı (Teşkilat-ı Esasiye Kanunu) kabul etmesi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (1921 Anayasası'nı (Teşkilat-ı Esasiye Kanunu) kabul etmesi)"
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (1921 Anayasası'nı (Teşkilat-ı Esasiye Kanunu) kabul etmesi)"
   },
   {
     "id": "ekys_2021_q22",
@@ -27144,11 +27144,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "I. İnönü Muharebesi"
+        "text": "II. İnönü Muharebesi"
       },
       {
         "key": "D",
-        "text": "II. İnönü Muharebesi"
+        "text": "I. İnönü Muharebesi"
       },
       {
         "key": "E",
@@ -27170,7 +27170,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Başkanı Türk olan uluslararası bir Boğazlar Komisyonu tarafından yönetilmesi"
+        "text": "Boğazların sadece ticari gemilere açık tutulması"
       },
       {
         "key": "B",
@@ -27182,15 +27182,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Boğazların Birleşmiş Milletler kontrolüne verilmesi"
+        "text": "Başkanı Türk olan uluslararası bir Boğazlar Komisyonu tarafından yönetilmesi"
       },
       {
         "key": "E",
-        "text": "Boğazların sadece ticari gemilere açık tutulması"
+        "text": "Boğazların Birleşmiş Milletler kontrolüne verilmesi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Başkanı Türk olan uluslararası bir Boğazlar Komisyonu tarafından yönetilmesi)"
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Başkanı Türk olan uluslararası bir Boğazlar Komisyonu tarafından yönetilmesi)"
   },
   {
     "id": "ekys_2021_q24",
@@ -27212,7 +27212,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Medreselerin Kapatılması Kanunu"
+        "text": "Tekke ve Zaviyelerin Kapatılması Kanunu"
       },
       {
         "key": "D",
@@ -27220,7 +27220,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Tekke ve Zaviyelerin Kapatılması Kanunu"
+        "text": "Medreselerin Kapatılması Kanunu"
       }
     ],
     "correctAnswer": "A",
@@ -27238,27 +27238,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Siyasi haklar (Seçme ve seçilme hakkı)"
-      },
-      {
-        "key": "B",
-        "text": "Mirasta eşitlik hakkı"
-      },
-      {
-        "key": "C",
         "text": "Mahkemede şahitlikte eşitlik"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "İstediği mesleğe girebilme hakkı"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Tek eşle evlilik ve resmî nikâh zorunluluğu"
+      },
+      {
+        "key": "D",
+        "text": "Mirasta eşitlik hakkı"
+      },
+      {
+        "key": "E",
+        "text": "Siyasi haklar (Seçme ve seçilme hakkı)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Siyasi haklar (Seçme ve seçilme hakkı))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>17 Şubat 1926'da kabul edilen <strong>Türk Medeni Kanunu</strong> kadınlara aile, miras, boşanma, şahitlik ve meslek seçimi gibi medeni ve sosyal hakları tanımıştır; <strong>siyasi haklar</strong> (1930 Belediye, 1933 Muhtarlık, 1934 Milletvekili seçme ve seçilme) Medeni Kanun'la değil daha sonraki kanun ve Anayasa değişiklikleriyle verilmiştir.<br><br>• <strong>Siyasi haklar (Seçme ve seçilme hakkı) (Doğru Cevap ✔️):</strong> 1926 Medeni Kanunu'nda yer almaz (1930–1934 arası tanınmıştır).<br>• <strong>Mirasta eşitlik, şahitlikte eşitlik, meslek seçimi, tek eşlilik ve resmî nikâh ❌:</strong> Tamamı 1926 Türk Medeni Kanunu ile sağlanan haklardır."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Siyasi haklar (Seçme ve seçilme hakkı))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>17 Şubat 1926'da kabul edilen <strong>Türk Medeni Kanunu</strong> kadınlara aile, miras, boşanma, şahitlik ve meslek seçimi gibi medeni ve sosyal hakları tanımıştır; <strong>siyasi haklar</strong> (1930 Belediye, 1933 Muhtarlık, 1934 Milletvekili seçme ve seçilme) Medeni Kanun'la değil daha sonraki kanun ve Anayasa değişiklikleriyle verilmiştir.<br><br>• <strong>Siyasi haklar (Seçme ve seçilme hakkı) (Doğru Cevap ✔️):</strong> 1926 Medeni Kanunu'nda yer almaz (1930–1934 arası tanınmıştır).<br>• <strong>Mirasta eşitlik, şahitlikte eşitlik, meslek seçimi, tek eşlilik ve resmî nikâh ❌:</strong> Tamamı 1926 Türk Medeni Kanunu ile sağlanan haklardır."
   },
   {
     "id": "ekys_2021_q26",
@@ -27272,27 +27272,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "1929 Dünya Ekonomik Buhranı (Büyük Buhran)"
-      },
-      {
-        "key": "B",
         "text": "I. Dünya Savaşı'nın çıkması"
       },
       {
+        "key": "B",
+        "text": "Milletler Cemiyeti'nin kurulması"
+      },
+      {
         "key": "C",
-        "text": "İkinci Dünya Savaşı tehlikesi"
+        "text": "1929 Dünya Ekonomik Buhranı (Büyük Buhran)"
       },
       {
         "key": "D",
-        "text": "Milletler Cemiyeti'nin kurulması"
+        "text": "İkinci Dünya Savaşı tehlikesi"
       },
       {
         "key": "E",
         "text": "Balkan Antantı'nın imzalanması"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (1929 Dünya Ekonomik Buhranı (Büyük Buhran))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1923–1929 arasında liberal ekonomi denenmiş ancak özel sektörün sermaye birikiminin yetersiz kalması ve <strong>1929 Dünya Ekonomik Buhranı (Büyük Buhran)</strong>'nın etkisiyle 1930'lardan itibaren sanayileşme ve kalkınmada <strong>Devletçilik</strong> ilkesinin uygulanması zorunlu hâle gelmiştir.<br><br>• <strong>1929 Dünya Ekonomik Buhranı (Doğru Cevap ✔️):</strong> Türkiye'de planlı devletçilik modeline (I. Beş Yıllık Sanayi Planı) geçişi hızlandıran küresel krizdir.<br>• <strong>I. ve II. Dünya Savaşları / Milletler Cemiyeti / Balkan Antantı ❌:</strong> 1930'ların başında Devletçilik ilkesinin ekonomi politikası olarak benimsenmesinin temel ekonomik nedeni değildir."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (1929 Dünya Ekonomik Buhranı (Büyük Buhran))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1923–1929 arasında liberal ekonomi denenmiş ancak özel sektörün sermaye birikiminin yetersiz kalması ve <strong>1929 Dünya Ekonomik Buhranı (Büyük Buhran)</strong>'nın etkisiyle 1930'lardan itibaren sanayileşme ve kalkınmada <strong>Devletçilik</strong> ilkesinin uygulanması zorunlu hâle gelmiştir.<br><br>• <strong>1929 Dünya Ekonomik Buhranı (Doğru Cevap ✔️):</strong> Türkiye'de planlı devletçilik modeline (I. Beş Yıllık Sanayi Planı) geçişi hızlandıran küresel krizdir.<br>• <strong>I. ve II. Dünya Savaşları / Milletler Cemiyeti / Balkan Antantı ❌:</strong> 1930'ların başında Devletçilik ilkesinin ekonomi politikası olarak benimsenmesinin temel ekonomik nedeni değildir."
   },
   {
     "id": "ekys_2021_q27",
@@ -27306,7 +27306,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Tayfur Sökmen"
+        "text": "İsmet İnönü"
       },
       {
         "key": "B",
@@ -27318,15 +27318,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Şükrü Saracoğlu"
+        "text": "Tayfur Sökmen"
       },
       {
         "key": "E",
-        "text": "İsmet İnönü"
+        "text": "Şükrü Saracoğlu"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Tayfur Sökmen)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>2 Eylül 1938'de kurulan bağımsız <strong>Hatay Devleti</strong>nin ilk ve tek Cumhurbaşkanı <strong>Tayfur Sökmen</strong>, Başbakanı ise Abdurrahman Melek olmuştur. Hatay Devleti 1939'da Türkiye'ye katılmıştır.<br><br>• <strong>Tayfur Sökmen (Doğru Cevap ✔️):</strong> Hatay Devleti'nin ilk ve tek Cumhurbaşkanıdır.<br>• <strong>Abdülgani Türkmen ❌:</strong> Hatay Devleti Millet Meclisi Başkanıdır.<br>• <strong>Abdurrahman Melek ❌:</strong> Hatay Devleti'nin ilk ve tek Başbakanıdır.<br>• <strong>Şükrü Saracoğlu / İsmet İnönü ❌:</strong> Türkiye Cumhuriyeti Başbakanı ve Cumhurbaşkanı olarak Hatay'ın ana vatana katılma sürecinde görev yapmış devlet adamlarıdır."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Tayfur Sökmen)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>2 Eylül 1938'de kurulan bağımsız <strong>Hatay Devleti</strong>nin ilk ve tek Cumhurbaşkanı <strong>Tayfur Sökmen</strong>, Başbakanı ise Abdurrahman Melek olmuştur. Hatay Devleti 1939'da Türkiye'ye katılmıştır.<br><br>• <strong>Tayfur Sökmen (Doğru Cevap ✔️):</strong> Hatay Devleti'nin ilk ve tek Cumhurbaşkanıdır.<br>• <strong>Abdülgani Türkmen ❌:</strong> Hatay Devleti Millet Meclisi Başkanıdır.<br>• <strong>Abdurrahman Melek ❌:</strong> Hatay Devleti'nin ilk ve tek Başbakanıdır.<br>• <strong>Şükrü Saracoğlu / İsmet İnönü ❌:</strong> Türkiye Cumhuriyeti Başbakanı ve Cumhurbaşkanı olarak Hatay'ın ana vatana katılma sürecinde görev yapmış devlet adamlarıdır."
   },
   {
     "id": "ekys_2021_q28",
@@ -27340,15 +27340,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Milletler Cemiyeti (Cemiyet-i Akvam)"
-      },
-      {
-        "key": "B",
         "text": "Birleşmiş Milletler"
       },
       {
+        "key": "B",
+        "text": "Milletler Cemiyeti (Cemiyet-i Akvam)"
+      },
+      {
         "key": "C",
-        "text": "Kuzey Atlantik Paktı (NATO)"
+        "text": "Avrupa Konseyi"
       },
       {
         "key": "D",
@@ -27356,11 +27356,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Avrupa Konseyi"
+        "text": "Kuzey Atlantik Paktı (NATO)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Milletler Cemiyeti (Cemiyet-i Akvam))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Türkiye, Atatürk'ün <em>\"Yurtta sulh, cihanda sulh\"</em> ilkesi doğrultusunda 18 Temmuz <strong>1932</strong> tarihinde İspanya ve Yunanistan'ın davetiyle <strong>Milletler Cemiyeti (Cemiyet-i Akvam)</strong>ne üye olmuştur.<br><br>• <strong>Milletler Cemiyeti (Doğru Cevap ✔️):</strong> Türkiye'nin 1932'de üye olduğu uluslararası barış örgütüdür.<br>• <strong>Birleşmiş Milletler ❌:</strong> II. Dünya Savaşı sonrası 1945'te kurulmuştur (Türkiye kurucu üyedir).<br>• <strong>NATO ❌:</strong> 1949'da kurulmuştur; Türkiye 1952'de üye olmuştur.<br>• <strong>Varşova Paktı ❌:</strong> 1955'te SSCB öncülüğünde kurulmuştur; Türkiye üye olmamıştır.<br>• <strong>Avrupa Konseyi ❌:</strong> 1949'da kurulmuştur; Türkiye aynı yıl üye olmuştur."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Milletler Cemiyeti (Cemiyet-i Akvam))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Türkiye, Atatürk'ün <em>\"Yurtta sulh, cihanda sulh\"</em> ilkesi doğrultusunda 18 Temmuz <strong>1932</strong> tarihinde İspanya ve Yunanistan'ın davetiyle <strong>Milletler Cemiyeti (Cemiyet-i Akvam)</strong>ne üye olmuştur.<br><br>• <strong>Milletler Cemiyeti (Doğru Cevap ✔️):</strong> Türkiye'nin 1932'de üye olduğu uluslararası barış örgütüdür.<br>• <strong>Birleşmiş Milletler ❌:</strong> II. Dünya Savaşı sonrası 1945'te kurulmuştur (Türkiye kurucu üyedir).<br>• <strong>NATO ❌:</strong> 1949'da kurulmuştur; Türkiye 1952'de üye olmuştur.<br>• <strong>Varşova Paktı ❌:</strong> 1955'te SSCB öncülüğünde kurulmuştur; Türkiye üye olmamıştır.<br>• <strong>Avrupa Konseyi ❌:</strong> 1949'da kurulmuştur; Türkiye aynı yıl üye olmuştur."
   },
   {
     "id": "ekys_2021_q29",
@@ -27374,27 +27374,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Cumhurbaşkanı, TBMM Üyeleri ve Yargı Mensupları"
-      },
-      {
-        "key": "B",
-        "text": "Genel Müdürler"
-      },
-      {
-        "key": "C",
         "text": "Valiler ve Kaymakamlar"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Belediye Başkanları"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "İl Millî Eğitim Müdürleri"
+      },
+      {
+        "key": "D",
+        "text": "Genel Müdürler"
+      },
+      {
+        "key": "E",
+        "text": "Cumhurbaşkanı, TBMM Üyeleri ve Yargı Mensupları"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Cumhurbaşkanı, TBMM Üyeleri ve Yargı Mensupları)"
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Cumhurbaşkanı, TBMM Üyeleri ve Yargı Mensupları)"
   },
   {
     "id": "ekys_2021_q30",
@@ -27408,27 +27408,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kamu Görevlileri Mesleki Etiği"
+        "text": "Kariyer İlkesi"
       },
       {
         "key": "B",
-        "text": "Bürokratik Otorite"
-      },
-      {
-        "key": "C",
         "text": "Hiyerarşik Denetim"
       },
       {
+        "key": "C",
+        "text": "Kamu Görevlileri Mesleki Etiği"
+      },
+      {
         "key": "D",
-        "text": "Kariyer İlkesi"
+        "text": "Bürokratik Otorite"
       },
       {
         "key": "E",
         "text": "Liyakat İlkesi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kamu Görevlileri Mesleki Etiği)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Kamu görevlilerinin kamu hizmetini yürütürken <strong>tarafsızlık, dürüstlük, şeffaflık, hesap verebilirlik ve kamu yararını gözetme</strong> gibi ahlaki ilkelere bağlı kalması <strong>Kamu Görevlileri Mesleki Etiği</strong> kavramıyla tanımlanır.<br><br>• <strong>Kamu Görevlileri Mesleki Etiği (Doğru Cevap ✔️):</strong> 5176 sayılı Kanun kapsamındaki kamu etiği ilkelerinin bütünüdür.<br>• <strong>Bürokratik Otorite / Hiyerarşik Denetim ❌:</strong> Yönetim ve ast-üst emir-komuta yapısıyla ilgilidir.<br>• <strong>Kariyer İlkesi / Liyakat İlkesi ❌:</strong> 657 sayılı Kanun'da memuriyette ilerleme ve göreve layık olma esaslarıdır."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Kamu Görevlileri Mesleki Etiği)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Kamu görevlilerinin kamu hizmetini yürütürken <strong>tarafsızlık, dürüstlük, şeffaflık, hesap verebilirlik ve kamu yararını gözetme</strong> gibi ahlaki ilkelere bağlı kalması <strong>Kamu Görevlileri Mesleki Etiği</strong> kavramıyla tanımlanır.<br><br>• <strong>Kamu Görevlileri Mesleki Etiği (Doğru Cevap ✔️):</strong> 5176 sayılı Kanun kapsamındaki kamu etiği ilkelerinin bütünüdür.<br>• <strong>Bürokratik Otorite / Hiyerarşik Denetim ❌:</strong> Yönetim ve ast-üst emir-komuta yapısıyla ilgilidir.<br>• <strong>Kariyer İlkesi / Liyakat İlkesi ❌:</strong> 657 sayılı Kanun'da memuriyette ilerleme ve göreve layık olma esaslarıdır."
   },
   {
     "id": "ekys_2021_q31",
@@ -27442,7 +27442,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "İyi Çocuk Eğilimi (Kişiler Arası Uyum)"
+        "text": "Evrensel Ahlak İlkeleri"
       },
       {
         "key": "B",
@@ -27454,15 +27454,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Kanun ve Düzen"
+        "text": "İyi Çocuk Eğilimi (Kişiler Arası Uyum)"
       },
       {
         "key": "E",
-        "text": "Evrensel Ahlak İlkeleri"
+        "text": "Kanun ve Düzen"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (İyi Çocuk Eğilimi (Kişiler Arası Uyum))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Kohlberg'in Geleneksel Düzey'deki 3. evresi olan <strong>İyi Çocuk Eğilimi (Kişiler Arası Uyum)</strong> evresinde birey; çevresindekilerin beklentilerine uygun davranarak <em>'başkaları ne der, beni sevsinler/onaylasınlar'</em> kaygısıyla kurallara uyar.<br><br>• <strong>İyi Çocuk Eğilimi (Doğru Cevap ✔️):</strong> Sosyal onay ve beğenilme beklentisinin belirleyici olduğu 3. evredir.<br>• <strong>İtaat ve Ceza ❌:</strong> 1. evredir; cezadan korkma esastır.<br>• <strong>Saf Çıkarcı ❌:</strong> 2. evredir; kişisel çıkar ve karşılıklı alışveriş esastır.<br>• <strong>Kanun ve Düzen ❌:</strong> 4. evredir; toplumsal düzeni korumak için yasalara uyma esastır.<br>• <strong>Evrensel Ahlak İlkeleri ❌:</strong> 6. evredir; evrensel insan hakları ve vicdan esastır."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (İyi Çocuk Eğilimi (Kişiler Arası Uyum))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Kohlberg'in Geleneksel Düzey'deki 3. evresi olan <strong>İyi Çocuk Eğilimi (Kişiler Arası Uyum)</strong> evresinde birey; çevresindekilerin beklentilerine uygun davranarak <em>'başkaları ne der, beni sevsinler/onaylasınlar'</em> kaygısıyla kurallara uyar.<br><br>• <strong>İyi Çocuk Eğilimi (Doğru Cevap ✔️):</strong> Sosyal onay ve beğenilme beklentisinin belirleyici olduğu 3. evredir.<br>• <strong>İtaat ve Ceza ❌:</strong> 1. evredir; cezadan korkma esastır.<br>• <strong>Saf Çıkarcı ❌:</strong> 2. evredir; kişisel çıkar ve karşılıklı alışveriş esastır.<br>• <strong>Kanun ve Düzen ❌:</strong> 4. evredir; toplumsal düzeni korumak için yasalara uyma esastır.<br>• <strong>Evrensel Ahlak İlkeleri ❌:</strong> 6. evredir; evrensel insan hakları ve vicdan esastır."
   },
   {
     "id": "ekys_2021_q32",
@@ -27484,7 +27484,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Değer Analizi"
+        "text": "Doğrudan Öğretim"
       },
       {
         "key": "D",
@@ -27492,7 +27492,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Doğrudan Öğretim"
+        "text": "Değer Analizi"
       }
     ],
     "correctAnswer": "A",
@@ -27510,27 +27510,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Program içeriğinin öğrencinin ilgi ve ihtiyaçlarına göre önceden değil, süreç içinde öğrenciyle birlikte belirlenmesi"
-      },
-      {
-        "key": "B",
-        "text": "Konuların mantıksal bir sıra içinde uzmanlarca yapılandırılması"
-      },
-      {
-        "key": "C",
         "text": "Toplumsal sorunların çözülmesini merkeze alması"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Evrensel temel eserlerin incelenmesine dayanması"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Ölçme ve değerlendirmede mutlak başarıya odaklanması"
+      },
+      {
+        "key": "D",
+        "text": "Program içeriğinin öğrencinin ilgi ve ihtiyaçlarına göre önceden değil, süreç içinde öğrenciyle birlikte belirlenmesi"
+      },
+      {
+        "key": "E",
+        "text": "Konuların mantıksal bir sıra içinde uzmanlarca yapılandırılması"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Program içeriğinin öğrencinin ilgi ve ihtiyaçlarına göre önceden değil, süreç içinde öğrenciyle birlikte belirlenmesi)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Öğrenen / Çocuk ve Yaşantı Merkezli Tasarımlar:</strong> İlerlemecilik felsefesine dayanan öğrenen merkezli yaklaşımlarda (özellikle çocuk ve yaşantı merkezli tasarımlarda) bireyin ilgi, ihtiyaç ve gelişimsel özellikleri esastır. Yaşantı merkezli vurguda öğrencilerin ilgi ve ihtiyaçları önceden kestirilemeyeceği için <strong>program içeriği süreç içinde öğrencilerle etkileşim halinde belirlenir ve şekillendirilir</strong>.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>B ve E şıkları:</strong> Konuların uzmanlarca önceden katı biçimde yapılandırılması ve mutlak başarı odaklılık <em>Konu Merkezli (Esasici)</em> tasarımların özelliğidir.<br>• <strong>C şıkkı:</strong> Toplumsal sorunları merkeze almak <em>Sorun Merkezli (Yeniden Kurmacı)</em> tasarımların özelliğidir.<br>• <strong>D şıkkı:</strong> Evrensel klasik eserlerin (Büyük Kitaplar) incelenmesi <em>Daimicilik</em> felsefesinin özelliğidir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> <em>Çocuk Merkezli Tasarım</em>'da içerik öğrencinin gelişim özelliklerine göre önceden esnek biçimde çerçevelenebilirken, <em>Yaşantı Merkezli Tasarım</em>'da içerik tamamen <strong>süreç içinde</strong> öğrenciyle birlikte oluşturulur. EKYS'de her iki özellik de 'Öğrenen/Çocuk Merkezli' şemsiye kavramı altında sorgulanabilmektedir."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Program içeriğinin öğrencinin ilgi ve ihtiyaçlarına göre önceden değil, süreç içinde öğrenciyle birlikte belirlenmesi)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Öğrenen / Çocuk ve Yaşantı Merkezli Tasarımlar:</strong> İlerlemecilik felsefesine dayanan öğrenen merkezli yaklaşımlarda (özellikle çocuk ve yaşantı merkezli tasarımlarda) bireyin ilgi, ihtiyaç ve gelişimsel özellikleri esastır. Yaşantı merkezli vurguda öğrencilerin ilgi ve ihtiyaçları önceden kestirilemeyeceği için <strong>program içeriği süreç içinde öğrencilerle etkileşim halinde belirlenir ve şekillendirilir</strong>.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>B ve E şıkları:</strong> Konuların uzmanlarca önceden katı biçimde yapılandırılması ve mutlak başarı odaklılık <em>Konu Merkezli (Esasici)</em> tasarımların özelliğidir.<br>• <strong>A şıkkı:</strong> Toplumsal sorunları merkeze almak <em>Sorun Merkezli (Yeniden Kurmacı)</em> tasarımların özelliğidir.<br>• <strong>B şıkkı:</strong> Evrensel klasik eserlerin (Büyük Kitaplar) incelenmesi <em>Daimicilik</em> felsefesinin özelliğidir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> <em>Çocuk Merkezli Tasarım</em>'da içerik öğrencinin gelişim özelliklerine göre önceden esnek biçimde çerçevelenebilirken, <em>Yaşantı Merkezli Tasarım</em>'da içerik tamamen <strong>süreç içinde</strong> öğrenciyle birlikte oluşturulur. EKYS'de her iki özellik de 'Öğrenen/Çocuk Merkezli' şemsiye kavramı altında sorgulanabilmektedir."
   },
   {
     "id": "ekys_2021_q34",
@@ -27544,11 +27544,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Öğrenmeyi kolaylaştıran rehber ve yönlendirici olmak"
+        "text": "Sadece sonuç odaklı ölçme değerlendirme yapmak"
       },
       {
         "key": "B",
-        "text": "Bilgiyi doğrudan aktaran tek otorite olmak"
+        "text": "Öğrenmeyi kolaylaştıran rehber ve yönlendirici olmak"
       },
       {
         "key": "C",
@@ -27556,15 +27556,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Sadece sonuç odaklı ölçme değerlendirme yapmak"
+        "text": "Bilgiyi doğrudan aktaran tek otorite olmak"
       },
       {
         "key": "E",
         "text": "Ders kitabındaki içeriği harfiyen ezberletmek"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Öğrenmeyi kolaylaştıran rehber ve yönlendirici olmak)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Yapılandırmacı Yaklaşımda Öğretmen Rolü:</strong> Yapılandırmacı (konstrüktivist) eğitimde öğretmen her şeyi bilen ve hazır bilgiyi dikte eden tek otorite değildir. Öğretmen; zengin öğrenme ortamları tasarlayan, açık uçlu sorularla düşündüren, öğrencinin bilgiyi kendi zihninde inşa etmesine <strong>rehberlik eden, süreci kolaylaştıran (facilitator) ve öğrenciyle birlikte öğrenen bir yönlendirici (pusula)</strong> konumundadır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>B, C, D ve E şıkları:</strong> Bilginin doğrudan aktarımı, katı disiplin, sadece sonuç odaklı değerlendirme ve ders kitabını ezberletme <em>geleneksel (davranışçı/esasici)</em> öğretmen rolleridir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Yapılandırmacı öğretmenin 3 altın rolü: <strong>1) Öğrenmeyi kolaylaştırıcı rehber</strong>, <strong>2) Demokratik ortam düzenleyici</strong>, <strong>3) Süreç odaklı gözlemci ve öğrenme ortağı</strong>."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Öğrenmeyi kolaylaştıran rehber ve yönlendirici olmak)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Yapılandırmacı Yaklaşımda Öğretmen Rolü:</strong> Yapılandırmacı (konstrüktivist) eğitimde öğretmen her şeyi bilen ve hazır bilgiyi dikte eden tek otorite değildir. Öğretmen; zengin öğrenme ortamları tasarlayan, açık uçlu sorularla düşündüren, öğrencinin bilgiyi kendi zihninde inşa etmesine <strong>rehberlik eden, süreci kolaylaştıran (facilitator) ve öğrenciyle birlikte öğrenen bir yönlendirici (pusula)</strong> konumundadır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>B, C, D ve E şıkları:</strong> Bilginin doğrudan aktarımı, katı disiplin, sadece sonuç odaklı değerlendirme ve ders kitabını ezberletme <em>geleneksel (davranışçı/esasici)</em> öğretmen rolleridir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Yapılandırmacı öğretmenin 3 altın rolü: <strong>1) Öğrenmeyi kolaylaştırıcı rehber</strong>, <strong>2) Demokratik ortam düzenleyici</strong>, <strong>3) Süreç odaklı gözlemci ve öğrenme ortağı</strong>."
   },
   {
     "id": "ekys_2021_q35",
@@ -27578,7 +27578,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Yaratma (Sentez)"
+        "text": "Anlama"
       },
       {
         "key": "B",
@@ -27586,19 +27586,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Çözümleme (Analiz)"
+        "text": "Yaratma (Sentez)"
       },
       {
         "key": "D",
-        "text": "Uygulama"
+        "text": "Çözümleme (Analiz)"
       },
       {
         "key": "E",
-        "text": "Anlama"
+        "text": "Uygulama"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Yaratma (Sentez))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Yaratma (Eski Taksonomide: Sentez):</strong> Yenilenmiş Bloom Bilişsel Alan Taksonomisi'nin en üst (6.) basamağıdır. Öğrencinin öğrendiği kavram, ilke ve elemanları yeni bir örüntü içinde bir araya getirerek <strong>özgün, orijinal, yeni bir proje, model, çözüm veya ürün ortaya koyması</strong>dır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Değerlendirme (B):</strong> Ölçüte dayanarak eleştirme ve yargıya varma.<br>• <strong>Çözümleme / Analiz (C):</strong> Bütünü bileşenlerine ayırma ve parçalar arasındaki ilişkileri inceleme.<br>• <strong>Uygulama (D):</strong> Bilinen bir kural veya formülü yeni bir problemde kullanma.<br>• <strong>Anlama (E):</strong> Bilgiyi kendi ifadeleriyle açıklama ve yorumlama.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Soru kökünde <em>'özgün, orijinal, yeni bir ürün/proje/tasarım ortaya koyma, farklı parçaları birleştirip yeni bir bütün oluşturma'</em> ifadeleri varsa cevap kesinlikle <strong>Yaratma (Sentez)</strong> basamağıdır."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Yaratma (Sentez))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Yaratma (Eski Taksonomide: Sentez):</strong> Yenilenmiş Bloom Bilişsel Alan Taksonomisi'nin en üst (6.) basamağıdır. Öğrencinin öğrendiği kavram, ilke ve elemanları yeni bir örüntü içinde bir araya getirerek <strong>özgün, orijinal, yeni bir proje, model, çözüm veya ürün ortaya koyması</strong>dır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Değerlendirme (B):</strong> Ölçüte dayanarak eleştirme ve yargıya varma.<br>• <strong>Çözümleme / Analiz (D):</strong> Bütünü bileşenlerine ayırma ve parçalar arasındaki ilişkileri inceleme.<br>• <strong>Uygulama (E):</strong> Bilinen bir kural veya formülü yeni bir problemde kullanma.<br>• <strong>Anlama (A):</strong> Bilgiyi kendi ifadeleriyle açıklama ve yorumlama.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Soru kökünde <em>'özgün, orijinal, yeni bir ürün/proje/tasarım ortaya koyma, farklı parçaları birleştirip yeni bir bütün oluşturma'</em> ifadeleri varsa cevap kesinlikle <strong>Yaratma (Sentez)</strong> basamağıdır."
   },
   {
     "id": "ekys_2021_q36",
@@ -27620,7 +27620,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Kullanışlılık"
+        "text": "Ayırt Edicilik"
       },
       {
         "key": "D",
@@ -27628,11 +27628,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Ayırt Edicilik"
+        "text": "Kullanışlılık"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Geçerlik)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Geçerlik (Validity):</strong> Bir ölçme aracının geliştirilme amacına hizmet etme derecesidir; başka bir ifadeyle <strong>ölçmek istediği özelliği başka değişkenlerle karıştırmadan tam ve doğru ölçebilme</strong> niteliğidir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Güvenirlik (B):</strong> Ölçme sonuçlarının tesadüfi hatalardan arınık, kararlı ve tutarlı olmasıdır.<br>• <strong>Kullanışlılık (C):</strong> Aracın zaman, emek ve maliyet açısından pratik ve ekonomik olmasıdır.<br>• <strong>Objektiflik (D):</strong> Puanlamanın yanlılıktan uzak, nesnel olmasıdır.<br>• <strong>Ayırt Edicilik (E):</strong> Testin bilen öğrenci ile bilmeyen öğrenciyi birbirinden ayırma gücüdür.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Bu soru 2019, 2021 ve 2024 EKYS'de neredeyse birebir aynı kökle sorulmuştur! <em>'Başka özelliklerle karıştırmadan amaca uygun ölçme'</em> = <strong>Geçerlik</strong>."
+    "explanation": "Doğru Cevap: <strong>A</strong> (Geçerlik)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Geçerlik (Validity):</strong> Bir ölçme aracının geliştirilme amacına hizmet etme derecesidir; başka bir ifadeyle <strong>ölçmek istediği özelliği başka değişkenlerle karıştırmadan tam ve doğru ölçebilme</strong> niteliğidir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Güvenirlik (B):</strong> Ölçme sonuçlarının tesadüfi hatalardan arınık, kararlı ve tutarlı olmasıdır.<br>• <strong>Kullanışlılık (E):</strong> Aracın zaman, emek ve maliyet açısından pratik ve ekonomik olmasıdır.<br>• <strong>Objektiflik (D):</strong> Puanlamanın yanlılıktan uzak, nesnel olmasıdır.<br>• <strong>Ayırt Edicilik (C):</strong> Testin bilen öğrenci ile bilmeyen öğrenciyi birbirinden ayırma gücüdür.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Bu soru 2019, 2021 ve 2024 EKYS'de neredeyse birebir aynı kökle sorulmuştur! <em>'Başka özelliklerle karıştırmadan amaca uygun ölçme'</em> = <strong>Geçerlik</strong>."
   },
   {
     "id": "ekys_2021_q37",
@@ -27646,27 +27646,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Güvenirlik (Kararlılık / Tutarlılık)"
-      },
-      {
-        "key": "B",
-        "text": "Kapsam Geçerliği"
-      },
-      {
-        "key": "C",
         "text": "Yordama Geçerliği"
       },
       {
-        "key": "D",
+        "key": "B",
+        "text": "Görünüş Geçerliği"
+      },
+      {
+        "key": "C",
         "text": "Yapı Geçerliği"
       },
       {
+        "key": "D",
+        "text": "Kapsam Geçerliği"
+      },
+      {
         "key": "E",
-        "text": "Görünüş Geçerliği"
+        "text": "Güvenirlik (Kararlılık / Tutarlılık)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Güvenirlik (Kararlılık / Tutarlılık))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Güvenirlik ve Kararlılık (Test-Tekrar Test):</strong> Bir ölçme aracının aynı gruba <strong>farklı zamanlarda iki kez uygulandığında benzer/tutarlı sonuçlar vermesi</strong>, o aracın zamana karşı dirençli olduğunu yani <strong>Güvenirliğini (özellikle Kararlılık anlamındaki güvenirliğini)</strong> gösterir. Güvenirlik, ölçme sonuçlarının tesadüfi hatalardan arınıklık derecesidir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Kapsam Geçerliği (B):</strong> Soruların konu evrenini temsil etme gücüdür.<br>• <strong>Yordama Geçerliği (C):</strong> Gelecekteki performansı tahmin etme gücüdür.<br>• <strong>Yapı Geçerliği (D):</strong> Soyut psikolojik yapıyı ölçebilme gücüdür.<br>• <strong>Görünüş Geçerliği (E):</strong> Testin dış görünüşüyle ölçmek istediği alanı yansıtmasıdır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Güvenirliğin 3 temel boyutu:<br>1. <strong>Kararlılık:</strong> Farklı zamanlarda aynı sonucu vermesi (Test-Tekrar Test yöntemi).<br>2. <strong>Tutarlılık / İç Tutarlılık:</strong> Maddelerin birbiriyle uyumlu olması (KR-20, KR-21, Cronbach Alfa).<br>3. <strong>Duyarlılık:</strong> Ölçme biriminin küçük, soru sayısının fazla olması."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Güvenirlik (Kararlılık / Tutarlılık))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Güvenirlik ve Kararlılık (Test-Tekrar Test):</strong> Bir ölçme aracının aynı gruba <strong>farklı zamanlarda iki kez uygulandığında benzer/tutarlı sonuçlar vermesi</strong>, o aracın zamana karşı dirençli olduğunu yani <strong>Güvenirliğini (özellikle Kararlılık anlamındaki güvenirliğini)</strong> gösterir. Güvenirlik, ölçme sonuçlarının tesadüfi hatalardan arınıklık derecesidir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Kapsam Geçerliği (D):</strong> Soruların konu evrenini temsil etme gücüdür.<br>• <strong>Yordama Geçerliği (A):</strong> Gelecekteki performansı tahmin etme gücüdür.<br>• <strong>Yapı Geçerliği (C):</strong> Soyut psikolojik yapıyı ölçebilme gücüdür.<br>• <strong>Görünüş Geçerliği (B):</strong> Testin dış görünüşüyle ölçmek istediği alanı yansıtmasıdır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Güvenirliğin 3 temel boyutu:<br>1. <strong>Kararlılık:</strong> Farklı zamanlarda aynı sonucu vermesi (Test-Tekrar Test yöntemi).<br>2. <strong>Tutarlılık / İç Tutarlılık:</strong> Maddelerin birbiriyle uyumlu olması (KR-20, KR-21, Cronbach Alfa).<br>3. <strong>Duyarlılık:</strong> Ölçme biriminin küçük, soru sayısının fazla olması."
   },
   {
     "id": "ekys_2021_q38",
@@ -27680,11 +27680,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Probleme Dayalı Öğrenme (PDÖ)"
+        "text": "Tümdengelim Stratejisi"
       },
       {
         "key": "B",
-        "text": "Doğrudan Anlatım Yöntemi"
+        "text": "Probleme Dayalı Öğrenme (PDÖ)"
       },
       {
         "key": "C",
@@ -27692,15 +27692,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Tümdengelim Stratejisi"
+        "text": "Doğrudan Anlatım Yöntemi"
       },
       {
         "key": "E",
         "text": "Mikro Öğretim"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Probleme Dayalı Öğrenme (PDÖ))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Probleme Dayalı Öğrenme (PDÖ):</strong> John Dewey'nin ilerlemecilik anlayışına dayanan bu yaklaşımda, öğrenciler <strong>gerçek yaşamdan seçilmiş açık uçlu ve karmaşık problemlere</strong> bilimsel problem çözme basamaklarını (problemi tanımlama, hipotez kurma, veri toplama, hipotezi test etme, çözüme ulaşma) kullanarak iş birliği içinde çözüm üretirler.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Doğrudan Anlatım (B):</strong> Öğretmenin konuyu monolog şeklinde aktardığı geleneksel yöntemdir.<br>• <strong>Programlı Öğretim (C):</strong> İçeriğin küçük adımlara bölünerek bireysel hızda ilerlenmesidir.<br>• <strong>Tümdengelim Stratejisi (D):</strong> Genel ilke ve kurallardan özel örneklere doğru akıl yürütmedir (Sunuş yolu).<br>• <strong>Mikro Öğretim (E):</strong> Öğretmen adaylarının 5-20 dakikalık ders anlatımlarının kameraya kaydedilip izlenerek değerlendirildiği ”küçültülmüş öğretim” tekniğidir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> <em>'Gerçek yaşam problemi + Bilimsel yöntem basamakları (John Dewey) + Küçük grup araştırması'</em> = <strong>Probleme Dayalı Öğrenme (PDÖ)</strong>."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Probleme Dayalı Öğrenme (PDÖ))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Probleme Dayalı Öğrenme (PDÖ):</strong> John Dewey'nin ilerlemecilik anlayışına dayanan bu yaklaşımda, öğrenciler <strong>gerçek yaşamdan seçilmiş açık uçlu ve karmaşık problemlere</strong> bilimsel problem çözme basamaklarını (problemi tanımlama, hipotez kurma, veri toplama, hipotezi test etme, çözüme ulaşma) kullanarak iş birliği içinde çözüm üretirler.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Doğrudan Anlatım (D):</strong> Öğretmenin konuyu monolog şeklinde aktardığı geleneksel yöntemdir.<br>• <strong>Programlı Öğretim (C):</strong> İçeriğin küçük adımlara bölünerek bireysel hızda ilerlenmesidir.<br>• <strong>Tümdengelim Stratejisi (A):</strong> Genel ilke ve kurallardan özel örneklere doğru akıl yürütmedir (Sunuş yolu).<br>• <strong>Mikro Öğretim (E):</strong> Öğretmen adaylarının 5-20 dakikalık ders anlatımlarının kameraya kaydedilip izlenerek değerlendirildiği ”küçültülmüş öğretim” tekniğidir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> <em>'Gerçek yaşam problemi + Bilimsel yöntem basamakları (John Dewey) + Küçük grup araştırması'</em> = <strong>Probleme Dayalı Öğrenme (PDÖ)</strong>."
   },
   {
     "id": "ekys_2021_q39",
@@ -27714,7 +27714,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Gelişimsel / Çağdaş Rehberlik Anlayışı"
+        "text": "Klinik Model"
       },
       {
         "key": "B",
@@ -27722,19 +27722,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Çare Bulucu Model"
+        "text": "Gelişimsel / Çağdaş Rehberlik Anlayışı"
       },
       {
         "key": "D",
-        "text": "Yalnızca Uyum Sağlayıcı Model"
+        "text": "Çare Bulucu Model"
       },
       {
         "key": "E",
-        "text": "Klinik Model"
+        "text": "Yalnızca Uyum Sağlayıcı Model"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Gelişimsel / Çağdaş Rehberlik Anlayışı)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Gelişimsel / Çağdaş Rehberlik Anlayışı:</strong> Rehberlik ve psikolojik danışma hizmetlerinde <strong>'tüm öğrencilere açık olma, süreklilik, özerklik ve gönüllülük'</strong> ilkeleri çağdaş gelişimsel rehberlik yaklaşımının temel yapı taşlarıdır. Hiçbir öğrenciye zorla psikolojik danışma yapılamaz ve rehberlik yalnızca sorunlu öğrencilere değil, okuldaki bütün öğrencilere yöneliktir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Geleneksel / Kriz Odaklı (B), Çare Bulucu (C), Uyum Sağlayıcı (D) ve Klinik Model (E):</strong> Sadece sorun ortaya çıktığında müdahale eden, patoloji veya problem odaklı geleneksel yaklaşımlardır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Rehberliğin değişmez evrensel ilkeleri: <strong>Gizlilik</strong>, <strong>Gönüllülük</strong>, <strong>Süreklilik</strong>, <strong>Özerklik</strong>, <strong>Bireye ve Bireysel Farklılıklara Saygı</strong> ve <strong>Tüm Öğrencilere Açık Olma</strong>."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Gelişimsel / Çağdaş Rehberlik Anlayışı)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Gelişimsel / Çağdaş Rehberlik Anlayışı:</strong> Rehberlik ve psikolojik danışma hizmetlerinde <strong>'tüm öğrencilere açık olma, süreklilik, özerklik ve gönüllülük'</strong> ilkeleri çağdaş gelişimsel rehberlik yaklaşımının temel yapı taşlarıdır. Hiçbir öğrenciye zorla psikolojik danışma yapılamaz ve rehberlik yalnızca sorunlu öğrencilere değil, okuldaki bütün öğrencilere yöneliktir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Geleneksel / Kriz Odaklı (B), Çare Bulucu (D), Uyum Sağlayıcı (E) ve Klinik Model (A):</strong> Sadece sorun ortaya çıktığında müdahale eden, patoloji veya problem odaklı geleneksel yaklaşımlardır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Rehberliğin değişmez evrensel ilkeleri: <strong>Gizlilik</strong>, <strong>Gönüllülük</strong>, <strong>Süreklilik</strong>, <strong>Özerklik</strong>, <strong>Bireye ve Bireysel Farklılıklara Saygı</strong> ve <strong>Tüm Öğrencilere Açık Olma</strong>."
   },
   {
     "id": "ekys_2021_q40",
@@ -27756,7 +27756,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Öğrenciyi dersten çıkarma"
+        "text": "Veliyi derhal okula çağırma"
       },
       {
         "key": "D",
@@ -27764,7 +27764,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Veliyi derhal okula çağırma"
+        "text": "Öğrenciyi dersten çıkarma"
       }
     ],
     "correctAnswer": "A",
@@ -27782,15 +27782,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Planlama - Örgütleme - Yöneltme (Emir-Komuta) - Koordinasyon - Denetim"
+        "text": "Karar Verme - İletişim - Etkileme - Değerlendirme"
       },
       {
         "key": "B",
-        "text": "Planlama - Bütçeleme - Denetim - Değerlendirme"
+        "text": "Planlama - Örgütleme - Yöneltme (Emir-Komuta) - Koordinasyon - Denetim"
       },
       {
         "key": "C",
-        "text": "Karar Verme - İletişim - Etkileme - Değerlendirme"
+        "text": "Hedef Belirleme - Görev Dağılımı - Ödüllendirme"
       },
       {
         "key": "D",
@@ -27798,11 +27798,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Hedef Belirleme - Görev Dağılımı - Ödüllendirme"
+        "text": "Planlama - Bütçeleme - Denetim - Değerlendirme"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Planlama - Örgütleme - Yöneltme (Emir-Komuta) - Koordinasyon - Denetim)"
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Planlama - Örgütleme - Yöneltme (Emir-Komuta) - Koordinasyon - Denetim)"
   },
   {
     "id": "ekys_2021_q42",
@@ -27816,27 +27816,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Görevlerin yasal-rasyonel kurallara ve hiyerarşik yapıya bağlanması"
+        "text": "Kuralların esnek ve durumsal olması"
       },
       {
         "key": "B",
-        "text": "Kişisel ilişkilerin ve inisiyatifin öne çıkması"
-      },
-      {
-        "key": "C",
         "text": "Çalışanların duygusal bağlarına göre terfi etmesi"
       },
       {
+        "key": "C",
+        "text": "Kişisel ilişkilerin ve inisiyatifin öne çıkması"
+      },
+      {
         "key": "D",
-        "text": "Kuralların esnek ve durumsal olması"
+        "text": "Görevlerin yasal-rasyonel kurallara ve hiyerarşik yapıya bağlanması"
       },
       {
         "key": "E",
         "text": "Yetki devrinin tamamen sınırlandırılması"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Görevlerin yasal-rasyonel kurallara ve hiyerarşik yapıya bağlanması)"
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Görevlerin yasal-rasyonel kurallara ve hiyerarşik yapıya bağlanması)"
   },
   {
     "id": "ekys_2021_q43",
@@ -27850,27 +27850,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Y Kuramı"
+        "text": "Durumsallık Kuramı"
       },
       {
         "key": "B",
-        "text": "X Kuramı"
+        "text": "Y Kuramı"
       },
       {
         "key": "C",
-        "text": "Z Kuramı"
+        "text": "X Kuramı"
       },
       {
         "key": "D",
-        "text": "Sistem Kuramı"
+        "text": "Z Kuramı"
       },
       {
         "key": "E",
-        "text": "Durumsallık Kuramı"
+        "text": "Sistem Kuramı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Y Kuramı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Douglas McGregor'un <strong>Y Kuramı</strong> insan doğasına iyimser yaklaşır: İnsan için çalışmak oyun veya dinlenme kadar doğaldır; uygun koşullarda sorumluluk almaktan kaçmaz, aksine sorumluluk arar ve yaratıcıdır.<br><br>• <strong>Y Kuramı (Doğru Cevap ✔️):</strong> Öz-denetim ve içsel motivasyona güvenen kuramdır.<br>• <strong>X Kuramı ❌:</strong> İnsanın doğuştan tembel olduğunu, işten kaçtığını ve sıkı denetim/ceza gerektiğini savunur.<br>• <strong>Z Kuramı ❌:</strong> William Ouchi'nin Japon yönetim modelidir (ömür boyu istihdam, ortak karar).<br>• <strong>Sistem / Durumsallık Kuramı ❌:</strong> Örgütü çevreyle ilişkisi veya koşullara göre değişen yönetim tarzı üzerinden ele alır."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Y Kuramı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Douglas McGregor'un <strong>Y Kuramı</strong> insan doğasına iyimser yaklaşır: İnsan için çalışmak oyun veya dinlenme kadar doğaldır; uygun koşullarda sorumluluk almaktan kaçmaz, aksine sorumluluk arar ve yaratıcıdır.<br><br>• <strong>Y Kuramı (Doğru Cevap ✔️):</strong> Öz-denetim ve içsel motivasyona güvenen kuramdır.<br>• <strong>X Kuramı ❌:</strong> İnsanın doğuştan tembel olduğunu, işten kaçtığını ve sıkı denetim/ceza gerektiğini savunur.<br>• <strong>Z Kuramı ❌:</strong> William Ouchi'nin Japon yönetim modelidir (ömür boyu istihdam, ortak karar).<br>• <strong>Sistem / Durumsallık Kuramı ❌:</strong> Örgütü çevreyle ilişkisi veya koşullara göre değişen yönetim tarzı üzerinden ele alır."
   },
   {
     "id": "ekys_2021_q44",
@@ -27892,15 +27892,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Otoriter / Görev Liderliği (9,1)"
-      },
-      {
-        "key": "D",
         "text": "Fakirleşmiş / Cılız Liderlik (1,1)"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Orta Yol Liderliği (5,5)"
+      },
+      {
+        "key": "E",
+        "text": "Otoriter / Görev Liderliği (9,1)"
       }
     ],
     "correctAnswer": "A",
@@ -27918,27 +27918,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Dönüşümcü (Transformasyonel) Liderlik"
-      },
-      {
-        "key": "B",
-        "text": "Etkileşimci (İşlemci) Liderlik"
-      },
-      {
-        "key": "C",
         "text": "Otokratik Liderlik"
       },
       {
-        "key": "D",
+        "key": "B",
+        "text": "Geleneksel Liderlik"
+      },
+      {
+        "key": "C",
         "text": "Serbest Bırakıcı (Laissez-Faire) Liderlik"
       },
       {
+        "key": "D",
+        "text": "Etkileşimci (İşlemci) Liderlik"
+      },
+      {
         "key": "E",
-        "text": "Geleneksel Liderlik"
+        "text": "Dönüşümcü (Transformasyonel) Liderlik"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Dönüşümcü (Transformasyonel) Liderlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br><strong>Dönüşümcü (Transformasyonel) Liderlik</strong>; çalışanlara ilham vererek, ortak vizyon oluşturarak, entelektüel uyarım sağlayarak ve bireysel gelişimlerini destekleyerek kurumu daha üst bir düzeye taşır.<br><br>• <strong>Dönüşümcü Liderlik (Doğru Cevap ✔️):</strong> Vizyon, ilham ve kurumsal dönüşüm odaklıdır.<br>• <strong>Etkileşimci (İşlemci) Liderlik ❌:</strong> Ödül-ceza ve görev takasıyla mevcut düzeni korur.<br>• <strong>Otokratik / Serbest Bırakıcı / Geleneksel Liderlik ❌:</strong> Baskıcı kontrol, ilgisizlik veya statükoculuk sergiler."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Dönüşümcü (Transformasyonel) Liderlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br><strong>Dönüşümcü (Transformasyonel) Liderlik</strong>; çalışanlara ilham vererek, ortak vizyon oluşturarak, entelektüel uyarım sağlayarak ve bireysel gelişimlerini destekleyerek kurumu daha üst bir düzeye taşır.<br><br>• <strong>Dönüşümcü Liderlik (Doğru Cevap ✔️):</strong> Vizyon, ilham ve kurumsal dönüşüm odaklıdır.<br>• <strong>Etkileşimci (İşlemci) Liderlik ❌:</strong> Ödül-ceza ve görev takasıyla mevcut düzeni korur.<br>• <strong>Otokratik / Serbest Bırakıcı / Geleneksel Liderlik ❌:</strong> Baskıcı kontrol, ilgisizlik veya statükoculuk sergiler."
   },
   {
     "id": "ekys_2021_q46",
@@ -27952,11 +27952,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Dağıtılmış (Paylaşılan) Liderlik"
+        "text": "Kültürel Liderlik"
       },
       {
         "key": "B",
-        "text": "Karizmatik Liderlik"
+        "text": "Dağıtılmış (Paylaşılan) Liderlik"
       },
       {
         "key": "C",
@@ -27964,15 +27964,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Kültürel Liderlik"
+        "text": "Karizmatik Liderlik"
       },
       {
         "key": "E",
         "text": "Öğretimsel Liderlik"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Dağıtılmış (Paylaşılan) Liderlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br><strong>Dağıtılmış (Paylaşılan / Dağıtımcı) Liderlik</strong> yaklaşımında liderlik tek bir yöneticinin makamına hapsedilmez; okul içindeki öğretmenler, zümreler ve diğer paydaşlar uzmanlık alanlarına göre liderlik sorumluluğu paylaşırlar.<br><br>• <strong>Dağıtılmış (Paylaşılan) Liderlik (Doğru Cevap ✔️):</strong> Kolektif ve katılımcı liderlik anlayışıdır.<br>• <strong>Karizmatik / Hizmetkâr / Kültürel / Öğretimsel Liderlik ❌:</strong> Liderin kişisel özelliklerine, hizmet odağına, kültüre veya öğretime odaklanan farklı yaklaşımlardır."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Dağıtılmış (Paylaşılan) Liderlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br><strong>Dağıtılmış (Paylaşılan / Dağıtımcı) Liderlik</strong> yaklaşımında liderlik tek bir yöneticinin makamına hapsedilmez; okul içindeki öğretmenler, zümreler ve diğer paydaşlar uzmanlık alanlarına göre liderlik sorumluluğu paylaşırlar.<br><br>• <strong>Dağıtılmış (Paylaşılan) Liderlik (Doğru Cevap ✔️):</strong> Kolektif ve katılımcı liderlik anlayışıdır.<br>• <strong>Karizmatik / Hizmetkâr / Kültürel / Öğretimsel Liderlik ❌:</strong> Liderin kişisel özelliklerine, hizmet odağına, kültüre veya öğretime odaklanan farklı yaklaşımlardır."
   },
   {
     "id": "ekys_2021_q47",
@@ -27986,7 +27986,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Görünür Ögeler ve Yapay Olgular (Artifaktlar)"
+        "text": "Yazılı Olmayan Kurallar"
       },
       {
         "key": "B",
@@ -28002,11 +28002,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Yazılı Olmayan Kurallar"
+        "text": "Görünür Ögeler ve Yapay Olgular (Artifaktlar)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Görünür Ögeler ve Yapay Olgular (Artifaktlar))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Edgar Schein'ın Örgüt Kültürü Modeli'nde en dışta yer alan ve dışarıdan gözlemlenebilen törenler, semboller, sloganlar, kıyafetler ve fiziksel mekân düzenlemeleri <strong>Görünür Ögeler ve Yapay Olgular (Artifaktlar)</strong> düzeyini oluşturur.<br><br>• <strong>Görünür Ögeler ve Yapay Olgular (Artifaktlar) (Doğru Cevap ✔️):</strong> Kültürün somut, fiziksel ve gözlemlenebilir katmanıdır.<br>• <strong>Temel Sayıltılar (Varsayımlar) ❌:</strong> En derinde yer alan, bilinçdışı ve sorgulanmayan inançlardır.<br>• <strong>Benimsenen Değerler ❌:</strong> Orta katmanda yer alan yazılı hedefler, ilkeler ve normlardır.<br>• <strong>Kişisel İnançlar / Yazılı Olmayan Kurallar ❌:</strong> Schein'ın 3 temel kültür katmanının resmî adlandırması değildir."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Görünür Ögeler ve Yapay Olgular (Artifaktlar))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Edgar Schein'ın Örgüt Kültürü Modeli'nde en dışta yer alan ve dışarıdan gözlemlenebilen törenler, semboller, sloganlar, kıyafetler ve fiziksel mekân düzenlemeleri <strong>Görünür Ögeler ve Yapay Olgular (Artifaktlar)</strong> düzeyini oluşturur.<br><br>• <strong>Görünür Ögeler ve Yapay Olgular (Artifaktlar) (Doğru Cevap ✔️):</strong> Kültürün somut, fiziksel ve gözlemlenebilir katmanıdır.<br>• <strong>Temel Sayıltılar (Varsayımlar) ❌:</strong> En derinde yer alan, bilinçdışı ve sorgulanmayan inançlardır.<br>• <strong>Benimsenen Değerler ❌:</strong> Orta katmanda yer alan yazılı hedefler, ilkeler ve normlardır.<br>• <strong>Kişisel İnançlar / Yazılı Olmayan Kurallar ❌:</strong> Schein'ın 3 temel kültür katmanının resmî adlandırması değildir."
   },
   {
     "id": "ekys_2021_q48",
@@ -28020,27 +28020,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Açık İklim"
-      },
-      {
-        "key": "B",
         "text": "Kapalı İklim"
       },
       {
-        "key": "C",
-        "text": "Özerk İklim"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "Babacan İklim"
       },
       {
-        "key": "E",
+        "key": "C",
+        "text": "Açık İklim"
+      },
+      {
+        "key": "D",
         "text": "İdareci İklim"
+      },
+      {
+        "key": "E",
+        "text": "Özerk İklim"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Açık İklim)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Halpin ve Croft'un Okul İklimi sınıflandırmasında en olumlu ve sağlıklı iklim <strong>Açık İklim</strong>dir; müdür yüksek anlayış ve destek sunar, öğretmenler arasında güven ve iş birliği yüksektir.<br><br>• <strong>Açık İklim (Doğru Cevap ✔️):</strong> Yüksek moral, samimiyet ve güvenin hâkim olduğu en ideal okul iklimidir.<br>• <strong>Kapalı İklim ❌:</strong> Güven ve moralin en düşük olduğu iklimdir.<br>• <strong>Özerk İklim ❌:</strong> Öğretmen özerkliği yüksek ama müdür desteği düşüktür.<br>• <strong>Babacan İklim ❌:</strong> Müdür aşırı kontrolcü ve korumacıdır.<br>• <strong>İdareci İklim ❌:</strong> Halpin ve Croft'un 6'lı modelindeki standart isimlerden biri değildir (Kontrollü ve Samimi iklimler vardır)."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Açık İklim)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Halpin ve Croft'un Okul İklimi sınıflandırmasında en olumlu ve sağlıklı iklim <strong>Açık İklim</strong>dir; müdür yüksek anlayış ve destek sunar, öğretmenler arasında güven ve iş birliği yüksektir.<br><br>• <strong>Açık İklim (Doğru Cevap ✔️):</strong> Yüksek moral, samimiyet ve güvenin hâkim olduğu en ideal okul iklimidir.<br>• <strong>Kapalı İklim ❌:</strong> Güven ve moralin en düşük olduğu iklimdir.<br>• <strong>Özerk İklim ❌:</strong> Öğretmen özerkliği yüksek ama müdür desteği düşüktür.<br>• <strong>Babacan İklim ❌:</strong> Müdür aşırı kontrolcü ve korumacıdır.<br>• <strong>İdareci İklim ❌:</strong> Halpin ve Croft'un 6'lı modelindeki standart isimlerden biri değildir (Kontrollü ve Samimi iklimler vardır)."
   },
   {
     "id": "ekys_2021_q49",
@@ -28054,27 +28054,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Öğretmene mesleki rehberlik ve koçluk yapmak"
-      },
-      {
-        "key": "B",
-        "text": "Yalnızca mevzuat eksikliklerini ve hataları aramak"
-      },
-      {
-        "key": "C",
         "text": "Sert yaptırımlarla disiplini sağlamak"
       },
       {
-        "key": "D",
+        "key": "B",
+        "text": "Öğretmenin yöntemini zorla değiştirmek"
+      },
+      {
+        "key": "C",
         "text": "Sınıfı teftiş edip sadece not vermek"
       },
       {
+        "key": "D",
+        "text": "Öğretmene mesleki rehberlik ve koçluk yapmak"
+      },
+      {
         "key": "E",
-        "text": "Öğretmenin yöntemini zorla değiştirmek"
+        "text": "Yalnızca mevzuat eksikliklerini ve hataları aramak"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Öğretmene mesleki rehberlik ve koçluk yapmak)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Geleneksel teftiş anlayışı hata ve eksik aramaya dayanırken; <strong>çağdaş denetim anlayışı</strong> öğretmeni geliştirmeyi, ona <strong>mesleki rehberlik ve koçluk yapmayı</strong> ve öğretim kalitesini iş birliğiyle artırmayı amaçlar.<br><br>• <strong>Öğretmene mesleki rehberlik ve koçluk yapmak (Doğru Cevap ✔️):</strong> Gelişim ve destek odaklı çağdaş denetim rolüdür.<br>• <strong>Mevzuat eksiği/hata aramak, sert yaptırım uygulamak, not vermek, yöntemi zorla değiştirmek ❌:</strong> Geleneksel/teftişçi denetim anlayışının özellikleridir."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Öğretmene mesleki rehberlik ve koçluk yapmak)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Geleneksel teftiş anlayışı hata ve eksik aramaya dayanırken; <strong>çağdaş denetim anlayışı</strong> öğretmeni geliştirmeyi, ona <strong>mesleki rehberlik ve koçluk yapmayı</strong> ve öğretim kalitesini iş birliğiyle artırmayı amaçlar.<br><br>• <strong>Öğretmene mesleki rehberlik ve koçluk yapmak (Doğru Cevap ✔️):</strong> Gelişim ve destek odaklı çağdaş denetim rolüdür.<br>• <strong>Mevzuat eksiği/hata aramak, sert yaptırım uygulamak, not vermek, yöntemi zorla değiştirmek ❌:</strong> Geleneksel/teftişçi denetim anlayışının özellikleridir."
   },
   {
     "id": "ekys_2021_q50",
@@ -28088,27 +28088,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Klinik Denetim"
+        "text": "Bilimsel Denetim"
       },
       {
         "key": "B",
-        "text": "Geleneksel Denetim"
-      },
-      {
-        "key": "C",
         "text": "İdari Denetim"
       },
       {
+        "key": "C",
+        "text": "Klinik Denetim"
+      },
+      {
         "key": "D",
-        "text": "Bilimsel Denetim"
+        "text": "Geleneksel Denetim"
       },
       {
         "key": "E",
         "text": "Mali Denetim"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Klinik Denetim)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br><strong>Klinik Denetim</strong> (Cogan & Goldhammer), denetmen ile öğretmenin yüz yüze ve eşit ortak olarak çalıştığı; ders öncesi planlama toplantısı, sınıf içi gözlem, verilerin analizi ve gözlem sonrası yapıcı geri bildirim toplantısı aşamalarından oluşan çağdaş modeldir.<br><br>• <strong>Klinik Denetim (Doğru Cevap ✔️):</strong> Doğrudan sınıf içi öğretimi geliştirmeye dönük yüz yüze döngüsel denetim modelidir.<br>• <strong>Geleneksel / İdari / Bilimsel / Mali Denetim ❌:</strong> Yüz yüze öğretimsel koçluk ve planlama-gözlem-geri bildirim döngüsünü esas almaz."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Klinik Denetim)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br><strong>Klinik Denetim</strong> (Cogan & Goldhammer), denetmen ile öğretmenin yüz yüze ve eşit ortak olarak çalıştığı; ders öncesi planlama toplantısı, sınıf içi gözlem, verilerin analizi ve gözlem sonrası yapıcı geri bildirim toplantısı aşamalarından oluşan çağdaş modeldir.<br><br>• <strong>Klinik Denetim (Doğru Cevap ✔️):</strong> Doğrudan sınıf içi öğretimi geliştirmeye dönük yüz yüze döngüsel denetim modelidir.<br>• <strong>Geleneksel / İdari / Bilimsel / Mali Denetim ❌:</strong> Yüz yüze öğretimsel koçluk ve planlama-gözlem-geri bildirim döngüsünü esas almaz."
   },
   {
     "id": "ekys_2021_q51",
@@ -28122,27 +28122,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "İş Birliği / Problem Çözme"
-      },
-      {
-        "key": "B",
-        "text": "Kaçınma"
-      },
-      {
-        "key": "C",
         "text": "Uyum Sağlama / Ödün Verme"
       },
       {
+        "key": "B",
+        "text": "İş Birliği / Problem Çözme"
+      },
+      {
+        "key": "C",
+        "text": "Uzlaşma"
+      },
+      {
         "key": "D",
-        "text": "Hükmetme / Zorlama"
+        "text": "Kaçınma"
       },
       {
         "key": "E",
-        "text": "Uzlaşma"
+        "text": "Hükmetme / Zorlama"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (İş Birliği / Problem Çözme)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Örgütsel çatışma yönetiminde hem kendi çıkarına hem de karşı tarafın çıkarına en yüksek düzeyde önem vererek iki tarafın da tatmin olduğu <strong>kazan-kazan (win-win)</strong> sonucunu üreten strateji <strong>İş Birliği / Problem Çözme (Tümleştirme)</strong>dir.<br><br>• <strong>İş Birliği / Problem Çözme (Doğru Cevap ✔️):</strong> Tarafların ödün vermeden ortak, yaratıcı çözüm ürettiği stratejidir.<br>• <strong>Kaçınma ❌:</strong> Kaybet-kaybet; çatışmadan uzak durulur.<br>• <strong>Uyum Sağlama / Ödün Verme ❌:</strong> Kaybet-kazan; bir taraf tamamen karşı tarafa uyar.<br>• <strong>Hükmetme / Zorlama ❌:</strong> Kazan-kaybet; güç kullanılarak tek taraf kazanır.<br>• <strong>Uzlaşma ❌:</strong> İki taraf da kısmen taviz vererek orta noktada buluşur."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (İş Birliği / Problem Çözme)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Örgütsel çatışma yönetiminde hem kendi çıkarına hem de karşı tarafın çıkarına en yüksek düzeyde önem vererek iki tarafın da tatmin olduğu <strong>kazan-kazan (win-win)</strong> sonucunu üreten strateji <strong>İş Birliği / Problem Çözme (Tümleştirme)</strong>dir.<br><br>• <strong>İş Birliği / Problem Çözme (Doğru Cevap ✔️):</strong> Tarafların ödün vermeden ortak, yaratıcı çözüm ürettiği stratejidir.<br>• <strong>Kaçınma ❌:</strong> Kaybet-kaybet; çatışmadan uzak durulur.<br>• <strong>Uyum Sağlama / Ödün Verme ❌:</strong> Kaybet-kazan; bir taraf tamamen karşı tarafa uyar.<br>• <strong>Hükmetme / Zorlama ❌:</strong> Kazan-kaybet; güç kullanılarak tek taraf kazanır.<br>• <strong>Uzlaşma ❌:</strong> İki taraf da kısmen taviz vererek orta noktada buluşur."
   },
   {
     "id": "ekys_2021_q52",
@@ -28156,27 +28156,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Vizyon"
-      },
-      {
-        "key": "B",
         "text": "Misyon"
       },
       {
-        "key": "C",
-        "text": "Stratejik Amaç"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "Faaliyet"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "SWOT Analizi"
+      },
+      {
+        "key": "D",
+        "text": "Vizyon"
+      },
+      {
+        "key": "E",
+        "text": "Stratejik Amaç"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Vizyon)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Stratejik planlamada kurumun gelecekte ulaşmak istediği ideal noktayı, uzun vadeli hayalini ve <em>'Gelecekte ne olmak istiyoruz?'</em> sorusunun cevabını ifade eden temel öge <strong>Vizyon (Uzakgörüş)</strong>dür.<br><br>• <strong>Vizyon (Doğru Cevap ✔️):</strong> Kurumun geleceğe dönük iddialı ve ilham verici hedef resmidir.<br>• <strong>Misyon ❌:</strong> Kurumun bugünkü varlık nedenini ('Biz kimiz, ne yapıyoruz?') açıklar.<br>• <strong>Stratejik Amaç / Faaliyet ❌:</strong> Vizyona ulaşmak için belirlenen orta vadeli amaçlar ve somut iş adımlarıdır.<br>• <strong>SWOT Analizi ❌:</strong> Mevcut durumdaki güçlü/zayıf yönler ile fırsat/tehditleri belirleyen analiz tekniğidir."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Vizyon)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Stratejik planlamada kurumun gelecekte ulaşmak istediği ideal noktayı, uzun vadeli hayalini ve <em>'Gelecekte ne olmak istiyoruz?'</em> sorusunun cevabını ifade eden temel öge <strong>Vizyon (Uzakgörüş)</strong>dür.<br><br>• <strong>Vizyon (Doğru Cevap ✔️):</strong> Kurumun geleceğe dönük iddialı ve ilham verici hedef resmidir.<br>• <strong>Misyon ❌:</strong> Kurumun bugünkü varlık nedenini ('Biz kimiz, ne yapıyoruz?') açıklar.<br>• <strong>Stratejik Amaç / Faaliyet ❌:</strong> Vizyona ulaşmak için belirlenen orta vadeli amaçlar ve somut iş adımlarıdır.<br>• <strong>SWOT Analizi ❌:</strong> Mevcut durumdaki güçlü/zayıf yönler ile fırsat/tehditleri belirleyen analiz tekniğidir."
   },
   {
     "id": "ekys_2021_q53",
@@ -28190,27 +28190,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Önleyici Yaklaşım (Proaktif Kalite Güvencesi)"
-      },
-      {
-        "key": "B",
-        "text": "Düzeltici Yaklaşım"
-      },
-      {
-        "key": "C",
         "text": "Reaktif Denetim"
       },
       {
-        "key": "D",
+        "key": "B",
+        "text": "Numune Testi"
+      },
+      {
+        "key": "C",
         "text": "Sonuç Kontrolü"
       },
       {
+        "key": "D",
+        "text": "Düzeltici Yaklaşım"
+      },
+      {
         "key": "E",
-        "text": "Numune Testi"
+        "text": "Önleyici Yaklaşım (Proaktif Kalite Güvencesi)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Önleyici Yaklaşım (Proaktif Kalite Güvencesi))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Toplam Kalite Yönetimi (TKY) hataları oluştuktan sonra ayıklamak yerine, süreci baştan doğru tasarlayarak <strong>hataları henüz oluşmadan önlemeyi</strong> hedefler; buna <strong>Önleyici Yaklaşım (Proaktif Kalite Güvencesi)</strong> denir.<br><br>• <strong>Önleyici Yaklaşım (Proaktif Kalite Güvencesi) (Doğru Cevap ✔️):</strong> 'İlk seferde doğru yap' ve sıfır hata felsefesine dayanır.<br>• <strong>Düzeltici Yaklaşım / Reaktif Denetim / Sonuç Kontrolü / Numune Testi ❌:</strong> Hata gerçekleştikten sonra müdahale eden geleneksel/tepkisel yaklaşımlardır."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Önleyici Yaklaşım (Proaktif Kalite Güvencesi))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Toplam Kalite Yönetimi (TKY) hataları oluştuktan sonra ayıklamak yerine, süreci baştan doğru tasarlayarak <strong>hataları henüz oluşmadan önlemeyi</strong> hedefler; buna <strong>Önleyici Yaklaşım (Proaktif Kalite Güvencesi)</strong> denir.<br><br>• <strong>Önleyici Yaklaşım (Proaktif Kalite Güvencesi) (Doğru Cevap ✔️):</strong> 'İlk seferde doğru yap' ve sıfır hata felsefesine dayanır.<br>• <strong>Düzeltici Yaklaşım / Reaktif Denetim / Sonuç Kontrolü / Numune Testi ❌:</strong> Hata gerçekleştikten sonra müdahale eden geleneksel/tepkisel yaklaşımlardır."
   },
   {
     "id": "ekys_2021_q54",
@@ -28224,27 +28224,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Örgütsel Vatandaşlık Davranışı (ÖVD)"
+        "text": "Örgütsel Sinizm"
       },
       {
         "key": "B",
-        "text": "Örgütsel Bağlılık"
-      },
-      {
-        "key": "C",
         "text": "Örgütsel Adalet"
       },
       {
+        "key": "C",
+        "text": "Örgütsel Vatandaşlık Davranışı (ÖVD)"
+      },
+      {
         "key": "D",
-        "text": "Örgütsel Sinizm"
+        "text": "Örgütsel Bağlılık"
       },
       {
         "key": "E",
         "text": "Örgütsel Özdeşleşme"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Örgütsel Vatandaşlık Davranışı (ÖVD))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Çalışanların resmî görev tanımlarında yer almayan, doğrudan ödül sistemine bağlı olmayan ancak gönüllülük esasıyla kuruma ve meslektaşlarına katkı sağlayan ekstra rol davranışlarına <strong>Örgütsel Vatandaşlık Davranışı (ÖVD)</strong> denir.<br><br>• <strong>Örgütsel Vatandaşlık Davranışı (ÖVD) (Doğru Cevap ✔️):</strong> Diğerkâmlık, vicdanlılık ve gönüllü katkı gibi davranışları kapsar.<br>• <strong>Örgütsel Bağlılık / Özdeşleşme ❌:</strong> Kuruma duyulan psikolojik aidiyeti ifade eder; doğrudan ekstra rol davranışını tanımlamaz.<br>• <strong>Örgütsel Adalet ❌:</strong> Kaynakların ve süreçlerin hakkaniyetli algılanmasıdır.<br>• <strong>Örgütsel Sinizm ❌:</strong> Kuruma karşı güvensizlik ve olumsuz tutumdur."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Örgütsel Vatandaşlık Davranışı (ÖVD))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Çalışanların resmî görev tanımlarında yer almayan, doğrudan ödül sistemine bağlı olmayan ancak gönüllülük esasıyla kuruma ve meslektaşlarına katkı sağlayan ekstra rol davranışlarına <strong>Örgütsel Vatandaşlık Davranışı (ÖVD)</strong> denir.<br><br>• <strong>Örgütsel Vatandaşlık Davranışı (ÖVD) (Doğru Cevap ✔️):</strong> Diğerkâmlık, vicdanlılık ve gönüllü katkı gibi davranışları kapsar.<br>• <strong>Örgütsel Bağlılık / Özdeşleşme ❌:</strong> Kuruma duyulan psikolojik aidiyeti ifade eder; doğrudan ekstra rol davranışını tanımlamaz.<br>• <strong>Örgütsel Adalet ❌:</strong> Kaynakların ve süreçlerin hakkaniyetli algılanmasıdır.<br>• <strong>Örgütsel Sinizm ❌:</strong> Kuruma karşı güvensizlik ve olumsuz tutumdur."
   },
   {
     "id": "ekys_2021_q55",
@@ -28258,27 +28258,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Katılımcı / Demokratik Yönetim"
-      },
-      {
-        "key": "B",
-        "text": "Merkeziyetçi Yönetim"
-      },
-      {
-        "key": "C",
         "text": "Bürokratik Yönetim"
       },
       {
+        "key": "B",
+        "text": "Katılımcı / Demokratik Yönetim"
+      },
+      {
+        "key": "C",
+        "text": "Geleneksel Yönetim"
+      },
+      {
         "key": "D",
-        "text": "Otokratik Yönetim"
+        "text": "Merkeziyetçi Yönetim"
       },
       {
         "key": "E",
-        "text": "Geleneksel Yönetim"
+        "text": "Otokratik Yönetim"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Katılımcı / Demokratik Yönetim)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Okulda kararlar alınırken öğretmen, öğrenci ve veli gibi paydaşların görüşlerinin alınması ve karar sürecine aktif katılımlarının sağlanması <strong>Katılımcı / Demokratik Yönetim</strong> anlayışıdır.<br><br>• <strong>Katılımcı / Demokratik Yönetim (Doğru Cevap ✔️):</strong> Ortak akıl, müzakere ve paylaşım temellidir.<br>• <strong>Merkeziyetçi / Bürokratik / Otokratik / Geleneksel Yönetim ❌:</strong> Karar yetkisini tepede/tek kişide toplayan veya katı hiyerarşiye dayanan anlayışlardır."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Katılımcı / Demokratik Yönetim)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Okulda kararlar alınırken öğretmen, öğrenci ve veli gibi paydaşların görüşlerinin alınması ve karar sürecine aktif katılımlarının sağlanması <strong>Katılımcı / Demokratik Yönetim</strong> anlayışıdır.<br><br>• <strong>Katılımcı / Demokratik Yönetim (Doğru Cevap ✔️):</strong> Ortak akıl, müzakere ve paylaşım temellidir.<br>• <strong>Merkeziyetçi / Bürokratik / Otokratik / Geleneksel Yönetim ❌:</strong> Karar yetkisini tepede/tek kişide toplayan veya katı hiyerarşiye dayanan anlayışlardır."
   },
   {
     "id": "ekys_2021_q56",
@@ -28300,15 +28300,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Disiplin Kurulu"
-      },
-      {
-        "key": "D",
         "text": "Okul Aile Birliği"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Sosyal Etkinlik Kurulu"
+      },
+      {
+        "key": "E",
+        "text": "Disiplin Kurulu"
       }
     ],
     "correctAnswer": "A",
@@ -28326,27 +28326,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Uzmanlık Gücü"
-      },
-      {
-        "key": "B",
-        "text": "Yasal (Meşru) Güç"
-      },
-      {
-        "key": "C",
         "text": "Ödül Gücü"
       },
       {
-        "key": "D",
+        "key": "B",
+        "text": "Karizmatik Güç"
+      },
+      {
+        "key": "C",
         "text": "Zorlayıcı (Baskıcı) Güç"
       },
       {
+        "key": "D",
+        "text": "Yasal (Meşru) Güç"
+      },
+      {
         "key": "E",
-        "text": "Karizmatik Güç"
+        "text": "Uzmanlık Gücü"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Uzmanlık Gücü)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Yöneticinin resmî makamından değil; sahip olduğu alan bilgisi, mesleki yetkinlik ve deneyiminden kaynaklanan etkileme gücü <strong>Uzmanlık Gücü</strong>dür.<br><br>• <strong>Uzmanlık Gücü (Doğru Cevap ✔️):</strong> Bilgi ve teknik yeterliliğe dayalı kişisel güçtür.<br>• <strong>Yasal (Meşru) / Ödül / Zorlayıcı (Baskıcı) Güç ❌:</strong> Yöneticinin bulunduğu makamdan/statüden kaynaklanan örgütsel güçlerdir.<br>• <strong>Karizmatik Güç ❌:</strong> Alan bilgisinden ziyade kişisel çekicilik ve hayranlıktan doğar."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Uzmanlık Gücü)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Yöneticinin resmî makamından değil; sahip olduğu alan bilgisi, mesleki yetkinlik ve deneyiminden kaynaklanan etkileme gücü <strong>Uzmanlık Gücü</strong>dür.<br><br>• <strong>Uzmanlık Gücü (Doğru Cevap ✔️):</strong> Bilgi ve teknik yeterliliğe dayalı kişisel güçtür.<br>• <strong>Yasal (Meşru) / Ödül / Zorlayıcı (Baskıcı) Güç ❌:</strong> Yöneticinin bulunduğu makamdan/statüden kaynaklanan örgütsel güçlerdir.<br>• <strong>Karizmatik Güç ❌:</strong> Alan bilgisinden ziyade kişisel çekicilik ve hayranlıktan doğar."
   },
   {
     "id": "ekys_2021_q58",
@@ -28394,27 +28394,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Görev ve yetki devri (Delegasyon) yapmak"
-      },
-      {
-        "key": "B",
-        "text": "Tüm işleri tek başına yürütmek"
-      },
-      {
-        "key": "C",
         "text": "Plansız anlık toplantılar düzenlemek"
       },
       {
+        "key": "B",
+        "text": "Rutin evrakları mesai sonrasına ertelemek"
+      },
+      {
+        "key": "C",
+        "text": "Tüm işleri tek başına yürütmek"
+      },
+      {
         "key": "D",
-        "text": "Kapısını sürekli açık tutup her kesintiye izin vermek"
+        "text": "Görev ve yetki devri (Delegasyon) yapmak"
       },
       {
         "key": "E",
-        "text": "Rutin evrakları mesai sonrasına ertelemek"
+        "text": "Kapısını sürekli açık tutup her kesintiye izin vermek"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Görev ve yetki devri (Delegasyon) yapmak)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Okul yöneticisinin her işi kendisinin yapmaya çalışması en büyük zaman tuzaklarındandır. Rutin ve uygun görevleri yetkiyle birlikte astlara devretmek (<strong>Delegasyon</strong>) yöneticinin stratejik işlere odaklanmasını ve verimliliğin artmasını sağlar.<br><br>• <strong>Görev ve yetki devri (Delegasyon) yapmak (Doğru Cevap ✔️):</strong> Etkili zaman yönetiminin ve katılımcı liderliğin temel aracıdır.<br>• <strong>Tüm işleri tek başına yürütmek, plansız toplantılar, sürekli kesintiye izin vermek, işleri mesai sonrasına ertelemek ❌:</strong> Zaman tuzakları ve verimsizlik nedenleridir."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Görev ve yetki devri (Delegasyon) yapmak)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Okul yöneticisinin her işi kendisinin yapmaya çalışması en büyük zaman tuzaklarındandır. Rutin ve uygun görevleri yetkiyle birlikte astlara devretmek (<strong>Delegasyon</strong>) yöneticinin stratejik işlere odaklanmasını ve verimliliğin artmasını sağlar.<br><br>• <strong>Görev ve yetki devri (Delegasyon) yapmak (Doğru Cevap ✔️):</strong> Etkili zaman yönetiminin ve katılımcı liderliğin temel aracıdır.<br>• <strong>Tüm işleri tek başına yürütmek, plansız toplantılar, sürekli kesintiye izin vermek, işleri mesai sonrasına ertelemek ❌:</strong> Zaman tuzakları ve verimsizlik nedenleridir."
   },
   {
     "id": "ekys_2021_q60",
@@ -28436,15 +28436,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Maddi zararı hesaplamak"
-      },
-      {
-        "key": "D",
         "text": "Sorumluları cezalandırmak"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Okulu süresiz tatil etmek"
+      },
+      {
+        "key": "E",
+        "text": "Maddi zararı hesaplamak"
       }
     ],
     "correctAnswer": "A",
@@ -28462,27 +28462,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Öğretimsel (Akademik) Liderlik"
-      },
-      {
-        "key": "B",
-        "text": "Mali Liderlik"
-      },
-      {
-        "key": "C",
         "text": "Hukuki Liderlik"
       },
       {
-        "key": "D",
+        "key": "B",
+        "text": "Sembolik Liderlik"
+      },
+      {
+        "key": "C",
         "text": "Politik Liderlik"
       },
       {
+        "key": "D",
+        "text": "Mali Liderlik"
+      },
+      {
         "key": "E",
-        "text": "Sembolik Liderlik"
+        "text": "Öğretimsel (Akademik) Liderlik"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Öğretimsel (Akademik) Liderlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Okul yöneticisinin doğrudan öğrenci öğrenmesi, müfredatın uygulanması, akademik başarının izlenmesi ve telafi programlarının planlanmasıyla ilgilenen liderlik boyutu <strong>Öğretimsel (Akademik) Liderlik</strong>tir.<br><br>• <strong>Öğretimsel (Akademik) Liderlik (Doğru Cevap ✔️):</strong> Okulun temel varlık amacı olan eğitim-öğretim kalitesine odaklanır.<br>• <strong>Mali / Hukuki / Politik / Sembolik Liderlik ❌:</strong> Bütçe, mevzuat, çevre ilişkileri veya kurum değerleri/törenleriyle ilgili farklı rolleri ifade eder."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Öğretimsel (Akademik) Liderlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Okul yöneticisinin doğrudan öğrenci öğrenmesi, müfredatın uygulanması, akademik başarının izlenmesi ve telafi programlarının planlanmasıyla ilgilenen liderlik boyutu <strong>Öğretimsel (Akademik) Liderlik</strong>tir.<br><br>• <strong>Öğretimsel (Akademik) Liderlik (Doğru Cevap ✔️):</strong> Okulun temel varlık amacı olan eğitim-öğretim kalitesine odaklanır.<br>• <strong>Mali / Hukuki / Politik / Sembolik Liderlik ❌:</strong> Bütçe, mevzuat, çevre ilişkileri veya kurum değerleri/törenleriyle ilgili farklı rolleri ifade eder."
   },
   {
     "id": "ekys_2021_q62",
@@ -28496,15 +28496,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Sıfır Tabanlı Bütçeleme"
-      },
-      {
-        "key": "B",
         "text": "Geleneksel Bütçeleme"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "Performans Bütçeleme"
+      },
+      {
+        "key": "C",
+        "text": "Sıfır Tabanlı Bütçeleme"
       },
       {
         "key": "D",
@@ -28515,8 +28515,8 @@ window.EKYS_EXTRACTED_QUESTIONS = [
         "text": "Torba Bütçeleme"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Sıfır Tabanlı Bütçeleme)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br><strong>Sıfır Tabanlı Bütçeleme</strong> sisteminde önceki yılın ödenekleri otomatik olarak baz alınmaz; her bütçe döneminde tüm faaliyetler ve harcamalar sıfırdan (tabandan) başlanarak gerekçelendirilir.<br><br>• <strong>Sıfır Tabanlı Bütçeleme (Doğru Cevap ✔️):</strong> Her harcama kaleminin her yıl yeniden gerekçelendirildiği bütçe türüdür.<br>• <strong>Geleneksel Bütçeleme ❌:</strong> Önceki yılın bütçesine belirli bir artış oranı eklenerek (artırmalı) hazırlanır.<br>• <strong>Performans / Program Bütçeleme ❌:</strong> Çıktı/performans göstergelerine veya program hedeflerine göre hazırlanan bütçe sistemleridir.<br>• <strong>Torba Bütçeleme ❌:</strong> Literatürde tanımlı standart bir kamu bütçe türü değildir."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Sıfır Tabanlı Bütçeleme)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br><strong>Sıfır Tabanlı Bütçeleme</strong> sisteminde önceki yılın ödenekleri otomatik olarak baz alınmaz; her bütçe döneminde tüm faaliyetler ve harcamalar sıfırdan (tabandan) başlanarak gerekçelendirilir.<br><br>• <strong>Sıfır Tabanlı Bütçeleme (Doğru Cevap ✔️):</strong> Her harcama kaleminin her yıl yeniden gerekçelendirildiği bütçe türüdür.<br>• <strong>Geleneksel Bütçeleme ❌:</strong> Önceki yılın bütçesine belirli bir artış oranı eklenerek (artırmalı) hazırlanır.<br>• <strong>Performans / Program Bütçeleme ❌:</strong> Çıktı/performans göstergelerine veya program hedeflerine göre hazırlanan bütçe sistemleridir.<br>• <strong>Torba Bütçeleme ❌:</strong> Literatürde tanımlı standart bir kamu bütçe türü değildir."
   },
   {
     "id": "ekys_2021_q63",
@@ -28530,27 +28530,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Empatik Dinleme"
-      },
-      {
-        "key": "B",
-        "text": "Seçici Dinleme"
-      },
-      {
-        "key": "C",
         "text": "Görünüşte Dinleme"
       },
       {
+        "key": "B",
+        "text": "Tuzak Kurucu Dinleme"
+      },
+      {
+        "key": "C",
+        "text": "Seçici Dinleme"
+      },
+      {
         "key": "D",
-        "text": "Savunucu Dinleme"
+        "text": "Empatik Dinleme"
       },
       {
         "key": "E",
-        "text": "Tuzak Kurucu Dinleme"
+        "text": "Savunucu Dinleme"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Empatik Dinleme)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Karşımızdaki kişinin sözlerini yargılamadan, kendimizi onun yerine koyarak duygu ve düşüncelerini kendi bakış açısından anlamaya çalışmak <strong>Empatik Dinleme</strong>dir.<br><br>• <strong>Empatik Dinleme (Doğru Cevap ✔️):</strong> İletişimde güven ve derin anlayış oluşturan en etkili dinleme becerisidir.<br>• <strong>Seçici / Görünüşte / Savunucu / Tuzak Kurucu Dinleme ❌:</strong> Sağlıklı iletişimi engelleyen olumsuz dinleme türleridir."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Empatik Dinleme)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Karşımızdaki kişinin sözlerini yargılamadan, kendimizi onun yerine koyarak duygu ve düşüncelerini kendi bakış açısından anlamaya çalışmak <strong>Empatik Dinleme</strong>dir.<br><br>• <strong>Empatik Dinleme (Doğru Cevap ✔️):</strong> İletişimde güven ve derin anlayış oluşturan en etkili dinleme becerisidir.<br>• <strong>Seçici / Görünüşte / Savunucu / Tuzak Kurucu Dinleme ❌:</strong> Sağlıklı iletişimi engelleyen olumsuz dinleme türleridir."
   },
   {
     "id": "ekys_2021_q64",
@@ -28572,15 +28572,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Teftiş"
-      },
-      {
-        "key": "D",
         "text": "Akreditasyon"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Kariyer Basamağı"
+      },
+      {
+        "key": "E",
+        "text": "Teftiş"
       }
     ],
     "correctAnswer": "A",
@@ -28598,11 +28598,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "600"
+        "text": "500"
       },
       {
         "key": "B",
-        "text": "550"
+        "text": "400"
       },
       {
         "key": "C",
@@ -28610,15 +28610,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "500"
+        "text": "550"
       },
       {
         "key": "E",
-        "text": "400"
+        "text": "600"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (600)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 75. maddesine göre; Türkiye Büyük Millet Meclisi (TBMM), genel oyla seçilen <strong>600 milletvekilinden</strong> oluşur. Milletvekili seçilme yaşı 18'dir."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E (600)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 75. maddesine göre; Türkiye Büyük Millet Meclisi (TBMM), genel oyla seçilen <strong>600 milletvekilinden</strong> oluşur. Milletvekili seçilme yaşı 18'dir."
   },
   {
     "id": "ekys_2021_q66",
@@ -28632,27 +28632,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kanunlarda açıkça düzenlenen konularda Cumhurbaşkanlığı Kararnamesi çıkarılabilir."
-      },
-      {
-        "key": "B",
         "text": "Anayasanın ikinci kısmının birinci ve ikinci bölümlerindeki temel haklar CBK ile düzenlenemez."
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "Kanun ile CBK farklı hükümler içerirse kanun hükümleri uygulanır."
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "TBMM aynı konuda kanun çıkarırsa CBK hükümsüz hale gelir."
+      },
+      {
+        "key": "D",
+        "text": "Kanunlarda açıkça düzenlenen konularda Cumhurbaşkanlığı Kararnamesi çıkarılabilir."
       },
       {
         "key": "E",
         "text": "CBK'ların Anayasa'ya uygunluk denetimini Anayasa Mahkemesi yapar."
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kanunlarda açıkça düzenlenen konularda Cumhurbaşkanlığı Kararnamesi çıkarılabilir.)"
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Kanunlarda açıkça düzenlenen konularda Cumhurbaşkanlığı Kararnamesi çıkarılabilir.)"
   },
   {
     "id": "ekys_2021_q67",
@@ -28666,27 +28666,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "10 gün"
-      },
-      {
-        "key": "B",
-        "text": "3 gün"
-      },
-      {
-        "key": "C",
         "text": "5 gün"
       },
       {
+        "key": "B",
+        "text": "20 gün"
+      },
+      {
+        "key": "C",
+        "text": "10 gün"
+      },
+      {
         "key": "D",
-        "text": "15 gün"
+        "text": "3 gün"
       },
       {
         "key": "E",
-        "text": "20 gün"
+        "text": "15 gün"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (10 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Devlet Memurları Kanunu'nun 94. maddesine göre izinsiz veya kurumlarınca kabul edilen mazereti olmaksızın görevin terk edilmesi ve bu terkin <strong>kesintisiz 10 gün</strong> devam etmesi hâlinde memur yazılı müracaat şartı aranmaksızın çekilmiş (müstafi) sayılır.<br><br>• <strong>10 gün (Doğru Cevap ✔️):</strong> 657 m. 94'te düzenlenen kesintisiz devamsızlıkta çekilmiş sayılma süresidir.<br>• <strong>3 gün / 5 gün ❌:</strong> 3–9 gün kesintisiz devamsızlık disiplin cezasını (kademe ilerlemesinin durdurulması) gerektirir.<br>• <strong>15 gün ❌:</strong> Kanunda çekilmiş sayılma için öngörülen süre değildir.<br>• <strong>20 gün ❌:</strong> Bir yıl içinde toplam 20 gün özürsüz devamsızlık 'Devlet memurluğundan çıkarma' cezasını gerektirir (m. 125/E)."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (10 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Devlet Memurları Kanunu'nun 94. maddesine göre izinsiz veya kurumlarınca kabul edilen mazereti olmaksızın görevin terk edilmesi ve bu terkin <strong>kesintisiz 10 gün</strong> devam etmesi hâlinde memur yazılı müracaat şartı aranmaksızın çekilmiş (müstafi) sayılır.<br><br>• <strong>10 gün (Doğru Cevap ✔️):</strong> 657 m. 94'te düzenlenen kesintisiz devamsızlıkta çekilmiş sayılma süresidir.<br>• <strong>3 gün / 5 gün ❌:</strong> 3–9 gün kesintisiz devamsızlık disiplin cezasını (kademe ilerlemesinin durdurulması) gerektirir.<br>• <strong>15 gün ❌:</strong> Kanunda çekilmiş sayılma için öngörülen süre değildir.<br>• <strong>20 gün ❌:</strong> Bir yıl içinde toplam 20 gün özürsüz devamsızlık 'Devlet memurluğundan çıkarma' cezasını gerektirir (m. 125/E)."
   },
   {
     "id": "ekys_2021_q68",
@@ -28700,27 +28700,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "10 gün"
-      },
-      {
-        "key": "B",
         "text": "3 gün"
       },
       {
-        "key": "C",
-        "text": "5 gün"
+        "key": "B",
+        "text": "10 gün"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "7 gün"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "15 gün"
+      },
+      {
+        "key": "E",
+        "text": "5 gün"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (10 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Devlet Memurları Kanunu'nun 104/B maddesine göre memura eşinin doğum yapması hâlinde isteği üzerine <strong>10 gün</strong> babalık izni verilir.<br><br>• <strong>10 gün (Doğru Cevap ✔️):</strong> 657 m. 104/B'de açıkça belirtilen babalık izni süresidir.<br>• <strong>3 gün / 5 gün / 15 gün ❌:</strong> Kanunda yer almayan sürelerdir.<br>• <strong>7 gün ❌:</strong> Evlenme veya ölüm hâllerinde verilen mazeret izni süresidir."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (10 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Devlet Memurları Kanunu'nun 104/B maddesine göre memura eşinin doğum yapması hâlinde isteği üzerine <strong>10 gün</strong> babalık izni verilir.<br><br>• <strong>10 gün (Doğru Cevap ✔️):</strong> 657 m. 104/B'de açıkça belirtilen babalık izni süresidir.<br>• <strong>3 gün / 5 gün / 15 gün ❌:</strong> Kanunda yer almayan sürelerdir.<br>• <strong>7 gün ❌:</strong> Evlenme veya ölüm hâllerinde verilen mazeret izni süresidir."
   },
   {
     "id": "ekys_2021_q69",
@@ -28734,11 +28734,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Genellik ve Eşitlik"
+        "text": "Yöneltme"
       },
       {
         "key": "B",
-        "text": "Fırsat ve İmkân Eşitliği"
+        "text": "Karma Eğitim"
       },
       {
         "key": "C",
@@ -28746,15 +28746,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Yöneltme"
+        "text": "Fırsat ve İmkân Eşitliği"
       },
       {
         "key": "E",
-        "text": "Karma Eğitim"
+        "text": "Genellik ve Eşitlik"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Genellik ve Eşitlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1739 sayılı Millî Eğitim Temel Kanunu'nun 4. maddesi uyarınca eğitim kurumlarının dil, ırk, cinsiyet, engellilik ve din ayrımı gözetilmeksizin herkese açık olması ve kimseye imtiyaz tanınmaması <strong>Genellik ve Eşitlik</strong> ilkesidir.<br><br>• <strong>Genellik ve Eşitlik (Doğru Cevap ✔️):</strong> Herkese açık eğitim ve imtiyaz yasağıdır (m. 4).<br>• <strong>Fırsat ve İmkân Eşitliği ❌:</strong> Maddi imkânlardan yoksun başarılı öğrencilere burs, yatılılık vb. destek sağlanmasıdır (m. 8).<br>• <strong>Süreklilik / Yöneltme / Karma Eğitim ❌:</strong> Kanun'un 9., 6. ve 15. maddelerinde düzenlenen diğer temel ilkeleridir."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Genellik ve Eşitlik)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1739 sayılı Millî Eğitim Temel Kanunu'nun 4. maddesi uyarınca eğitim kurumlarının dil, ırk, cinsiyet, engellilik ve din ayrımı gözetilmeksizin herkese açık olması ve kimseye imtiyaz tanınmaması <strong>Genellik ve Eşitlik</strong> ilkesidir.<br><br>• <strong>Genellik ve Eşitlik (Doğru Cevap ✔️):</strong> Herkese açık eğitim ve imtiyaz yasağıdır (m. 4).<br>• <strong>Fırsat ve İmkân Eşitliği ❌:</strong> Maddi imkânlardan yoksun başarılı öğrencilere burs, yatılılık vb. destek sağlanmasıdır (m. 8).<br>• <strong>Süreklilik / Yöneltme / Karma Eğitim ❌:</strong> Kanun'un 9., 6. ve 15. maddelerinde düzenlenen diğer temel ilkeleridir."
   },
   {
     "id": "ekys_2021_q70",
@@ -28768,15 +28768,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Devletin eğitim, öğretim ve bununla ilgili yönetim görevlerini üzerine alan özel bir ihtisas mesleğidir."
-      },
-      {
-        "key": "B",
         "text": "Memuriyet hiyerarşisinde teknik bir hizmet sınıfıdır."
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "Yalnızca sınıf içi öğretim faaliyeti yürüten meslektir."
+      },
+      {
+        "key": "C",
+        "text": "Devletin eğitim, öğretim ve bununla ilgili yönetim görevlerini üzerine alan özel bir ihtisas mesleğidir."
       },
       {
         "key": "D",
@@ -28787,8 +28787,8 @@ window.EKYS_EXTRACTED_QUESTIONS = [
         "text": "Genel idari hizmetler sınıfına dahil bir unvandır."
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Devletin eğitim, öğretim ve bununla ilgili yönetim görevlerini üzerine alan özel bir ihtisas mesleğidir.)"
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Devletin eğitim, öğretim ve bununla ilgili yönetim görevlerini üzerine alan özel bir ihtisas mesleğidir.)"
   },
   {
     "id": "ekys_2021_q71",
@@ -28806,19 +28806,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "5-13 yaş"
-      },
-      {
-        "key": "C",
         "text": "7-15 yaş"
       },
       {
+        "key": "C",
+        "text": "7-14 yaş"
+      },
+      {
         "key": "D",
-        "text": "6-12 yaş"
+        "text": "5-13 yaş"
       },
       {
         "key": "E",
-        "text": "7-14 yaş"
+        "text": "6-12 yaş"
       }
     ],
     "correctAnswer": "A",
@@ -28836,27 +28836,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "180 iş günü"
-      },
-      {
-        "key": "B",
-        "text": "170 iş günü"
-      },
-      {
-        "key": "C",
-        "text": "160 iş günü"
-      },
-      {
-        "key": "D",
         "text": "190 iş günü"
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "180 iş günü"
+      },
+      {
+        "key": "C",
         "text": "200 iş günü"
+      },
+      {
+        "key": "D",
+        "text": "170 iş günü"
+      },
+      {
+        "key": "E",
+        "text": "160 iş günü"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (180 iş günü)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>222 sayılı İlköğretim ve Eğitim Kanunu'nun 43. maddesine göre ilköğretim kurumlarında bir ders yılı süresi <strong>180 iş gününden az olamaz</strong>.<br><br>• <strong>180 iş günü (Doğru Cevap ✔️):</strong> 222 sayılı Kanun m. 43 gereği asgari ders günü sayısıdır.<br>• <strong>170 / 160 / 190 / 200 iş günü ❌:</strong> Kanun hükmüyle örtüşmeyen çeldiricilerdir."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (180 iş günü)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>222 sayılı İlköğretim ve Eğitim Kanunu'nun 43. maddesine göre ilköğretim kurumlarında bir ders yılı süresi <strong>180 iş gününden az olamaz</strong>.<br><br>• <strong>180 iş günü (Doğru Cevap ✔️):</strong> 222 sayılı Kanun m. 43 gereği asgari ders günü sayısıdır.<br>• <strong>170 / 160 / 190 / 200 iş günü ❌:</strong> Kanun hükmüyle örtüşmeyen çeldiricilerdir."
   },
   {
     "id": "ekys_2021_q73",
@@ -28870,11 +28870,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Cumhurbaşkanı"
+        "text": "Sayıştay Başkanı"
       },
       {
         "key": "B",
-        "text": "Hazine ve Maliye Bakanı"
+        "text": "Merkez Bankası Başkanı"
       },
       {
         "key": "C",
@@ -28882,15 +28882,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Sayıştay Başkanı"
+        "text": "Cumhurbaşkanı"
       },
       {
         "key": "E",
-        "text": "Merkez Bankası Başkanı"
+        "text": "Hazine ve Maliye Bakanı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Cumhurbaşkanı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1982 Anayasası m. 161 ve 5018 sayılı Kanun m. 18'e göre Merkezî Yönetim Bütçe Kanun Teklifini hazırlayıp mali yılbaşından en az 75 gün önce TBMM'ye <strong>Cumhurbaşkanı</strong> sunar.<br><br>• <strong>Cumhurbaşkanı (Doğru Cevap ✔️):</strong> 2017 Anayasa değişikliği sonrasında bütçe kanun teklifini TBMM'ye sunma yetkisi Cumhurbaşkanına aittir.<br>• <strong>Hazine ve Maliye Bakanı ❌:</strong> Bütçe hazırlık sürecinde teknik/mali görev alsa da teklifi TBMM'ye anayasal olarak Cumhurbaşkanı sunar.<br>• <strong>TBMM Başkanı / Sayıştay Başkanı / Merkez Bankası Başkanı ❌:</strong> Bütçe kanun teklifi sunma yetkileri yoktur."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Cumhurbaşkanı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1982 Anayasası m. 161 ve 5018 sayılı Kanun m. 18'e göre Merkezî Yönetim Bütçe Kanun Teklifini hazırlayıp mali yılbaşından en az 75 gün önce TBMM'ye <strong>Cumhurbaşkanı</strong> sunar.<br><br>• <strong>Cumhurbaşkanı (Doğru Cevap ✔️):</strong> 2017 Anayasa değişikliği sonrasında bütçe kanun teklifini TBMM'ye sunma yetkisi Cumhurbaşkanına aittir.<br>• <strong>Hazine ve Maliye Bakanı ❌:</strong> Bütçe hazırlık sürecinde teknik/mali görev alsa da teklifi TBMM'ye anayasal olarak Cumhurbaşkanı sunar.<br>• <strong>TBMM Başkanı / Sayıştay Başkanı / Merkez Bankası Başkanı ❌:</strong> Bütçe kanun teklifi sunma yetkileri yoktur."
   },
   {
     "id": "ekys_2021_q74",
@@ -28904,15 +28904,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kaymakam"
-      },
-      {
-        "key": "B",
         "text": "Vali"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "İlçe Millî Eğitim Müdürü"
+      },
+      {
+        "key": "C",
+        "text": "Kaymakam"
       },
       {
         "key": "D",
@@ -28923,8 +28923,8 @@ window.EKYS_EXTRACTED_QUESTIONS = [
         "text": "Cumhuriyet Başsavcısı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kaymakam)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>4483 sayılı Kanun'un 3/a maddesine göre ilçede görevli memurlar ve diğer kamu görevlileri (öğretmen, okul müdürü vb.) hakkında soruşturma izni vermeye yetkili merci <strong>Kaymakam</strong>dır.<br><br>• <strong>Kaymakam (Doğru Cevap ✔️):</strong> İlçedeki tüm memurlar için yetkili soruşturma izni merciidir.<br>• <strong>Vali ❌:</strong> İlde ve merkez ilçede görevli memurlar ile ilçe idare şube başkanları hakkında yetkilidir.<br>• <strong>İlçe / İl Millî Eğitim Müdürü ❌:</strong> 4483 sayılı Kanun kapsamında soruşturma izni verme yetkileri yoktur.<br>• <strong>Cumhuriyet Başsavcısı ❌:</strong> Soruşturma izni isteyen adli makamdır."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Kaymakam)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>4483 sayılı Kanun'un 3/a maddesine göre ilçede görevli memurlar ve diğer kamu görevlileri (öğretmen, okul müdürü vb.) hakkında soruşturma izni vermeye yetkili merci <strong>Kaymakam</strong>dır.<br><br>• <strong>Kaymakam (Doğru Cevap ✔️):</strong> İlçedeki tüm memurlar için yetkili soruşturma izni merciidir.<br>• <strong>Vali ❌:</strong> İlde ve merkez ilçede görevli memurlar ile ilçe idare şube başkanları hakkında yetkilidir.<br>• <strong>İlçe / İl Millî Eğitim Müdürü ❌:</strong> 4483 sayılı Kanun kapsamında soruşturma izni verme yetkileri yoktur.<br>• <strong>Cumhuriyet Başsavcısı ❌:</strong> Soruşturma izni isteyen adli makamdır."
   },
   {
     "id": "ekys_2021_q75",
@@ -28938,27 +28938,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Sendika kurucusu olmak için herhangi bir hizmet süresi şartı aranmaz (kamu görevlisi olmak yeterlidir)."
-      },
-      {
-        "key": "B",
-        "text": "En az 1 yıl"
-      },
-      {
-        "key": "C",
         "text": "En az 2 yıl"
       },
       {
+        "key": "B",
+        "text": "Sendika kurucusu olmak için herhangi bir hizmet süresi şartı aranmaz (kamu görevlisi olmak yeterlidir)."
+      },
+      {
+        "key": "C",
+        "text": "En az 5 yıl"
+      },
+      {
         "key": "D",
-        "text": "En az 3 yıl"
+        "text": "En az 1 yıl"
       },
       {
         "key": "E",
-        "text": "En az 5 yıl"
+        "text": "En az 3 yıl"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Sendika kurucusu olmak için herhangi bir hizmet süresi şartı aranmaz (kamu görevlisi olmak yeterlidir).)"
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Sendika kurucusu olmak için herhangi bir hizmet süresi şartı aranmaz (kamu görevlisi olmak yeterlidir).)"
   },
   {
     "id": "ekys_2021_q76",
@@ -28972,27 +28972,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Vali"
-      },
-      {
-        "key": "B",
-        "text": "Kaymakam"
-      },
-      {
-        "key": "C",
-        "text": "İl İdare Kurulu Başkanı"
-      },
-      {
-        "key": "D",
         "text": "Büyükşehir Belediye Başkanı"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Cumhuriyet Başsavcısı"
+      },
+      {
+        "key": "C",
+        "text": "Kaymakam"
+      },
+      {
+        "key": "D",
+        "text": "Vali"
+      },
+      {
+        "key": "E",
+        "text": "İl İdare Kurulu Başkanı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Vali)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>5442 sayılı İl İdaresi Kanunu'nun 4. ve 9. maddelerine göre ilde genel idarenin başı ve mercii, Devletin ve Cumhurbaşkanının temsilcisi <strong>Vali</strong>dir.<br><br>• <strong>Vali (Doğru Cevap ✔️):</strong> İl genel idaresinin en yetkili mülki idare amiridir.<br>• <strong>Kaymakam ❌:</strong> İlçede Cumhurbaşkanının idari yürütme vasıtasıdır (5442 m. 27).<br>• <strong>İl İdare Kurulu Başkanı ❌:</strong> Vali bu kurula da başkanlık eder ama il genel idaresinin başı sıfatı doğrudan Valiliğe aittir.<br>• <strong>Büyükşehir Belediye Başkanı ❌:</strong> Yerel yönetimin (mahalli idarenin) başıdır.<br>• <strong>Cumhuriyet Başsavcısı ❌:</strong> İdari değil, adli teşkilat görevlisidir."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Vali)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>5442 sayılı İl İdaresi Kanunu'nun 4. ve 9. maddelerine göre ilde genel idarenin başı ve mercii, Devletin ve Cumhurbaşkanının temsilcisi <strong>Vali</strong>dir.<br><br>• <strong>Vali (Doğru Cevap ✔️):</strong> İl genel idaresinin en yetkili mülki idare amiridir.<br>• <strong>Kaymakam ❌:</strong> İlçede Cumhurbaşkanının idari yürütme vasıtasıdır (5442 m. 27).<br>• <strong>İl İdare Kurulu Başkanı ❌:</strong> Vali bu kurula da başkanlık eder ama il genel idaresinin başı sıfatı doğrudan Valiliğe aittir.<br>• <strong>Büyükşehir Belediye Başkanı ❌:</strong> Yerel yönetimin (mahalli idarenin) başıdır.<br>• <strong>Cumhuriyet Başsavcısı ❌:</strong> İdari değil, adli teşkilat görevlisidir."
   },
   {
     "id": "ekys_2021_q77",
@@ -29010,19 +29010,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "15 gün"
-      },
-      {
-        "key": "C",
-        "text": "60 gün"
-      },
-      {
-        "key": "D",
         "text": "45 gün"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "20 gün"
+      },
+      {
+        "key": "D",
+        "text": "60 gün"
+      },
+      {
+        "key": "E",
+        "text": "15 gün"
       }
     ],
     "correctAnswer": "A",
@@ -29040,11 +29040,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Personel Genel Müdürlüğü"
+        "text": "Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü"
       },
       {
         "key": "B",
-        "text": "Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü"
+        "text": "Personel Genel Müdürlüğü"
       },
       {
         "key": "C",
@@ -29059,8 +29059,8 @@ window.EKYS_EXTRACTED_QUESTIONS = [
         "text": "Hukuk Hizmetleri Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Personel Genel Müdürlüğü)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 315):</strong><br>\nBakanlık personelinin (öğretmen ve diğer personel) atama, nakil, terfi, emeklilik ve özlük işlemlerini yürütmek <strong>Personel Genel Müdürlüğü</strong>'nün görevidir.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) Personel GM (DOĞRU ✔️):</strong> Atama ve özlük işlemlerinin tek yetkili merkez birimidir.<br>\n• <strong>B) Öğretmen Yetiştirme ve Geliştirme GM:</strong> Mesleki gelişim ve eğitim süreçlerine bakar.<br>\n• <strong>C) Temel Eğitim GM:</strong> Okul öncesi ve ilköğretim kurumlarını yönetir.<br>\n• <strong>D) Ortaöğretim GM:</strong> Genel liseleri yönetir.<br>\n• <strong>E) Hukuk Hizmetleri GM:</strong> Davalar ve hukuki görüşlerle ilgilenir."
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Personel Genel Müdürlüğü)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 315):</strong><br>\nBakanlık personelinin (öğretmen ve diğer personel) atama, nakil, terfi, emeklilik ve özlük işlemlerini yürütmek <strong>Personel Genel Müdürlüğü</strong>'nün görevidir.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) Öğretmen Yetiştirme ve Geliştirme GM:</strong> Mesleki gelişim ve eğitim süreçlerine bakar.<br>\n• <strong>B) Personel GM (DOĞRU ✔️):</strong> Atama ve özlük işlemlerinin tek yetkili merkez birimidir.<br>\n• <strong>C) Temel Eğitim GM:</strong> Okul öncesi ve ilköğretim kurumlarını yönetir.<br>\n• <strong>D) Ortaöğretim GM:</strong> Genel liseleri yönetir.<br>\n• <strong>E) Hukuk Hizmetleri GM:</strong> Davalar ve hukuki görüşlerle ilgilenir."
   },
   {
     "id": "ekys_2021_q79",
@@ -29074,15 +29074,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Talim ve Terbiye Kurulu Başkanlığı"
+        "text": "Temel Eğitim Genel Müdürlüğü"
       },
       {
         "key": "B",
-        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
+        "text": "Strateji Geliştirme Başkanlığı"
       },
       {
         "key": "C",
-        "text": "Temel Eğitim Genel Müdürlüğü"
+        "text": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü"
       },
       {
         "key": "D",
@@ -29090,11 +29090,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Strateji Geliştirme Başkanlığı"
+        "text": "Talim ve Terbiye Kurulu Başkanlığı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Talim ve Terbiye Kurulu Başkanlığı)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 320):</strong><br>\nEğitim ve öğretim plan ve programlarını, ders kitaplarını, eğitim araç ve gereçlerini incelemek, onaylamak ve Bakanlığın bilimsel danışma ve inceleme organı olarak görev yapmak <strong>Talim ve Terbiye Kurulu Başkanlığı</strong>'na aittir.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) Talim ve Terbiye Kurulu Başkanlığı (DOĞRU ✔️):</strong> Müfredat ve ders kitaplarını inceleyip onaylayan bilimsel danışma organıdır.<br>\n• <strong>B) Ölçme, Değerlendirme ve Sınav Hizmetleri GM:</strong> Merkezî sınavları hazırlar ve uygular.<br>\n• <strong>C) Temel Eğitim GM:</strong> İlköğretim kademesini yönetir.<br>\n• <strong>D) Destek Hizmetleri GM:</strong> Kitapların basım/temin ve lojistik süreçlerini yürütür (onaylamaz).<br>\n• <strong>E) Strateji Geliştirme Başkanlığı:</strong> Bütçe ve mali planlamayı yürütür."
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Talim ve Terbiye Kurulu Başkanlığı)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 320):</strong><br>\nEğitim ve öğretim plan ve programlarını, ders kitaplarını, eğitim araç ve gereçlerini incelemek, onaylamak ve Bakanlığın bilimsel danışma ve inceleme organı olarak görev yapmak <strong>Talim ve Terbiye Kurulu Başkanlığı</strong>'na aittir.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) Temel Eğitim GM:</strong> İlköğretim kademesini yönetir.<br>\n• <strong>B) Strateji Geliştirme Başkanlığı:</strong> Bütçe ve mali planlamayı yürütür.<br>\n• <strong>C) Ölçme, Değerlendirme ve Sınav Hizmetleri GM:</strong> Merkezî sınavları hazırlar ve uygular.<br>\n• <strong>D) Destek Hizmetleri GM:</strong> Kitapların basım/temin ve lojistik süreçlerini yürütür (onaylamaz).<br>\n• <strong>E) Talim ve Terbiye Kurulu Başkanlığı (DOĞRU ✔️):</strong> Müfredat ve ders kitaplarını inceleyip onaylayan bilimsel danışma organıdır."
   },
   {
     "id": "ekys_2021_q80",
@@ -29108,27 +29108,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "7 gün"
-      },
-      {
-        "key": "B",
-        "text": "10 gün"
-      },
-      {
-        "key": "C",
-        "text": "15 gün"
-      },
-      {
-        "key": "D",
         "text": "30 gün"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "60 gün"
+      },
+      {
+        "key": "C",
+        "text": "10 gün"
+      },
+      {
+        "key": "D",
+        "text": "7 gün"
+      },
+      {
+        "key": "E",
+        "text": "15 gün"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (7 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Devlet Memurları Kanunu'nun 135. ve 136. maddelerine göre uyarma, kınama ve aylıktan kesme cezalarına karşı disiplin kuruluna, kademe ilerlemesinin durdurulması cezasına karşı ise yüksek disiplin kuruluna kararın tebliğinden itibaren <strong>7 gün</strong> içinde itiraz edilebilir.<br><br>• <strong>7 gün (Doğru Cevap ✔️):</strong> 657 sayılı Kanun m. 136'da düzenlenen disiplin cezası itiraz süresidir.<br>• <strong>10 gün ❌:</strong> 4483 sayılı Kanun'daki soruşturma iznine itiraz süresidir (657'de 7 gündür!).<br>• <strong>15 gün / 30 gün / 60 gün ❌:</strong> 657 m. 136'daki disiplin itiraz süresi değildir (60 gün idari yargıda dava açma süresidir)."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (7 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Devlet Memurları Kanunu'nun 135. ve 136. maddelerine göre uyarma, kınama ve aylıktan kesme cezalarına karşı disiplin kuruluna, kademe ilerlemesinin durdurulması cezasına karşı ise yüksek disiplin kuruluna kararın tebliğinden itibaren <strong>7 gün</strong> içinde itiraz edilebilir.<br><br>• <strong>7 gün (Doğru Cevap ✔️):</strong> 657 sayılı Kanun m. 136'da düzenlenen disiplin cezası itiraz süresidir.<br>• <strong>10 gün ❌:</strong> 4483 sayılı Kanun'daki soruşturma iznine itiraz süresidir (657'de 7 gündür!).<br>• <strong>15 gün / 30 gün / 60 gün ❌:</strong> 657 m. 136'daki disiplin itiraz süresi değildir (60 gün idari yargıda dava açma süresidir)."
   },
   {
     "id": "ekys_2020_q1",
@@ -29142,19 +29142,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Hazire"
-      },
-      {
-        "key": "B",
-        "text": "Külliye"
-      },
-      {
-        "key": "C",
         "text": "İmaret"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Bedesten"
+      },
+      {
+        "key": "C",
+        "text": "Hazire"
+      },
+      {
+        "key": "D",
+        "text": "Külliye"
       },
       {
         "key": "E",
@@ -29162,7 +29162,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       }
     ],
     "correctAnswer": "E",
-    "explanation": "Doğru Cevap: <strong>E (Ribat)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Karahanlılar döneminde sınır boylarında İslamiyet'i yaymak, güvenliği sağlamak ve gazileri barındırmak amacıyla kurulan; sınırların genişlemesiyle iç bölgelerde kalarak ticaret kervanlarının konakladığı <strong>kervansaraylara</strong> dönüşen müstahkem yapılara <strong>Ribat</strong> adı verilir.<br>• <strong>Külliye (B):</strong> Merkezinde cami bulunan yapı topluluğudur.<br>• <strong>İmaret (C):</strong> Yoksullara ve öğrencilere ücretsiz yemek dağıtan aşevidir.<br>• <strong>Bedesten (D):</strong> Değerli kumaş ve mücevherlerin satıldığı kapalı çarşıdır.<br>• <strong>Hazire (A):</strong> Cami ve türbe bahçelerindeki etrafı çevrili mezarlıktır."
+    "explanation": "Doğru Cevap: <strong>E (Ribat)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Karahanlılar döneminde sınır boylarında İslamiyet'i yaymak, güvenliği sağlamak ve gazileri barındırmak amacıyla kurulan; sınırların genişlemesiyle iç bölgelerde kalarak ticaret kervanlarının konakladığı <strong>kervansaraylara</strong> dönüşen müstahkem yapılara <strong>Ribat</strong> adı verilir.<br>• <strong>Külliye (D):</strong> Merkezinde cami bulunan yapı topluluğudur.<br>• <strong>İmaret (A):</strong> Yoksullara ve öğrencilere ücretsiz yemek dağıtan aşevidir.<br>• <strong>Bedesten (B):</strong> Değerli kumaş ve mücevherlerin satıldığı kapalı çarşıdır.<br>• <strong>Hazire (C):</strong> Cami ve türbe bahçelerindeki etrafı çevrili mezarlıktır."
   },
   {
     "id": "ekys_2020_q2",
@@ -29176,11 +29176,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Ali Kuşçu"
+        "text": "Kadızâde-i Rûmî"
       },
       {
         "key": "B",
-        "text": "Mîrim Çelebi"
+        "text": "Molla Lütfî"
       },
       {
         "key": "C",
@@ -29188,15 +29188,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Kadızâde-i Rûmî"
+        "text": "Ali Kuşçu"
       },
       {
         "key": "E",
-        "text": "Molla Lütfî"
+        "text": "Mîrim Çelebi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Ali Kuşçu)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Timur İmparatorluğu'nda Uluğ Bey'in Semerkant Rasathanesi müdürlüğünü yapan, ardından Akkoyunlu hükümdarı Uzun Hasan'ın elçisi olarak İstanbul'a gelen ünlü astronom ve matematikçi <strong>Ali Kuşçu</strong>, Fatih Sultan Mehmet'in davetiyle İstanbul'a yerleşmiş ve <strong>Ayasofya Medresesi müderrisliğine</strong> atanarak Osmanlı'da matematik ve astronomi çalışmalarını başlatmıştır (<em>Risaletü'l-Fethiye</em> ve <em>Muhammediye</em> adlı eserleri ünlüdür)."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D (Ali Kuşçu)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Timur İmparatorluğu'nda Uluğ Bey'in Semerkant Rasathanesi müdürlüğünü yapan, ardından Akkoyunlu hükümdarı Uzun Hasan'ın elçisi olarak İstanbul'a gelen ünlü astronom ve matematikçi <strong>Ali Kuşçu</strong>, Fatih Sultan Mehmet'in davetiyle İstanbul'a yerleşmiş ve <strong>Ayasofya Medresesi müderrisliğine</strong> atanarak Osmanlı'da matematik ve astronomi çalışmalarını başlatmıştır (<em>Risaletü'l-Fethiye</em> ve <em>Muhammediye</em> adlı eserleri ünlüdür)."
   },
   {
     "id": "ekys_2020_q3",
@@ -29210,15 +29210,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Şeyh / Pir"
-      },
-      {
-        "key": "B",
         "text": "Kethüda"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "Yiğitbaşı"
+      },
+      {
+        "key": "C",
+        "text": "Şeyh / Pir"
       },
       {
         "key": "D",
@@ -29229,8 +29229,8 @@ window.EKYS_EXTRACTED_QUESTIONS = [
         "text": "Muhtesip"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Şeyh / Pir)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Osmanlı <strong>Lonca Teşkilatı</strong>'nda görevlilerin görev tanımları:<br>• <strong>Şeyh (Pir) (A):</strong> Lonca teşkilatının <strong>en üst düzey yöneticisi ve manevi lideridir</strong>; çıraklık-kalfalık-ustalık (şed kuşatma) törenlerini yönetir.<br>• <strong>Kethüda (B):</strong> Loncanın devletle (kadı ve hükümetle) olan ilişkilerini yürüten dış temsilcisidir.<br>• <strong>Yiğitbaşı (C):</strong> Loncanın iç güvenliğinden, disiplininden ve hammadde dağıtımından sorumludur.<br>• <strong>Ehl-i Hibre (D):</strong> Üretilen malların kalitesini ve fiyatını (narh) belirleyen bilirkişi heyetidir.<br>• <strong>Muhtesip (E):</strong> Kadı adına çarşı ve pazarı denetleyen belediye/zabıta görevlisidir."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C (Şeyh / Pir)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Osmanlı <strong>Lonca Teşkilatı</strong>'nda görevlilerin görev tanımları:<br>• <strong>Şeyh (Pir) (C):</strong> Lonca teşkilatının <strong>en üst düzey yöneticisi ve manevi lideridir</strong>; çıraklık-kalfalık-ustalık (şed kuşatma) törenlerini yönetir.<br>• <strong>Kethüda (A):</strong> Loncanın devletle (kadı ve hükümetle) olan ilişkilerini yürüten dış temsilcisidir.<br>• <strong>Yiğitbaşı (B):</strong> Loncanın iç güvenliğinden, disiplininden ve hammadde dağıtımından sorumludur.<br>• <strong>Ehl-i Hibre (D):</strong> Üretilen malların kalitesini ve fiyatını (narh) belirleyen bilirkişi heyetidir.<br>• <strong>Muhtesip (E):</strong> Kadı adına çarşı ve pazarı denetleyen belediye/zabıta görevlisidir."
   },
   {
     "id": "ekys_2020_q4",
@@ -29244,27 +29244,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Nizam-ı Cedid"
-      },
-      {
-        "key": "B",
-        "text": "Asakir-i Mansure-i Muhammediye"
-      },
-      {
-        "key": "C",
         "text": "Eşkinci Ocağı"
       },
       {
+        "key": "B",
+        "text": "Nizam-ı Cedid"
+      },
+      {
+        "key": "C",
+        "text": "Asakir-i Mansure-i Muhammediye"
+      },
+      {
         "key": "D",
-        "text": "Sekban-ı Cedid"
+        "text": "Humbaracı Ocağı"
       },
       {
         "key": "E",
-        "text": "Humbaracı Ocağı"
+        "text": "Sekban-ı Cedid"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Nizam-ı Cedid)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Osmanlı Padişahı <strong>III. Selim</strong> (1789–1807) döneminde gerçekleştirilen bütün yenilik hareketlerine ve Avrupa tarzında kurulan modern orduya <strong>Nizam-ı Cedid (Yeni Düzen)</strong> adı verilmiştir (bu ordunun masraflarını karşılamak için de <em>İrad-ı Cedid</em> hazinesi kurulmuştur).<br>• <strong>Asakir-i Mansure-i Muhammediye (B):</strong> II. Mahmut'un 1826'da Yeniçeri Ocağı'nı (Vaka-i Hayriye) kaldırdıktan sonra kurduğu ordudur.<br>• <strong>Sekban-ı Cedid (D) ve Eşkinci Ocağı (C):</strong> II. Mahmut döneminde Yeniçeri Ocağı kaldırılmadan önce kurulan askerî birliklerdir."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B (Nizam-ı Cedid)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Osmanlı Padişahı <strong>III. Selim</strong> (1789–1807) döneminde gerçekleştirilen bütün yenilik hareketlerine ve Avrupa tarzında kurulan modern orduya <strong>Nizam-ı Cedid (Yeni Düzen)</strong> adı verilmiştir (bu ordunun masraflarını karşılamak için de <em>İrad-ı Cedid</em> hazinesi kurulmuştur).<br>• <strong>Asakir-i Mansure-i Muhammediye (C):</strong> II. Mahmut'un 1826'da Yeniçeri Ocağı'nı (Vaka-i Hayriye) kaldırdıktan sonra kurduğu ordudur.<br>• <strong>Sekban-ı Cedid (E) ve Eşkinci Ocağı (A):</strong> II. Mahmut döneminde Yeniçeri Ocağı kaldırılmadan önce kurulan askerî birliklerdir."
   },
   {
     "id": "ekys_2020_q5",
@@ -29282,23 +29282,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Kuvâ-yı İnzibatiye"
-      },
-      {
-        "key": "C",
-        "text": "Gönüllü Süvari Kıtaları"
-      },
-      {
-        "key": "D",
         "text": "Sipahiler"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Hareket Ordusu"
+      },
+      {
+        "key": "D",
+        "text": "Kuvâ-yı İnzibatiye"
+      },
+      {
+        "key": "E",
+        "text": "Gönüllü Süvari Kıtaları"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (Hamidiye Alayları)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1891 yılında Sultan <strong>II. Abdülhamit</strong> tarafından Doğu Anadolu'da Rus destekli Ermeni çetelerinin faaliyetlerini önlemek, sınır güvenliğini ve asayişi sağlamak amacıyla bölgedeki Sünni aşiretlerden oluşturulan hafif süvari birliklerine padişahın adına izafeten <strong>Hamidiye Alayları</strong> adı verilmiştir.<br>• <strong>Kuvâ-yı İnzibatiye (B):</strong> TBMM'ye karşı İstanbul Hükümeti'nin kurduğu ordudur.<br>• <strong>Hareket Ordusu (E):</strong> 31 Mart Vakası'nı bastıran ordudur."
+    "explanation": "Doğru Cevap: <strong>A (Hamidiye Alayları)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1891 yılında Sultan <strong>II. Abdülhamit</strong> tarafından Doğu Anadolu'da Rus destekli Ermeni çetelerinin faaliyetlerini önlemek, sınır güvenliğini ve asayişi sağlamak amacıyla bölgedeki Sünni aşiretlerden oluşturulan hafif süvari birliklerine padişahın adına izafeten <strong>Hamidiye Alayları</strong> adı verilmiştir.<br>• <strong>Kuvâ-yı İnzibatiye (D):</strong> TBMM'ye karşı İstanbul Hükümeti'nin kurduğu ordudur.<br>• <strong>Hareket Ordusu (C):</strong> 31 Mart Vakası'nı bastıran ordudur."
   },
   {
     "id": "ekys_2020_q6",
@@ -29312,11 +29312,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "I ve II"
+        "text": "II ve IV"
       },
       {
         "key": "B",
-        "text": "I ve III"
+        "text": "III ve IV"
       },
       {
         "key": "C",
@@ -29324,15 +29324,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "II ve IV"
+        "text": "I ve II"
       },
       {
         "key": "E",
-        "text": "III ve IV"
+        "text": "I ve III"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B (I ve III)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Türkiye'deki akarsu ve oluşturdukları <strong>delta ovaları</strong> eşleştirmeleri:<br>• <strong>I. Kızılırmak — Bafra Ovası:</strong> Doğru.<br>• <strong>II. Aksu — Silifke Ovası:</strong> Yanlış! <strong>Silifke Deltası'nı Göksu Nehri</strong> oluşturur (Aksu Nehri Antalya'da akar ve delta oluşturmaz).<br>• <strong>III. Gediz — Menemen Ovası:</strong> Doğru.<br>• <strong>IV. Filyos — Çarşamba Ovası:</strong> Yanlış! <strong>Çarşamba Deltası'nı Yeşilırmak</strong> oluşturur.<br>Dolayısıyla doğru eşleştirmeler <strong>I ve III (B)</strong>'tür."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E (I ve III)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Türkiye'deki akarsu ve oluşturdukları <strong>delta ovaları</strong> eşleştirmeleri:<br>• <strong>I. Kızılırmak — Bafra Ovası:</strong> Doğru.<br>• <strong>II. Aksu — Silifke Ovası:</strong> Yanlış! <strong>Silifke Deltası'nı Göksu Nehri</strong> oluşturur (Aksu Nehri Antalya'da akar ve delta oluşturmaz).<br>• <strong>III. Gediz — Menemen Ovası:</strong> Doğru.<br>• <strong>IV. Filyos — Çarşamba Ovası:</strong> Yanlış! <strong>Çarşamba Deltası'nı Yeşilırmak</strong> oluşturur.<br>Dolayısıyla doğru eşleştirmeler <strong>I ve III (E)</strong>'tür."
   },
   {
     "id": "ekys_2020_q7",
@@ -29382,7 +29382,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "I ve II"
+        "text": "II ve III"
       },
       {
         "key": "B",
@@ -29390,19 +29390,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "II ve III"
+        "text": "III ve IV"
       },
       {
         "key": "D",
-        "text": "II ve IV"
+        "text": "I ve II"
       },
       {
         "key": "E",
-        "text": "III ve IV"
+        "text": "II ve IV"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A (I ve II)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Türkiye'deki iç göçlerin temel özellikleri:<br>• <strong>I.</strong> İç göçlere çalışma çağındaki <strong>genç ve erkek nüfus</strong> daha fazla katılır (Doğru).<br>• <strong>II.</strong> Göçlerin en büyük nedeni ekonomik sıkıntılar, <strong>daha iyi iş (istihdam), eğitim ve yaşam koşullarıdır</strong> (Doğru).<br>• <strong>III.</strong> Göç veren kırsal yerlerde gençler gittiği için yaşlı nüfus oranı azalmaz, tam tersine <strong>yaşlı nüfus oranı artar</strong> (Yanlış).<br>• <strong>IV.</strong> İç göçlerin çoğunluğu beyin göçü değil, iş gücü göçüdür (Yanlış)."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D (I ve II)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Türkiye'deki iç göçlerin temel özellikleri:<br>• <strong>I.</strong> İç göçlere çalışma çağındaki <strong>genç ve erkek nüfus</strong> daha fazla katılır (Doğru).<br>• <strong>II.</strong> Göçlerin en büyük nedeni ekonomik sıkıntılar, <strong>daha iyi iş (istihdam), eğitim ve yaşam koşullarıdır</strong> (Doğru).<br>• <strong>III.</strong> Göç veren kırsal yerlerde gençler gittiği için yaşlı nüfus oranı azalmaz, tam tersine <strong>yaşlı nüfus oranı artar</strong> (Yanlış).<br>• <strong>IV.</strong> İç göçlerin çoğunluğu beyin göçü değil, iş gücü göçüdür (Yanlış)."
   },
   {
     "id": "ekys_2020_q9",
@@ -29416,27 +29416,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Ermenistan"
-      },
-      {
-        "key": "B",
-        "text": "Yunanistan"
-      },
-      {
-        "key": "C",
         "text": "Gürcistan"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Bulgaristan"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "İran"
+      },
+      {
+        "key": "D",
+        "text": "Ermenistan"
+      },
+      {
+        "key": "E",
+        "text": "Yunanistan"
       }
     ],
-    "correctAnswer": "D",
-    "explanation": "Doğru Cevap: <strong>D (Bulgaristan)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Kırklareli il sınırları içerisinde yer alan <strong>Dereköy (Aziziye) Sınır Kapısı</strong>, Türkiye ile <strong>Bulgaristan</strong> arasındaki önemli karayolu sınır kapılarımızdan biridir.<br>📌 <strong>Bulgaristan Sınır Kapılarımız:</strong> <strong>Kapıkule</strong> (Edirne), <strong>Hamzabeyli</strong> (Edirne) ve <strong>Dereköy</strong> (Kırklareli).<br>• <strong>Yunanistan (B):</strong> İpsala, Pazarkule, Uzunköprü.<br>• <strong>Gürcistan (C):</strong> Sarp, Türkgözü, Aktaş.<br>• <strong>İran (E):</strong> Gürbulak, Kapıköy, Esendere."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B (Bulgaristan)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Kırklareli il sınırları içerisinde yer alan <strong>Dereköy (Aziziye) Sınır Kapısı</strong>, Türkiye ile <strong>Bulgaristan</strong> arasındaki önemli karayolu sınır kapılarımızdan biridir.<br>📌 <strong>Bulgaristan Sınır Kapılarımız:</strong> <strong>Kapıkule</strong> (Edirne), <strong>Hamzabeyli</strong> (Edirne) ve <strong>Dereköy</strong> (Kırklareli).<br>• <strong>Yunanistan (E):</strong> İpsala, Pazarkule, Uzunköprü.<br>• <strong>Gürcistan (A):</strong> Sarp, Türkgözü, Aktaş.<br>• <strong>İran (C):</strong> Gürbulak, Kapıköy, Esendere."
   },
   {
     "id": "ekys_2020_q10",
@@ -29450,27 +29450,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Gülek Geçidi"
-      },
-      {
-        "key": "B",
-        "text": "Sertavul Geçidi"
-      },
-      {
-        "key": "C",
         "text": "Cankurtaran Geçidi"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Çubuk Geçidi"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Belen Geçidi"
+      },
+      {
+        "key": "D",
+        "text": "Sertavul Geçidi"
+      },
+      {
+        "key": "E",
+        "text": "Gülek Geçidi"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "Doğru Cevap: <strong>C (Cankurtaran Geçidi)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Doğu Karadeniz'de <strong>Artvin'in kıyı ilçesi Hopa'yı iç kesimdeki Borçka ve Artvin merkezine</strong> bağlayan önemli dağ geçidi <strong>Cankurtaran Geçidi</strong>'dir.<br>• Diğer şıklardaki <strong>Çubuk (Antalya-Burdur), Sertavul (Mersin-Karaman), Gülek (Adana-Niğde) ve Belen (Adana-Hatay)</strong> geçitleri Karadeniz'de değil, <strong>Akdeniz Bölgesi'nde</strong> yer alır. *(Kodlama: Akdeniz geçitleri -> <strong>Ço-k Sa-yıda Ge-çit Bu-lunur</strong>: Çubuk, Sertavul, Gülek, Belen).* "
+    "correctAnswer": "A",
+    "explanation": "Doğru Cevap: <strong>A (Cankurtaran Geçidi)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> Doğu Karadeniz'de <strong>Artvin'in kıyı ilçesi Hopa'yı iç kesimdeki Borçka ve Artvin merkezine</strong> bağlayan önemli dağ geçidi <strong>Cankurtaran Geçidi</strong>'dir.<br>• Diğer şıklardaki <strong>Çubuk (Antalya-Burdur), Sertavul (Mersin-Karaman), Gülek (Adana-Niğde) ve Belen (Adana-Hatay)</strong> geçitleri Karadeniz'de değil, <strong>Akdeniz Bölgesi'nde</strong> yer alır. *(Kodlama: Akdeniz geçitleri -> <strong>Ço-k Sa-yıda Ge-çit Bu-lunur</strong>: Çubuk, Sertavul, Gülek, Belen).* "
   },
   {
     "id": "ekys_2020_q11",
@@ -29488,23 +29488,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Yüksek Hakem Kurulu"
-      },
-      {
-        "key": "C",
-        "text": "Cumhuriyet Senatosu"
-      },
-      {
-        "key": "D",
         "text": "Diyanet İşleri Başkanlığı"
       },
       {
-        "key": "E",
+        "key": "C",
+        "text": "Yüksek Hakem Kurulu"
+      },
+      {
+        "key": "D",
         "text": "Atatürk Kültür, Dil ve Tarih Yüksek Kurumu"
+      },
+      {
+        "key": "E",
+        "text": "Cumhuriyet Senatosu"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "Doğru Cevap: <strong>C (Cumhuriyet Senatosu)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> <strong>Cumhuriyet Senatosu</strong>, yalnızca <strong>1961 Anayasası</strong> döneminde (Millet Meclisi ile birlikte çift meclisli yapıda) yer almış; <strong>1982 Anayasası ile kaldırılarak</strong> yeniden tek meclisli (TBMM) sisteme geçilmiştir.<br>• <strong>Ekonomik ve Sosyal Konsey (A)</strong> (2010 değişikliğiyle Md. 166), <strong>Yüksek Hakem Kurulu (B)</strong> (Md. 54), <strong>Diyanet İşleri Başkanlığı (D)</strong> (Md. 136) ve <strong>Atatürk Kültür, Dil ve Tarih Yüksek Kurumu (E)</strong> (Md. 134) 1982 Anayasası'nda açıkça düzenlenen anayasal kurumlardır."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E (Cumhuriyet Senatosu)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> <strong>Cumhuriyet Senatosu</strong>, yalnızca <strong>1961 Anayasası</strong> döneminde (Millet Meclisi ile birlikte çift meclisli yapıda) yer almış; <strong>1982 Anayasası ile kaldırılarak</strong> yeniden tek meclisli (TBMM) sisteme geçilmiştir.<br>• <strong>Ekonomik ve Sosyal Konsey (A)</strong> (2010 değişikliğiyle Md. 166), <strong>Yüksek Hakem Kurulu (C)</strong> (Md. 54), <strong>Diyanet İşleri Başkanlığı (B)</strong> (Md. 136) ve <strong>Atatürk Kültür, Dil ve Tarih Yüksek Kurumu (D)</strong> (Md. 134) 1982 Anayasası'nda açıkça düzenlenen anayasal kurumlardır."
   },
   {
     "id": "ekys_2020_q12",
@@ -29518,27 +29518,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Yargıtay"
-      },
-      {
-        "key": "B",
         "text": "Uyuşmazlık Mahkemesi"
       },
       {
-        "key": "C",
-        "text": "Yüksek Seçim Kurulu"
+        "key": "B",
+        "text": "Yargıtay"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Türkiye Büyük Millet Meclisi"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Anayasa Mahkemesi"
+      },
+      {
+        "key": "E",
+        "text": "Yüksek Seçim Kurulu"
       }
     ],
-    "correctAnswer": "E",
-    "explanation": "Doğru Cevap: <strong>E (Anayasa Mahkemesi)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 69. ve 148. maddelerine göre; <strong>siyasi partilerin kapatılması davalarını</strong> <em>Yargıtay Cumhuriyet Başsavcısı</em> açar ve davaya <strong>Anayasa Mahkemesi (AYM)</strong> bakar. AYM, bir siyasi partinin temelli kapatılmasına veya devlet yardımından yoksun bırakılmasına toplantıya katılan üyelerin <strong>üçte iki (2/3) oy çokluğuyla</strong> karar verebilir."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D (Anayasa Mahkemesi)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 69. ve 148. maddelerine göre; <strong>siyasi partilerin kapatılması davalarını</strong> <em>Yargıtay Cumhuriyet Başsavcısı</em> açar ve davaya <strong>Anayasa Mahkemesi (AYM)</strong> bakar. AYM, bir siyasi partinin temelli kapatılmasına veya devlet yardımından yoksun bırakılmasına toplantıya katılan üyelerin <strong>üçte iki (2/3) oy çokluğuyla</strong> karar verebilir."
   },
   {
     "id": "ekys_2020_q13",
@@ -29552,27 +29552,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Yalnız I"
-      },
-      {
-        "key": "B",
-        "text": "Yalnız II"
-      },
-      {
-        "key": "C",
         "text": "I ve III"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "II ve III"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "I, II ve III"
+      },
+      {
+        "key": "D",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "E",
+        "text": "Yalnız II"
       }
     ],
-    "correctAnswer": "E",
-    "explanation": "Doğru Cevap: <strong>E (I, II ve III)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 106. maddesine göre <strong>Cumhurbaşkanı yardımcıları ve bakanlar</strong>:<br>• <strong>III.</strong> <em>Milletvekili seçilme yeterliliğine sahip olanlar</em> arasından Cumhurbaşkanı tarafından atanır ve görevden alınır (Doğru).<br>• <strong>I ve II.</strong> Hem <strong>milletvekilleri arasından</strong> hem de <strong>milletvekili olmayanlar (TBMM dışından)</strong> arasından atanabilirler. Ancak TBMM üyeleri (milletvekilleri), Cumhurbaşkanı yardımcısı veya bakan olarak atanırlarsa <strong>milletvekubeliği üyelikleri sona erer</strong> (Doğru)."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C (I, II ve III)</strong><br><br>📚 <strong>Pedagojik Çözüm:</strong> 1982 Anayasası'nın 106. maddesine göre <strong>Cumhurbaşkanı yardımcıları ve bakanlar</strong>:<br>• <strong>III.</strong> <em>Milletvekili seçilme yeterliliğine sahip olanlar</em> arasından Cumhurbaşkanı tarafından atanır ve görevden alınır (Doğru).<br>• <strong>I ve II.</strong> Hem <strong>milletvekilleri arasından</strong> hem de <strong>milletvekili olmayanlar (TBMM dışından)</strong> arasından atanabilirler. Ancak TBMM üyeleri (milletvekilleri), Cumhurbaşkanı yardımcısı veya bakan olarak atanırlarsa <strong>milletvekubeliği üyelikleri sona erer</strong> (Doğru)."
   },
   {
     "id": "ekys_2020_q14",
@@ -29590,19 +29590,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Yalnızca yazılı olması"
-      },
-      {
-        "key": "C",
-        "text": "Toplumsal düzeni amaçlaması"
-      },
-      {
-        "key": "D",
         "text": "Sürekli ve genel olması"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Kişiden kişiye değişmemesi"
+      },
+      {
+        "key": "D",
+        "text": "Toplumsal düzeni amaçlaması"
+      },
+      {
+        "key": "E",
+        "text": "Yalnızca yazılı olması"
       }
     ],
     "correctAnswer": "A",
@@ -29624,7 +29624,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Gaziantep"
+        "text": "İzmir"
       },
       {
         "key": "C",
@@ -29632,15 +29632,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "İzmir"
+        "text": "Adana"
       },
       {
         "key": "E",
-        "text": "Adana"
+        "text": "Gaziantep"
       }
     ],
-    "correctAnswer": "B",
-    "explanation": "Doğru Cevap: <strong>B</strong> (Gaziantep)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>T3 Vakfı ve Sanayi ve Teknoloji Bakanlığı öncülüğünde düzenlenen TEKNOFEST'in 2020 yılındaki (3.) etkinliği, 24–27 Eylül 2020 tarihlerinde <strong>Gaziantep</strong> (Ortadoğu Fuar Merkezi) ev sahipliğinde gerçekleştirilmiştir.<br><br>• <strong>Gaziantep (Doğru Cevap ✔️):</strong> TEKNOFEST 2020'nin düzenlendiği şehirdir.<br>• <strong>İstanbul ❌:</strong> 2018, 2019, 2021 ve 2023 etkinliklerine ev sahipliği yapmıştır.<br>• <strong>İzmir ❌:</strong> 2023'te (Çiğli) ev sahipliği yapmıştır.<br>• <strong>Adana ❌:</strong> 2024 etkinliğine ev sahipliği yapmıştır.<br>• <strong>Antalya ❌:</strong> 2020 TEKNOFEST ev sahibi değildir."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Gaziantep)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>T3 Vakfı ve Sanayi ve Teknoloji Bakanlığı öncülüğünde düzenlenen TEKNOFEST'in 2020 yılındaki (3.) etkinliği, 24–27 Eylül 2020 tarihlerinde <strong>Gaziantep</strong> (Ortadoğu Fuar Merkezi) ev sahipliğinde gerçekleştirilmiştir.<br><br>• <strong>Gaziantep (Doğru Cevap ✔️):</strong> TEKNOFEST 2020'nin düzenlendiği şehirdir.<br>• <strong>İstanbul ❌:</strong> 2018, 2019, 2021 ve 2023 etkinliklerine ev sahipliği yapmıştır.<br>• <strong>İzmir ❌:</strong> 2023'te (Çiğli) ev sahipliği yapmıştır.<br>• <strong>Adana ❌:</strong> 2024 etkinliğine ev sahipliği yapmıştır.<br>• <strong>Antalya ❌:</strong> 2020 TEKNOFEST ev sahibi değildir."
   },
   {
     "id": "ekys_2020_q16",
@@ -29654,7 +29654,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Göbeklitepe"
+        "text": "Karain Mağarası"
       },
       {
         "key": "B",
@@ -29662,19 +29662,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Karain Mağarası"
+        "text": "Göbeklitepe"
       },
       {
         "key": "D",
-        "text": "Alacahöyük"
+        "text": "Hattuşaş"
       },
       {
         "key": "E",
-        "text": "Hattuşaş"
+        "text": "Alacahöyük"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Göbeklitepe)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Şanlıurfa'nın Haliliye ilçesi Örencik Mahallesi yakınlarında bulunan ve MÖ 9600–8200 yıllarına tarihlenen <strong>Göbeklitepe</strong>, dünyanın bilinen en eski anıtsal tapınak/kült merkezi olarak 'Tarihin Sıfır Noktası' kabul edilir ve 2018'de UNESCO Dünya Mirası Listesi'ne girmiştir.<br><br>• <strong>Göbeklitepe (Doğru Cevap ✔️):</strong> Şanlıurfa'da yer alan Neolitik Çağ alanıdır.<br>• <strong>Çatalhöyük ❌:</strong> Konya (Çumra) sınırlarında yer alan Neolitik dönem yerleşimidir.<br>• <strong>Karain Mağarası ❌:</strong> Antalya'da yer alan Paleolitik dönem mağarasıdır.<br>• <strong>Alacahöyük / Hattuşaş ❌:</strong> Çorum'da yer alan Tunç Çağı / Hitit dönemine ait merkezlerdir."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Göbeklitepe)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Şanlıurfa'nın Haliliye ilçesi Örencik Mahallesi yakınlarında bulunan ve MÖ 9600–8200 yıllarına tarihlenen <strong>Göbeklitepe</strong>, dünyanın bilinen en eski anıtsal tapınak/kült merkezi olarak 'Tarihin Sıfır Noktası' kabul edilir ve 2018'de UNESCO Dünya Mirası Listesi'ne girmiştir.<br><br>• <strong>Göbeklitepe (Doğru Cevap ✔️):</strong> Şanlıurfa'da yer alan Neolitik Çağ alanıdır.<br>• <strong>Çatalhöyük ❌:</strong> Konya (Çumra) sınırlarında yer alan Neolitik dönem yerleşimidir.<br>• <strong>Karain Mağarası ❌:</strong> Antalya'da yer alan Paleolitik dönem mağarasıdır.<br>• <strong>Alacahöyük / Hattuşaş ❌:</strong> Çorum'da yer alan Tunç Çağı / Hitit dönemine ait merkezlerdir."
   },
   {
     "id": "ekys_2020_q17",
@@ -29688,27 +29688,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Çanakkale - Kafkas - Suriye-Filistin"
-      },
-      {
-        "key": "B",
-        "text": "Kafkas - Çanakkale - Suriye-Filistin"
-      },
-      {
-        "key": "C",
-        "text": "Çanakkale - Suriye-Filistin - Kafkas"
-      },
-      {
-        "key": "D",
         "text": "Kanal - Çanakkale - Kafkas"
       },
       {
-        "key": "E",
+        "key": "B",
         "text": "Irak - Kafkas - Çanakkale"
+      },
+      {
+        "key": "C",
+        "text": "Kafkas - Çanakkale - Suriye-Filistin"
+      },
+      {
+        "key": "D",
+        "text": "Çanakkale - Kafkas - Suriye-Filistin"
+      },
+      {
+        "key": "E",
+        "text": "Çanakkale - Suriye-Filistin - Kafkas"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Çanakkale - Kafkas - Suriye-Filistin)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Mustafa Kemal Paşa I. Dünya Savaşı boyunca sırasıyla üç cephede görev yapmıştır: 1) 1915'te <strong>Çanakkale Cephesi</strong> (Anafartalar Kahramanı), 2) 1916–1917'de <strong>Kafkas Cephesi</strong> (16. Kolordu Komutanı — Muş ve Bitlis'in kurtarılması), 3) 1917–1918'de <strong>Suriye-Filistin Cephesi</strong> (7. Ordu ve Yıldırım Orduları Grup Komutanı).<br><br>• <strong>Çanakkale - Kafkas - Suriye-Filistin (Doğru Cevap ✔️):</strong> Doğru kronolojik sıradır (<strong>ÇıKıŞ</strong> şifresi: Çanakkale → Kafkas → Suriye).<br>• <strong>Diğer şıklar ❌:</strong> Sıralamaları hatalıdır veya Mustafa Kemal Paşa'nın bizzat görev yapmadığı Kanal / Irak cephelerini içermektedir."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Çanakkale - Kafkas - Suriye-Filistin)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Mustafa Kemal Paşa I. Dünya Savaşı boyunca sırasıyla üç cephede görev yapmıştır: 1) 1915'te <strong>Çanakkale Cephesi</strong> (Anafartalar Kahramanı), 2) 1916–1917'de <strong>Kafkas Cephesi</strong> (16. Kolordu Komutanı — Muş ve Bitlis'in kurtarılması), 3) 1917–1918'de <strong>Suriye-Filistin Cephesi</strong> (7. Ordu ve Yıldırım Orduları Grup Komutanı).<br><br>• <strong>Çanakkale - Kafkas - Suriye-Filistin (Doğru Cevap ✔️):</strong> Doğru kronolojik sıradır (<strong>ÇıKıŞ</strong> şifresi: Çanakkale → Kafkas → Suriye).<br>• <strong>Diğer şıklar ❌:</strong> Sıralamaları hatalıdır veya Mustafa Kemal Paşa'nın bizzat görev yapmadığı Kanal / Irak cephelerini içermektedir."
   },
   {
     "id": "ekys_2020_q18",
@@ -29722,27 +29722,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Tam Bağımsızlık"
-      },
-      {
-        "key": "B",
-        "text": "Bölgesel Kurtuluş"
-      },
-      {
-        "key": "C",
         "text": "Saltanatın Korunması"
       },
       {
-        "key": "D",
+        "key": "B",
+        "text": "Tam Bağımsızlık"
+      },
+      {
+        "key": "C",
         "text": "Hilafetin Yetkileri"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Ekonomik İş Birliği"
+      },
+      {
+        "key": "E",
+        "text": "Bölgesel Kurtuluş"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Tam Bağımsızlık)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>23 Temmuz–7 Ağustos 1919'da toplanan <strong>Erzurum Kongresi</strong>nde kabul edilen <em>\"Manda ve himaye kabul edilemez\"</em> kararı, başka bir devletin koruyuculuğunu kesin olarak reddederek ilk kez <strong>Tam Bağımsızlık (kayıtsız şartsız bağımsızlık)</strong> ilkesinin koşulsuz savunulduğunu göstermiştir.<br><br>• <strong>Tam Bağımsızlık (Doğru Cevap ✔️):</strong> Manda ve himayenin reddi doğrudan tam bağımsızlık kararlılığının göstergesidir.<br>• <strong>Bölgesel Kurtuluş / Saltanatın Korunması / Hilafetin Yetkileri / Ekonomik İş Birliği ❌:</strong> Manda ve himayenin reddinin temel ilkesi olan tam bağımsızlığı ifade etmez."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Tam Bağımsızlık)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>23 Temmuz–7 Ağustos 1919'da toplanan <strong>Erzurum Kongresi</strong>nde kabul edilen <em>\"Manda ve himaye kabul edilemez\"</em> kararı, başka bir devletin koruyuculuğunu kesin olarak reddederek ilk kez <strong>Tam Bağımsızlık (kayıtsız şartsız bağımsızlık)</strong> ilkesinin koşulsuz savunulduğunu göstermiştir.<br><br>• <strong>Tam Bağımsızlık (Doğru Cevap ✔️):</strong> Manda ve himayenin reddi doğrudan tam bağımsızlık kararlılığının göstergesidir.<br>• <strong>Bölgesel Kurtuluş / Saltanatın Korunması / Hilafetin Yetkileri / Ekonomik İş Birliği ❌:</strong> Manda ve himayenin reddinin temel ilkesi olan tam bağımsızlığı ifade etmez."
   },
   {
     "id": "ekys_2020_q19",
@@ -29756,11 +29756,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Ermenistan"
+        "text": "Gürcistan"
       },
       {
         "key": "B",
-        "text": "Gürcistan"
+        "text": "Fransa"
       },
       {
         "key": "C",
@@ -29768,15 +29768,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Fransa"
+        "text": "Afganistan"
       },
       {
         "key": "E",
-        "text": "Afganistan"
+        "text": "Ermenistan"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Ermenistan)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Doğu Cephesi Komutanı Kâzım Karabekir Paşa'nın 15. Kolordu ile kazandığı zaferin ardından 3 Aralık 1920'de <strong>Ermenistan</strong> ile imzalanan <strong>Gümrü Antlaşması</strong>, TBMM Hükûmeti'nin uluslararası alanda kazandığı ilk askerî ve siyasi başarıdır.<br><br>• <strong>Ermenistan (Doğru Cevap ✔️):</strong> TBMM'yi tanıyan ilk yabancı devlettir ve Sevr'in geçersizliğini kabul etmiştir.<br>• <strong>Gürcistan ❌:</strong> 1921 Batum/Moskova/Kars süreçlerinde yer almıştır; Gümrü'nün tarafı Ermenistan'dır.<br>• <strong>Sovyet Rusya ❌:</strong> 16 Mart 1921 Moskova Antlaşması'nın tarafıdır.<br>• <strong>Fransa ❌:</strong> 20 Ekim 1921 Ankara Antlaşması'nın tarafıdır.<br>• <strong>Afganistan ❌:</strong> 1 Mart 1921 Türk-Afgan Dostluk Antlaşması'nın tarafıdır."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Ermenistan)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Doğu Cephesi Komutanı Kâzım Karabekir Paşa'nın 15. Kolordu ile kazandığı zaferin ardından 3 Aralık 1920'de <strong>Ermenistan</strong> ile imzalanan <strong>Gümrü Antlaşması</strong>, TBMM Hükûmeti'nin uluslararası alanda kazandığı ilk askerî ve siyasi başarıdır.<br><br>• <strong>Ermenistan (Doğru Cevap ✔️):</strong> TBMM'yi tanıyan ilk yabancı devlettir ve Sevr'in geçersizliğini kabul etmiştir.<br>• <strong>Gürcistan ❌:</strong> 1921 Batum/Moskova/Kars süreçlerinde yer almıştır; Gümrü'nün tarafı Ermenistan'dır.<br>• <strong>Sovyet Rusya ❌:</strong> 16 Mart 1921 Moskova Antlaşması'nın tarafıdır.<br>• <strong>Fransa ❌:</strong> 20 Ekim 1921 Ankara Antlaşması'nın tarafıdır.<br>• <strong>Afganistan ❌:</strong> 1 Mart 1921 Türk-Afgan Dostluk Antlaşması'nın tarafıdır."
   },
   {
     "id": "ekys_2020_q20",
@@ -29790,7 +29790,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Londra Konferansı"
+        "text": "San Remo Konferansı"
       },
       {
         "key": "B",
@@ -29798,19 +29798,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "San Remo Konferansı"
+        "text": "Londra Konferansı"
       },
       {
         "key": "D",
-        "text": "Lozan Konferansı"
+        "text": "Cenevre Konferansı"
       },
       {
         "key": "E",
-        "text": "Cenevre Konferansı"
+        "text": "Lozan Konferansı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Londra Konferansı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>I. İnönü Zaferi sonrasında İtilaf Devletleri, Sevr Antlaşması'nda küçük değişiklikler yaparak TBMM'ye kabul ettirmek ve Yunan ordusuna zaman kazandırmak amacıyla 21 Şubat–12 Mart 1921 tarihlerinde <strong>Londra Konferansı</strong>nı toplamıştır.<br><br>• <strong>Londra Konferansı (Doğru Cevap ✔️):</strong> TBMM'nin İtilaf Devletleri'nce resmen davet edilip hukuken tanındığı ilk uluslararası konferanstır.<br>• <strong>Paris Barış Konferansı ❌:</strong> I. Dünya Savaşı sonrası 1919'da yenilen devletlerle yapılacak barış şartlarını görüşmek için toplanmıştır.<br>• <strong>San Remo Konferansı ❌:</strong> 1920'de Sevr Antlaşması taslağının hazırlandığı konferanstır.<br>• <strong>Lozan Konferansı ❌:</strong> Büyük Taarruz zaferi sonrası 1922–1923'te toplanan kalıcı barış konferansıdır.<br>• <strong>Cenevre Konferansı ❌:</strong> I. İnönü sonrası toplanan konferans değildir."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Londra Konferansı)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>I. İnönü Zaferi sonrasında İtilaf Devletleri, Sevr Antlaşması'nda küçük değişiklikler yaparak TBMM'ye kabul ettirmek ve Yunan ordusuna zaman kazandırmak amacıyla 21 Şubat–12 Mart 1921 tarihlerinde <strong>Londra Konferansı</strong>nı toplamıştır.<br><br>• <strong>Londra Konferansı (Doğru Cevap ✔️):</strong> TBMM'nin İtilaf Devletleri'nce resmen davet edilip hukuken tanındığı ilk uluslararası konferanstır.<br>• <strong>Paris Barış Konferansı ❌:</strong> I. Dünya Savaşı sonrası 1919'da yenilen devletlerle yapılacak barış şartlarını görüşmek için toplanmıştır.<br>• <strong>San Remo Konferansı ❌:</strong> 1920'de Sevr Antlaşması taslağının hazırlandığı konferanstır.<br>• <strong>Lozan Konferansı ❌:</strong> Büyük Taarruz zaferi sonrası 1922–1923'te toplanan kalıcı barış konferansıdır.<br>• <strong>Cenevre Konferansı ❌:</strong> I. İnönü sonrası toplanan konferans değildir."
   },
   {
     "id": "ekys_2020_q21",
@@ -29824,27 +29824,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Eskişehir-Kütahya Muharebeleri"
-      },
-      {
-        "key": "B",
-        "text": "I. İnönü Savaşı"
-      },
-      {
-        "key": "C",
-        "text": "II. İnönü Savaşı"
-      },
-      {
-        "key": "D",
         "text": "Sakarya Meydan Muharebesi"
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "Eskişehir-Kütahya Muharebeleri"
+      },
+      {
+        "key": "C",
         "text": "Büyük Taarruz"
+      },
+      {
+        "key": "D",
+        "text": "I. İnönü Savaşı"
+      },
+      {
+        "key": "E",
+        "text": "II. İnönü Savaşı"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Eskişehir-Kütahya Muharebeleri)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br><strong>Eskişehir-Kütahya Muharebeleri</strong>nde (Temmuz 1921) Türk ordusunun Sakarya Nehri doğusuna çekilmesi üzerine Mecliste yaşanan yoğun tartışmalar sonucunda, hızlı karar alabilmek amacıyla 5 Ağustos 1921'de TBMM tarafından Mustafa Kemal Paşa'ya 3 ay süreyle <strong>Başkomutanlık</strong> yetkisi verilmiştir.<br><br>• <strong>Eskişehir-Kütahya Muharebeleri (Doğru Cevap ✔️):</strong> Başkomutanlık Kanunu'nun çıkarılmasına yol açan muharebelerdir.<br>• <strong>I. ve II. İnönü Savaşı ❌:</strong> Düzenli ordunun kazandığı savunma savaşlarıdır; Başkomutanlık yetkisi bu savaşlardan sonra değil, Eskişehir-Kütahya yenilgisi sonrasında verilmiştir.<br>• <strong>Sakarya Meydan Muharebesi / Büyük Taarruz ❌:</strong> Mustafa Kemal Paşa bu savaşları zaten Başkomutan olarak yönetmiştir."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Eskişehir-Kütahya Muharebeleri)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br><strong>Eskişehir-Kütahya Muharebeleri</strong>nde (Temmuz 1921) Türk ordusunun Sakarya Nehri doğusuna çekilmesi üzerine Mecliste yaşanan yoğun tartışmalar sonucunda, hızlı karar alabilmek amacıyla 5 Ağustos 1921'de TBMM tarafından Mustafa Kemal Paşa'ya 3 ay süreyle <strong>Başkomutanlık</strong> yetkisi verilmiştir.<br><br>• <strong>Eskişehir-Kütahya Muharebeleri (Doğru Cevap ✔️):</strong> Başkomutanlık Kanunu'nun çıkarılmasına yol açan muharebelerdir.<br>• <strong>I. ve II. İnönü Savaşı ❌:</strong> Düzenli ordunun kazandığı savunma savaşlarıdır; Başkomutanlık yetkisi bu savaşlardan sonra değil, Eskişehir-Kütahya yenilgisi sonrasında verilmiştir.<br>• <strong>Sakarya Meydan Muharebesi / Büyük Taarruz ❌:</strong> Mustafa Kemal Paşa bu savaşları zaten Başkomutan olarak yönetmiştir."
   },
   {
     "id": "ekys_2020_q22",
@@ -29862,19 +29862,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Moskova Antlaşması"
-      },
-      {
-        "key": "C",
         "text": "Kars Antlaşması"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Gümrü Antlaşması"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Mudanya Mütarekesi"
+      },
+      {
+        "key": "E",
+        "text": "Moskova Antlaşması"
       }
     ],
     "correctAnswer": "A",
@@ -29892,11 +29892,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Doğu Trakya (Edirne, Kırklareli, Tekirdağ)"
+        "text": "Batı Trakya"
       },
       {
         "key": "B",
-        "text": "Batı Trakya"
+        "text": "Antalya"
       },
       {
         "key": "C",
@@ -29904,15 +29904,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Antalya"
+        "text": "Adana ve Çukurova"
       },
       {
         "key": "E",
-        "text": "Adana ve Çukurova"
+        "text": "Doğu Trakya (Edirne, Kırklareli, Tekirdağ)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Doğu Trakya (Edirne, Kırklareli, Tekirdağ))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>11 Ekim 1922'de imzalanan Mudanya Ateşkes Antlaşmasıyla İstanbul ve Boğazlar ile birlikte Meriç Nehri'ne kadar olan <strong>Doğu Trakya (Edirne, Kırklareli, Tekirdağ)</strong> savaş yapılmadan TBMM yönetimine devredilmiştir.<br><br>• <strong>Doğu Trakya (Edirne, Kırklareli, Tekirdağ) (Doğru Cevap ✔️):</strong> Refet Bele Paşa tarafından teslim alınan ve savaşsız kurtarılan bölgedir.<br>• <strong>Batı Trakya ❌:</strong> Yunanistan sınırları içinde kalmıştır.<br>• <strong>İzmir ve Çevresi ❌:</strong> Büyük Taarruz sırasında askerî harekâtla kurtarılmıştır.<br>• <strong>Antalya / Adana ve Çukurova ❌:</strong> İtalya ve Fransa çekilmeleriyle Mudanya öncesinde zaten boşaltılmıştı."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Doğu Trakya (Edirne, Kırklareli, Tekirdağ))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>11 Ekim 1922'de imzalanan Mudanya Ateşkes Antlaşmasıyla İstanbul ve Boğazlar ile birlikte Meriç Nehri'ne kadar olan <strong>Doğu Trakya (Edirne, Kırklareli, Tekirdağ)</strong> savaş yapılmadan TBMM yönetimine devredilmiştir.<br><br>• <strong>Doğu Trakya (Edirne, Kırklareli, Tekirdağ) (Doğru Cevap ✔️):</strong> Refet Bele Paşa tarafından teslim alınan ve savaşsız kurtarılan bölgedir.<br>• <strong>Batı Trakya ❌:</strong> Yunanistan sınırları içinde kalmıştır.<br>• <strong>İzmir ve Çevresi ❌:</strong> Büyük Taarruz sırasında askerî harekâtla kurtarılmıştır.<br>• <strong>Antalya / Adana ve Çukurova ❌:</strong> İtalya ve Fransa çekilmeleriyle Mudanya öncesinde zaten boşaltılmıştı."
   },
   {
     "id": "ekys_2020_q24",
@@ -29926,7 +29926,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kapitülasyonlar tamamen ve şartsız kaldırılmıştır."
+        "text": "Sadece Fransız kapitülasyonları kaldırılmıştır."
       },
       {
         "key": "B",
@@ -29934,19 +29934,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Sadece Fransız kapitülasyonları kaldırılmıştır."
+        "text": "Kapitülasyonlar tamamen ve şartsız kaldırılmıştır."
       },
       {
         "key": "D",
-        "text": "Yalnızca gümrük vergileri artırılmıştır."
+        "text": "Kapitülasyonlar Milletler Cemiyeti'ne devredilmiştir."
       },
       {
         "key": "E",
-        "text": "Kapitülasyonlar Milletler Cemiyeti'ne devredilmiştir."
+        "text": "Yalnızca gümrük vergileri artırılmıştır."
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kapitülasyonlar tamamen ve şartsız kaldırılmıştır.)"
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Kapitülasyonlar tamamen ve şartsız kaldırılmıştır.)"
   },
   {
     "id": "ekys_2020_q25",
@@ -29960,15 +29960,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Cumhuriyetçilik ve Halkçılık"
-      },
-      {
-        "key": "B",
         "text": "Devletçilik"
       },
       {
+        "key": "B",
+        "text": "Cumhuriyetçilik ve Halkçılık"
+      },
+      {
         "key": "C",
-        "text": "Milliyetçilik"
+        "text": "Laiklik ve Devletçilik"
       },
       {
         "key": "D",
@@ -29976,11 +29976,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Laiklik ve Devletçilik"
+        "text": "Milliyetçilik"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Cumhuriyetçilik ve Halkçılık)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1 Kasım 1922'de Saltanatın kaldırılmasıyla tek kişinin/hanedanın egemenliğine son verilip ulusal egemenliğin önü açıldığı için <strong>Cumhuriyetçilik</strong>; hanedan ayrıcalıkları ortadan kaldırıldığı için de <strong>Halkçılık</strong> ilkesiyle doğrudan ilişkilidir (ayrıca halifeliğin siyasi yetkilerinin alınmasıyla laikliğe de ilk adımdır).<br><br>• <strong>Cumhuriyetçilik ve Halkçılık (Doğru Cevap ✔️):</strong> Egemenliğin millete geçmesi (Cumhuriyetçilik) ve hanedan imtiyazının kalkması (Halkçılık) en doğrudan bağdır.<br>• <strong>Devletçilik / Milliyetçilik / İnkılapçılık / Laiklik ve Devletçilik ❌:</strong> Saltanatın kaldırılmasında doğrudan birincil ilke çifti değildir (Devletçilik ekonomiktir)."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Cumhuriyetçilik ve Halkçılık)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1 Kasım 1922'de Saltanatın kaldırılmasıyla tek kişinin/hanedanın egemenliğine son verilip ulusal egemenliğin önü açıldığı için <strong>Cumhuriyetçilik</strong>; hanedan ayrıcalıkları ortadan kaldırıldığı için de <strong>Halkçılık</strong> ilkesiyle doğrudan ilişkilidir (ayrıca halifeliğin siyasi yetkilerinin alınmasıyla laikliğe de ilk adımdır).<br><br>• <strong>Cumhuriyetçilik ve Halkçılık (Doğru Cevap ✔️):</strong> Egemenliğin millete geçmesi (Cumhuriyetçilik) ve hanedan imtiyazının kalkması (Halkçılık) en doğrudan bağdır.<br>• <strong>Devletçilik / Milliyetçilik / İnkılapçılık / Laiklik ve Devletçilik ❌:</strong> Saltanatın kaldırılmasında doğrudan birincil ilke çifti değildir (Devletçilik ekonomiktir)."
   },
   {
     "id": "ekys_2020_q26",
@@ -29994,27 +29994,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Terakkiperver Cumhuriyet Fırkası"
-      },
-      {
-        "key": "B",
-        "text": "Serbest Cumhuriyet Fırkası"
-      },
-      {
-        "key": "C",
         "text": "Demokrat Parti"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Milli Kalkınma Partisi"
       },
       {
-        "key": "E",
+        "key": "C",
+        "text": "Terakkiperver Cumhuriyet Fırkası"
+      },
+      {
+        "key": "D",
         "text": "Ahali Cumhuriyet Fırkası"
+      },
+      {
+        "key": "E",
+        "text": "Serbest Cumhuriyet Fırkası"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Terakkiperver Cumhuriyet Fırkası)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>17 Kasım 1924'te Kâzım Karabekir, Rauf Orbay, Ali Fuat Cebesoy, Refet Bele ve Adnan Adıvar tarafından kurulan <strong>Terakkiperver Cumhuriyet Fırkası</strong>, Türkiye Cumhuriyeti tarihinin <strong>ilk muhalefet partisidir</strong>.<br><br>• <strong>Terakkiperver Cumhuriyet Fırkası (Doğru Cevap ✔️):</strong> 1924'te kurulan ilk muhalefet partisidir.<br>• <strong>Serbest Cumhuriyet Fırkası ❌:</strong> 1930'da kurulan ikinci muhalefet partisidir.<br>• <strong>Demokrat Parti ❌:</strong> 1946'da kurulmuştur.<br>• <strong>Milli Kalkınma Partisi ❌:</strong> 1945'te kurulmuştur.<br>• <strong>Ahali Cumhuriyet Fırkası ❌:</strong> 1930'da Adana'da kurulan yerel partidir."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Terakkiperver Cumhuriyet Fırkası)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>17 Kasım 1924'te Kâzım Karabekir, Rauf Orbay, Ali Fuat Cebesoy, Refet Bele ve Adnan Adıvar tarafından kurulan <strong>Terakkiperver Cumhuriyet Fırkası</strong>, Türkiye Cumhuriyeti tarihinin <strong>ilk muhalefet partisidir</strong>.<br><br>• <strong>Terakkiperver Cumhuriyet Fırkası (Doğru Cevap ✔️):</strong> 1924'te kurulan ilk muhalefet partisidir.<br>• <strong>Serbest Cumhuriyet Fırkası ❌:</strong> 1930'da kurulan ikinci muhalefet partisidir.<br>• <strong>Demokrat Parti ❌:</strong> 1946'da kurulmuştur.<br>• <strong>Milli Kalkınma Partisi ❌:</strong> 1945'te kurulmuştur.<br>• <strong>Ahali Cumhuriyet Fırkası ❌:</strong> 1930'da Adana'da kurulan yerel partidir."
   },
   {
     "id": "ekys_2020_q27",
@@ -30028,11 +30028,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kadınlara Siyasi Hakların Tanınması"
+        "text": "Eğitim Alanındaki İnkılaplar"
       },
       {
         "key": "B",
-        "text": "Eğitim Alanındaki İnkılaplar"
+        "text": "Sosyal Alandaki İnkılaplar"
       },
       {
         "key": "C",
@@ -30040,15 +30040,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Sosyal Alandaki İnkılaplar"
+        "text": "Kadınlara Siyasi Hakların Tanınması"
       },
       {
         "key": "E",
         "text": "Ekonomik Alandaki Atılımlar"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kadınlara Siyasi Hakların Tanınması)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Türk kadınına sırasıyla <strong>1930</strong>'da Belediye seçimlerine katılma, <strong>1933</strong>'te Muhtar seçme/seçilme ve <strong>1934</strong>'te Milletvekili seçme/seçilme hakları verilmesi (<strong>034 BMW</strong> şifresi), doğrudan <strong>Kadınlara Siyasi Hakların Tanınması</strong> sürecidir.<br><br>• <strong>Kadınlara Siyasi Hakların Tanınması (Doğru Cevap ✔️):</strong> Seçme ve seçilme hakları siyasi haklar kategorisindedir.<br>• <strong>Eğitim / Hukuk / Sosyal / Ekonomik Alandaki İnkılaplar ❌:</strong> Medeni Kanun sosyal ve hukuki hakları vermiştir; 1930–1933–1934 düzenlemeleri ise tamamen siyasi haklarla ilgilidir."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Kadınlara Siyasi Hakların Tanınması)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Türk kadınına sırasıyla <strong>1930</strong>'da Belediye seçimlerine katılma, <strong>1933</strong>'te Muhtar seçme/seçilme ve <strong>1934</strong>'te Milletvekili seçme/seçilme hakları verilmesi (<strong>034 BMW</strong> şifresi), doğrudan <strong>Kadınlara Siyasi Hakların Tanınması</strong> sürecidir.<br><br>• <strong>Kadınlara Siyasi Hakların Tanınması (Doğru Cevap ✔️):</strong> Seçme ve seçilme hakları siyasi haklar kategorisindedir.<br>• <strong>Eğitim / Hukuk / Sosyal / Ekonomik Alandaki İnkılaplar ❌:</strong> Medeni Kanun sosyal ve hukuki hakları vermiştir; 1930–1933–1934 düzenlemeleri ise tamamen siyasi haklarla ilgilidir."
   },
   {
     "id": "ekys_2020_q28",
@@ -30062,7 +30062,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Halkçılık"
+        "text": "Laiklik"
       },
       {
         "key": "B",
@@ -30070,19 +30070,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Laiklik"
+        "text": "Halkçılık"
       },
       {
         "key": "D",
-        "text": "Cumhuriyetçilik"
+        "text": "Milliyetçilik"
       },
       {
         "key": "E",
-        "text": "Milliyetçilik"
+        "text": "Cumhuriyetçilik"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Halkçılık)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>21 Haziran 1934 tarihli Soyadı Kanunu ve ardından çıkarılan 'Efendi, Bey, Paşa gibi Lakap ve Unvanların Kaldırılmasına Dair Kanun', toplumdaki sınıf ve zümre ayrıcalıklarına son vererek eşitliği sağladığı için doğrudan <strong>Halkçılık</strong> ilkesiyle ilgilidir.<br><br>• <strong>Halkçılık (Doğru Cevap ✔️):</strong> Ayrıcalık bildiren unvanları kaldırıp herkesi kanun önünde eşit kılar.<br>• <strong>Devletçilik / Laiklik / Cumhuriyetçilik / Milliyetçilik ❌:</strong> Soyadı ve unvanların kaldırılmasının temel gerekçesi olan toplumsal eşitlik doğrudan Halkçılıkla ilgilidir."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Halkçılık)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>21 Haziran 1934 tarihli Soyadı Kanunu ve ardından çıkarılan 'Efendi, Bey, Paşa gibi Lakap ve Unvanların Kaldırılmasına Dair Kanun', toplumdaki sınıf ve zümre ayrıcalıklarına son vererek eşitliği sağladığı için doğrudan <strong>Halkçılık</strong> ilkesiyle ilgilidir.<br><br>• <strong>Halkçılık (Doğru Cevap ✔️):</strong> Ayrıcalık bildiren unvanları kaldırıp herkesi kanun önünde eşit kılar.<br>• <strong>Devletçilik / Laiklik / Cumhuriyetçilik / Milliyetçilik ❌:</strong> Soyadı ve unvanların kaldırılmasının temel gerekçesi olan toplumsal eşitlik doğrudan Halkçılıkla ilgilidir."
   },
   {
     "id": "ekys_2020_q29",
@@ -30096,15 +30096,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kurul kararları Başbakanlık/Cumhurbaşkanlığına ve ilgili kuruma bildirilir, Resmî Gazete'de yayımlanarak kamuoyuna duyurulabilir."
-      },
-      {
-        "key": "B",
         "text": "Kurul kararları gizli tutulur, hiçbir şekilde açıklanamaz."
       },
       {
+        "key": "B",
+        "text": "Kurul kararları Başbakanlık/Cumhurbaşkanlığına ve ilgili kuruma bildirilir, Resmî Gazete'de yayımlanarak kamuoyuna duyurulabilir."
+      },
+      {
         "key": "C",
-        "text": "Yalnızca para cezası verildiğinde yayımlanır."
+        "text": "Sadece ilgili memura tebliğ edilir."
       },
       {
         "key": "D",
@@ -30112,11 +30112,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Sadece ilgili memura tebliğ edilir."
+        "text": "Yalnızca para cezası verildiğinde yayımlanır."
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kurul kararları Başbakanlık/Cumhurbaşkanlığına ve ilgili kuruma bildirilir, Resmî Gazete'de yayımlanarak kamuoyuna duyurulabilir.)"
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Kurul kararları Başbakanlık/Cumhurbaşkanlığına ve ilgili kuruma bildirilir, Resmî Gazete'de yayımlanarak kamuoyuna duyurulabilir.)"
   },
   {
     "id": "ekys_2020_q30",
@@ -30134,19 +30134,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Görevi Kötüye Kullanma"
-      },
-      {
-        "key": "C",
         "text": "İltimas"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Rüşvet"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Yetki Aşımı"
+      },
+      {
+        "key": "E",
+        "text": "Görevi Kötüye Kullanma"
       }
     ],
     "correctAnswer": "A",
@@ -30164,27 +30164,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Gelenek Sonrası (Özerk / İlkelere Dayalı) Düzey"
-      },
-      {
-        "key": "B",
         "text": "Geleneksel Düzey"
       },
       {
+        "key": "B",
+        "text": "Gelenek Sonrası (Özerk / İlkelere Dayalı) Düzey"
+      },
+      {
         "key": "C",
-        "text": "Gelenek Öncesi Düzey"
+        "text": "İtaat ve Ceza Düzeyi"
       },
       {
         "key": "D",
-        "text": "İtaat ve Ceza Düzeyi"
+        "text": "Gelenek Öncesi Düzey"
       },
       {
         "key": "E",
         "text": "Araçsal İlişkiler Düzeyi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Gelenek Sonrası (Özerk / İlkelere Dayalı) Düzey)"
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Gelenek Sonrası (Özerk / İlkelere Dayalı) Düzey)"
   },
   {
     "id": "ekys_2020_q32",
@@ -30202,19 +30202,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Değer Telkini"
+        "text": "Ceza Yoluyla Şartlama"
       },
       {
         "key": "C",
-        "text": "Ezbere Dayalı Öğretim"
+        "text": "Değer Telkini"
       },
       {
         "key": "D",
-        "text": "Yalnızca Sınav Odaklı Öğretim"
+        "text": "Ezbere Dayalı Öğretim"
       },
       {
         "key": "E",
-        "text": "Ceza Yoluyla Şartlama"
+        "text": "Yalnızca Sınav Odaklı Öğretim"
       }
     ],
     "correctAnswer": "A",
@@ -30232,27 +30232,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "'Niçin öğretiyoruz?' / 'Hangi davranışlar kazandırılacak?'"
-      },
-      {
-        "key": "B",
         "text": "'Ne öğreteceğiz?'"
       },
       {
-        "key": "C",
-        "text": "'Nasıl öğreteceğiz?'"
+        "key": "B",
+        "text": "'Hangi araçları kullanacağız?'"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "'Ne kadar öğrendik?'"
       },
       {
+        "key": "D",
+        "text": "'Nasıl öğreteceğiz?'"
+      },
+      {
         "key": "E",
-        "text": "'Hangi araçları kullanacağız?'"
+        "text": "'Niçin öğretiyoruz?' / 'Hangi davranışlar kazandırılacak?'"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> ('Niçin öğretiyoruz?' / 'Hangi davranışlar kazandırılacak?')<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Eğitim Programının Temel Ögeleri ve Soruları:</strong> Bir eğitim programı 4 temel ögeden oluşur ve başlangıç ögesi her zaman <strong>Hedef (Kazanım)</strong> ögesidir. Hedef ögesi, <strong>'Bireyleri niçin eğitiyoruz? Öğretim sonunda öğrencilere hangi bilgi, beceri, tutum ve davranışları kazandıracağız?'</strong> sorusuna yanıt verir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>'Ne öğreteceğiz?' (B):</strong> Programın 2. ögesi olan <em>İçerik (Kapsam / Muhteva)</em> ögesinin sorusudur.<br>• <strong>'Nasıl öğreteceğiz?' (C) ve 'Hangi araçları kullanacağız?' (E):</strong> Programın 3. ögesi olan <em>Eğitim Durumları (Öğrenme-Öğretme Süreci)</em> ögesinin sorusudur.<br>• <strong>'Ne kadar öğrendik?' (D):</strong> Programın 4. ögesi olan <em>Sınama Durumları (Ölçme ve Değerlendirme)</em> ögesinin sorusudur.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Eğitim programının 4 ögesi ve soruları EKYS'nin klasik sorusudur:<br>1. <strong>Hedef (Kazanım):</strong> <em>Niçin?</em><br>2. <strong>İçerik (Kapsam):</strong> <em>Ne?</em><br>3. <strong>Eğitim Durumları (Yöntem-Teknik):</strong> <em>Nasıl?</em><br>4. <strong>Sınama Durumları (Değerlendirme):</strong> <em>Ne kadar?</em>"
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> ('Niçin öğretiyoruz?' / 'Hangi davranışlar kazandırılacak?')<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Eğitim Programının Temel Ögeleri ve Soruları:</strong> Bir eğitim programı 4 temel ögeden oluşur ve başlangıç ögesi her zaman <strong>Hedef (Kazanım)</strong> ögesidir. Hedef ögesi, <strong>'Bireyleri niçin eğitiyoruz? Öğretim sonunda öğrencilere hangi bilgi, beceri, tutum ve davranışları kazandıracağız?'</strong> sorusuna yanıt verir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>'Ne öğreteceğiz?' (A):</strong> Programın 2. ögesi olan <em>İçerik (Kapsam / Muhteva)</em> ögesinin sorusudur.<br>• <strong>'Nasıl öğreteceğiz?' (D) ve 'Hangi araçları kullanacağız?' (B):</strong> Programın 3. ögesi olan <em>Eğitim Durumları (Öğrenme-Öğretme Süreci)</em> ögesinin sorusudur.<br>• <strong>'Ne kadar öğrendik?' (C):</strong> Programın 4. ögesi olan <em>Sınama Durumları (Ölçme ve Değerlendirme)</em> ögesinin sorusudur.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Eğitim programının 4 ögesi ve soruları EKYS'nin klasik sorusudur:<br>1. <strong>Hedef (Kazanım):</strong> <em>Niçin?</em><br>2. <strong>İçerik (Kapsam):</strong> <em>Ne?</em><br>3. <strong>Eğitim Durumları (Yöntem-Teknik):</strong> <em>Nasıl?</em><br>4. <strong>Sınama Durumları (Değerlendirme):</strong> <em>Ne kadar?</em>"
   },
   {
     "id": "ekys_2020_q34",
@@ -30266,27 +30266,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Dikkati Çekme (Güdüleme)"
-      },
-      {
-        "key": "B",
-        "text": "Hedeflerden Haberdar Etme"
-      },
-      {
-        "key": "C",
         "text": "Ön Bilgileri Hatırlatma"
       },
       {
-        "key": "D",
+        "key": "B",
         "text": "Uyarıcı Materyali Sunma"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Rehberlik Etme"
+      },
+      {
+        "key": "D",
+        "text": "Dikkati Çekme (Güdüleme)"
+      },
+      {
+        "key": "E",
+        "text": "Hedeflerden Haberdar Etme"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Dikkati Çekme (Güdüleme))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Gagne'nin Öğretim Durumları Modeli:</strong> Robert Gagne, bilgiyi işleme kuramına dayanarak içsel öğrenme süreçlerini dışsal öğretim etkinlikleriyle eşleştirmiştir. Gagne'ye göre bir dersin <strong>ilk basamağı her zaman 'Dikkati Çekme'dir</strong>. Öğretmen derse ilginç bir soru, fıkra, görsel, materyal veya şaşırtıcı bir olayla girerek öğrencilerin duyu kaydına uyarıcı gönderir ve dikkatlerini derse toplar.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Hedeflerden Haberdar Etme (B):</strong> Dersin 2. adımıdır (beklenti oluşturma ve güdüleme).<br>• <strong>Ön Bilgileri Hatırlatma (C):</strong> Dersin 3. adımıdır (uzun süreli bellekten geri getirme).<br>• <strong>Uyarıcı Materyali Sunma (D):</strong> Dersin 4. adımıdır (seçici algıyı sağlama).<br>• <strong>Öğrenciye Rehberlik Etme (E):</strong> Dersin 5. adımıdır (anlamlı kodlamayı destekleme).<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Gagne'ye göre dersin giriş aşamasındaki ilk 3 sıra asla değişmez: <strong>1) Dikkati Çekme → 2) Hedeften Haberdar Etme (Güdüleme) → 3) Ön Bilgileri Hatırlatma (Gözden Geçirme)</strong>."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Dikkati Çekme (Güdüleme))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Gagne'nin Öğretim Durumları Modeli:</strong> Robert Gagne, bilgiyi işleme kuramına dayanarak içsel öğrenme süreçlerini dışsal öğretim etkinlikleriyle eşleştirmiştir. Gagne'ye göre bir dersin <strong>ilk basamağı her zaman 'Dikkati Çekme'dir</strong>. Öğretmen derse ilginç bir soru, fıkra, görsel, materyal veya şaşırtıcı bir olayla girerek öğrencilerin duyu kaydına uyarıcı gönderir ve dikkatlerini derse toplar.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>Hedeflerden Haberdar Etme (E):</strong> Dersin 2. adımıdır (beklenti oluşturma ve güdüleme).<br>• <strong>Ön Bilgileri Hatırlatma (A):</strong> Dersin 3. adımıdır (uzun süreli bellekten geri getirme).<br>• <strong>Uyarıcı Materyali Sunma (B):</strong> Dersin 4. adımıdır (seçici algıyı sağlama).<br>• <strong>Öğrenciye Rehberlik Etme (C):</strong> Dersin 5. adımıdır (anlamlı kodlamayı destekleme).<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Gagne'ye göre dersin giriş aşamasındaki ilk 3 sıra asla değişmez: <strong>1) Dikkati Çekme → 2) Hedeften Haberdar Etme (Güdüleme) → 3) Ön Bilgileri Hatırlatma (Gözden Geçirme)</strong>."
   },
   {
     "id": "ekys_2020_q35",
@@ -30300,11 +30300,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Öğrenme eksikliklerini ve kavram yanılgılarını tespit edip gidermek"
+        "text": "Öğrenciye geçme-kalma notu vermek"
       },
       {
         "key": "B",
-        "text": "Öğrenciye geçme-kalma notu vermek"
+        "text": "Dönem sonu başarı düzeyini belirlemek"
       },
       {
         "key": "C",
@@ -30312,15 +30312,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Dönem sonu başarı düzeyini belirlemek"
+        "text": "Öğrenciyi bir üst kuruma yerleştirmek"
       },
       {
         "key": "E",
-        "text": "Öğrenciyi bir üst kuruma yerleştirmek"
+        "text": "Öğrenme eksikliklerini ve kavram yanılgılarını tespit edip gidermek"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Öğrenme eksikliklerini ve kavram yanılgılarını tespit edip gidermek)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Biçimlendirici ve Yetiştirici (Formatif) Değerlendirme:</strong> Öğretim süreci devam ederken, ünite sonlarında veya ders içinde uygulanan izleme testleri ve çalışma yaprakları aracılığıyla yürütülür. Temel amacı öğrenciye not vermek değil; <strong>öğrenme eksikliklerini, güçlüklerini ve kavram yanılgılarını zamanında saptayıp tamamlayıcı öğretimle gidermek</strong>tir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>B ve D şıkları:</strong> Geçme-kalma notu vermek ve dönem sonu başarıyı belirlemek <em>Düzey Belirleyici (Summatif)</em> değerlendirmenin amacıdır.<br>• <strong>C ve E şıkları:</strong> Başarı sırasına dizmek ve bir üst kuruma yerleştirmek <em>Seçme/Yerleştirme (Bağıl/Norm Dayanaklı)</em> değerlendirmenin amacıdır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Biçimlendirici (Formatif) değerlendirmede kullanılan testlere <strong>İzleme Testleri</strong> denir, <strong>mutlak ölçüt</strong> kullanılır ve sonuçlarına göre <strong>kesinlikle not verilmez</strong>."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Öğrenme eksikliklerini ve kavram yanılgılarını tespit edip gidermek)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Biçimlendirici ve Yetiştirici (Formatif) Değerlendirme:</strong> Öğretim süreci devam ederken, ünite sonlarında veya ders içinde uygulanan izleme testleri ve çalışma yaprakları aracılığıyla yürütülür. Temel amacı öğrenciye not vermek değil; <strong>öğrenme eksikliklerini, güçlüklerini ve kavram yanılgılarını zamanında saptayıp tamamlayıcı öğretimle gidermek</strong>tir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>B ve D şıkları:</strong> Geçme-kalma notu vermek ve dönem sonu başarıyı belirlemek <em>Düzey Belirleyici (Summatif)</em> değerlendirmenin amacıdır.<br>• <strong>C ve E şıkları:</strong> Başarı sırasına dizmek ve bir üst kuruma yerleştirmek <em>Seçme/Yerleştirme (Bağıl/Norm Dayanaklı)</em> değerlendirmenin amacıdır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Biçimlendirici (Formatif) değerlendirmede kullanılan testlere <strong>İzleme Testleri</strong> denir, <strong>mutlak ölçüt</strong> kullanılır ve sonuçlarına göre <strong>kesinlikle not verilmez</strong>."
   },
   {
     "id": "ekys_2020_q36",
@@ -30334,7 +30334,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "p = 0.50 (Orta Güçlük)"
+        "text": "p = 0.80"
       },
       {
         "key": "B",
@@ -30342,19 +30342,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "p = 1.00 (Çok Kolay)"
+        "text": "p = 0.50 (Orta Güçlük)"
       },
       {
         "key": "D",
-        "text": "p = 0.20"
+        "text": "p = 1.00 (Çok Kolay)"
       },
       {
         "key": "E",
-        "text": "p = 0.80"
+        "text": "p = 0.20"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (p = 0.50 (Orta Güçlük))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Madde Güçlük İndeksi ($p_j$), Varyans ve Standart Sapma İlişkisi:</strong> Bir maddenin güçlük indeksi $p_j$, o soruyu doğru cevaplayanların tüm sınava girenlere oranıdır ($0.00 \\le p_j \\le 1.00$). Bir maddenin varyansı $s_j^2 = p_j \\cdot (1 - p_j)$, standart sapması ise $s_j = \\sqrt{p_j \\cdot (1 - p_j)}$ formülüyle hesaplanır. Bu çarpımın alabileceği maksimum değer <strong>$p = 0.50$ (orta güçlük)</strong> olduğunda gerçekleşir ($s_j^2 = 0.50 \\times 0.50 = 0.25$ ve $s_j = 0.50$).<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>$p = 0.00$ (B) ve $p = 1.00$ (C):</strong> Kimsenin yapamadığı ($p=0$) veya herkesin yaptığı ($p=1$) sorularda madde varyansı ve standart sapması $0$ olur; bu maddeler hiçbir ayırt edicilik sağlamaz.<br>• <strong>$p = 0.20$ (D) ve $p = 0.80$ (E):</strong> Varyansları $0.20 \\times 0.80 = 0.16$, standart sapmaları $0.40$ olur; orta güçlükteki ($0.50$) maddeye göre daha düşüktür.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Ölçme değerlendirmede ideal bir testin ortalama güçlüğünün <strong>$p = 0.50$ (orta güçlükte)</strong> olması istenir; çünkü <strong>orta güçlükteki sorular bilenle bilmeyeni en iyi ayırt eden, standart sapması, varyansı ve güvenirliğe katkısı en yüksek olan sorulardır</strong>."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (p = 0.50 (Orta Güçlük))<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Madde Güçlük İndeksi ($p_j$), Varyans ve Standart Sapma İlişkisi:</strong> Bir maddenin güçlük indeksi $p_j$, o soruyu doğru cevaplayanların tüm sınava girenlere oranıdır ($0.00 \\le p_j \\le 1.00$). Bir maddenin varyansı $s_j^2 = p_j \\cdot (1 - p_j)$, standart sapması ise $s_j = \\sqrt{p_j \\cdot (1 - p_j)}$ formülüyle hesaplanır. Bu çarpımın alabileceği maksimum değer <strong>$p = 0.50$ (orta güçlük)</strong> olduğunda gerçekleşir ($s_j^2 = 0.50 \\times 0.50 = 0.25$ ve $s_j = 0.50$).<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>$p = 0.00$ (B) ve $p = 1.00$ (D):</strong> Kimsenin yapamadığı ($p=0$) veya herkesin yaptığı ($p=1$) sorularda madde varyansı ve standart sapması $0$ olur; bu maddeler hiçbir ayırt edicilik sağlamaz.<br>• <strong>$p = 0.20$ (E) ve $p = 0.80$ (A):</strong> Varyansları $0.20 \\times 0.80 = 0.16$, standart sapmaları $0.40$ olur; orta güçlükteki ($0.50$) maddeye göre daha düşüktür.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Ölçme değerlendirmede ideal bir testin ortalama güçlüğünün <strong>$p = 0.50$ (orta güçlükte)</strong> olması istenir; çünkü <strong>orta güçlükteki sorular bilenle bilmeyeni en iyi ayırt eden, standart sapması, varyansı ve güvenirliğe katkısı en yüksek olan sorulardır</strong>."
   },
   {
     "id": "ekys_2020_q37",
@@ -30368,27 +30368,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Fikir üretimi sırasında hiçbir fikrin eleştirilmemesi ve yargılanmaması"
-      },
-      {
-        "key": "B",
         "text": "Yalnızca en mantıklı fikrin söylenmesi"
       },
       {
-        "key": "C",
-        "text": "Fikirlerin anında oylanıp elenmesi"
+        "key": "B",
+        "text": "Sürecin yazılı sınavla tamamlanması"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Söz hakkının sadece liderde olması"
       },
       {
+        "key": "D",
+        "text": "Fikir üretimi sırasında hiçbir fikrin eleştirilmemesi ve yargılanmaması"
+      },
+      {
         "key": "E",
-        "text": "Sürecin yazılı sınavla tamamlanması"
+        "text": "Fikirlerin anında oylanıp elenmesi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Fikir üretimi sırasında hiçbir fikrin eleştirilmemesi ve yargılanmaması)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Beyin Fırtınası (Brainstorming) Tekniği:</strong> Alex Osborn tarafından geliştirilen, yaratıcı düşünmeyi ve kısa sürede çok sayıda özgün fikir üretmeyi amaçlayan grup tartışma tekniğidir. En temel altın kuralı; fikir üretimi (ilk aşama) sırasında <strong>söylenen hiçbir fikrin (ne kadar uçuk veya saçma görünürse görünsün) kesinlikle eleştirilmemesi, yargılanmaması, alay edilmemesi ve ayrım yapılmadan tahtaya/kâğıda yazılması</strong>dır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>B ve C şıkları:</strong> Fikir üretimi sırasında mantık süzgeci veya anında eleme yapmak öğrencilerin yaratıcılığını ve konuşma cesaretini kırar; değerlendirme ve eleme <em>ikinci aşamada (fikir üretimi bittikten sonra)</em> yapılır.<br>• <strong>D ve E şıkları:</strong> Beyin fırtınasının demokratik ve özgür ortam ilkelerine tamamen aykırıdır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Beyin fırtınasında ilk aşamada <strong>nitelik değil nicelik (çok sayıda fikir üretimi ve eleştiri yasağı)</strong>; ikinci aşamada ise üretilen fikirlerin <strong>gruplandırılıp değerlendirilmesi (nitelik)</strong> esastır."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Fikir üretimi sırasında hiçbir fikrin eleştirilmemesi ve yargılanmaması)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Beyin Fırtınası (Brainstorming) Tekniği:</strong> Alex Osborn tarafından geliştirilen, yaratıcı düşünmeyi ve kısa sürede çok sayıda özgün fikir üretmeyi amaçlayan grup tartışma tekniğidir. En temel altın kuralı; fikir üretimi (ilk aşama) sırasında <strong>söylenen hiçbir fikrin (ne kadar uçuk veya saçma görünürse görünsün) kesinlikle eleştirilmemesi, yargılanmaması, alay edilmemesi ve ayrım yapılmadan tahtaya/kâğıda yazılması</strong>dır.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>B ve C şıkları:</strong> Fikir üretimi sırasında mantık süzgeci veya anında eleme yapmak öğrencilerin yaratıcılığını ve konuşma cesaretini kırar; değerlendirme ve eleme <em>ikinci aşamada (fikir üretimi bittikten sonra)</em> yapılır.<br>• <strong>D ve E şıkları:</strong> Beyin fırtınasının demokratik ve özgür ortam ilkelerine tamamen aykırıdır.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Beyin fırtınasında ilk aşamada <strong>nitelik değil nicelik (çok sayıda fikir üretimi ve eleştiri yasağı)</strong>; ikinci aşamada ise üretilen fikirlerin <strong>gruplandırılıp değerlendirilmesi (nitelik)</strong> esastır."
   },
   {
     "id": "ekys_2020_q38",
@@ -30406,19 +30406,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Yalnızca öğrencinin zekâ puanına göre"
-      },
-      {
-        "key": "C",
         "text": "Öğretmenin o günkü tercihine göre"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Sınıfın fiziksel büyüklüğüne göre"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Ders kitabındaki sayfa sayısına göre"
+      },
+      {
+        "key": "E",
+        "text": "Yalnızca öğrencinin zekâ puanına göre"
       }
     ],
     "correctAnswer": "A",
@@ -30436,11 +30436,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Okuldaki öğretmenler, yöneticiler ve veliler"
+        "text": "Yalnızca sorunlu öğrenciler"
       },
       {
         "key": "B",
-        "text": "Yalnızca sorunlu öğrenciler"
+        "text": "Sadece rehber öğretmenler"
       },
       {
         "key": "C",
@@ -30448,15 +30448,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Sadece rehber öğretmenler"
+        "text": "İlçe millî eğitim personeli"
       },
       {
         "key": "E",
-        "text": "İlçe millî eğitim personeli"
+        "text": "Okuldaki öğretmenler, yöneticiler ve veliler"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Okuldaki öğretmenler, yöneticiler ve veliler)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Müşavirlik (Konsültasyon) Hizmeti:</strong> Okul psikolojik danışmanının (rehber öğretmenin), öğrencilere sunulan eğitim ve rehberlik hizmetlerinin etkinliğini artırmak amacıyla; öğrenciyle doğrudan ilişkisi olan <strong>okul yöneticileri, öğretmenler ve velilerle (ailelerle) ortak bir anlayış ve iş birliği oluşturmaya yönelik</strong> yürüttüğü <em>dolaylı</em> rehberlik hizmetidir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>B şıkkı:</strong> Öğrenciye doğrudan sunulan hizmetler (oryantasyon, bireyi tanıma, psikolojik danışma, bilgi toplama-yayma, yöneltme) müşavirlik değildir.<br>• <strong>C, D ve E şıkları:</strong> Müşavirliğin hedef kitlesini daraltan veya yanlış tanımlayan ifadelerdir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Rehberlikte <strong>öğrenciye doğrudan</strong> sunulan hizmetler ile <strong>öğrenciye dolaylı</strong> sunulan hizmetleri ayırın: <em>Müşavirlik (Konsültasyon), Çevre ve Veli İlişkileri, Araştırma-Değerlendirme ve Okul Rehberlik Programını Hazırlama</em> <strong>dolaylı hizmetlerdir</strong>; Müşavirliğin muhatabı öğrenci değil <strong>öğretmen, idareci ve velidir</strong>."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Okuldaki öğretmenler, yöneticiler ve veliler)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Müşavirlik (Konsültasyon) Hizmeti:</strong> Okul psikolojik danışmanının (rehber öğretmenin), öğrencilere sunulan eğitim ve rehberlik hizmetlerinin etkinliğini artırmak amacıyla; öğrenciyle doğrudan ilişkisi olan <strong>okul yöneticileri, öğretmenler ve velilerle (ailelerle) ortak bir anlayış ve iş birliği oluşturmaya yönelik</strong> yürüttüğü <em>dolaylı</em> rehberlik hizmetidir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>A şıkkı:</strong> Öğrenciye doğrudan sunulan hizmetler (oryantasyon, bireyi tanıma, psikolojik danışma, bilgi toplama-yayma, yöneltme) müşavirlik değildir.<br>• <strong>C, D ve E şıkları:</strong> Müşavirliğin hedef kitlesini daraltan veya yanlış tanımlayan ifadelerdir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Rehberlikte <strong>öğrenciye doğrudan</strong> sunulan hizmetler ile <strong>öğrenciye dolaylı</strong> sunulan hizmetleri ayırın: <em>Müşavirlik (Konsültasyon), Çevre ve Veli İlişkileri, Araştırma-Değerlendirme ve Okul Rehberlik Programını Hazırlama</em> <strong>dolaylı hizmetlerdir</strong>; Müşavirliğin muhatabı öğrenci değil <strong>öğretmen, idareci ve velidir</strong>."
   },
   {
     "id": "ekys_2020_q40",
@@ -30470,7 +30470,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kuralların öğretmen ve öğrencilerin katılımıyla birlikte belirlenmesi ve gerekçelendirilmesi"
+        "text": "Sadece velilerin kuralları belirlemesi"
       },
       {
         "key": "B",
@@ -30478,19 +30478,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Kuralların okul idaresi tarafından yazılıp asılması"
+        "text": "Kuralların öğretmen ve öğrencilerin katılımıyla birlikte belirlenmesi ve gerekçelendirilmesi"
       },
       {
         "key": "D",
-        "text": "Hiç kural konulmaması"
+        "text": "Kuralların okul idaresi tarafından yazılıp asılması"
       },
       {
         "key": "E",
-        "text": "Sadece velilerin kuralları belirlemesi"
+        "text": "Hiç kural konulmaması"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kuralların öğretmen ve öğrencilerin katılımıyla birlikte belirlenmesi ve gerekçelendirilmesi)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Demokratik Sınıf Yönetimi ve Kuralların Belirlenmesi:</strong> Çağdaş ve demokratik sınıf yönetimi anlayışında sınıf kuralları dönem başında <strong>öğretmen ve öğrencilerin ortak katılımıyla birlikte</strong> belirlenir ve her kuralın <strong>neden gerekli olduğu (gerekçesi)</strong> tartışılarak ortak karara bağlanır. Kendisinin de söz hakkı olduğu kuralları öğrenci çok daha güçlü biçimde sahiplenir ve öz denetim geliştirir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>B ve C şıkları:</strong> Kuralların tek taraflı dikte edilmesi <em>otoriter/geleneksel</em> sınıf yönetimi anlayışıdır.<br>• <strong>D şıkkı:</strong> Hiç kural konulmaması <em>başıboş (serbest)</em> sınıf yönetimi anlayışıdır.<br>• <strong>E şıkkı:</strong> Sınıf içi kuralların sadece velilerce belirlenmesi pedagojik değildir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Bu soru 2020 ve 2023 EKYS'de tekrar sorulmuştur: Demokratik sınıfta kurallar <strong>birlikte belirlenir, gerekçelendirilir, olumlu ifadelerle yazılır ve herkes için adil uygulanır</strong>."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Kuralların öğretmen ve öğrencilerin katılımıyla birlikte belirlenmesi ve gerekçelendirilmesi)<br><br>🎯 <strong>Doğru Cevabın Pedagojik Analizi:</strong><br>• <strong>Demokratik Sınıf Yönetimi ve Kuralların Belirlenmesi:</strong> Çağdaş ve demokratik sınıf yönetimi anlayışında sınıf kuralları dönem başında <strong>öğretmen ve öğrencilerin ortak katılımıyla birlikte</strong> belirlenir ve her kuralın <strong>neden gerekli olduğu (gerekçesi)</strong> tartışılarak ortak karara bağlanır. Kendisinin de söz hakkı olduğu kuralları öğrenci çok daha güçlü biçimde sahiplenir ve öz denetim geliştirir.<br><br>🔍 <strong>Çeldirici Şıkların Analizi:</strong><br>• <strong>B ve C şıkları:</strong> Kuralların tek taraflı dikte edilmesi <em>otoriter/geleneksel</em> sınıf yönetimi anlayışıdır.<br>• <strong>E şıkkı:</strong> Hiç kural konulmaması <em>başıboş (serbest)</em> sınıf yönetimi anlayışıdır.<br>• <strong>A şıkkı:</strong> Sınıf içi kuralların sadece velilerce belirlenmesi pedagojik değildir.<br><br>💡 <strong>ÖSYM/EKYS Notu:</strong> Bu soru 2020 ve 2023 EKYS'de tekrar sorulmuştur: Demokratik sınıfta kurallar <strong>birlikte belirlenir, gerekçelendirilir, olumlu ifadelerle yazılır ve herkes için adil uygulanır</strong>."
   },
   {
     "id": "ekys_2020_q41",
@@ -30504,15 +30504,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Hawthorne Araştırmaları (Elton Mayo)"
-      },
-      {
-        "key": "B",
         "text": "Tavistock Kömür Madeni Çalışması"
       },
       {
+        "key": "B",
+        "text": "Hawthorne Araştırmaları (Elton Mayo)"
+      },
+      {
         "key": "C",
-        "text": "Michigan Liderlik Çalışmaları"
+        "text": "Galler Araştırması"
       },
       {
         "key": "D",
@@ -30520,11 +30520,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Galler Araştırması"
+        "text": "Michigan Liderlik Çalışmaları"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Hawthorne Araştırmaları (Elton Mayo))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Elton Mayo ve arkadaşlarının 1924–1932 yıllarında Western Electric'in Hawthorne fabrikasında yürüttüğü <strong>Hawthorne Araştırmaları</strong>, verimliliğin sadece fiziksel koşullara değil çalışanların sosyal ilişkilerine, moraline ve grup normlarına bağlı olduğunu kanıtlayarak <strong>İnsan İlişkileri (Neoklasik) Yaklaşımı</strong>nı başlatmıştır.<br><br>• <strong>Hawthorne Araştırmaları (Doğru Cevap ✔️):</strong> Neoklasik yönetim kuramının miladı kabul edilen araştırmadır.<br>• <strong>Tavistock / Michigan / Ohio Eyalet / Galler Araştırmaları ❌:</strong> Sosyo-teknik sistemler ve liderlik davranış boyutları (yapıyı kurma, anlayış gösterme) üzerine yapılan sonraki çalışmalardır."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Hawthorne Araştırmaları (Elton Mayo))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Elton Mayo ve arkadaşlarının 1924–1932 yıllarında Western Electric'in Hawthorne fabrikasında yürüttüğü <strong>Hawthorne Araştırmaları</strong>, verimliliğin sadece fiziksel koşullara değil çalışanların sosyal ilişkilerine, moraline ve grup normlarına bağlı olduğunu kanıtlayarak <strong>İnsan İlişkileri (Neoklasik) Yaklaşımı</strong>nı başlatmıştır.<br><br>• <strong>Hawthorne Araştırmaları (Doğru Cevap ✔️):</strong> Neoklasik yönetim kuramının miladı kabul edilen araştırmadır.<br>• <strong>Tavistock / Michigan / Ohio Eyalet / Galler Araştırmaları ❌:</strong> Sosyo-teknik sistemler ve liderlik davranış boyutları (yapıyı kurma, anlayış gösterme) üzerine yapılan sonraki çalışmalardır."
   },
   {
     "id": "ekys_2020_q42",
@@ -30542,19 +30542,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Mezun olan öğrenci"
-      },
-      {
-        "key": "C",
         "text": "Akademik başarı düzeyi"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Öğretim süreçleri"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Sınıf içi etkinlikler"
+      },
+      {
+        "key": "E",
+        "text": "Mezun olan öğrenci"
       }
     ],
     "correctAnswer": "A",
@@ -30572,27 +30572,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "'Her durum ve koşulda geçerli tek bir en iyi yönetim yolu yoktur; en iyi yol duruma göre değişir.'"
+        "text": "'Çalışanlar tamamen serbest bırakılmalıdır.'"
       },
       {
         "key": "B",
-        "text": "'Her örgütte tek bir evrensel bilimsel yönetim kuralı uygulanmalıdır.'"
-      },
-      {
-        "key": "C",
         "text": "'Yöneticinin kişisel sezgileri her zaman kurallardan üstündür.'"
       },
       {
+        "key": "C",
+        "text": "'Her örgütte tek bir evrensel bilimsel yönetim kuralı uygulanmalıdır.'"
+      },
+      {
         "key": "D",
-        "text": "'Çalışanlar tamamen serbest bırakılmalıdır.'"
+        "text": "'Her durum ve koşulda geçerli tek bir en iyi yönetim yolu yoktur; en iyi yol duruma göre değişir.'"
       },
       {
         "key": "E",
         "text": "'Sadece ekonomik ödüller etkilidir.'"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> ('Her durum ve koşulda geçerli tek bir en iyi yönetim yolu yoktur; en iyi yol duruma göre değişir.')"
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> ('Her durum ve koşulda geçerli tek bir en iyi yönetim yolu yoktur; en iyi yol duruma göre değişir.')"
   },
   {
     "id": "ekys_2020_q44",
@@ -30606,7 +30606,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Telif Edici / Yönlendirici (Otoriter) Liderlik (S1)"
+        "text": "Demokratik Liderlik"
       },
       {
         "key": "B",
@@ -30614,19 +30614,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Destekleyici Liderlik (S3)"
+        "text": "Telif Edici / Yönlendirici (Otoriter) Liderlik (S1)"
       },
       {
         "key": "D",
-        "text": "Yetki Devreden Liderlik (S4)"
+        "text": "Destekleyici Liderlik (S3)"
       },
       {
         "key": "E",
-        "text": "Demokratik Liderlik"
+        "text": "Yetki Devreden Liderlik (S4)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Telif Edici / Yönlendirici (Otoriter) Liderlik (S1))"
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Telif Edici / Yönlendirici (Otoriter) Liderlik (S1))"
   },
   {
     "id": "ekys_2020_q45",
@@ -30640,15 +30640,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kişiler Arası Rol (Temsilci / İrtibat Sağlayıcı)"
-      },
-      {
-        "key": "B",
         "text": "Bilgi Sağlama Rolü"
       },
       {
+        "key": "B",
+        "text": "Kişiler Arası Rol (Temsilci / İrtibat Sağlayıcı)"
+      },
+      {
         "key": "C",
-        "text": "Karar Alma Rolü"
+        "text": "Müzakereci Rolü"
       },
       {
         "key": "D",
@@ -30656,11 +30656,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Müzakereci Rolü"
+        "text": "Karar Alma Rolü"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kişiler Arası Rol (Temsilci / İrtibat Sağlayıcı))"
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Kişiler Arası Rol (Temsilci / İrtibat Sağlayıcı))"
   },
   {
     "id": "ekys_2020_q46",
@@ -30678,19 +30678,19 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Sadece rutin evrak ve muhasebe işleri"
-      },
-      {
-        "key": "C",
         "text": "Okul binasının fiziki güvenliği"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Öğrenci disiplin cezaları"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Protokol ziyaretleri"
+      },
+      {
+        "key": "E",
+        "text": "Sadece rutin evrak ve muhasebe işleri"
       }
     ],
     "correctAnswer": "A",
@@ -30708,11 +30708,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Temel Sayıltılar (Varsayımlar)"
+        "text": "Törenler"
       },
       {
         "key": "B",
-        "text": "Artifaktlar"
+        "text": "Temel Sayıltılar (Varsayımlar)"
       },
       {
         "key": "C",
@@ -30720,15 +30720,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Törenler"
+        "text": "Artifaktlar"
       },
       {
         "key": "E",
         "text": "Hikâyeler"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Temel Sayıltılar (Varsayımlar))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Edgar Schein'ın 3 katmanlı örgüt kültürü modelinde en derinde yer alan, çalışanların bilinçdışında sorgulamadan doğru kabul ettiği ve davranışları derinden yönlendiren inançlar <strong>Temel Sayıltılar (Varsayımlar)</strong>dır.<br><br>• <strong>Temel Sayıltılar (Varsayımlar) (Doğru Cevap ✔️):</strong> Kültürün en görünmez ve değişmesi en zor çekirdek katmanıdır.<br>• <strong>Artifaktlar / Törenler / Hikâyeler ❌:</strong> Kültürün en dıştaki gözlemlenebilir sembolik katmanıdır.<br>• <strong>Benimsenen Değerler ❌:</strong> Orta katmanda yer alan açıkça ifade edilmiş ilke ve stratejilerdir."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Temel Sayıltılar (Varsayımlar))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Edgar Schein'ın 3 katmanlı örgüt kültürü modelinde en derinde yer alan, çalışanların bilinçdışında sorgulamadan doğru kabul ettiği ve davranışları derinden yönlendiren inançlar <strong>Temel Sayıltılar (Varsayımlar)</strong>dır.<br><br>• <strong>Temel Sayıltılar (Varsayımlar) (Doğru Cevap ✔️):</strong> Kültürün en görünmez ve değişmesi en zor çekirdek katmanıdır.<br>• <strong>Artifaktlar / Törenler / Hikâyeler ❌:</strong> Kültürün en dıştaki gözlemlenebilir sembolik katmanıdır.<br>• <strong>Benimsenen Değerler ❌:</strong> Orta katmanda yer alan açıkça ifade edilmiş ilke ve stratejilerdir."
   },
   {
     "id": "ekys_2020_q48",
@@ -30742,7 +30742,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "İşlemsel (Prosedürel) Adalet"
+        "text": "Cezalandırıcı Adalet"
       },
       {
         "key": "B",
@@ -30754,15 +30754,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Bilgilendirme Adaleti"
+        "text": "İşlemsel (Prosedürel) Adalet"
       },
       {
         "key": "E",
-        "text": "Cezalandırıcı Adalet"
+        "text": "Bilgilendirme Adaleti"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (İşlemsel (Prosedürel) Adalet)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Örgütsel adalette kararların *ne* olduğundan ziyade, o kararların *nasıl* alındığına odaklanan; süreçlerin tarafsız, şeffaf, tutarlı ve söz hakkı tanıyarak işletilmesini ifade eden boyut <strong>İşlemsel (Prosedürel) Adalet</strong>tir.<br><br>• <strong>İşlemsel (Prosedürel) Adalet (Doğru Cevap ✔️):</strong> Karar alma süreç ve kurallarının adilliğidir.<br>• <strong>Dağıtım Adaleti ❌:</strong> Elde edilen sonuçların/ödüllerin/kaynakların paylaşımındaki adalettir.<br>• <strong>Etkileşim / Bilgilendirme Adaleti ❌:</strong> Yöneticinin kararları iletirken sergilediği saygı, nezaket ve açıklama dürüstlüğüdür.<br>• <strong>Cezalandırıcı Adalet ❌:</strong> Örgütsel adalet kuramının temel boyutlarından biri değildir."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (İşlemsel (Prosedürel) Adalet)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Örgütsel adalette kararların *ne* olduğundan ziyade, o kararların *nasıl* alındığına odaklanan; süreçlerin tarafsız, şeffaf, tutarlı ve söz hakkı tanıyarak işletilmesini ifade eden boyut <strong>İşlemsel (Prosedürel) Adalet</strong>tir.<br><br>• <strong>İşlemsel (Prosedürel) Adalet (Doğru Cevap ✔️):</strong> Karar alma süreç ve kurallarının adilliğidir.<br>• <strong>Dağıtım Adaleti ❌:</strong> Elde edilen sonuçların/ödüllerin/kaynakların paylaşımındaki adalettir.<br>• <strong>Etkileşim / Bilgilendirme Adaleti ❌:</strong> Yöneticinin kararları iletirken sergilediği saygı, nezaket ve açıklama dürüstlüğüdür.<br>• <strong>Cezalandırıcı Adalet ❌:</strong> Örgütsel adalet kuramının temel boyutlarından biri değildir."
   },
   {
     "id": "ekys_2020_q49",
@@ -30776,15 +30776,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Gözlem Öncesi Görüşme - Sınıf Gözlemi - Verilerin Analizi - Gözlem Sonrası Görüşme - Sürecin Değerlendirilmesi"
-      },
-      {
-        "key": "B",
         "text": "Sınıf Denetimi - Ceza Verme - Rapor Yazma - Tebliğ"
       },
       {
+        "key": "B",
+        "text": "Gözlem Öncesi Görüşme - Sınıf Gözlemi - Verilerin Analizi - Gözlem Sonrası Görüşme - Sürecin Değerlendirilmesi"
+      },
+      {
         "key": "C",
-        "text": "Ders Planı İnceleme - Not Verme - Teftiş"
+        "text": "Öğretmene Emir Verme - Uygulama - Kontrol"
       },
       {
         "key": "D",
@@ -30792,11 +30792,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Öğretmene Emir Verme - Uygulama - Kontrol"
+        "text": "Ders Planı İnceleme - Not Verme - Teftiş"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Gözlem Öncesi Görüşme - Sınıf Gözlemi - Verilerin Analizi - Gözlem Sonrası Görüşme - Sürecin Değerlendirilmesi)"
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Gözlem Öncesi Görüşme - Sınıf Gözlemi - Verilerin Analizi - Gözlem Sonrası Görüşme - Sürecin Değerlendirilmesi)"
   },
   {
     "id": "ekys_2020_q50",
@@ -30814,11 +30814,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Yönlendirici Kontrolcü Yaklaşım"
+        "text": "Yönlendirici Bilgilendirici Yaklaşım"
       },
       {
         "key": "C",
-        "text": "Yönlendirici Bilgilendirici Yaklaşım"
+        "text": "Bürokratik Yaklaşım"
       },
       {
         "key": "D",
@@ -30826,7 +30826,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Bürokratik Yaklaşım"
+        "text": "Yönlendirici Kontrolcü Yaklaşım"
       }
     ],
     "correctAnswer": "A",
@@ -30844,27 +30844,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Uyum Sağlama / Ödün Verme (Accommodating)"
+        "text": "İş Birliği"
       },
       {
         "key": "B",
-        "text": "Kaçınma"
-      },
-      {
-        "key": "C",
         "text": "Rekabet / Hükmetme"
       },
       {
+        "key": "C",
+        "text": "Uyum Sağlama / Ödün Verme (Accommodating)"
+      },
+      {
         "key": "D",
-        "text": "İş Birliği"
+        "text": "Kaçınma"
       },
       {
         "key": "E",
         "text": "Uzlaşma"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Uyum Sağlama / Ödün Verme (Accommodating))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Thomas-Kilmann Çatışma Yönetimi Modeli'nde kendi ilgi ve çıkarlarını bir kenara bırakıp tamamen karşı tarafın isteklerini kabul etme ve ilişkiyi koruma yaklaşımı <strong>Uyum Sağlama / Ödün Verme (Accommodating)</strong> stilidir (Kaybet-Kazan).<br><br>• <strong>Uyum Sağlama / Ödün Verme (Doğru Cevap ✔️):</strong> Kendinden tamamen fedakârlık edip karşı tarafa uymayı ifade eder.<br>• <strong>Kaçınma ❌:</strong> İki tarafın da çıkarına düşük ilgi gösterir (Kaybet-Kaybet).<br>• <strong>Rekabet / Hükmetme ❌:</strong> Sadece kendi çıkarını gözetip karşı tarafı ezer (Kazan-Kaybet).<br>• <strong>İş Birliği ❌:</strong> İki tarafın da tam tatminini arar (Kazan-Kazan).<br>• <strong>Uzlaşma ❌:</strong> Her iki taraf da kısmen ödün vererek orta noktada buluşur."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Uyum Sağlama / Ödün Verme (Accommodating))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Thomas-Kilmann Çatışma Yönetimi Modeli'nde kendi ilgi ve çıkarlarını bir kenara bırakıp tamamen karşı tarafın isteklerini kabul etme ve ilişkiyi koruma yaklaşımı <strong>Uyum Sağlama / Ödün Verme (Accommodating)</strong> stilidir (Kaybet-Kazan).<br><br>• <strong>Uyum Sağlama / Ödün Verme (Doğru Cevap ✔️):</strong> Kendinden tamamen fedakârlık edip karşı tarafa uymayı ifade eder.<br>• <strong>Kaçınma ❌:</strong> İki tarafın da çıkarına düşük ilgi gösterir (Kaybet-Kaybet).<br>• <strong>Rekabet / Hükmetme ❌:</strong> Sadece kendi çıkarını gözetip karşı tarafı ezer (Kazan-Kaybet).<br>• <strong>İş Birliği ❌:</strong> İki tarafın da tam tatminini arar (Kazan-Kazan).<br>• <strong>Uzlaşma ❌:</strong> Her iki taraf da kısmen ödün vererek orta noktada buluşur."
   },
   {
     "id": "ekys_2020_q52",
@@ -30878,7 +30878,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Güçlü Yönler (İç Çevre)"
+        "text": "Stratejik Amaç"
       },
       {
         "key": "B",
@@ -30890,15 +30890,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Tehditler"
+        "text": "Güçlü Yönler (İç Çevre)"
       },
       {
         "key": "E",
-        "text": "Stratejik Amaç"
+        "text": "Tehditler"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Güçlü Yönler (İç Çevre))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>SWOT analizinde kurumun kendi kontrolündeki olumlu özellikler (güçlü öğretmen kadrosu, modern laboratuvarlar, yüksek bütçe vb.) <strong>Güçlü Yönler (İç Çevre)</strong> kategorisinde yer alır.<br><br>• <strong>Güçlü Yönler (İç Çevre) (Doğru Cevap ✔️):</strong> Kurum içi olumlu kapasite ve kaynaklardır.<br>• <strong>Zayıf Yönler ❌:</strong> Kurum içi eksiklik ve yetersizliklerdir.<br>• <strong>Fırsatlar (Dış Çevre) ❌:</strong> Kurum dışındaki çevresel olumlu gelişmelerdir.<br>• <strong>Tehditler ❌:</strong> Kurum dışından kaynaklanan risklerdir.<br>• <strong>Stratejik Amaç ❌:</strong> SWOT analizi sonrasında belirlenen hedeftir, analiz kategorisi değildir."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Güçlü Yönler (İç Çevre))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>SWOT analizinde kurumun kendi kontrolündeki olumlu özellikler (güçlü öğretmen kadrosu, modern laboratuvarlar, yüksek bütçe vb.) <strong>Güçlü Yönler (İç Çevre)</strong> kategorisinde yer alır.<br><br>• <strong>Güçlü Yönler (İç Çevre) (Doğru Cevap ✔️):</strong> Kurum içi olumlu kapasite ve kaynaklardır.<br>• <strong>Zayıf Yönler ❌:</strong> Kurum içi eksiklik ve yetersizliklerdir.<br>• <strong>Fırsatlar (Dış Çevre) ❌:</strong> Kurum dışındaki çevresel olumlu gelişmelerdir.<br>• <strong>Tehditler ❌:</strong> Kurum dışından kaynaklanan risklerdir.<br>• <strong>Stratejik Amaç ❌:</strong> SWOT analizi sonrasında belirlenen hedeftir, analiz kategorisi değildir."
   },
   {
     "id": "ekys_2020_q53",
@@ -30912,27 +30912,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kaizen"
-      },
-      {
-        "key": "B",
         "text": "Poka-Yoke"
       },
       {
-        "key": "C",
-        "text": "Kanban"
+        "key": "B",
+        "text": "Just-in-Time"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Muda"
       },
       {
+        "key": "D",
+        "text": "Kanban"
+      },
+      {
         "key": "E",
-        "text": "Just-in-Time"
+        "text": "Kaizen"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kaizen)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Toplam Kalite Yönetimi'nde (TKY) herkesin katılımıyla küçük ama kesintisiz adımlarla süreçleri her gün biraz daha iyiye götürmeyi amaçlayan Japonca kavram <strong>Kaizen</strong> (sürekli iyileştirme) dir.<br><br>• <strong>Kaizen (Doğru Cevap ✔️):</strong> TKY'nin temel taşı olan sürekli iyileştirme felsefesidir.<br>• <strong>Poka-Yoke ❌:</strong> Hata önleyici/hata geçirmez tasarım tekniğidir.<br>• <strong>Kanban ❌:</strong> İş akışını görsel kartlarla yönetme sistemidir.<br>• <strong>Muda ❌:</strong> Katma değer yaratmayan israf demektir.<br>• <strong>Just-in-Time ❌:</strong> Tam zamanında üretim/tedarik sistemidir."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Kaizen)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Toplam Kalite Yönetimi'nde (TKY) herkesin katılımıyla küçük ama kesintisiz adımlarla süreçleri her gün biraz daha iyiye götürmeyi amaçlayan Japonca kavram <strong>Kaizen</strong> (sürekli iyileştirme) dir.<br><br>• <strong>Kaizen (Doğru Cevap ✔️):</strong> TKY'nin temel taşı olan sürekli iyileştirme felsefesidir.<br>• <strong>Poka-Yoke ❌:</strong> Hata önleyici/hata geçirmez tasarım tekniğidir.<br>• <strong>Kanban ❌:</strong> İş akışını görsel kartlarla yönetme sistemidir.<br>• <strong>Muda ❌:</strong> Katma değer yaratmayan israf demektir.<br>• <strong>Just-in-Time ❌:</strong> Tam zamanında üretim/tedarik sistemidir."
   },
   {
     "id": "ekys_2020_q54",
@@ -30950,11 +30950,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Kuruma aşırı bağlılık"
+        "text": "Çalışanlar arası yüksek dayanışma"
       },
       {
         "key": "C",
-        "text": "Çalışanlar arası yüksek dayanışma"
+        "text": "Yöneticinin aşırı otoriter olması"
       },
       {
         "key": "D",
@@ -30962,7 +30962,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Yöneticinin aşırı otoriter olması"
+        "text": "Kuruma aşırı bağlılık"
       }
     ],
     "correctAnswer": "A",
@@ -30980,27 +30980,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Gürültü (Parazit)"
-      },
-      {
-        "key": "B",
-        "text": "Dönüt"
-      },
-      {
-        "key": "C",
-        "text": "Filtre"
-      },
-      {
-        "key": "D",
         "text": "Empati"
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "Filtre"
+      },
+      {
+        "key": "C",
+        "text": "Dönüt"
+      },
+      {
+        "key": "D",
         "text": "Kod Çözümü"
+      },
+      {
+        "key": "E",
+        "text": "Gürültü (Parazit)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Gürültü (Parazit))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>İletişim sürecinde göndericinin ilettiği mesajın alıcıya tam, doğru ve net biçimde ulaşmasını engelleyen ya da bozan her türlü fiziksel, psikolojik veya anlamsal etkene <strong>Gürültü (Parazit)</strong> denir.<br><br>• <strong>Gürültü (Parazit) (Doğru Cevap ✔️):</strong> İletişimin bütünlüğünü bozan tüm engellerin genel adıdır.<br>• <strong>Dönüt ❌:</strong> Alıcının göndericiye verdiği geri bildirimdir.<br>• <strong>Filtre ❌:</strong> Göndericinin mesajı alıcının hoşuna gidecek şekilde bilerek süzüp değiştirmesidir.<br>• <strong>Empati ❌:</strong> Karşıdakinin duygularını anlama becerisidir.<br>• <strong>Kod Çözümü ❌:</strong> Alıcının gelen sembol ve kelimeleri anlamlandırmasıdır."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Gürültü (Parazit))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>İletişim sürecinde göndericinin ilettiği mesajın alıcıya tam, doğru ve net biçimde ulaşmasını engelleyen ya da bozan her türlü fiziksel, psikolojik veya anlamsal etkene <strong>Gürültü (Parazit)</strong> denir.<br><br>• <strong>Gürültü (Parazit) (Doğru Cevap ✔️):</strong> İletişimin bütünlüğünü bozan tüm engellerin genel adıdır.<br>• <strong>Dönüt ❌:</strong> Alıcının göndericiye verdiği geri bildirimdir.<br>• <strong>Filtre ❌:</strong> Göndericinin mesajı alıcının hoşuna gidecek şekilde bilerek süzüp değiştirmesidir.<br>• <strong>Empati ❌:</strong> Karşıdakinin duygularını anlama becerisidir.<br>• <strong>Kod Çözümü ❌:</strong> Alıcının gelen sembol ve kelimeleri anlamlandırmasıdır."
   },
   {
     "id": "ekys_2020_q56",
@@ -31014,27 +31014,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Nihai Sorumluluk (Hesap Verme Yükümlülüğü)"
+        "text": "Bütçe Hazırlama"
       },
       {
         "key": "B",
-        "text": "İmza Yetkisi"
+        "text": "Nihai Sorumluluk (Hesap Verme Yükümlülüğü)"
       },
       {
         "key": "C",
-        "text": "Rutin İşler"
+        "text": "İmza Yetkisi"
       },
       {
         "key": "D",
-        "text": "Toplantı Yönetimi"
+        "text": "Rutin İşler"
       },
       {
         "key": "E",
-        "text": "Bütçe Hazırlama"
+        "text": "Toplantı Yönetimi"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Nihai Sorumluluk (Hesap Verme Yükümlülüğü))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Yönetim biliminin temel ilkelerinden biri olan yetki devrinde (delegasyon) yönetici görev ve imza/karar yetkisini astına devredebilir; ancak sonucun <strong>Nihai Sorumluluğunu (Hesap Verme Yükümlülüğünü)</strong> asla devredemez.<br><br>• <strong>Nihai Sorumluluk (Hesap Verme Yükümlülüğü) (Doğru Cevap ✔️):</strong> Yetki devredilse bile üst yöneticinin o işten doğan nihai sorumluluğu devam eder.<br>• <strong>İmza Yetkisi / Rutin İşler / Toplantı Yönetimi / Bütçe Hazırlama ❌:</strong> Yöneticinin uygun gördüğü alt görevlilere devredebileceği iş ve yetkilerdir."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Nihai Sorumluluk (Hesap Verme Yükümlülüğü))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Yönetim biliminin temel ilkelerinden biri olan yetki devrinde (delegasyon) yönetici görev ve imza/karar yetkisini astına devredebilir; ancak sonucun <strong>Nihai Sorumluluğunu (Hesap Verme Yükümlülüğünü)</strong> asla devredemez.<br><br>• <strong>Nihai Sorumluluk (Hesap Verme Yükümlülüğü) (Doğru Cevap ✔️):</strong> Yetki devredilse bile üst yöneticinin o işten doğan nihai sorumluluğu devam eder.<br>• <strong>İmza Yetkisi / Rutin İşler / Toplantı Yönetimi / Bütçe Hazırlama ❌:</strong> Yöneticinin uygun gördüğü alt görevlilere devredebileceği iş ve yetkilerdir."
   },
   {
     "id": "ekys_2020_q57",
@@ -31048,27 +31048,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Karizmatik / Karizma (Kişisel) Güç"
-      },
-      {
-        "key": "B",
         "text": "Yasal Güç"
       },
       {
-        "key": "C",
-        "text": "Ödül Gücü"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "Zorlayıcı Güç"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Uzmanlık Gücü"
+      },
+      {
+        "key": "D",
+        "text": "Karizmatik / Karizma (Kişisel) Güç"
+      },
+      {
+        "key": "E",
+        "text": "Ödül Gücü"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Karizmatik / Karizma (Kişisel) Güç)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>French ve Raven'ın güç kaynaklarında yöneticinin makamından, ödül veya ceza yetkisinden bağımsız olarak çalışanlar tarafından sevilmesi, saygı duyulması ve rol model olarak örnek alınmasından doğan güç <strong>Karizmatik (Özdeşlik / Referent) Güç</strong>tür.<br><br>• <strong>Karizmatik / Karizma (Kişisel) Güç (Doğru Cevap ✔️):</strong> Kişilik, çekicilik ve saygınlığa dayalı özdeşlik gücüdür.<br>• <strong>Yasal / Ödül / Zorlayıcı Güç ❌:</strong> Makamdan ve resmî statüden kaynaklanan örgütsel güçlerdir.<br>• <strong>Uzmanlık Gücü ❌:</strong> Sevilme ve örnek alınmadan ziyade doğrudan teknik bilgi ve beceriden kaynaklanır."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Karizmatik / Karizma (Kişisel) Güç)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>French ve Raven'ın güç kaynaklarında yöneticinin makamından, ödül veya ceza yetkisinden bağımsız olarak çalışanlar tarafından sevilmesi, saygı duyulması ve rol model olarak örnek alınmasından doğan güç <strong>Karizmatik (Özdeşlik / Referent) Güç</strong>tür.<br><br>• <strong>Karizmatik / Karizma (Kişisel) Güç (Doğru Cevap ✔️):</strong> Kişilik, çekicilik ve saygınlığa dayalı özdeşlik gücüdür.<br>• <strong>Yasal / Ödül / Zorlayıcı Güç ❌:</strong> Makamdan ve resmî statüden kaynaklanan örgütsel güçlerdir.<br>• <strong>Uzmanlık Gücü ❌:</strong> Sevilme ve örnek alınmadan ziyade doğrudan teknik bilgi ve beceriden kaynaklanır."
   },
   {
     "id": "ekys_2020_q58",
@@ -31086,11 +31086,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Planlama - Uygulama - Denetim"
+        "text": "Hedef - Süreç - Değerlendirme"
       },
       {
         "key": "C",
-        "text": "Hedef - Süreç - Değerlendirme"
+        "text": "Giriş - Gelişme - Sonuç"
       },
       {
         "key": "D",
@@ -31098,7 +31098,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "Giriş - Gelişme - Sonuç"
+        "text": "Planlama - Uygulama - Denetim"
       }
     ],
     "correctAnswer": "A",
@@ -31116,27 +31116,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Hemen bizzat yapmak (Kriz / Öncelikli)"
-      },
-      {
-        "key": "B",
-        "text": "Başkasına devretmek"
-      },
-      {
-        "key": "C",
-        "text": "Daha sonraki bir zamana planlamak"
-      },
-      {
-        "key": "D",
         "text": "Tamamen iptal etmek"
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "Daha sonraki bir zamana planlamak"
+      },
+      {
+        "key": "C",
+        "text": "Başkasına devretmek"
+      },
+      {
+        "key": "D",
         "text": "Rutin evrak havuzuna atmak"
+      },
+      {
+        "key": "E",
+        "text": "Hemen bizzat yapmak (Kriz / Öncelikli)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Hemen bizzat yapmak (Kriz / Öncelikli))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Eisenhower Zaman Yönetimi Matrisi'nin <strong>I. Kadranı (Hem Acil Hem Önemli)</strong> krizleri ve ertelenemez öncelikli görevleri içerir; bu kadrandaki işler zaman kaybetmeden <strong>hemen ve bizzat yapılmalıdır</strong>.<br><br>• <strong>Hemen bizzat yapmak (Doğru Cevap ✔️):</strong> I. Kadran (Acil + Önemli) eylem kuralıdır.<br>• <strong>Başkasına devretmek ❌:</strong> III. Kadran (Acil ama Önemli değil) işleri için uygulanır.<br>• <strong>Daha sonraki bir zamana planlamak ❌:</strong> II. Kadran (Acil değil ama Önemli) işleri için uygulanır.<br>• <strong>Tamamen iptal etmek / Ertelemek ❌:</strong> IV. Kadran (Ne Acil ne Önemli) zaman tuzakları için uygulanır."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Hemen bizzat yapmak (Kriz / Öncelikli))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Eisenhower Zaman Yönetimi Matrisi'nin <strong>I. Kadranı (Hem Acil Hem Önemli)</strong> krizleri ve ertelenemez öncelikli görevleri içerir; bu kadrandaki işler zaman kaybetmeden <strong>hemen ve bizzat yapılmalıdır</strong>.<br><br>• <strong>Hemen bizzat yapmak (Doğru Cevap ✔️):</strong> I. Kadran (Acil + Önemli) eylem kuralıdır.<br>• <strong>Başkasına devretmek ❌:</strong> III. Kadran (Acil ama Önemli değil) işleri için uygulanır.<br>• <strong>Daha sonraki bir zamana planlamak ❌:</strong> II. Kadran (Acil değil ama Önemli) işleri için uygulanır.<br>• <strong>Tamamen iptal etmek / Ertelemek ❌:</strong> IV. Kadran (Ne Acil ne Önemli) zaman tuzakları için uygulanır."
   },
   {
     "id": "ekys_2020_q60",
@@ -31150,27 +31150,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Bilgi kirliliğini, paniği ve spekülasyonları önlemek"
+        "text": "Velilerin okula gelmesini yasaklamak"
       },
       {
         "key": "B",
-        "text": "Olayı basından tamamen gizlemek"
+        "text": "Bilgi kirliliğini, paniği ve spekülasyonları önlemek"
       },
       {
         "key": "C",
-        "text": "Sorumluluğu tek kişiye yıkmak"
+        "text": "Olayı basından tamamen gizlemek"
       },
       {
         "key": "D",
-        "text": "Yasal süreçleri durdurmak"
+        "text": "Sorumluluğu tek kişiye yıkmak"
       },
       {
         "key": "E",
-        "text": "Velilerin okula gelmesini yasaklamak"
+        "text": "Yasal süreçleri durdurmak"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Bilgi kirliliğini, paniği ve spekülasyonları önlemek)"
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Bilgi kirliliğini, paniği ve spekülasyonları önlemek)"
   },
   {
     "id": "ekys_2020_q61",
@@ -31184,27 +31184,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Öğretim Liderliği ve Akademik İzleme"
-      },
-      {
-        "key": "B",
         "text": "Ayni ve Nakdi Kaynak Yönetimi"
       },
       {
-        "key": "C",
-        "text": "Bina Bakım Onarımı"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "Personel Özlük İşleri"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Sivil Savunma Planlaması"
+      },
+      {
+        "key": "D",
+        "text": "Bina Bakım Onarımı"
+      },
+      {
+        "key": "E",
+        "text": "Öğretim Liderliği ve Akademik İzleme"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Öğretim Liderliği ve Akademik İzleme)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Okul müdürünün zümrelerle ortak sınav analizleri yapması, öğrenci başarısını izlemesi ve öğretim süreçlerini geliştirmeye odaklanması doğrudan <strong>Öğretim Liderliği ve Akademik İzleme</strong> alanına girer.<br><br>• <strong>Öğretim Liderliği ve Akademik İzleme (Doğru Cevap ✔️):</strong> Okulun akademik başarısını ve öğrenme kalitesini doğrudan yöneten alandır.<br>• <strong>Ayni ve Nakdi Kaynak Yönetimi / Bina Bakım / Personel Özlük / Sivil Savunma ❌:</strong> Okulun idari, mali ve fiziki destek hizmetleridir."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Öğretim Liderliği ve Akademik İzleme)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>Okul müdürünün zümrelerle ortak sınav analizleri yapması, öğrenci başarısını izlemesi ve öğretim süreçlerini geliştirmeye odaklanması doğrudan <strong>Öğretim Liderliği ve Akademik İzleme</strong> alanına girer.<br><br>• <strong>Öğretim Liderliği ve Akademik İzleme (Doğru Cevap ✔️):</strong> Okulun akademik başarısını ve öğrenme kalitesini doğrudan yöneten alandır.<br>• <strong>Ayni ve Nakdi Kaynak Yönetimi / Bina Bakım / Personel Özlük / Sivil Savunma ❌:</strong> Okulun idari, mali ve fiziki destek hizmetleridir."
   },
   {
     "id": "ekys_2020_q62",
@@ -31218,15 +31218,15 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "TEFBİS (Türkiye Eğitim Finansmanı ve Eğitim Harcamaları Bilgi Sistemi)"
+        "text": "e-Okul"
       },
       {
         "key": "B",
-        "text": "MEBBİS"
+        "text": "KBS"
       },
       {
         "key": "C",
-        "text": "e-Okul"
+        "text": "TEFBİS (Türkiye Eğitim Finansmanı ve Eğitim Harcamaları Bilgi Sistemi)"
       },
       {
         "key": "D",
@@ -31234,11 +31234,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "KBS"
+        "text": "MEBBİS"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (TEFBİS (Türkiye Eğitim Finansmanı ve Eğitim Harcamaları Bilgi Sistemi))"
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (TEFBİS (Türkiye Eğitim Finansmanı ve Eğitim Harcamaları Bilgi Sistemi))"
   },
   {
     "id": "ekys_2020_q63",
@@ -31252,27 +31252,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Resmî ve şeffaf bilgi kanallarını sürekli açık ve hızlı tutmak"
+        "text": "Dedikodu yapanları sürgüne göndermek"
       },
       {
         "key": "B",
-        "text": "Öğretmenler odasını kapatmak"
-      },
-      {
-        "key": "C",
         "text": "Tüm iletişimi yasaklamak"
       },
       {
+        "key": "C",
+        "text": "Öğretmenler odasını kapatmak"
+      },
+      {
         "key": "D",
-        "text": "Dedikodu yapanları sürgüne göndermek"
+        "text": "Resmî ve şeffaf bilgi kanallarını sürekli açık ve hızlı tutmak"
       },
       {
         "key": "E",
         "text": "Yalnızca yazılı emir yayınlamak"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Resmî ve şeffaf bilgi kanallarını sürekli açık ve hızlı tutmak)"
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (Resmî ve şeffaf bilgi kanallarını sürekli açık ve hızlı tutmak)"
   },
   {
     "id": "ekys_2020_q64",
@@ -31286,27 +31286,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Bireyin kendi potansiyelini keşfetmesini ve kendi çözümlerini üretmesini sağlayan güçlü sorulara dayalı süreçtir."
-      },
-      {
-        "key": "B",
-        "text": "Koçun sürekli hazır tavsiyeler vermesidir."
-      },
-      {
-        "key": "C",
         "text": "Koçun memura disiplin cezası uygulamasıdır."
       },
       {
+        "key": "B",
+        "text": "Geleneksel teftiş yöntemidir."
+      },
+      {
+        "key": "C",
+        "text": "Bireyin kendi potansiyelini keşfetmesini ve kendi çözümlerini üretmesini sağlayan güçlü sorulara dayalı süreçtir."
+      },
+      {
         "key": "D",
-        "text": "Yalnızca başarısız çalışanlara uygulanır."
+        "text": "Koçun sürekli hazır tavsiyeler vermesidir."
       },
       {
         "key": "E",
-        "text": "Geleneksel teftiş yöntemidir."
+        "text": "Yalnızca başarısız çalışanlara uygulanır."
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Bireyin kendi potansiyelini keşfetmesini ve kendi çözümlerini üretmesini sağlayan güçlü sorulara dayalı süreçtir.)"
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Bireyin kendi potansiyelini keşfetmesini ve kendi çözümlerini üretmesini sağlayan güçlü sorulara dayalı süreçtir.)"
   },
   {
     "id": "ekys_2020_q65",
@@ -31320,27 +31320,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Üye tamsayısının beşte üç (3/5) çoğunluğu (360 Milletvekili)"
-      },
-      {
-        "key": "B",
         "text": "Üye tamsayısının salt çoğunluğu"
       },
       {
-        "key": "C",
-        "text": "Üye tamsayısının üçte iki çoğunluğu"
+        "key": "B",
+        "text": "Üye tamsayısının beşte üç (3/5) çoğunluğu (360 Milletvekili)"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Toplantıya katılanların salt çoğunluğu"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Üye tamsayısının dörtte üç çoğunluğu"
+      },
+      {
+        "key": "E",
+        "text": "Üye tamsayısının üçte iki çoğunluğu"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Üye tamsayısının beşte üç (3/5) çoğunluğu (360 Milletvekili))"
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Üye tamsayısının beşte üç (3/5) çoğunluğu (360 Milletvekili))"
   },
   {
     "id": "ekys_2020_q66",
@@ -31358,11 +31358,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "6 ay"
+        "text": "2 yıl"
       },
       {
         "key": "C",
-        "text": "2 yıl"
+        "text": "5 yıl"
       },
       {
         "key": "D",
@@ -31370,7 +31370,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "5 yıl"
+        "text": "6 ay"
       }
     ],
     "correctAnswer": "A",
@@ -31388,27 +31388,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Uyarma, Kınama ve Aylıktan Kesme"
+        "text": "Devlet Memurluğundan Çıkarma"
       },
       {
         "key": "B",
-        "text": "Yalnızca Uyarma"
-      },
-      {
-        "key": "C",
         "text": "Kademe İlerlemesinin Durdurulması"
       },
       {
+        "key": "C",
+        "text": "Uyarma, Kınama ve Aylıktan Kesme"
+      },
+      {
         "key": "D",
-        "text": "Devlet Memurluğundan Çıkarma"
+        "text": "Yalnızca Uyarma"
       },
       {
         "key": "E",
         "text": "Yalnızca Kınama"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Uyarma, Kınama ve Aylıktan Kesme)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Devlet Memurları Kanunu'nun 126. maddesine göre <strong>Uyarma, Kınama ve Aylıktan Kesme</strong> cezaları doğrudan <strong>Disiplin Amirleri</strong> tarafından verilir.<br><br>• <strong>Uyarma, Kınama ve Aylıktan Kesme (Doğru Cevap ✔️):</strong> Disiplin amirlerinin doğrudan yetkili olduğu üç disiplin cezasıdır.<br>• <strong>Yalnızca Uyarma / Yalnızca Kınama ❌:</strong> Eksiktir; disiplin amiri aylıktan kesme cezasını da verebilir.<br>• <strong>Kademe İlerlemesinin Durdurulması ❌:</strong> Disiplin kurulunun kararı alındıktan sonra atamaya yetkili amir (illerde vali) tarafından verilir.<br>• <strong>Devlet Memurluğundan Çıkarma ❌:</strong> Yüksek Disiplin Kurulu tarafından verilir."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Uyarma, Kınama ve Aylıktan Kesme)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Devlet Memurları Kanunu'nun 126. maddesine göre <strong>Uyarma, Kınama ve Aylıktan Kesme</strong> cezaları doğrudan <strong>Disiplin Amirleri</strong> tarafından verilir.<br><br>• <strong>Uyarma, Kınama ve Aylıktan Kesme (Doğru Cevap ✔️):</strong> Disiplin amirlerinin doğrudan yetkili olduğu üç disiplin cezasıdır.<br>• <strong>Yalnızca Uyarma / Yalnızca Kınama ❌:</strong> Eksiktir; disiplin amiri aylıktan kesme cezasını da verebilir.<br>• <strong>Kademe İlerlemesinin Durdurulması ❌:</strong> Disiplin kurulunun kararı alındıktan sonra atamaya yetkili amir (illerde vali) tarafından verilir.<br>• <strong>Devlet Memurluğundan Çıkarma ❌:</strong> Yüksek Disiplin Kurulu tarafından verilir."
   },
   {
     "id": "ekys_2020_q68",
@@ -31422,27 +31422,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "İlişikleri kesilerek memuriyetten çıkarılırlar ve 3 yıl süreyle memurluğa alınmazlar."
-      },
-      {
-        "key": "B",
-        "text": "Adaylık süreleri 1 yıl uzatılır."
-      },
-      {
-        "key": "C",
         "text": "Başka bir kuruma naklen atanırlar."
       },
       {
+        "key": "B",
+        "text": "Adaylıkları aynen devam eder."
+      },
+      {
+        "key": "C",
+        "text": "Adaylık süreleri 1 yıl uzatılır."
+      },
+      {
         "key": "D",
-        "text": "Yalnızca para cezası öderler."
+        "text": "İlişikleri kesilerek memuriyetten çıkarılırlar ve 3 yıl süreyle memurluğa alınmazlar."
       },
       {
         "key": "E",
-        "text": "Adaylıkları aynen devam eder."
+        "text": "Yalnızca para cezası öderler."
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (İlişikleri kesilerek memuriyetten çıkarılırlar ve 3 yıl süreyle memurluğa alınmazlar.)"
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (İlişikleri kesilerek memuriyetten çıkarılırlar ve 3 yıl süreyle memurluğa alınmazlar.)"
   },
   {
     "id": "ekys_2020_q69",
@@ -31456,27 +31456,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Süreklilik İlkesi"
-      },
-      {
-        "key": "B",
         "text": "Genellik ve Eşitlik"
       },
       {
-        "key": "C",
-        "text": "Fırsat ve İmkân Eşitliği"
+        "key": "B",
+        "text": "Süreklilik İlkesi"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Yöneltme"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Eğitim Hakkı"
+      },
+      {
+        "key": "E",
+        "text": "Fırsat ve İmkân Eşitliği"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Süreklilik İlkesi)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1739 sayılı Millî Eğitim Temel Kanunu'nun 9. maddesinde düzenlenen <strong>Süreklilik</strong> ilkesi, bireylerin genel ve mesleki eğitimlerinin hayat boyunca devam etmesini esas alır (hayat boyu öğrenme).<br><br>• <strong>Süreklilik İlkesi (Doğru Cevap ✔️):</strong> Eğitimin okul çağıyla sınırlı kalmayıp yaşam boyu sürmesidir (m. 9).<br>• <strong>Genellik ve Eşitlik ❌:</strong> Ayrım yapılmaksızın kurumların herkese açık olmasıdır (m. 4).<br>• <strong>Fırsat ve İmkân Eşitliği ❌:</strong> Maddi imkânı olmayan başarılı öğrencilere burs/yatılılık sağlanmasıdır (m. 8).<br>• <strong>Yöneltme / Eğitim Hakkı ❌:</strong> İlgi-yeteneklere göre yönlendirme (m. 6) ve ilköğretimin temel hak olmasıdır (m. 7)."
+    "correctAnswer": "B",
+    "explanation": "Doğru Cevap: <strong>B</strong> (Süreklilik İlkesi)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>1739 sayılı Millî Eğitim Temel Kanunu'nun 9. maddesinde düzenlenen <strong>Süreklilik</strong> ilkesi, bireylerin genel ve mesleki eğitimlerinin hayat boyunca devam etmesini esas alır (hayat boyu öğrenme).<br><br>• <strong>Süreklilik İlkesi (Doğru Cevap ✔️):</strong> Eğitimin okul çağıyla sınırlı kalmayıp yaşam boyu sürmesidir (m. 9).<br>• <strong>Genellik ve Eşitlik ❌:</strong> Ayrım yapılmaksızın kurumların herkese açık olmasıdır (m. 4).<br>• <strong>Fırsat ve İmkân Eşitliği ❌:</strong> Maddi imkânı olmayan başarılı öğrencilere burs/yatılılık sağlanmasıdır (m. 8).<br>• <strong>Yöneltme / Eğitim Hakkı ❌:</strong> İlgi-yeteneklere göre yönlendirme (m. 6) ve ilköğretimin temel hak olmasıdır (m. 7)."
   },
   {
     "id": "ekys_2020_q70",
@@ -31494,11 +31494,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "3 yıl"
+        "text": "5 yıl"
       },
       {
         "key": "C",
-        "text": "5 yıl"
+        "text": "6 yıl"
       },
       {
         "key": "D",
@@ -31506,7 +31506,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "6 yıl"
+        "text": "3 yıl"
       }
     ],
     "correctAnswer": "A",
@@ -31524,27 +31524,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "İlköğretim Haftası"
-      },
-      {
-        "key": "B",
         "text": "Öğretmenler Günü"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "Okuma Bayramı"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Çocuk Şenliği"
+      },
+      {
+        "key": "D",
+        "text": "İlköğretim Haftası"
       },
       {
         "key": "E",
         "text": "Kütüphaneler Haftası"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (İlköğretim Haftası)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>222 sayılı İlköğretim ve Eğitim Kanunu'nun 6. maddesine göre her yıl <strong>eylül ayının üçüncü haftası</strong> <strong>İlköğretim Haftası</strong> olarak kutlanır (Millî Eğitim Bakanlığı ve illerde gerekli programlar düzenlenir).<br><br>• <strong>İlköğretim Haftası (Doğru Cevap ✔️):</strong> 222 sayılı Kanun m. 6'nın açık hükmüdür.<br>• <strong>Öğretmenler Günü (24 Kasım) / Kütüphaneler Haftası (Mart sonu) / Okuma Bayramı / Çocuk Şenliği ❌:</strong> 222 sayılı Kanun m. 6'da düzenlenen hafta değildir."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (İlköğretim Haftası)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>222 sayılı İlköğretim ve Eğitim Kanunu'nun 6. maddesine göre her yıl <strong>eylül ayının üçüncü haftası</strong> <strong>İlköğretim Haftası</strong> olarak kutlanır (Millî Eğitim Bakanlığı ve illerde gerekli programlar düzenlenir).<br><br>• <strong>İlköğretim Haftası (Doğru Cevap ✔️):</strong> 222 sayılı Kanun m. 6'nın açık hükmüdür.<br>• <strong>Öğretmenler Günü (24 Kasım) / Kütüphaneler Haftası (Mart sonu) / Okuma Bayramı / Çocuk Şenliği ❌:</strong> 222 sayılı Kanun m. 6'da düzenlenen hafta değildir."
   },
   {
     "id": "ekys_2020_q72",
@@ -31558,27 +31558,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Okul Müdürü ve Muhtarlık"
-      },
-      {
-        "key": "B",
-        "text": "Yalnızca Sınıf Öğretmeni"
-      },
-      {
-        "key": "C",
         "text": "İlçe Emniyet Müdürü"
       },
       {
+        "key": "B",
+        "text": "Kaymakamlık Yazı İşleri"
+      },
+      {
+        "key": "C",
+        "text": "Okul Müdürü ve Muhtarlık"
+      },
+      {
         "key": "D",
-        "text": "Okul Aile Birliği"
+        "text": "Yalnızca Sınıf Öğretmeni"
       },
       {
         "key": "E",
-        "text": "Kaymakamlık Yazı İşleri"
+        "text": "Okul Aile Birliği"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Okul Müdürü ve Muhtarlık)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>222 sayılı İlköğretim ve Eğitim Kanunu'nun 53–55. maddelerine göre; çocuğun okula devamını takip etmek, gelmeyen öğrencilerin durumunu veliye bildirmek ve devamsızlığı önlemek üzere iş birliği yapmak <strong>Okul Müdürü ve Muhtarlık</strong> (köy ve mahalle muhtarları) görevleri arasındadır.<br><br>• <strong>Okul Müdürü ve Muhtarlık (Doğru Cevap ✔️):</strong> 222 sayılı Kanun m. 53–55'te devamsızlık takibi ve tebligatta birlikte görevli kılınan mercilerdir.<br>• <strong>Yalnızca Sınıf Öğretmeni / İlçe Emniyet Müdürü / Okul Aile Birliği / Kaymakamlık Yazı İşleri ❌:</strong> Kanun'da okul müdürü ve muhtarlarla tanımlanan bu takip görevini tek başına üstlenmez."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Okul Müdürü ve Muhtarlık)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>222 sayılı İlköğretim ve Eğitim Kanunu'nun 53–55. maddelerine göre; çocuğun okula devamını takip etmek, gelmeyen öğrencilerin durumunu veliye bildirmek ve devamsızlığı önlemek üzere iş birliği yapmak <strong>Okul Müdürü ve Muhtarlık</strong> (köy ve mahalle muhtarları) görevleri arasındadır.<br><br>• <strong>Okul Müdürü ve Muhtarlık (Doğru Cevap ✔️):</strong> 222 sayılı Kanun m. 53–55'te devamsızlık takibi ve tebligatta birlikte görevli kılınan mercilerdir.<br>• <strong>Yalnızca Sınıf Öğretmeni / İlçe Emniyet Müdürü / Okul Aile Birliği / Kaymakamlık Yazı İşleri ❌:</strong> Kanun'da okul müdürü ve muhtarlarla tanımlanan bu takip görevini tek başına üstlenmez."
   },
   {
     "id": "ekys_2020_q73",
@@ -31592,27 +31592,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Harcama Yetkilisi (Okul Müdürü vb.)"
-      },
-      {
-        "key": "B",
         "text": "Gerçekleştirme Görevlisi"
       },
       {
-        "key": "C",
-        "text": "Muhasebe Yetkilisi"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "İç Denetçi"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "Sayman"
+      },
+      {
+        "key": "D",
+        "text": "Muhasebe Yetkilisi"
+      },
+      {
+        "key": "E",
+        "text": "Harcama Yetkilisi (Okul Müdürü vb.)"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Harcama Yetkilisi (Okul Müdürü vb.))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 31. maddesine göre bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisi <strong>Harcama Yetkilisi</strong>dir.<br><br>• <strong>Harcama Yetkilisi (Doğru Cevap ✔️):</strong> Harcama talimatını veren ve birimin en üst yöneticisi olan kişidir.<br>• <strong>Gerçekleştirme Görevlisi ❌:</strong> Harcama talimatı üzerine işin yaptırılması ve ödeme emri belgesinin düzenlenmesinden sorumludur.<br>• <strong>Muhasebe Yetkilisi / Sayman ❌:</strong> Ödeme ve muhasebe işlemlerini yürüten maliye görevlisidir.<br>• <strong>İç Denetçi ❌:</strong> İç denetim ve danışmanlık görevini yürütür."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (Harcama Yetkilisi (Okul Müdürü vb.))<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 31. maddesine göre bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisi <strong>Harcama Yetkilisi</strong>dir.<br><br>• <strong>Harcama Yetkilisi (Doğru Cevap ✔️):</strong> Harcama talimatını veren ve birimin en üst yöneticisi olan kişidir.<br>• <strong>Gerçekleştirme Görevlisi ❌:</strong> Harcama talimatı üzerine işin yaptırılması ve ödeme emri belgesinin düzenlenmesinden sorumludur.<br>• <strong>Muhasebe Yetkilisi / Sayman ❌:</strong> Ödeme ve muhasebe işlemlerini yürüten maliye görevlisidir.<br>• <strong>İç Denetçi ❌:</strong> İç denetim ve danışmanlık görevini yürütür."
   },
   {
     "id": "ekys_2020_q74",
@@ -31630,11 +31630,11 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "15 gün"
+        "text": "60 gün"
       },
       {
         "key": "C",
-        "text": "60 gün"
+        "text": "10 gün"
       },
       {
         "key": "D",
@@ -31642,7 +31642,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "E",
-        "text": "10 gün"
+        "text": "15 gün"
       }
     ],
     "correctAnswer": "A",
@@ -31660,27 +31660,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "4 yılda bir"
-      },
-      {
-        "key": "B",
         "text": "2 yılda bir"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "3 yılda bir"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "5 yılda bir"
       },
       {
-        "key": "E",
+        "key": "D",
         "text": "Her yıl"
+      },
+      {
+        "key": "E",
+        "text": "4 yılda bir"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (4 yılda bir)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 10. maddesine göre sendika, şube ve konfederasyonların olağan genel kurulları <strong>4 yılda bir</strong> toplanır.<br><br>• <strong>4 yılda bir (Doğru Cevap ✔️):</strong> 4688 sayılı Kanun m. 10 gereği olağan genel kurul süresidir.<br>• <strong>2 / 3 / 5 yılda bir / Her yıl ❌:</strong> 4688 sayılı Kanun'da yer alan olağan genel kurul süresi değildir."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (4 yılda bir)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 10. maddesine göre sendika, şube ve konfederasyonların olağan genel kurulları <strong>4 yılda bir</strong> toplanır.<br><br>• <strong>4 yılda bir (Doğru Cevap ✔️):</strong> 4688 sayılı Kanun m. 10 gereği olağan genel kurul süresidir.<br>• <strong>2 / 3 / 5 yılda bir / Her yıl ❌:</strong> 4688 sayılı Kanun'da yer alan olağan genel kurul süresi değildir."
   },
   {
     "id": "ekys_2020_q76",
@@ -31694,27 +31694,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Kanun ile"
-      },
-      {
-        "key": "B",
-        "text": "Cumhurbaşkanlığı Kararnamesi ile"
-      },
-      {
-        "key": "C",
         "text": "İçişleri Bakanlığı Kararı ile"
       },
       {
+        "key": "B",
+        "text": "Valilik Genelgesi ile"
+      },
+      {
+        "key": "C",
+        "text": "Kanun ile"
+      },
+      {
         "key": "D",
-        "text": "Cumhurbaşkanı Kararı ile"
+        "text": "Cumhurbaşkanlığı Kararnamesi ile"
       },
       {
         "key": "E",
-        "text": "Valilik Genelgesi ile"
+        "text": "Cumhurbaşkanı Kararı ile"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (Kanun ile)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>5442 sayılı İl İdaresi Kanunu'nun 2. maddesine göre il ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi, adlarının değiştirilmesi ve bir ilçenin başka bir ile bağlanması <strong>Kanun ile</strong> olur.<br><br>• <strong>Kanun ile (Doğru Cevap ✔️):</strong> 5442 sayılı Kanun m. 2'nin açık hükmüdür.<br>• <strong>Cumhurbaşkanlığı Kararnamesi / İçişleri Bakanlığı Kararı / Cumhurbaşkanı Kararı / Valilik Genelgesi ❌:</strong> İlçe kurma veya kaldırma yetkisine sahip işlemler değildir."
+    "correctAnswer": "C",
+    "explanation": "Doğru Cevap: <strong>C</strong> (Kanun ile)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>5442 sayılı İl İdaresi Kanunu'nun 2. maddesine göre il ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi, adlarının değiştirilmesi ve bir ilçenin başka bir ile bağlanması <strong>Kanun ile</strong> olur.<br><br>• <strong>Kanun ile (Doğru Cevap ✔️):</strong> 5442 sayılı Kanun m. 2'nin açık hükmüdür.<br>• <strong>Cumhurbaşkanlığı Kararnamesi / İçişleri Bakanlığı Kararı / Cumhurbaşkanı Kararı / Valilik Genelgesi ❌:</strong> İlçe kurma veya kaldırma yetkisine sahip işlemler değildir."
   },
   {
     "id": "ekys_2020_q77",
@@ -31728,27 +31728,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "60 gün"
-      },
-      {
-        "key": "B",
         "text": "30 gün"
       },
       {
-        "key": "C",
-        "text": "15 gün"
-      },
-      {
-        "key": "D",
+        "key": "B",
         "text": "45 gün"
       },
       {
-        "key": "E",
+        "key": "C",
         "text": "90 gün"
+      },
+      {
+        "key": "D",
+        "text": "15 gün"
+      },
+      {
+        "key": "E",
+        "text": "60 gün"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (60 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 8. maddesine göre TBMM'ye gönderilen dilekçeler, Dilekçe Komisyonu'nda en geç <strong>60 gün</strong> içinde incelenir ve karara bağlanır (idari makamlara verilen dilekçelerde cevap süresi ise m. 7 gereği 30 gündür).<br><br>• <strong>60 gün (Doğru Cevap ✔️):</strong> TBMM Dilekçe Komisyonu'nun inceleme ve karara bağlama süresidir.<br>• <strong>30 gün ❌:</strong> İdari makamların dilekçe sahibine cevap verme süresidir (m. 7).<br>• <strong>15 gün / 45 gün / 90 gün ❌:</strong> 3071 m. 8'deki süre değildir."
+    "correctAnswer": "E",
+    "explanation": "Doğru Cevap: <strong>E</strong> (60 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 8. maddesine göre TBMM'ye gönderilen dilekçeler, Dilekçe Komisyonu'nda en geç <strong>60 gün</strong> içinde incelenir ve karara bağlanır (idari makamlara verilen dilekçelerde cevap süresi ise m. 7 gereği 30 gündür).<br><br>• <strong>60 gün (Doğru Cevap ✔️):</strong> TBMM Dilekçe Komisyonu'nun inceleme ve karara bağlama süresidir.<br>• <strong>30 gün ❌:</strong> İdari makamların dilekçe sahibine cevap verme süresidir (m. 7).<br>• <strong>15 gün / 45 gün / 90 gün ❌:</strong> 3071 m. 8'deki süre değildir."
   },
   {
     "id": "ekys_2020_q78",
@@ -31762,27 +31762,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Teftiş Kurulu Başkanlığı"
-      },
-      {
-        "key": "B",
-        "text": "Hukuk Hizmetleri Genel Müdürlüğü"
-      },
-      {
-        "key": "C",
-        "text": "Personel Genel Müdürlüğü"
-      },
-      {
-        "key": "D",
         "text": "İç Denetim Birimi Başkanlığı"
       },
       {
-        "key": "E",
+        "key": "B",
+        "text": "Teftiş Kurulu Başkanlığı"
+      },
+      {
+        "key": "C",
         "text": "Öğretmen Yetiştirme Genel Müdürlüğü"
+      },
+      {
+        "key": "D",
+        "text": "Personel Genel Müdürlüğü"
+      },
+      {
+        "key": "E",
+        "text": "Hukuk Hizmetleri Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Teftiş Kurulu Başkanlığı)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 322):</strong><br>\nBakanlık teşkilatı ve bağlı okul/kurumlarda <strong>teftiş, inceleme, araştırma, rehberlik, denetim ve soruşturma</strong> görevlerini yürütmek <strong>Teftiş Kurulu Başkanlığı</strong>'nın görevidir.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) Teftiş Kurulu Başkanlığı (DOĞRU ✔️):</strong> Rehberlik, teftiş, inceleme ve soruşturma birimidir (m.322).<br>\n• <strong>B) Hukuk Hizmetleri GM:</strong> Adli/idari davalarda temsil ve hukuki görüş verir.<br>\n• <strong>C) Personel GM:</strong> Atama ve özlük işlemlerini yürütür.<br>\n• <strong>D) İç Denetim Birimi Başkanlığı:</strong> Mali/yönetsel iç denetim yapar.<br>\n• <strong>E) Öğretmen Yetiştirme GM:</strong> Öğretmenlerin mesleki gelişimi ile ilgilenir."
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Teftiş Kurulu Başkanlığı)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 322):</strong><br>\nBakanlık teşkilatı ve bağlı okul/kurumlarda <strong>teftiş, inceleme, araştırma, rehberlik, denetim ve soruşturma</strong> görevlerini yürütmek <strong>Teftiş Kurulu Başkanlığı</strong>'nın görevidir.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) İç Denetim Birimi Başkanlığı:</strong> Mali/yönetsel iç denetim yapar.<br>\n• <strong>B) Teftiş Kurulu Başkanlığı (DOĞRU ✔️):</strong> Rehberlik, teftiş, inceleme ve soruşturma birimidir (m.322).<br>\n• <strong>C) Öğretmen Yetiştirme GM:</strong> Öğretmenlerin mesleki gelişimi ile ilgilenir.<br>\n• <strong>D) Personel GM:</strong> Atama ve özlük işlemlerini yürütür.<br>\n• <strong>E) Hukuk Hizmetleri GM:</strong> Adli/idari davalarda temsil ve hukuki görüş verir."
   },
   {
     "id": "ekys_2020_q79",
@@ -31796,27 +31796,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Özel Öğretim Kurumları Genel Müdürlüğü"
-      },
-      {
-        "key": "B",
         "text": "Temel Eğitim Genel Müdürlüğü"
       },
       {
-        "key": "C",
+        "key": "B",
         "text": "Ortaöğretim Genel Müdürlüğü"
       },
       {
-        "key": "D",
+        "key": "C",
         "text": "Mesleki ve Teknik Eğitim Genel Müdürlüğü"
+      },
+      {
+        "key": "D",
+        "text": "Özel Öğretim Kurumları Genel Müdürlüğü"
       },
       {
         "key": "E",
         "text": "Hayat Boyu Öğrenme Genel Müdürlüğü"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Özel Öğretim Kurumları Genel Müdürlüğü)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 309):</strong><br>\n5580 sayılı Özel Öğretim Kurumları Kanunu kapsamında özel okullar, özel kurslar, motorlu taşıt sürücü kursları ve özel öğrenci yurtlarına/pansiyonlarına ilişkin açılış izni, standart belirleme ve denetim işlerini yürütmek <strong>Özel Öğretim Kurumları Genel Müdürlüğü</strong>'nün görevidir.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) Özel Öğretim Kurumları GM (DOĞRU ✔️):</strong> 5580 sayılı Kanun kapsamındaki tüm özel kurumların yetkili birimidir.<br>\n• <strong>B) Temel Eğitim GM:</strong> Okul öncesi ve ilköğretim hizmetlerini yürütür.<br>\n• <strong>C) Ortaöğretim GM:</strong> Genel liseleri yönetir.<br>\n• <strong>D) Mesleki ve Teknik Eğitim GM:</strong> Meslek liselerini yönetir.<br>\n• <strong>E) Hayat Boyu Öğrenme GM:</strong> Halk eğitimi ve açık öğretim okullarını yönetir."
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Özel Öğretim Kurumları Genel Müdürlüğü)<br><br>\n📚 <strong>1 Sayılı CBK Mevzuat Hükmü (Madde 309):</strong><br>\n5580 sayılı Özel Öğretim Kurumları Kanunu kapsamında özel okullar, özel kurslar, motorlu taşıt sürücü kursları ve özel öğrenci yurtlarına/pansiyonlarına ilişkin açılış izni, standart belirleme ve denetim işlerini yürütmek <strong>Özel Öğretim Kurumları Genel Müdürlüğü</strong>'nün görevidir.<br><br>\n🔍 <strong>Seçeneklerin Analizi:</strong><br>\n• <strong>A) Temel Eğitim GM:</strong> Okul öncesi ve ilköğretim hizmetlerini yürütür.<br>\n• <strong>B) Ortaöğretim GM:</strong> Genel liseleri yönetir.<br>\n• <strong>C) Mesleki ve Teknik Eğitim GM:</strong> Meslek liselerini yönetir.<br>\n• <strong>D) Özel Öğretim Kurumları GM (DOĞRU ✔️):</strong> 5580 sayılı Kanun kapsamındaki tüm özel kurumların yetkili birimidir.<br>\n• <strong>E) Hayat Boyu Öğrenme GM:</strong> Halk eğitimi ve açık öğretim okullarını yönetir."
   },
   {
     "id": "ekys_2020_q80",
@@ -31830,27 +31830,27 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "10 gün"
-      },
-      {
-        "key": "B",
-        "text": "3 gün"
-      },
-      {
-        "key": "C",
         "text": "5 gün"
       },
       {
+        "key": "B",
+        "text": "30 gün"
+      },
+      {
+        "key": "C",
+        "text": "3 gün"
+      },
+      {
         "key": "D",
-        "text": "15 gün"
+        "text": "10 gün"
       },
       {
         "key": "E",
-        "text": "30 gün"
+        "text": "15 gün"
       }
     ],
-    "correctAnswer": "A",
-    "explanation": "Doğru Cevap: <strong>A</strong> (10 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Devlet Memurları Kanunu'nun 140. maddesine göre görevden uzaklaştırılan memur hakkında görevden uzaklaştırmayı izleyen <strong>10 iş günü</strong> içinde soruşturmaya başlanması zorunludur.<br><br>• <strong>10 gün (Doğru Cevap ✔️):</strong> 657 m. 140'ta öngörülen azami soruşturmaya başlama süresidir.<br>• <strong>3 / 5 / 15 / 30 gün ❌:</strong> Kanun metnindeki 10 (iş) günü kuralını karşılamayan çeldiricilerdir."
+    "correctAnswer": "D",
+    "explanation": "Doğru Cevap: <strong>D</strong> (10 gün)<br><br>📚 <strong>Pedagojik Çözüm:</strong><br>657 sayılı Devlet Memurları Kanunu'nun 140. maddesine göre görevden uzaklaştırılan memur hakkında görevden uzaklaştırmayı izleyen <strong>10 iş günü</strong> içinde soruşturmaya başlanması zorunludur.<br><br>• <strong>10 gün (Doğru Cevap ✔️):</strong> 657 m. 140'ta öngörülen azami soruşturmaya başlama süresidir.<br>• <strong>3 / 5 / 15 / 30 gün ❌:</strong> Kanun metnindeki 10 (iş) günü kuralını karşılamayan çeldiricilerdir."
   },
   {
     "id": "ekys_2019_q1",
