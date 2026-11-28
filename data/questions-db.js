@@ -107621,7 +107621,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.6: Yüksek Mahkemeler ve Sayıştay",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 11,
-    "questionText": "Sayıştay, Anayasa’nın 160. maddesindeki denetim görevini kimin adına yerine getirir?",
+    "questionText": "1982 Anayasası’na göre Sayıştay, kamu idarelerinin mali denetimini kimin adına gerçekleştirir?",
     "hasImage": false,
     "image": null,
     "options": [
