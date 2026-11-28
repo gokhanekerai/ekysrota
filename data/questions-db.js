@@ -73949,7 +73949,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "C",
-        "text": "Cumhuriyetin temel nitelikleri (Madde 2)"
+        "text": "Cumhuriyetin temel nitelikleri"
       },
       {
         "key": "D",
@@ -74278,7 +74278,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "B",
-        "text": "Cumhuriyetin nitelikleri (Madde 2)"
+        "text": "Cumhuriyetin nitelikleri"
       },
       {
         "key": "C",
@@ -77006,7 +77006,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "category": "Mevzuat (%20)",
     "icon": "⚖️",
     "questionNumber": 5,
-    "questionText": "1982 Anayasası'nın 176. maddesi uyarınca aşağıdakilerden hangisi Anayasa metninden sayılmaz?",
+    "questionText": "1982 Anayasası’na göre aşağıdakilerden hangisi Anayasa metninden sayılmaz?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -80563,23 +80563,23 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "options": [
       {
         "key": "A",
-        "text": "Türkiye Devleti bir Cumhuriyettir (m.1)"
+        "text": "Türkiye Devleti bir Cumhuriyettir"
       },
       {
         "key": "B",
-        "text": "Yasama yetkisi Türk Milleti adına Türkiye Büyük Millet Meclisi'nindir (m.7)"
+        "text": "Yasama yetkisi Türk Milleti adına Türkiye Büyük Millet Meclisi'nindir"
       },
       {
         "key": "C",
-        "text": "Türkiye Devleti, ülkesi ve milletiyle bölünmez bir bütündür (m.3)"
+        "text": "Türkiye Devleti, ülkesi ve milletiyle bölünmez bir bütündür"
       },
       {
         "key": "D",
-        "text": "Devletin başkenti Ankara'dır (m.3)"
+        "text": "Devletin başkenti Ankara'dır"
       },
       {
         "key": "E",
-        "text": "Demokratik, laik ve sosyal bir hukuk devletidir (m.2)"
+        "text": "Demokratik, laik ve sosyal bir hukuk devletidir"
       }
     ],
     "correctAnswer": "B",
@@ -91660,7 +91660,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 6.1 (Temel Hakların Sınıflandırılması ve Sınırlandırılması)",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 18,
-    "questionText": "I. Demokratik toplum düzeninin ve laik Cumhuriyetin gereklerine aykırı olamaz.\nII. Genel sınırlama sebeplerine dayanılarak Cumhurbaşkanlığı kararnamesiyle yapılabilir.\nIII. Anayasa'nın sözüne ve ruhuna, hakkın özüne ve ölçülülük ilkesine uygun olmalıdır.\n\n1982 Anayasası'nın 13. maddesine göre olağan dönemde temel hak ve hürriyetlerin sınırlandırılmasıyla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+    "questionText": "I. Demokratik toplum düzeninin ve laik Cumhuriyetin gereklerine aykırı olamaz.\nII. Genel sınırlama sebeplerine dayanılarak Cumhurbaşkanlığı kararnamesiyle yapılabilir.\nIII. Anayasa'nın sözüne ve ruhuna, hakkın özüne ve ölçülülük ilkesine uygun olmalıdır.\n\n1982 Anayasası’na göre olağan dönemde temel hak ve hürriyetlerin sınırlandırılmasıyla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -104633,7 +104633,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.1: Yargının Bağımsızlığı ve Yargı Kolları",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 3,
-    "questionText": "Görülmekte olan bir dava hakkında TBMM’de hangi işlem Anayasa’nın 138. maddesindeki yasağın kapsamına girer?",
+    "questionText": "1982 Anayasası’na göre, mahkemelerin bağımsızlığı ilkesi gereği görülmekte olan bir dava hakkında TBMM’de aşağıdaki işlemlerden hangisi yasaktır?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -104669,7 +104669,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.1: Yargının Bağımsızlığı ve Yargı Kolları",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 4,
-    "questionText": "I. Hâkimlere talimat vermek\nII. Mahkemelere yargı yetkisinin kullanılmasıyla ilgili genelge göndermek\nIII. Mahkeme kararının yerine getirilmesini geciktirmek\nAnayasa’nın 138. maddesi yukarıdakilerden hangilerini yasaklar?",
+    "questionText": "I. Hâkimlere talimat vermek\nII. Mahkemelere yargı yetkisinin kullanılmasıyla ilgili genelge göndermek\nIII. Mahkeme kararının yerine getirilmesini geciktirmek\n1982 Anayasası’na göre mahkemelerin bağımsızlığı kapsamında yukarıdakilerden hangileri yasaktır?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -104777,7 +104777,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.1: Yargının Bağımsızlığı ve Yargı Kolları",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 7,
-    "questionText": "Anayasa’nın 139. maddesinde hangi hâl için kanunî istisnalar saklı tutulmuştur?",
+    "questionText": "1982 Anayasası’na göre, hâkimlik ve savcılık teminatı kapsamında (azledilememe ve görevden alınamama kuralında) aşağıdaki hâllerden hangisi için kanunî istisnalar saklı tutulmuştur?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -105533,7 +105533,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.2: Anayasa Mahkemesinin Yapısı ve Bireysel Başvuru",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 13,
-    "questionText": "Bireysel başvurunun konusu hangi durumda Anayasa’nın 148. maddesindeki hak kapsamına girer?",
+    "questionText": "1982 Anayasası’na göre Anayasa Mahkemesine bireysel başvuru, aşağıdaki durumlardan hangisinde hak kapsamına girer?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -107081,7 +107081,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.5: Yüce Divan ve Anayasa Mahkemesi Kararları",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 11,
-    "questionText": "I. Yasama organı\nII. İdare makamları\nIII. Gerçek ve tüzel kişiler\nAYM kararları, Anayasa’nın 153. maddesine göre hangilerini bağlar?",
+    "questionText": "I. Yasama organı\nII. İdare makamları\nIII. Gerçek ve tüzel kişiler\n1982 Anayasası’na göre Anayasa Mahkemesi kararları yukarıdakilerden hangilerini bağlar?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -108017,7 +108017,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.7: Hâkimler ve Savcılar Kurulu (HSK) ve Yargı Denetimi",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 7,
-    "questionText": "Hâkim ve savcıların görevlerini mevzuata uygun yapıp yapmadıklarının denetlenmesi, Anayasa’nın 159. maddesindeki usule göre kural olarak kimlere yaptırılır?",
+    "questionText": "1982 Anayasası’na göre hâkim ve savcıların görevlerini mevzuata uygun yapıp yapmadıklarının denetlenmesi kural olarak kimlere yaptırılır?",
     "hasImage": false,
     "image": null,
     "options": [
@@ -108125,7 +108125,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "topicName": "1982 Anayasası Test 8.7: Hâkimler ve Savcılar Kurulu (HSK) ve Yargı Denetimi",
     "category": "Mevzuat (Kanun & CBK)",
     "questionNumber": 10,
-    "questionText": "Anayasa’nın 174. maddesindeki koruma kapsamında hangi düzenleme yer alır?",
+    "questionText": "1982 Anayasası’nda Anayasa’ya aykırılığı ileri sürülemeyen İnkılap Kanunlarının korunması kapsamında aşağıdaki düzenlemelerden hangisi yer alır?",
     "hasImage": false,
     "image": null,
     "options": [
