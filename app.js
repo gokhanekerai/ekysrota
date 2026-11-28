@@ -4931,39 +4931,70 @@ class EKYSApp {
       });
     });
 
-    //    (b) Uzun düz paragrafları kısaltmaları bozmadan cümle sonlarından alt alta adımlara böl
+    //    (b) Uzun düz paragrafları (inline <strong>/<em> etiketlerini koparmadan) cümle sonlarından böl
     const ABBREV_RE = /^(?:\d+|I{1,3}|IV|V|m|md|mad|vb|vd|vs|st|dr|prof|bkz|örn|ör|no|say|şb|madde)$/i;
     html = applyOutsideTags(html, (txt, insideUl) => {
       if (insideUl) return txt;
       let out = txt;
-      // Satır içi Romen rakamlı öncülleri (I., II., III.) ve şık analizlerini (A), B), C)) yeni satıra al
       out = out.replace(/(\.\s+)((?:I{1,3}|IV|V)\.\s+)/g, '$1<span class="exp-break"></span><span class="exp-step-badge">$2</span>');
       out = out.replace(/(\.\s+)([A-E]\)\s+)/g, '$1<span class="exp-break"></span><span class="exp-step-badge">$2</span>');
+      return out;
+    });
 
-      // 110 karakterden uzun düz paragrafları cümle sonlarından (. + Büyük Harf) satır başına böl
-      if (out.length > 110) {
-        const sentences = [];
+    // Blok sınırları (<br>, <div>, <ul> vb.) arasındaki bütün paragrafları inline etiketleri koruyarak cümlelere ayır
+    const blockParts = html.split(/(<br\s*\/?>|<\/?(?:div|ul|ol|li|p)\b[^>]*>)/gi);
+    let inBlockContainer = 0;
+    for (let bi = 0; bi < blockParts.length; bi++) {
+      const seg = blockParts[bi];
+      if (!seg) continue;
+      if (seg.startsWith('<')) {
+        if (/^<(?:ul|ol)\b/i.test(seg)) inBlockContainer++;
+        else if (/^<\/(?:ul|ol)>/i.test(seg) && inBlockContainer > 0) inBlockContainer--;
+        continue;
+      }
+      if (inBlockContainer > 0) continue;
+      const plain = seg.replace(/<[^>]+>/g, '').trim();
+      if (plain.length <= 130 || plain.startsWith('•') || plain.startsWith('✅') || plain.startsWith('📐') || plain.startsWith('🔍') || plain.startsWith('💡')) {
+        continue;
+      }
+      // Yalnızca inline etiket derinliği 0 iken cümle sonlarından (. + boşluk + Büyük harf/etiket) böl
+      const tokens = seg.split(/(<[^>]+>)/g);
+      const sentences = [];
+      let current = '';
+      let inlineDepth = 0;
+      for (let ti = 0; ti < tokens.length; ti++) {
+        const tok = tokens[ti];
+        if (!tok) continue;
+        if (tok.startsWith('<')) {
+          if (/^<(?:strong|em|b|i|span|u|code)\b/i.test(tok)) inlineDepth++;
+          else if (/^<\/(?:strong|em|b|i|span|u|code)>/i.test(tok) && inlineDepth > 0) inlineDepth--;
+          current += tok;
+          continue;
+        }
+        if (inlineDepth > 0) {
+          current += tok;
+          continue;
+        }
         let lastIdx = 0;
         const sentRe = /([^\s<>]+)\.\s+(?=[A-ZÇĞİÖŞÜ])/g;
         let m;
-        while ((m = sentRe.exec(out)) !== null) {
+        while ((m = sentRe.exec(tok)) !== null) {
           const prevToken = m[1].replace(/^[("'«]+/, '');
-          if (ABBREV_RE.test(prevToken) || /\d$/.test(prevToken)) {
-            continue;
-          }
-          const cutPos = m.index + m[1].length + 1; // nokta dahil
-          const chunk = out.slice(lastIdx, cutPos).trim();
-          if (chunk) sentences.push(chunk);
+          if (ABBREV_RE.test(prevToken) || /\d$/.test(prevToken)) continue;
+          const cutPos = m.index + m[1].length + 1;
+          current += tok.slice(lastIdx, cutPos);
+          if (current.trim()) sentences.push(current.trim());
+          current = '';
           lastIdx = m.index + m[0].length;
         }
-        const tail = out.slice(lastIdx).trim();
-        if (tail) sentences.push(tail);
-        if (sentences.length >= 2) {
-          out = sentences.map(s => `<div class="exp-step-item">${s}</div>`).join('');
-        }
+        current += tok.slice(lastIdx);
       }
-      return out;
-    });
+      if (current.trim()) sentences.push(current.trim());
+      if (sentences.length >= 2) {
+        blockParts[bi] = sentences.map(s => `<div class="exp-step-item">${s}</div>`).join('');
+      }
+    }
+    html = blockParts.join('');
 
     // 5. Yalnızca HTML tag'leri dışındaki düz metin parçalarında anlam odaklı renklendirme yap
     const highlightText = (input, regex, replacer) => {
