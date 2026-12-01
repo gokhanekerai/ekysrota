@@ -2577,6 +2577,38 @@ class EKYSApp {
             badge: '🔥 YENİ • 10 Soru • Test 8.7'
           },
           {
+            id: 'anayasa_2027_test_9_1',
+            name: '⚖️ 1982 Anayasası Test 9.1: Yürütme Genel Tekrar – 1',
+            icon: '🆕',
+            desc: 'Cumhurbaşkanı Seçimi, Adaylık, Yetki ve Görevler, Üst Kademe Atamaları ve Yürütme Esasları (15 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_9_1',
+            badge: '🔥 YENİ • 15 Soru • Test 9.1'
+          },
+          {
+            id: 'anayasa_2027_test_9_2',
+            name: '⚖️ 1982 Anayasası Test 9.2: Yürütme (OHAL/CBK) ve Yargıya Giriş',
+            icon: '🆕',
+            desc: 'Olağanüstü Hâl Sebepleri, CBK Sınırları, MGK/DDK ve Anayasa Mahkemesi Yapısına Giriş (15 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_9_2',
+            badge: '🔥 YENİ • 15 Soru • Test 9.2'
+          },
+          {
+            id: 'anayasa_2027_test_9_3',
+            name: '⚖️ 1982 Anayasası Test 9.3: Yargı Genel Tekrar (AYM ve Yüksek Mahkemeler)',
+            icon: '🆕',
+            desc: 'AYM İptal ve Ret Kararları, Somut/Soyut Norm Denetimi, Yargıtay, Danıştay, Uyuşmazlık ve HSK (15 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_9_3',
+            badge: '🔥 YENİ • 15 Soru • Test 9.3'
+          },
+          {
+            id: 'anayasa_2027_test_9_4',
+            name: '🏛️ 1982 Anayasası Test 9.4: Türk İdare Sistemi ve Mahallî İdareler',
+            icon: '🆕',
+            desc: 'Merkezden/Yerinden Yönetim, İdari Vesayet, Anayasa m. 127, 5393 Belediye, 5216 Büyükşehir, Mahalle ve Köy Kanunu (15 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_test_9_4',
+            badge: '🔥 YENİ • 15 Soru • Test 9.4'
+          },
+          {
             id: 'ekys_2026_mevzuat_anayasa',
             name: '2026 EKYS Anayasa Çıkmış Soruları',
             icon: '📜',
@@ -3688,6 +3720,10 @@ class EKYSApp {
       if (filterKey === 'anayasa_2027_test_8_5' || filterKey === 'anayasa_2027_8_5') return q.testId === 'anayasa_2027_test_8_5';
       if (filterKey === 'anayasa_2027_test_8_6' || filterKey === 'anayasa_2027_8_6') return q.testId === 'anayasa_2027_test_8_6';
       if (filterKey === 'anayasa_2027_test_8_7' || filterKey === 'anayasa_2027_8_7') return q.testId === 'anayasa_2027_test_8_7';
+      if (filterKey === 'anayasa_2027_test_9_1' || filterKey === 'anayasa_2027_9_1') return q.testId === 'anayasa_2027_test_9_1';
+      if (filterKey === 'anayasa_2027_test_9_2' || filterKey === 'anayasa_2027_9_2') return q.testId === 'anayasa_2027_test_9_2';
+      if (filterKey === 'anayasa_2027_test_9_3' || filterKey === 'anayasa_2027_9_3') return q.testId === 'anayasa_2027_test_9_3';
+      if (filterKey === 'anayasa_2027_test_9_4' || filterKey === 'anayasa_2027_9_4') return q.testId === 'anayasa_2027_test_9_4';
       if (filterKey === 'mevzuat_1cbk_t1') return q.testId === 'mevzuat_1cbk_t1';
       if (filterKey === 'mevzuat_1cbk_t2') return q.testId === 'mevzuat_1cbk_t2';
       if (filterKey === 'mevzuat_1cbk_t3') return q.testId === 'mevzuat_1cbk_t3';
