@@ -2268,10 +2268,10 @@ class EKYSApp {
             id: 'mevzuat_657',
             name: '657 Sayılı Devlet Memurları Kanunu',
             icon: '📕',
-            desc: 'Genel İlkeler, Ödev ve Sorumluluklar, Haklar, Disiplin ve Cezalar.',
+            desc: 'Genel İlkeler, Ödev ve Sorumluluklar, Haklar, İzinler, Disiplin ve Cezalar.',
             filterKey: 'mevzuat_657',
             targetSubtopic: 'mevzuat-657-subtopics',
-            badge: 'Çıkmış Sorular'
+            badge: '8 Konu Testi • Çıkmış'
           },
           {
             id: 'mevzuat_1739',
@@ -2645,8 +2645,72 @@ class EKYSApp {
       'mevzuat-657-subtopics': {
         parentKey: 'mevzuat',
         title: '📕 657 Sayılı DMK Çıkmış & Konu Testleri',
-        desc: '657 sayılı Devlet Memurları Kanunu ile ilgili çıkmış sınav soruları:',
+        desc: '657 sayılı Devlet Memurları Kanunu 2027 güncel konu testleri (8 Mini Test • 111 Soru) ve çıkmış sınav soruları:',
         items: [
+          {
+            id: 'mevzuat_657_t1',
+            name: '📕 657 Sayılı DMK Test 1: Kapsam, Temel İlkeler, İstihdam, Haklar ve Ödevler',
+            icon: '🆕',
+            desc: 'Kanun Kapsamı (m.1), Sınıflandırma-Kariyer-Liyakat, İstihdam Şekilleri, Genel Haklar ve Ödevler (16 Soru • 2027 Özel).',
+            filterKey: 'mevzuat_657_t1',
+            badge: '🔥 YENİ • 16 Soru • Test 1'
+          },
+          {
+            id: 'mevzuat_657_t2',
+            name: '📕 657 Sayılı DMK Test 2: Hizmet Sınıfları, Giriş Derece/Kademeleri ve Alınma',
+            icon: '🆕',
+            desc: 'Öğrenim Durumuna Göre Giriş Derece/Kademeleri (m.36), Yaş ve Genel Şartlar, Staj/Hizmet Değerlendirmesi (14 Soru • 2027 Özel).',
+            filterKey: 'mevzuat_657_t2',
+            badge: '🔥 YENİ • 14 Soru • Test 2'
+          },
+          {
+            id: 'mevzuat_657_t3',
+            name: '📕 657 Sayılı DMK Test 3: Adaylık, İşe Başlama, Kademe ve Derece Yükselmesi',
+            icon: '🆕',
+            desc: 'Adaylık Süresi ve Yemin, İstisnai Memurluklar, Atamada İşe Başlama Süreleri, Kademe/Derece İlerlemesi (13 Soru • 2027 Özel).',
+            filterKey: 'mevzuat_657_t3',
+            badge: '🔥 YENİ • 13 Soru • Test 3'
+          },
+          {
+            id: 'mevzuat_657_t4',
+            name: '📕 657 Sayılı DMK Test 4: Dış Görev, Askerlik, Çekilme ve Sona Erme',
+            icon: '🆕',
+            desc: 'Yurt Dışı Görevlendirme, Askerlik Dönüşü, Kadrosu Kaldırılanlar, Çekilme ve Yeniden Atanma Süreleri (14 Soru • 2027 Özel).',
+            filterKey: 'mevzuat_657_t4',
+            badge: '🔥 YENİ • 14 Soru • Test 4'
+          },
+          {
+            id: 'mevzuat_657_t5',
+            name: '📕 657 Sayılı DMK Test 5: Çalışma Saatleri, Yıllık, Analık, Doğum ve Mazeret İzinleri',
+            icon: '🆕',
+            desc: 'Haftalık 40 Saat, Yıllık İzinler, 2026 Güncel Analık (8+16 Hafta) Hesaplamaları, Süt ve Mazeret İzinleri (15 Soru • 2027 Özel).',
+            filterKey: 'mevzuat_657_t5',
+            badge: '🔥 YENİ • 15 Soru • Test 5'
+          },
+          {
+            id: 'mevzuat_657_t6',
+            name: '📕 657 Sayılı DMK Test 6: Hastalık, Refakat, Aylıksız İzinler, Özlük ve Mali Haklar',
+            icon: '🆕',
+            desc: 'Hastalık (18/12 Ay), Refakat, Aylıksız İzinler, Özlük Dosyası, Üstün Başarı Ödülü ve Aile/Çocuk Yardımı (14 Soru • 2027 Özel).',
+            filterKey: 'mevzuat_657_t6',
+            badge: '🔥 YENİ • 14 Soru • Test 6'
+          },
+          {
+            id: 'mevzuat_657_t7',
+            name: '📕 657 Sayılı DMK Test 7: Disiplin Cezaları – I (Uyarma, Kınama ve Temel Fiiller)',
+            icon: '🆕',
+            desc: 'Uyarma, Kınama, Aylıktan Kesme ve Temel Disiplin Fiillerinin Karşılaştırmalı Analizi (13 Soru • 2027 Özel).',
+            filterKey: 'mevzuat_657_t7',
+            badge: '🔥 YENİ • 13 Soru • Test 7'
+          },
+          {
+            id: 'mevzuat_657_t8',
+            name: '📕 657 Sayılı DMK Test 8: Disiplin Cezaları – II (Kademe Durdurma, Usul ve Zamanaşımı)',
+            icon: '🆕',
+            desc: 'Aylıktan Kesme, Kademe İlerlemesinin Durdurulması, Yüksek Disiplin Kurulu, İtiraz, Zamanaşımı ve Mal Bildirimi (12 Soru • 2027 Özel).',
+            filterKey: 'mevzuat_657_t8',
+            badge: '🔥 YENİ • 12 Soru • Test 8'
+          },
           {
             id: 'ekys_2026_mevzuat_657',
             name: '2026 EKYS 657 Çıkmış Soruları',
@@ -3737,6 +3801,14 @@ class EKYSApp {
       if (filterKey === 'mevzuat_4688_peki_3') return q.testId === 'mevzuat_4688_peki_3';
       if (filterKey === 'mevzuat_4688_quiz_1') return q.testId === 'mevzuat_4688_quiz_1';
       if (filterKey === 'mevzuat_4688_quiz_2') return q.testId === 'mevzuat_4688_quiz_2';
+      if (filterKey === 'mevzuat_657_t1') return q.testId === 'mevzuat_657_t1';
+      if (filterKey === 'mevzuat_657_t2') return q.testId === 'mevzuat_657_t2';
+      if (filterKey === 'mevzuat_657_t3') return q.testId === 'mevzuat_657_t3';
+      if (filterKey === 'mevzuat_657_t4') return q.testId === 'mevzuat_657_t4';
+      if (filterKey === 'mevzuat_657_t5') return q.testId === 'mevzuat_657_t5';
+      if (filterKey === 'mevzuat_657_t6') return q.testId === 'mevzuat_657_t6';
+      if (filterKey === 'mevzuat_657_t7') return q.testId === 'mevzuat_657_t7';
+      if (filterKey === 'mevzuat_657_t8') return q.testId === 'mevzuat_657_t8';
       if (filterKey === 'egitim_guvenli_okul_kriz_1' || filterKey === 'guvenli_okul_1') return q.testId === 'egitim_guvenli_okul_kriz_1';
       if (filterKey === 'egitim_guvenli_okul_kriz_2') return q.testId === 'egitim_guvenli_okul_kriz_2';
       if (filterKey === 'egitim_guvenli_okul_kriz_3') return q.testId === 'egitim_guvenli_okul_kriz_3';
