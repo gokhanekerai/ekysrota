@@ -2609,6 +2609,22 @@ class EKYSApp {
             badge: '🔥 YENİ • 15 Soru • Test 9.4'
           },
           {
+            id: 'anayasa_2027_deneme_1',
+            name: '📝 1982 Anayasası 2027 Deneme 1 (10 Soru)',
+            icon: '🆕',
+            desc: 'Genel Esaslar, Temel Haklar, Yasama, Yürütme, MGK, CBK, Yargı ve İdare Karma Deneme Sınavı (10 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_deneme_1',
+            badge: '🔥 YENİ • 10 Soru • Deneme 1'
+          },
+          {
+            id: 'anayasa_2027_deneme_2',
+            name: '📝 1982 Anayasası 2027 Deneme 2 (20 Soru)',
+            icon: '🆕',
+            desc: 'Temel İlkeler, TBMM, Cumhurbaşkanlığı, Yargı Kolları, İdare Hukuku ve 5216 Büyükşehir Karma Denemesi (20 Soru • 2027 Özel).',
+            filterKey: 'anayasa_2027_deneme_2',
+            badge: '🔥 YENİ • 20 Soru • Deneme 2'
+          },
+          {
             id: 'ekys_2026_mevzuat_anayasa',
             name: '2026 EKYS Anayasa Çıkmış Soruları',
             icon: '📜',
@@ -3788,6 +3804,8 @@ class EKYSApp {
       if (filterKey === 'anayasa_2027_test_9_2' || filterKey === 'anayasa_2027_9_2') return q.testId === 'anayasa_2027_test_9_2';
       if (filterKey === 'anayasa_2027_test_9_3' || filterKey === 'anayasa_2027_9_3') return q.testId === 'anayasa_2027_test_9_3';
       if (filterKey === 'anayasa_2027_test_9_4' || filterKey === 'anayasa_2027_9_4') return q.testId === 'anayasa_2027_test_9_4';
+      if (filterKey === 'anayasa_2027_deneme_1') return q.testId === 'anayasa_2027_deneme_1';
+      if (filterKey === 'anayasa_2027_deneme_2') return q.testId === 'anayasa_2027_deneme_2';
       if (filterKey === 'mevzuat_1cbk_t1') return q.testId === 'mevzuat_1cbk_t1';
       if (filterKey === 'mevzuat_1cbk_t2') return q.testId === 'mevzuat_1cbk_t2';
       if (filterKey === 'mevzuat_1cbk_t3') return q.testId === 'mevzuat_1cbk_t3';
