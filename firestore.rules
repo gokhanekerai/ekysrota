@@ -14,6 +14,10 @@ service cloud.firestore {
       allow get, create, update: if true;
       allow list, delete: if false;
     }
+    match /erisim_talepleri/{reqId} {
+      allow create: if true;
+      allow read, update, delete: if false;
+    }
     match /{document=**} {
       allow read, write: if false;
     }

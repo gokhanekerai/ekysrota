@@ -15,6 +15,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
   <style>
     :root {
       --bg: #0b1120;
@@ -429,14 +431,13 @@
 <section class="container" style="padding-top:10px;">
   <div class="trust-box">
     <div>
-      <h3>Sahadan Gelen Bir Yöneticinin Tecrübesiyle Geliştirildi</h3>
+      <h3>Sahadan Gelen Okul Yöneticilerinin Tecrübesiyle Geliştirildi</h3>
       <p>
-        EKYSrota 2027; <strong>24 yıl MEB tecrübesi</strong>, <strong>12 yıl okul yöneticiliği (4 yıl Okul Müdürlüğü)</strong>,
-        Teknoloji Eğitimi yüksek lisansı ve <strong>2026 Kocaeli İl MEM Proje Yarışması Birinciliği</strong> sahibi
-        <strong>Başöğretmen Gökhan Eker</strong> tarafından yönetici adaylarının gerçek sınav ihtiyaçları gözetilerek tasarlanmıştır.
+        EKYSrota 2027; uzun yıllar okul yöneticiliği ve eğitim liderliği yapmış alan uzmanlarından oluşan
+        <strong>EKYSrota 2027 Eğitim &amp; Yazılım Ekibi</strong> tarafından yönetici adaylarının gerçek sınav ihtiyaçları gözetilerek tasarlanmıştır.
       </p>
     </div>
-    <a href="https://www.linkedin.com/in/g%C3%B6khan-eker/" target="_blank" rel="noopener" class="btn btn-outline btn-sm">in · Geliştirici Profili</a>
+    <a href="https://t.me/ekysrota" target="_blank" rel="noopener" class="btn btn-cyan btn-sm">📢 Telegram Soru Kanalı (@ekysrota)</a>
   </div>
 </section>
 
@@ -446,23 +447,27 @@
       <div class="sec-kicker" style="text-align:left;">Tam Erişim &amp; Erken Kayıt</div>
       <h3>EKYSrota 2027 Tam Erişim Bilgisi Alın</h3>
       <p>
-        Tüm 3.235+ soruluk arşive, konu testlerine ve bulut ilerleme takibine ulaşmak için bize e-posta veya LinkedIn üzerinden ulaşabilirsiniz. Okul/zümre grup talepleri için de bilgi alabilirsiniz.
+        Tüm 3.235+ soruluk arşive, 15 soruluk konu testlerine ve bulut ilerleme takibine ulaşmak için Telegram destek botumuzdan anında yazabilir veya sağdaki formu doldurabilirsiniz.
       </p>
+      <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
+        <a href="https://t.me/ekysrota_destek_bot" target="_blank" rel="noopener" class="btn btn-cyan" style="flex:1; min-width:210px;">💬 Telegram Destek Botuna Yaz</a>
+        <a href="https://t.me/ekysrota" target="_blank" rel="noopener" class="btn btn-outline">📢 @ekysrota Kanalı</a>
+      </div>
       <ul class="step-list">
-        <li><span class="step-num">1</span><span>Sağdaki formu doldurup <strong>E-posta Gönder</strong> veya <strong>Mesajı Kopyala</strong> butonuna tıklayın.</span></li>
-        <li><span class="step-num">2</span><span>Erişim detayları ve erken kayıt bilgisi e-posta adresinize hızlıca iletilir.</span></li>
+        <li><span class="step-num">1</span><span><strong>Telegram'dan yazın</strong> (<code>@ekysrota_destek_bot</code>) ya da sağdaki gizli talep formunu gönderin.</span></li>
+        <li><span class="step-num">2</span><span>Tam erişim ve okul/zümre grup avantajı bilgisi destek ekibimizce size iletilir.</span></li>
         <li><span class="step-num">3</span><span>Size özel tanımlanan kullanıcı adı ve şifre ile <strong>ekysrota.web.app</strong> üzerinden anında çalışmaya başlarsınız.</span></li>
       </ul>
-      <div class="email-note">
-        Doğrudan e-posta: <strong>gokhaneker1408@gmail.com</strong><br>
-        LinkedIn DM: <a href="https://www.linkedin.com/in/g%C3%B6khan-eker/" target="_blank" rel="noopener" style="color:#fdba74; font-weight:700;">linkedin.com/in/gökhan-eker</a>
-      </div>
     </div>
 
-    <form id="access-form" class="form-grid" onsubmit="sendMail(event)">
+    <form id="access-form" class="form-grid" onsubmit="submitRequest(event)">
       <div class="field">
         <label for="f-name">Adınız Soyadınız *</label>
         <input type="text" id="f-name" placeholder="Örn. Ahmet Yılmaz" required>
+      </div>
+      <div class="field">
+        <label for="f-contact">Size Ulaşabileceğimiz İletişim (E-posta veya Telegram @kullanıcıadı) *</label>
+        <input type="text" id="f-contact" placeholder="Örn. ahmet@ornek.com veya @ahmetogretmen" required>
       </div>
       <div class="field">
         <label for="f-role">Branşınız / İl (Opsiyonel)</label>
@@ -470,14 +475,13 @@
       </div>
       <div class="field">
         <label for="f-note">Notunuz (Opsiyonel)</label>
-        <textarea id="f-note" rows="3" placeholder="Bireysel veya okul/zümre grup erişimi hakkında bilgi almak istiyorum."></textarea>
+        <textarea id="f-note" rows="2" placeholder="Bireysel veya okul/zümre grup erişimi hakkında bilgi almak istiyorum."></textarea>
       </div>
       <div class="form-btns">
-        <button type="submit" class="btn btn-primary" style="flex:1;">✉️ E-posta ile Talep Gönder</button>
-        <button type="button" class="btn btn-cyan" onclick="copyRequest()">📋 Mesajı Kopyala</button>
+        <button type="submit" id="btn-submit-req" class="btn btn-primary" style="flex:1;">🚀 Erişim Talebini Gönder</button>
       </div>
-      <div style="font-size:0.78rem; color:var(--muted);">
-        E-posta uygulamanız otomatik açılmazsa "Mesajı Kopyala" butonuna basıp <strong>gokhaneker1408@gmail.com</strong> adresine yapıştırabilirsiniz.
+      <div id="form-success-msg" style="display:none; padding:12px 14px; border-radius:10px; background:rgba(34,197,94,0.14); border:1px solid rgba(34,197,94,0.45); color:#86efac; font-size:0.86rem; line-height:1.5;">
+        ✅ <strong>Talebiniz EKYSrota 2027 Destek Ekibine ulaştı!</strong> Belirttiğiniz iletişim adresinden en kısa sürede dönüş yapılacaktır. Daha hızlı yanıt için <a href="https://t.me/ekysrota_destek_bot" target="_blank" rel="noopener" style="color:#fff; text-decoration:underline;">@ekysrota_destek_bot</a> üzerinden de yazabilirsiniz.
       </div>
     </form>
   </div>
@@ -598,49 +602,63 @@ function restartDemo() {
   renderQ();
 }
 
-function buildMessage() {
+const EKYS_FB_CONFIG = {
+  apiKey: "AIzaSyB18Kmb-B3fgXZveJ9UMweE4WERTeHJf10",
+  authDomain: "ekysrota.firebaseapp.com",
+  projectId: "ekysrota",
+  storageBucket: "ekysrota.firebasestorage.app",
+  messagingSenderId: "376029520553",
+  appId: "1:376029520553:web:7c4c06a8710c642fd83fb8"
+};
+let ekysDb = null;
+try {
+  if (window.firebase) {
+    if (!firebase.apps.length) firebase.initializeApp(EKYS_FB_CONFIG);
+    ekysDb = firebase.firestore();
+  }
+} catch (err) {
+  console.warn('Firestore init error:', err);
+}
+
+async function submitRequest(e) {
+  e.preventDefault();
+  const btn = document.getElementById('btn-submit-req');
+  const okBox = document.getElementById('form-success-msg');
   const name = (document.getElementById('f-name').value || '').trim();
+  const contact = (document.getElementById('f-contact').value || '').trim();
   const role = (document.getElementById('f-role').value || '').trim();
   const note = (document.getElementById('f-note').value || '').trim();
-  const lines = [
-    'Merhaba Gökhan Hocam,',
-    '',
-    'EKYSrota 2027 tanıtım sayfasındaki 10 soruluk demoyu inceledim. Tam erişim ve erken kayıt hakkında bilgi almak istiyorum.',
-    ''
-  ];
-  if (name) lines.push('Ad Soyad: ' + name);
-  if (role) lines.push('Branş / İl: ' + role);
-  if (note) lines.push('Not: ' + note);
-  return lines.join('\n');
-}
 
-function sendMail(e) {
-  e.preventDefault();
-  const subject = encodeURIComponent('EKYSrota 2027 Tam Erişim Talebi');
-  const body = encodeURIComponent(buildMessage());
-  window.location.href = 'mailto:gokhaneker1408@gmail.com?subject=' + subject + '&body=' + body;
-  showToast('E-posta uygulamanız açılıyor...');
-}
-
-function copyRequest() {
-  const text = 'Alıcı: gokhaneker1408@gmail.com\nKonu: EKYSrota 2027 Tam Erişim Talebi\n\n' + buildMessage();
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(text).then(() => {
-      showToast('Mesaj ve gokhaneker1408@gmail.com kopyalandı!');
-    }).catch(() => fallbackCopy(text));
-  } else {
-    fallbackCopy(text);
+  if (!name || !contact) {
+    showToast('Lütfen Ad Soyad ve iletişim bilginizi yazın.');
+    return;
   }
-}
 
-function fallbackCopy(text) {
-  const ta = document.createElement('textarea');
-  ta.value = text;
-  document.body.appendChild(ta);
-  ta.select();
-  document.execCommand('copy');
-  document.body.removeChild(ta);
-  showToast('Mesaj ve gokhaneker1408@gmail.com kopyalandı!');
+  btn.disabled = true;
+  btn.textContent = 'Gönderiliyor...';
+
+  try {
+    if (!ekysDb) throw new Error('DB unavailable');
+    await ekysDb.collection('erisim_talepleri').add({
+      adSoyad: name,
+      iletisim: contact,
+      bransIl: role || '-',
+      not: note || '-',
+      demoSkoru: updateStats().ok + '/' + DEMO_QS.length,
+      kaynak: 'tanitim.html',
+      olusturmaTarihi: new Date().toISOString(),
+      durum: 'yeni'
+    });
+    document.getElementById('access-form').reset();
+    okBox.style.display = 'block';
+    showToast('Talebiniz güvenle iletildi!');
+  } catch (err) {
+    console.error(err);
+    showToast('Bağlantı hatası — Telegram @ekysrota_destek_bot üzerinden yazabilirsiniz.');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = '🚀 Erişim Talebini Gönder';
+  }
 }
 
 function sharePage() {
