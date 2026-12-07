@@ -454,7 +454,7 @@
         <li><span class="step-num">3</span><span>Size özel tanımlanan kullanıcı adı ve şifre ile <strong>ekysrota.web.app</strong> üzerinden anında çalışmaya başlarsınız.</span></li>
       </ul>
       <div class="email-note">
-        Doğrudan e-posta: <strong>gokhaneker@hotmail.com</strong><br>
+        Doğrudan e-posta: <strong>gokhaneker1408@gmail.com</strong><br>
         LinkedIn DM: <a href="https://www.linkedin.com/in/g%C3%B6khan-eker/" target="_blank" rel="noopener" style="color:#fdba74; font-weight:700;">linkedin.com/in/gökhan-eker</a>
       </div>
     </div>
@@ -477,7 +477,7 @@
         <button type="button" class="btn btn-cyan" onclick="copyRequest()">📋 Mesajı Kopyala</button>
       </div>
       <div style="font-size:0.78rem; color:var(--muted);">
-        E-posta uygulamanız otomatik açılmazsa "Mesajı Kopyala" butonuna basıp <strong>gokhaneker@hotmail.com</strong> adresine yapıştırabilirsiniz.
+        E-posta uygulamanız otomatik açılmazsa "Mesajı Kopyala" butonuna basıp <strong>gokhaneker1408@gmail.com</strong> adresine yapıştırabilirsiniz.
       </div>
     </form>
   </div>
@@ -618,15 +618,15 @@ function sendMail(e) {
   e.preventDefault();
   const subject = encodeURIComponent('EKYSrota 2027 Tam Erişim Talebi');
   const body = encodeURIComponent(buildMessage());
-  window.location.href = 'mailto:gokhaneker@hotmail.com?subject=' + subject + '&body=' + body;
+  window.location.href = 'mailto:gokhaneker1408@gmail.com?subject=' + subject + '&body=' + body;
   showToast('E-posta uygulamanız açılıyor...');
 }
 
 function copyRequest() {
-  const text = 'Alıcı: gokhaneker@hotmail.com\nKonu: EKYSrota 2027 Tam Erişim Talebi\n\n' + buildMessage();
+  const text = 'Alıcı: gokhaneker1408@gmail.com\nKonu: EKYSrota 2027 Tam Erişim Talebi\n\n' + buildMessage();
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(text).then(() => {
-      showToast('Mesaj ve gokhaneker@hotmail.com kopyalandı!');
+      showToast('Mesaj ve gokhaneker1408@gmail.com kopyalandı!');
     }).catch(() => fallbackCopy(text));
   } else {
     fallbackCopy(text);
@@ -640,7 +640,7 @@ function fallbackCopy(text) {
   ta.select();
   document.execCommand('copy');
   document.body.removeChild(ta);
-  showToast('Mesaj ve gokhaneker@hotmail.com kopyalandı!');
+  showToast('Mesaj ve gokhaneker1408@gmail.com kopyalandı!');
 }
 
 function sharePage() {
