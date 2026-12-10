@@ -13,6 +13,8 @@
       "EKYS 2027 KONU VE SORULAR/**",
       "**/__pycache__/**",
       "scripts/**",
+      "api/**",
+      "vercel.json",
       "*.py",
       "*.pdf",
       "*.txt",
