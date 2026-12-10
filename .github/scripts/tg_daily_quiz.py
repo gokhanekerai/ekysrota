@@ -252,7 +252,15 @@ def main():
 
     tg_call(token, "sendMessage", {
         "chat_id": CHANNEL,
-        "text": "📚 Tüm soruların 4 parçalı çözümleri ve 3.235+ soruluk ücretsiz soru bankası:\n🌐 https://ekysrota.web.app\n📲 https://t.me/ekysrota"
+        "text": "📚 Tüm soruların 4 parçalı çözümleri ve 3.235+ soruluk ücretsiz soru bankası aşağıda; ayrıca bottan istediğiniz an tek tıkla ekstra soru ve hap bilgi alabilirsiniz 👇",
+        "reply_markup": {
+            "inline_keyboard": [
+                [
+                    {"text": "🌐 EKYSrota Uygulaması", "url": "https://ekysrota.web.app"},
+                    {"text": "🤖 Anında Quiz / Asistan Botu", "url": "https://t.me/ekysrota_yayin_bot"}
+                ]
+            ]
+        }
     })
 
     with open(SENT_PATH, "w", encoding="utf-8") as f:

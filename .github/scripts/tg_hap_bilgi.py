@@ -142,6 +142,14 @@ def main():
         "text": msg,
         "parse_mode": "HTML",
         "disable_web_page_preview": True,
+        "reply_markup": {
+            "inline_keyboard": [
+                [
+                    {"text": "🌐 EKYSrota Uygulaması", "url": "https://ekysrota.web.app"},
+                    {"text": "🤖 Anında Quiz / Asistan Botu", "url": "https://t.me/ekysrota_yayin_bot"}
+                ]
+            ]
+        }
     })
     for qid, _, _ in chosen:
         sent.add(qid)
