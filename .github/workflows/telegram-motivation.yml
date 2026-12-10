@@ -1,0 +1,48 @@
+name: EKYSrota Motivation Posts (Until 25 Subs)
+
+on:
+  schedule:
+    # 08:30 TRT = 05:30 UTC (Sabah Günaydın)
+    - cron: '30 5 * * *'
+    # 14:00 TRT = 11:00 UTC (Başarı Motivasyonu)
+    - cron: '0 11 * * *'
+    # 18:00 TRT = 15:00 UTC (Çalışma Motivasyonu)
+    - cron: '0 15 * * *'
+    # 20:00 TRT = 17:00 UTC (Destek ve Arkadaşlarla Paylaşım)
+    - cron: '0 17 * * *'
+    # 22:00 TRT = 19:00 UTC (Güzel İş Çıkardık / İyi Geceler)
+    - cron: '0 19 * * *'
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Mesaj Zamanı'
+        required: true
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - morning
+          - noon
+          - evening
+          - support
+          - night
+
+jobs:
+  send-motivation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Send Motivation Message (only if subs < 25)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: '@ekysrota'
+          TARGET_SUBS: '25'
+          MOTIVATION_SLOT: ${{ github.event.inputs.slot || 'auto' }}
+        run: python .github/scripts/tg_motivation.py
