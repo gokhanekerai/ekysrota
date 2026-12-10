@@ -1,0 +1,62 @@
+name: EKYSrota Daily Hap Bilgi
+
+on:
+  schedule:
+    # 4 Tur x 3 Hap Bilgi (Quiz turlarından 30 dk önce — Türkiye Saati UTC+3)
+    # 09:30 TRT (Mevzuat Hap Bilgileri)
+    - cron: '30 6 * * *'
+    # 14:00 TRT (Eğitim & Maarif Hap Bilgileri)
+    - cron: '0 11 * * *'
+    # 18:00 TRT (Tarih & Coğrafya Hap Bilgileri)
+    - cron: '0 15 * * *'
+    # 20:30 TRT (Altın Sınav Tuzakları - Karma)
+    - cron: '30 17 * * *'
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: 'Hap Bilgi Konusu'
+        required: true
+        default: 'Altin Sinav Tuzaklari (Karma)'
+        type: choice
+        options:
+          - 'Altin Sinav Tuzaklari (Karma)'
+          - 'Mevzuat Hap Bilgileri'
+          - 'Egitim & Maarif Hap Bilgileri'
+          - 'Tarih & Cografya Hap Bilgileri'
+      count:
+        description: 'Hap bilgi sayisi (1-5)'
+        required: true
+        default: '3'
+
+permissions:
+  contents: write
+
+jobs:
+  send-hap:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Send Telegram Hap Bilgi Card
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: '@ekysrota'
+          HAP_TOPIC: ${{ github.event.inputs.topic || 'auto' }}
+          HAP_COUNT: ${{ github.event.inputs.count || '3' }}
+        run: python .github/scripts/tg_hap_bilgi.py
+
+      - name: Save sent hap IDs
+        run: |
+          if [ -n "$(git status --porcelain data/tg-sent-hap-ids.json)" ]; then
+            git config user.name "EKYSrota Quiz Bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add data/tg-sent-hap-ids.json
+            git commit -m "chore: update sent Telegram hap IDs [skip ci]"
+            git push
+          fi
