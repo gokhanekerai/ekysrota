@@ -2,8 +2,14 @@ name: EKYSrota Daily Telegram Quiz
 
 on:
   schedule:
-    # 12:30 Türkiye saati (09:30 UTC) ve 21:00 Türkiye saati (18:00 UTC)
-    - cron: '30 9 * * *'
+    # 4 Tur x 10 Soru = Günde 40 Soru (Türkiye Saati UTC+3)
+    # 10:00 TRT (Mevzuat)
+    - cron: '0 7 * * *'
+    # 14:30 TRT (Eğitim Bilimleri & Maarif Modeli)
+    - cron: '30 11 * * *'
+    # 18:30 TRT (Genel Kültür: Tarih & Coğrafya)
+    - cron: '30 15 * * *'
+    # 21:00 TRT (Çıkmış EKYS Soruları 2019-2026)
     - cron: '0 18 * * *'
   workflow_dispatch:
     inputs:
@@ -38,7 +44,7 @@ on:
       count:
         description: 'Soru sayisi (1-10)'
         required: true
-        default: '3'
+        default: '10'
 
 permissions:
   contents: write
@@ -59,8 +65,8 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL: '@ekysrota'
-          QUIZ_TOPIC: ${{ github.event.inputs.topic || 'Karma: Tum Dersler' }}
-          QUIZ_COUNT: ${{ github.event.inputs.count || '3' }}
+          QUIZ_TOPIC: ${{ github.event.inputs.topic || 'auto' }}
+          QUIZ_COUNT: ${{ github.event.inputs.count || '10' }}
         run: python .github/scripts/tg_daily_quiz.py
 
       - name: Save sent question IDs
