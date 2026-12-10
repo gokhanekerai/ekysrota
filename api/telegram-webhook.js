@@ -19,6 +19,34 @@ async function tgCall(token, method, body) {
   return res.json();
 }
 
+async function askGemini(apiKey, userQuestion) {
+  const systemInstruction = [
+    'Sen EKYSrota 2027 platformunun MEB EKYS (Eğitim Kurumlarına Yönetici Seçme Sınavı) uzman yapay zekâ asistanısın.',
+    'Türkçe, net, pedagojik ve sınava yönelik yanıt ver (en fazla 6-8 cümle).',
+    'Önemli güncel mevzuat kuralları: 657 sayılı DMK m.104/A (2026 güncel 7578 sayılı Kanun) analık izni doğum öncesi 8 + doğum sonrası 16 = 24 haftadır (çoğul +2 hafta); babalık izni 10 gün, evlilik/ölüm izni 7 gündür. 1982 Anayasasında 2017 değişiklikleri geçerlidir (Jandarma Genel Komutanı MGK üyesi değildir, Cumhurbaşkanı kararnamesi vardır).',
+    'Sadece ilgili kanun maddesini/eğitim kuramını/tarih bilgisini açıkla ve sınav tuzağı varsa 1 cümleyle belirt.',
+    'EKYS dışı alakasız konularda nazikçe yalnızca EKYS 2027 ders ve mevzuat sorularında yardımcı olabileceğini söyle.'
+  ].join(' ');
+
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`;
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      systemInstruction: { parts: [{ text: systemInstruction }] },
+      contents: [{ parts: [{ text: userQuestion }] }],
+      generationConfig: { temperature: 0.3, maxOutputTokens: 550 }
+    }),
+  });
+  if (!res.ok) {
+    throw new Error(`Gemini HTTP ${res.status}`);
+  }
+  const data = await res.json();
+  const ans = data && data.candidates && data.candidates[0] && data.candidates[0].content && data.candidates[0].content.parts && data.candidates[0].content.parts[0] && data.candidates[0].content.parts[0].text;
+  if (!ans) throw new Error('Empty Gemini response');
+  return ans.replace(/\*\*(.*?)\*\*/g, '$1').trim();
+}
+
 function menuKeyboard() {
   return {
     inline_keyboard: [
@@ -29,9 +57,6 @@ function menuKeyboard() {
       [
         { text: '🎯 Hemen 1 Quiz Gönder', callback_data: 'quiz_1' },
         { text: '💊 Günün Hap Bilgisi', callback_data: 'hap_1' }
-      ],
-      [
-        { text: '📩 Gökhan Hoca\'ya Mesaj İlet', callback_data: 'contact_owner' }
       ]
     ]
   };
@@ -68,10 +93,11 @@ async function sendHap(token, chatId) {
 
 module.exports = async function handler(req, res) {
   if (req.method !== 'POST') {
-    return res.status(200).json({ ok: true, service: 'EKYSrota Telegram Bot Webhook' });
+    return res.status(200).json({ ok: true, service: 'EKYSrota Telegram Bot Webhook (Gemini Ready)' });
   }
 
   const token = process.env.TELEGRAM_BOT_TOKEN;
+  const geminiKey = process.env.GEMINI_API_KEY || '';
   const ownerId = process.env.OWNER_CHAT_ID || '';
   if (!token) {
     return res.status(500).json({ ok: false, error: 'Missing TELEGRAM_BOT_TOKEN' });
@@ -80,28 +106,18 @@ module.exports = async function handler(req, res) {
   try {
     const update = req.body || {};
 
-    // 1. Button callbacks
     if (update.callback_query) {
       const cq = update.callback_query;
       const chatId = cq.message && cq.message.chat && cq.message.chat.id;
       const data = cq.data || '';
       await tgCall(token, 'answerCallbackQuery', { callback_query_id: cq.id });
       if (chatId) {
-        if (data === 'quiz_1') {
-          await sendQuiz(token, chatId);
-        } else if (data === 'hap_1') {
-          await sendHap(token, chatId);
-        } else if (data === 'contact_owner') {
-          await tgCall(token, 'sendMessage', {
-            chat_id: chatId,
-            text: '✍️ Sorunuzu veya önerinizi doğrudan buraya yazıp gönderebilirsiniz; Gökhan Hoca\'ya iletilecektir.',
-          });
-        }
+        if (data === 'quiz_1') await sendQuiz(token, chatId);
+        else if (data === 'hap_1') await sendHap(token, chatId);
       }
       return res.status(200).json({ ok: true });
     }
 
-    // 2. Incoming text messages
     const msg = update.message;
     if (!msg || !msg.chat || !msg.text) {
       return res.status(200).json({ ok: true });
@@ -111,7 +127,6 @@ module.exports = async function handler(req, res) {
     const chatType = msg.chat.type;
     const text = msg.text.trim();
     const fromName = [msg.from && msg.from.first_name, msg.from && msg.from.last_name].filter(Boolean).join(' ') || 'Öğretmen';
-    const username = msg.from && msg.from.username ? `@${msg.from.username}` : `id:${msg.from && msg.from.id}`;
 
     if (chatType === 'private') {
       if (text === '/id') {
@@ -131,31 +146,65 @@ module.exports = async function handler(req, res) {
       if (isGreeting) {
         await tgCall(token, 'sendMessage', {
           chat_id: chatId,
-          text: `👋 Hoş geldiniz <b>${fromName}</b>!\n\n<b>EKYSrota 2027</b> asistanına ulaştınız. Aşağıdaki butonlardan ücretsiz soru bankasına geçebilir, anında quiz veya hap bilgi çözebilirsiniz:`,
+          text: `👋 Hoş geldiniz <b>${fromName}</b>!\n\n<b>EKYSrota 2027</b> yapay zekâ destekli asistanına ulaştınız.\n💬 657 DMK, Anayasa, Maarif Modeli, Eğitim Bilimleri veya Tarih ile ilgili <b>istediğiniz soruyu doğrudan buraya yazabilirsiniz</b> veya aşağıdaki butonları kullanabilirsiniz:`,
           parse_mode: 'HTML',
           reply_markup: menuKeyboard(),
         });
-      } else {
-        if (ownerId && String(chatId) !== String(ownerId)) {
+        return res.status(200).json({ ok: true });
+      }
+
+      if (geminiKey) {
+        try {
+          await tgCall(token, 'sendChatAction', { chat_id: chatId, action: 'typing' });
+          const aiReply = await askGemini(geminiKey, text);
           await tgCall(token, 'sendMessage', {
-            chat_id: ownerId,
-            text: `📩 <b>Bot Mesajı</b>\n👤 ${fromName} (${username})\n💬 ${text}`,
+            chat_id: chatId,
+            text: `🤖 <b>EKYSrota AI Asistan:</b>\n\n${aiReply}`,
             parse_mode: 'HTML',
+            reply_markup: menuKeyboard(),
           });
+          return res.status(200).json({ ok: true });
+        } catch (aiErr) {
+          console.error('Gemini error:', aiErr);
+        }
+      }
+
+      if (ownerId && String(chatId) !== String(ownerId)) {
+        await tgCall(token, 'sendMessage', {
+          chat_id: ownerId,
+          text: `📩 <b>Bot Mesajı</b> (${fromName}):\n${text}`,
+          parse_mode: 'HTML',
+        });
+      }
+      await tgCall(token, 'sendMessage', {
+        chat_id: chatId,
+        text: '✅ Mesajınız alındı. Aşağıdan anında soru veya hap bilgi çözebilirsiniz:',
+        reply_markup: menuKeyboard(),
+      });
+    } else if (chatType === 'group' || chatType === 'supergroup') {
+      const mentioned = /@ekysrota_yayin_bot\b/i.test(text);
+      const replyToBot = msg.reply_to_message && msg.reply_to_message.from && msg.reply_to_message.from.is_bot;
+      if (mentioned || replyToBot) {
+        const cleanQ = text.replace(/@ekysrota_yayin_bot\b/gi, '').trim();
+        if (geminiKey && cleanQ.length >= 4) {
+          try {
+            const aiReply = await askGemini(geminiKey, cleanQ);
+            await tgCall(token, 'sendMessage', {
+              chat_id: chatId,
+              reply_to_message_id: msg.message_id,
+              text: `🤖 <b>EKYSrota AI Asistan:</b>\n\n${aiReply}`,
+              parse_mode: 'HTML',
+              reply_markup: menuKeyboard(),
+            });
+            return res.status(200).json({ ok: true });
+          } catch (aiErr) {
+            console.error('Group Gemini error:', aiErr);
+          }
         }
         await tgCall(token, 'sendMessage', {
           chat_id: chatId,
-          text: '✅ Mesajınız Gökhan Hoca\'ya iletildi; en kısa sürede dönüş yapılacaktır.\n\nBu arada aşağıdan anında soru veya hap bilgi çözebilirsiniz:',
-          reply_markup: menuKeyboard(),
-        });
-      }
-    } else if (chatType === 'group' || chatType === 'supergroup') {
-      // In discussion groups, reply only when mentioned or explicitly asking about app/link/quiz
-      if (/@ekysrota_yayin_bot\b/i.test(text) || /\b(ekysrota|uygulama linki|program linki)\b/i.test(text)) {
-        await tgCall(token, 'sendMessage', {
-          chat_id: chatId,
           reply_to_message_id: msg.message_id,
-          text: '📚 <b>EKYSrota 2027</b> ücretsiz soru bankası ve kanal bağlantıları aşağıdadır:',
+          text: '📚 <b>EKYSrota 2027</b> asistanına özelden de istediğiniz tüm EKYS sorularını sorabilirsiniz:',
           parse_mode: 'HTML',
           reply_markup: menuKeyboard(),
         });
