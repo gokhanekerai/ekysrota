@@ -8,21 +8,35 @@ on:
   workflow_dispatch:
     inputs:
       topic:
-        description: 'Konu (all, mevzuat, 657, anayasa, tarih, maarif, egitim, cografya)'
+        description: 'Konu Seçimi (EKYSrota Ana Kart & Alt Konular)'
         required: true
-        default: 'all'
+        default: 'Karma: Tum Dersler'
         type: choice
         options:
-          - all
-          - mevzuat
-          - '657'
-          - anayasa
-          - tarih
-          - maarif
-          - egitim
-          - cografya
+          - 'Karma: Tum Dersler'
+          - 'Genel Kultur: Tum Konular'
+          - 'Genel Kultur: Genel Tarih'
+          - 'Genel Kultur: Cografya'
+          - 'Genel Kultur: Yurttaslik & Guncel'
+          - 'Ataturk Ilkeleri ve Inkilap Tarihi'
+          - 'Degerler Egitimi ve Etik'
+          - 'Egitim: Tum Konular'
+          - 'Egitim: Turkiye Yuzyili Maarif Modeli (TYMM)'
+          - 'Egitim: Yonetim Kuramlari'
+          - 'Egitim: Guvenli Okul ve Kriz Yonetimi'
+          - 'Egitim: Ogretim Yontem ve Teknikleri (OYT)'
+          - 'Egitim: Olcme ve Degerlendirme'
+          - 'Egitim: Program Gelistirme & Okuryazarligi'
+          - 'Mevzuat: Tum Kanunlar'
+          - 'Mevzuat: 1982 T.C. Anayasasi'
+          - 'Mevzuat: 657 Sayili DMK (Tum)'
+          - 'Mevzuat: 657 DMK - Disiplin Cezalari'
+          - 'Mevzuat: 1 Sayili CBK (MEB Teskilat)'
+          - 'Mevzuat: 4688 Sendikalar Kanunu'
+          - 'Mevzuat: 1739 / 222 / 5018 / 4483 / 5442 / 3071'
+          - 'Cikmis EKYS Sorulari (2019-2026)'
       count:
-        description: 'Soru sayısı (1-10)'
+        description: 'Soru sayisi (1-10)'
         required: true
         default: '3'
 
@@ -45,7 +59,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL: '@ekysrota'
-          QUIZ_TOPIC: ${{ github.event.inputs.topic || 'all' }}
+          QUIZ_TOPIC: ${{ github.event.inputs.topic || 'Karma: Tum Dersler' }}
           QUIZ_COUNT: ${{ github.event.inputs.count || '3' }}
         run: python .github/scripts/tg_daily_quiz.py
 

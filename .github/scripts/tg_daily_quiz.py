@@ -65,31 +65,74 @@ def fit_quiz_question(q):
 
 
 def matches_topic(q, topic):
-    if not topic or topic == "all":
-        return True
+    t = (topic or "").strip().lower()
     tid = str(q.get("testId", "")).lower()
     top = str(q.get("topicId", "")).lower()
     cat = str(q.get("category", "")).lower()
-    if topic == "657":
-        return "657" in tid
-    if topic == "anayasa":
-        return "anayasa" in tid
-    if topic == "mevzuat":
-        return top == "mevzuat" or "mevzuat" in cat
-    if topic == "tarih":
-        return top == "tarih" or "tarih" in tid
-    if topic == "maarif":
-        return "maarif" in tid or "maarif" in top
-    if topic == "egitim":
-        return "egitim" in top or "egitim" in tid
-    if topic == "cografya":
-        return "cogr" in tid or "cografya" in top
-    return topic in tid or topic in top
+
+    if not t or t == "all" or t.startswith("karma:"):
+        return True
+
+    # 1. Genel Kultur
+    if t == "genel kultur: tum konular":
+        return ("tarih" in top or "tarih" in tid or "cogr" in top or "cogr" in tid or "yurttaslik" in top or "guncel" in top or "genelkultur" in top) and "inkilap" not in top
+    if t == "genel kultur: genel tarih" or t == "tarih":
+        return ("tarih" in top or "tarih" in tid) and "inkilap" not in top
+    if t == "genel kultur: cografya" or t == "cografya":
+        return "cogr" in top or "cogr" in tid
+    if t == "genel kultur: yurttaslik & guncel":
+        return "yurttaslik" in top or "guncel" in top or "genelkultur" in top
+
+    # 2. Ataturk Ilkeleri ve Inkilap Tarihi
+    if t.startswith("ataturk ilkeleri"):
+        return "inkilap" in top or "inkilap" in cat
+
+    # 3. Degerler Egitimi & Etik
+    if t.startswith("degerler egitimi"):
+        return "degerler" in top or "etik" in top or "degerler" in cat or "etik" in cat
+
+    # 4. Egitim Yonetimi & Maarif Modeli
+    if t == "egitim: tum konular" or t == "egitim":
+        return "egitim" in top or "egitim" in tid or "maarif" in top or "yonetim" in top or "yonetim" in cat
+    if "maarif" in t:
+        return "tymm" in tid or "maarif" in top or "maarif" in cat
+    if "kuramlar" in t:
+        return "egitim_yonetimi_kuram" in tid or ("yonetim" in top and "guvenli" not in cat)
+    if "guvenli okul" in t:
+        return "guvenli_okul" in tid or "guvenli okul" in cat
+    if "oyt" in t or "ogretim yontem" in t:
+        return "egitim_oyt" in tid or "egitim_oyt" in top or "egitim_video_test" in tid
+    if "olcme" in t:
+        return "olcme" in tid or "olcme" in top
+    if "program gelistirme" in t:
+        return "program_okuryazarligi" in tid or "program_okuryazarligi" in top
+
+    # 5. Mevzuat
+    if t == "mevzuat: tum kanunlar" or t == "mevzuat":
+        return "mevzuat" in top or "mevzuat" in cat or "anayasa" in tid or "mevzuat_" in tid
+    if "anayasa" in t:
+        return "anayasa" in tid or "anayasa" in top
+    if "657" in t and "disiplin" in t:
+        return tid in ("mevzuat_657_t7", "mevzuat_657_t8")
+    if "657" in t:
+        return "657" in tid or "657" in top
+    if "1 sayili cbk" in t:
+        return "1cbk" in tid or "1cbk" in top
+    if "4688" in t:
+        return "4688" in tid or "4688" in top
+    if "1739" in t or "222" in t or "5018" in t:
+        return any(code in tid or code in top for code in ("1739", "222", "5018", "4483", "5442", "3071"))
+
+    # 6. Cikmis Sinavlar
+    if t.startswith("cikmis ekys"):
+        return tid.startswith("ekys") and tid.endswith("_tam") or "_mevzuat_" in tid or "_tarih" in tid or "_cogr" in tid
+
+    return t in tid or t in top
 
 
 def main():
     dry = "--dry-run" in sys.argv
-    topic = os.environ.get("QUIZ_TOPIC", "all").strip().lower()
+    topic = os.environ.get("QUIZ_TOPIC", "Karma: Tum Dersler").strip()
     count = int(os.environ.get("QUIZ_COUNT", "3"))
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     if not dry and not token:
@@ -127,19 +170,10 @@ def main():
 
     random.shuffle(candidates)
     chosen = candidates[:count]
-    assert chosen, "No eligible questions found!"
+    assert chosen, f"No eligible questions found for topic={topic!r}!"
 
-    topic_labels = {
-        "all": "Günün Karma EKYS 2027 Quiz Turu",
-        "mevzuat": "Mevzuat Mini Quiz Turu",
-        "657": "657 Sayılı DMK Mini Quiz Turu",
-        "anayasa": "1982 Anayasası Mini Quiz Turu",
-        "tarih": "Genel Tarih & İnkılap Mini Quiz Turu",
-        "maarif": "Türkiye Yüzyılı Maarif Modeli Mini Quiz Turu",
-        "egitim": "Eğitim Bilimleri Mini Quiz Turu",
-        "cografya": "Türkiye Coğrafyası Mini Quiz Turu",
-    }
-    header = f"🎯 {topic_labels.get(topic, 'EKYS 2027 Mini Quiz Turu')} ({len(chosen)} Soru)\n💡 Cevabı seçince kısa açıklamayı görebilirsiniz."
+    title_str = "Günün Karma EKYS 2027 Quiz Turu" if topic.lower().startswith("karma:") or topic.lower() == "all" else topic
+    header = f"🎯 {title_str} ({len(chosen)} Soru)\n💡 Cevabı seçince kısa açıklamayı görebilirsiniz."
 
     if dry:
         print(f"DRY_RUN OK | topic={topic} | eligible={len(candidates)} | chosen={len(chosen)}")
