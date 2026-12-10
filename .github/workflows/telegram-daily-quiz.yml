@@ -1,0 +1,60 @@
+name: EKYSrota Daily Telegram Quiz
+
+on:
+  schedule:
+    # 12:30 Türkiye saati (09:30 UTC) ve 21:00 Türkiye saati (18:00 UTC)
+    - cron: '30 9 * * *'
+    - cron: '0 18 * * *'
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: 'Konu (all, mevzuat, 657, anayasa, tarih, maarif, egitim, cografya)'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - mevzuat
+          - '657'
+          - anayasa
+          - tarih
+          - maarif
+          - egitim
+          - cografya
+      count:
+        description: 'Soru sayısı (1-10)'
+        required: true
+        default: '3'
+
+permissions:
+  contents: write
+
+jobs:
+  send-quiz:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Send Telegram Quiz Polls
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: '@ekysrota'
+          QUIZ_TOPIC: ${{ github.event.inputs.topic || 'all' }}
+          QUIZ_COUNT: ${{ github.event.inputs.count || '3' }}
+        run: python .github/scripts/tg_daily_quiz.py
+
+      - name: Save sent question IDs
+        run: |
+          if [ -n "$(git status --porcelain data/tg-sent-ids.json)" ]; then
+            git config user.name "EKYSrota Quiz Bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add data/tg-sent-ids.json
+            git commit -m "chore: update sent Telegram quiz IDs [skip ci]"
+            git push
+          fi
