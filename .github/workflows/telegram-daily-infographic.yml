@@ -2,8 +2,8 @@ name: EKYSrota Daily Infographic Card
 
 on:
   schedule:
-    # Her gün 19:00 Türkiye Saati (16:00 UTC)
-    - cron: '0 16 * * *'
+    # Her gün 19:07 Türkiye Saati (16:07 UTC — Sakin Dakika)
+    - cron: '7 16 * * *'
   workflow_dispatch:
     inputs:
       mode:

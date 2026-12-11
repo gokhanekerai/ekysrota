@@ -2,15 +2,15 @@ name: EKYSrota Daily Hap Bilgi
 
 on:
   schedule:
-    # 4 Tur x 3 Hap Bilgi (Quiz turlarından 30 dk önce — Türkiye Saati UTC+3)
-    # 09:30 TRT (Mevzuat Hap Bilgileri)
-    - cron: '30 6 * * *'
-    # 14:00 TRT (Eğitim & Maarif Hap Bilgileri)
-    - cron: '0 11 * * *'
-    # 18:00 TRT (Tarih & Coğrafya Hap Bilgileri)
-    - cron: '0 15 * * *'
-    # 20:30 TRT (Altın Sınav Tuzakları - Karma)
-    - cron: '30 17 * * *'
+    # 4 Tur x 3 Hap Bilgi (Quiz turlarından ~30 dk önce — Türkiye Saati UTC+3, Sakin Dakikalar)
+    # 09:37 TRT (Mevzuat Hap Bilgileri)
+    - cron: '37 6 * * *'
+    # 14:07 TRT (Eğitim & Maarif Hap Bilgileri)
+    - cron: '7 11 * * *'
+    # 18:07 TRT (Tarih & Coğrafya Hap Bilgileri)
+    - cron: '7 15 * * *'
+    # 20:37 TRT (Altın Sınav Tuzakları - Karma)
+    - cron: '37 17 * * *'
   workflow_dispatch:
     inputs:
       topic:

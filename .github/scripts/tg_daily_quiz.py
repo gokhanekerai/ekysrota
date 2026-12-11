@@ -5,6 +5,7 @@ import random
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 
 CHANNEL = os.environ.get("TELEGRAM_CHANNEL", "@ekysrota")
@@ -16,12 +17,21 @@ SENT_PATH = os.path.join(ROOT, "data", "tg-sent-ids.json")
 def tg_call(token, method, payload):
     url = f"https://api.telegram.org/bot{token}/{method}"
     data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
-    req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=25) as resp:
-        res = json.loads(resp.read().decode("utf-8"))
-    if not res.get("ok"):
-        raise RuntimeError(f"Telegram API error: {res}")
-    return res["result"]
+    last_err = None
+    for attempt in range(4):
+        req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                res = json.loads(resp.read().decode("utf-8"))
+            if not res.get("ok"):
+                raise RuntimeError(f"Telegram API error: {res}")
+            return res["result"]
+        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as e:
+            last_err = e
+            if attempt < 3:
+                time.sleep(2 * (attempt + 1))
+                continue
+            raise last_err
 
 
 def clean_html(s):

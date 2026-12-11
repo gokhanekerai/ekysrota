@@ -2,15 +2,15 @@ name: EKYSrota Daily Telegram Quiz
 
 on:
   schedule:
-    # 4 Tur x 10 Soru = Günde 40 Soru (Türkiye Saati UTC+3)
-    # 10:00 TRT (Mevzuat)
-    - cron: '0 7 * * *'
-    # 14:30 TRT (Eğitim Bilimleri & Maarif Modeli)
-    - cron: '30 11 * * *'
-    # 18:30 TRT (Genel Kültür: Tarih & Coğrafya)
-    - cron: '30 15 * * *'
-    # 21:00 TRT (Çıkmış EKYS Soruları 2019-2026)
-    - cron: '0 18 * * *'
+    # 4 Tur x 10 Soru = Günde 40 Soru (Türkiye Saati UTC+3 — Sakin Dakikalar)
+    # 10:12 TRT (Mevzuat)
+    - cron: '12 7 * * *'
+    # 14:37 TRT (Eğitim Bilimleri & Maarif Modeli)
+    - cron: '37 11 * * *'
+    # 18:37 TRT (Genel Kültür: Tarih & Coğrafya)
+    - cron: '37 15 * * *'
+    # 21:13 TRT (Çıkmış EKYS Soruları 2019-2026)
+    - cron: '13 18 * * *'
   workflow_dispatch:
     inputs:
       topic:
