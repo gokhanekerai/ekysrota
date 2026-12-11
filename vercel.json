@@ -4,7 +4,7 @@
       "includeFiles": "api/quiz-hap-pool.json"
     },
     "api/telegram-cron.js": {
-      "includeFiles": "{api/quiz-hap-pool.json,.github/infographics/**}"
+      "includeFiles": "{api/quiz-hap-pool.json,api/reels/**,.github/infographics/**}"
     }
   }
 }

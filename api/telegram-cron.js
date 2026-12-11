@@ -109,6 +109,27 @@ module.exports = async function handler(req, res) {
       return res.status(200).json({ ok: true, type, file: chosenFile });
     }
 
+    if (type === 'reel') {
+      const reelDir = path.join(process.cwd(), 'api', 'reels');
+      const files = fs.readdirSync(reelDir).filter((f) => f.endsWith('.mp4')).sort();
+      if (!files.length) return res.status(404).json({ ok: false, error: 'No reel MP4s found' });
+      const dayIdx = Math.floor(Date.now() / 86400000);
+      const chosenFile = files[dayIdx % files.length];
+      const buf = fs.readFileSync(path.join(reelDir, chosenFile));
+      const caption = '🎬 <b>Günün 7 Saniyelik EKYS 2027 Video Sorusu!</b>\n\n⏱️ Süre bitmeden tahminini yap, cevabı videonun sonunda gör!\n📲 @ekysrota | 🌐 https://ekysrota.web.app';
+      const form = new FormData();
+      form.append('chat_id', channel);
+      form.append('video', new Blob([buf], { type: 'video/mp4' }), chosenFile);
+      form.append('caption', caption);
+      form.append('parse_mode', 'HTML');
+      form.append('supports_streaming', 'true');
+      form.append('reply_markup', JSON.stringify(buttons()));
+      const tgRes = await fetch(`https://api.telegram.org/bot${token}/sendVideo`, { method: 'POST', body: form });
+      const tgData = await tgRes.json();
+      if (!tgData.ok) throw new Error(`TG sendVideo failed: ${JSON.stringify(tgData)}`);
+      return res.status(200).json({ ok: true, type, file: chosenFile });
+    }
+
     if (type === 'motivation') {
       const subs = await tgCall(token, 'getChatMemberCount', { chat_id: channel });
       if (subs >= 25) {
