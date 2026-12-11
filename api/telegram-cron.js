@@ -65,6 +65,15 @@ const MOTIVATIONS = {
   ]
 };
 
+const INFOGRAPHIC_CAPTIONS = {
+  '01_657_disiplin_tablosu.png': '⚖️ <b>657 DMK Disiplin Cezaları & İtiraz Süreleri (Tek Bakışta Tablo)</b>',
+  '02_657_derece_kademe.png': '📊 <b>657 DMK Derece & Kademe Giriş Tablosu (Tek Bakışta Özet)</b>',
+  '03_4688_sendikalar_ozet.png': '🤝 <b>4688 Sayılı Kamu Görevlileri Sendikaları Kanunu Özeti</b>',
+  '04_anayasa_yargi_ozet.png': '🏛️ <b>1982 Anayasası — Yargı Organları Özet Tablosu</b>',
+  '05_anayasa_idare_ozet.png': '📜 <b>1982 Anayasası — İdare & Temel İlkeler Özeti</b>',
+  '06_yonetim_kuramlari_ozet.png': '🧠 <b>Eğitim Yönetimi Kuramları — Tek Bakışta Karşılaştırma</b>',
+};
+
 module.exports = async function handler(req, res) {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const cronKey = process.env.CRON_SECRET || 'ekysrota_2027_cron';
@@ -79,6 +88,27 @@ module.exports = async function handler(req, res) {
   const count = Math.min(10, Math.max(1, parseInt((req.query && req.query.count) || (type === 'hap' ? '3' : '10'), 10)));
 
   try {
+    if (type === 'infographic') {
+      const infoDir = path.join(process.cwd(), '.github', 'infographics');
+      const files = fs.readdirSync(infoDir).filter((f) => f.endsWith('.png')).sort();
+      if (!files.length) return res.status(404).json({ ok: false, error: 'No infographic PNGs found' });
+      const dayIdx = Math.floor(Date.now() / 86400000);
+      const chosenFile = files[dayIdx % files.length];
+      const buf = fs.readFileSync(path.join(infoDir, chosenFile));
+      const title = INFOGRAPHIC_CAPTIONS[chosenFile] || '📌 <b>Tek Bakışta EKYS 2027 İnfografik</b>';
+      const caption = `${title}\n\n💾 Kaydedip öğretmen arkadaşlarınızla paylaşabilirsiniz!\n📲 @ekysrota | 🌐 https://ekysrota.web.app`;
+      const form = new FormData();
+      form.append('chat_id', channel);
+      form.append('photo', new Blob([buf], { type: 'image/png' }), chosenFile);
+      form.append('caption', caption);
+      form.append('parse_mode', 'HTML');
+      form.append('reply_markup', JSON.stringify(buttons()));
+      const tgRes = await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, { method: 'POST', body: form });
+      const tgData = await tgRes.json();
+      if (!tgData.ok) throw new Error(`TG sendPhoto failed: ${JSON.stringify(tgData)}`);
+      return res.status(200).json({ ok: true, type, file: chosenFile });
+    }
+
     if (type === 'motivation') {
       const subs = await tgCall(token, 'getChatMemberCount', { chat_id: channel });
       if (subs >= 25) {
