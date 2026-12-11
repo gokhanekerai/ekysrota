@@ -1,0 +1,54 @@
+name: EKYSrota Daily Infographic Card
+
+on:
+  schedule:
+    # Her gün 19:00 Türkiye Saati (16:00 UTC)
+    - cron: '0 16 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Kart Turu'
+        required: true
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - daily_5
+          - special_table
+      theme:
+        description: 'Tema (0:Mevzuat, 1:Egitim/Maarif, 2:Tarih, 3:Cografya, bos=otomatik)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  send-infographic:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate and Send Daily Infographic PNG
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: '@ekysrota'
+          INFO_MODE: ${{ github.event.inputs.mode || 'auto' }}
+          THEME_INDEX: ${{ github.event.inputs.theme }}
+        run: python .github/scripts/tg_daily_infographic.py
+
+      - name: Save sent infographic IDs
+        run: |
+          if [ -n "$(git status --porcelain data/tg-sent-infographic-ids.json)" ]; then
+            git config user.name "EKYSrota Quiz Bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add data/tg-sent-infographic-ids.json
+            git commit -m "chore: update sent Telegram infographic IDs [skip ci]"
+            git push
+          fi
