@@ -1,0 +1,160 @@
+const fs = require('fs');
+const path = require('path');
+
+let POOL = null;
+function getPool() {
+  if (!POOL) {
+    const p = path.join(process.cwd(), 'api', 'quiz-hap-pool.json');
+    POOL = JSON.parse(fs.readFileSync(p, 'utf8'));
+  }
+  return POOL;
+}
+
+async function tgCall(token, method, body) {
+  const res = await fetch(`https://api.telegram.org/bot${token}/${method}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+  const data = await res.json();
+  if (!data.ok) throw new Error(`TG ${method} failed: ${JSON.stringify(data)}`);
+  return data.result;
+}
+
+function sleep(ms) {
+  return new Promise((r) => setTimeout(r, ms));
+}
+
+function buttons() {
+  return {
+    inline_keyboard: [[
+      { text: '🌐 EKYSrota Uygulaması', url: 'https://ekysrota.web.app' },
+      { text: '🤖 Anında Quiz / AI Asistan', url: 'https://t.me/ekysrota_yayin_bot' }
+    ]]
+  };
+}
+
+function sampleUnique(arr, n) {
+  const copy = arr.slice();
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy.slice(0, n);
+}
+
+const MOTIVATIONS = {
+  morning: [
+    '☀️ Günaydın değerli öğretmen arkadaşlarım!\n\nYeni bir gün, hedefinize bir adım daha yaklaşmak için yeni bir fırsat. Bugün çözeceğiniz 10 nitelikli soru bile sınav gününde büyük fark yaratır. Zihniniz açık, dersleriniz bereketli olsun! 🌱📚\n\n🌐 https://ekysrota.web.app',
+    '☕ Günaydın kıymetli hocalarım!\n\nOkul telaşının arasında kendi hedefinizi de ihmal etmeyin; günde 15 dakika düzenli tekrar sizi rakiplerinizin önüne taşır. Güzel ve verimli bir gün dilerim! 🎯📖\n\n🌐 https://ekysrota.web.app'
+  ],
+  noon: [
+    '🏆 Öğle Arası Başarı Hatırlatması:\n\nEKYS\'yi kazananlar her şeyi bir günde bitirenler değil, vazgeçmeden her gün bir tuğla koyanlardır. Kendinize güvenin; yöneticilik koltuğu planlı çalışanındır! 🚀\n\n📲 @ekysrota | 🌐 https://ekysrota.web.app',
+    '🎯 Başarı Notu:\n\nZorlandığınız her mevzuat maddesi, sınavda başkalarının yapamayacağı +1 net demektir. Bugün zayıf olduğunuz tek bir konudan 1 mini test çözerek farkı açın! 💡🔥\n\n📲 @ekysrota | 🌐 https://ekysrota.web.app'
+  ],
+  evening: [
+    '📚 Akşam Çalışma Vakti!\n\nOkul ve günün yorgunluğu bitmiş olabilir; şimdi 20–30 dakikalık odaklı bir tekrar zamanı. Kısa bir kahve eşliğinde 1 mini deneme çözmeye ne dersiniz? 💪☕\n\n🌐 https://ekysrota.web.app',
+    '⏱️ Çalışma Motivasyonu:\n\n"Bugün 15 dakika çalışsam ne olur ki?" demeyin; haftada 7 gün 15 dakika, ayda yüzlerce soru demektir. Haydi masaya, akşam turlarımız da burada! 🔥📖\n\n🌐 https://ekysrota.web.app'
+  ],
+  support: [
+    '🤝 Öğretmen Dayanışmasıyla Büyüyoruz! ({count}/25)\n\nBüyük gruplarda paylaşım yapmamıza izin verilmese de sizlerin desteğiyle büyüyoruz. Şu an {count} kişiyiz; 25 aboneye sadece {rem} kişi kaldı!\n\n🔥 25 kişi olduğumuz gün ÖDÜLLÜ CANLI EKYS YARIŞMALARINA başlıyoruz!\nMemnun kaldıysanız kanalımızı 1–2 meslektaşınızla paylaşarak canlı testleri erkene çekebilirsiniz. 🙏❤️\n\n📲 @ekysrota | 🌐 https://ekysrota.web.app'
+  ],
+  night: [
+    '🌙 Bugün gerçekten güzel iş çıkardık!\n\nGün boyu çözdüğünüz her soru, okuduğunuz her madde hedefinize atılmış sağlam bir adımdı. Şimdi zihni dinlendirme vakti. Yarın daha zinde devam etmek üzere herkese iyi geceler! ✨😴',
+    '✨ Günü Kapatırken:\n\nBugün elinizden gelenin en iyisini yaptınız. Öğrenme uyurken pekişir; telefonları bırakıp güzelce dinlenin. Yarın sabah yeni enerji ve yeni sorularla görüşmek üzere, iyi geceler değerli hocalarım! 🌙📘'
+  ]
+};
+
+module.exports = async function handler(req, res) {
+  const token = process.env.TELEGRAM_BOT_TOKEN;
+  const cronKey = process.env.CRON_SECRET || 'ekysrota_2027_cron';
+  const providedKey = (req.query && req.query.key) || (req.headers && req.headers['x-cron-key']);
+
+  if (!token) return res.status(500).json({ ok: false, error: 'Missing TELEGRAM_BOT_TOKEN' });
+  if (providedKey !== cronKey) return res.status(401).json({ ok: false, error: 'Unauthorized' });
+
+  const channel = '@ekysrota';
+  const type = String((req.query && req.query.type) || 'quiz').toLowerCase();
+  const topic = String((req.query && req.query.topic) || 'all').toLowerCase();
+  const count = Math.min(10, Math.max(1, parseInt((req.query && req.query.count) || (type === 'hap' ? '3' : '10'), 10)));
+
+  try {
+    if (type === 'motivation') {
+      const subs = await tgCall(token, 'getChatMemberCount', { chat_id: channel });
+      if (subs >= 25) {
+        return res.status(200).json({ ok: true, skipped: 'target_25_reached', subs });
+      }
+      const slot = String((req.query && req.query.slot) || 'noon').toLowerCase();
+      const variants = MOTIVATIONS[slot] || MOTIVATIONS.noon;
+      const dayIdx = Math.floor(Date.now() / 86400000);
+      const text = variants[dayIdx % variants.length]
+        .replace(/\{count\}/g, String(subs))
+        .replace(/\{rem\}/g, String(Math.max(1, 25 - subs)));
+      await tgCall(token, 'sendMessage', { chat_id: channel, text, disable_web_page_preview: true });
+      return res.status(200).json({ ok: true, type, slot, subs });
+    }
+
+    const pool = getPool();
+    if (type === 'hap') {
+      const filtered = topic === 'all' ? pool.haps : pool.haps.filter((h) => h.t && h.t.includes(topic));
+      const chosen = sampleUnique(filtered.length ? filtered : pool.haps, count);
+      const titles = {
+        mevzuat: 'Mevzuat Hap Bilgileri',
+        egitim: 'Eğitim & Maarif Hap Bilgileri',
+        gk: 'Tarih & Coğrafya Hap Bilgileri',
+        all: 'Altın Sınav Tuzakları (Karma)'
+      };
+      const icons = ['1️⃣', '2️⃣', '3️⃣', '4️⃣', '5️⃣'];
+      const lines = [`💊 <b>EKYS 2027 HAP BİLGİLER — ${titles[topic] || titles.all}</b>\n`];
+      chosen.forEach((it, i) => lines.push(`${icons[i] || `${i + 1})`} <b>${it.l}:</b> ${it.b}\n`));
+      await tgCall(token, 'sendMessage', {
+        chat_id: channel,
+        text: lines.join('\n'),
+        parse_mode: 'HTML',
+        disable_web_page_preview: true,
+        reply_markup: buttons()
+      });
+      return res.status(200).json({ ok: true, type, topic, sent: chosen.length });
+    }
+
+    // Default: quiz
+    const filtered = topic === 'all' ? pool.quizzes : pool.quizzes.filter((q) => q.t && q.t.includes(topic));
+    const chosen = sampleUnique(filtered.length ? filtered : pool.quizzes, count);
+    const qTitles = {
+      mevzuat: 'Mevzuat: Tüm Kanunlar',
+      egitim: 'Eğitim Bilimleri & Maarif Modeli',
+      gk: 'Genel Kültür: Tarih & Coğrafya',
+      cikmis: 'Çıkmış EKYS Soruları (2019-2026)',
+      all: 'Günün Karma EKYS 2027 Quiz Turu'
+    };
+    await tgCall(token, 'sendMessage', {
+      chat_id: channel,
+      text: `🎯 ${qTitles[topic] || qTitles.all} (${chosen.length} Soru)\n💡 Cevabı seçince kısa açıklamayı görebilirsiniz.`
+    });
+    for (let i = 0; i < chosen.length; i++) {
+      const item = chosen[i];
+      const prefix = `${i + 1}/${chosen.length}) `;
+      const qText = (prefix + item.q).length <= 300 ? prefix + item.q : item.q;
+      await sleep(300);
+      await tgCall(token, 'sendPoll', {
+        chat_id: channel,
+        question: qText,
+        options: item.o.map((t) => ({ text: t })),
+        is_anonymous: true,
+        type: 'quiz',
+        correct_option_id: item.a,
+        explanation: item.e
+      });
+    }
+    await sleep(300);
+    await tgCall(token, 'sendMessage', {
+      chat_id: channel,
+      text: '📚 Tüm soruların 4 parçalı çözümleri ve 3.235+ soruluk ücretsiz soru bankası aşağıda; ayrıca bottan istediğiniz an tek tıkla ekstra soru ve hap bilgi alabilirsiniz 👇',
+      reply_markup: buttons()
+    });
+    return res.status(200).json({ ok: true, type, topic, sent: chosen.length });
+  } catch (err) {
+    console.error('Cron error:', err);
+    return res.status(500).json({ ok: false, error: err.message });
+  }
+};

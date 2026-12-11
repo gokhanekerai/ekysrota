@@ -2,6 +2,9 @@
   "functions": {
     "api/telegram-webhook.js": {
       "includeFiles": "api/quiz-hap-pool.json"
+    },
+    "api/telegram-cron.js": {
+      "includeFiles": "api/quiz-hap-pool.json"
     }
   }
 }
