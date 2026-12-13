@@ -113,7 +113,8 @@ module.exports = async function handler(req, res) {
   const channel = '@ekysrota';
   const type = String((req.query && req.query.type) || 'quiz').toLowerCase();
   const topic = String((req.query && req.query.topic) || 'all').toLowerCase();
-  const count = Math.min(10, Math.max(1, parseInt((req.query && req.query.count) || (type === 'hap' ? '3' : '10'), 10)));
+  const maxCount = type === 'hap' ? 5 : 5;
+  const count = Math.min(maxCount, Math.max(1, parseInt((req.query && req.query.count) || (type === 'hap' ? '3' : '5'), 10)));
 
   try {
     if (type === 'infographic') {
