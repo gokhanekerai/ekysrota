@@ -131,7 +131,35 @@ module.exports = async function handler(req, res) {
     }
 
     const msg = update.message;
-    if (!msg || !msg.chat || !msg.text) {
+    if (!msg || !msg.chat) {
+      return res.status(200).json({ ok: true });
+    }
+
+    // Gruba yeni üye katıldığında otomatik sıcak karşılama
+    if ((msg.chat.type === 'group' || msg.chat.type === 'supergroup') && Array.isArray(msg.new_chat_members) && msg.new_chat_members.length) {
+      const humans = msg.new_chat_members.filter((m) => m && !m.is_bot);
+      if (humans.length) {
+        const names = humans.map((m) => m.first_name || 'Hocam').join(', ');
+        await tgCall(token, 'sendMessage', {
+          chat_id: msg.chat.id,
+          text:
+            `👋 Hoş geldiniz <b>${names}</b>!\n\n` +
+            `🏆 Puan tablolu ve ödüllü canlı <b>EKYS 2027</b> yarışmalarımızı burada yapıyoruz. Hangi branştan/ilden hazırlanıyorsunuz?\n` +
+            `🎁 Şifresiz 20 soruluk ücretsiz tanıtım denememiz ve 7/24 AI asistanımız aşağıda 👇`,
+          parse_mode: 'HTML',
+          disable_web_page_preview: true,
+          reply_markup: {
+            inline_keyboard: [[
+              { text: '🎁 20 Soru Ücretsiz Deneme', url: 'https://ekysrota.web.app' },
+              { text: '🤖 7/24 AI Asistan', url: 'https://t.me/ekysrota_yayin_bot' }
+            ]]
+          }
+        });
+      }
+      return res.status(200).json({ ok: true });
+    }
+
+    if (!msg.text) {
       return res.status(200).json({ ok: true });
     }
 
