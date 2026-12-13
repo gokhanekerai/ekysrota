@@ -4063,11 +4063,11 @@ class EKYSApp {
         const isOfficialYr = (q.testId && q.testId.startsWith('ekys')) || (q.id && q.id.startsWith('ekys'));
         if (sub === 'inkilap') return isOfficialYr && tId.includes('inkilap');
         if (sub === 'degerler') return isOfficialYr && tId.includes('degerler');
-        if (sub === 'egitim') return isOfficialYr && ((tId.includes('egitim') && !tId.includes('yonetim')) || tId.includes('etik'));
+        if (sub === 'egitim') return isOfficialYr && tId.includes('egitim') && !tId.includes('yonetim') && !tId.includes('degerler') && !tId.includes('etik');
         if (sub === 'yonetim') return isOfficialYr && tId.includes('yonetim');
         if (sub === 'egitim_all' || sub === 'egitim_tam' || sub === 'egitim_yonetim') {
           if (year === '2026') return isOfficialYr && tId.includes('yonetim');
-          return isOfficialYr && (tId.includes('degerler') || tId.includes('etik') || tId.includes('egitim') || tId.includes('yonetim'));
+          return isOfficialYr && (tId.includes('egitim') || tId.includes('yonetim')) && !tId.includes('degerler') && !tId.includes('etik');
         }
         if (sub === 'mevzuat_anayasa') return isOfficialYr && tId.includes('mevzuat_anayasa');
         if (sub === 'mevzuat_657') return isOfficialYr && tId.includes('mevzuat_657');
@@ -4148,14 +4148,14 @@ class EKYSApp {
       const is2026 = tName.includes('2026') || tId.includes('2026') || (q.id && q.id.includes('2026'));
 
       if (filterKey === 'egitim_bilimleri' || filterKey === 'egitim') {
-        if (isNonEgitimTest) return false;
-        if (isOfficialEgitim && ((tId.includes('egitim') && !tId.includes('yonetim')) || tId.includes('etik'))) return true;
+        if (isNonEgitimTest || tId.includes('degerler') || tId.includes('etik')) return false;
+        if (isOfficialEgitim && tId.includes('egitim') && !tId.includes('yonetim')) return true;
         if (tId.includes('egitim_bilimleri') || (q.testId && q.testId.startsWith('egitim'))) return true;
         return false;
       }
 
       if (filterKey === 'egitim_yonetimi' || filterKey === 'yonetim') {
-        if (isNonEgitimTest) return false;
+        if (isNonEgitimTest || tId.includes('degerler') || tId.includes('etik')) return false;
         if (tId.includes('egitim_yonetimi') || tId.includes('yonetim')) return true;
         return false;
       }
@@ -4165,12 +4165,12 @@ class EKYSApp {
       }
 
       if (filterKey === 'egitim_cikmis') {
-        return isOfficialEgitim && (tId.includes('degerler') || tId.includes('etik') || tId.includes('egitim') || tId.includes('yonetim'));
+        return isOfficialEgitim && (tId.includes('egitim') || tId.includes('yonetim')) && !tId.includes('degerler') && !tId.includes('etik');
       }
 
       if (filterKey === 'egitim_tum') {
-        if (isNonEgitimTest) return false;
-        return tId.includes('egitim') || tId.includes('yonetim') || tId.includes('degerler') || tId.includes('etik');
+        if (isNonEgitimTest || tId.includes('degerler') || tId.includes('etik')) return false;
+        return tId.includes('egitim') || tId.includes('yonetim');
       }
 
       // 5. Kanun Bazlı Karma Filtreler
