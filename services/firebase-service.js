@@ -214,9 +214,12 @@ class FirebaseService {
       }
       if (foundData) {
         const latestPlan = foundData.plan || 'pro';
-        if (this.currentUserDoc.plan !== latestPlan) {
+        const latestRole = foundData.role === 'co_admin' ? 'co_admin' : 'student';
+        if (this.currentUserDoc.plan !== latestPlan || this.currentUserDoc.role !== latestRole) {
           this.currentUserDoc.plan = latestPlan;
+          this.currentUserDoc.role = latestRole;
           localStorage.setItem('ekys_active_session_v3', JSON.stringify(this.currentUserDoc));
+          this.onAuthChange(this.currentUser);
           if (window.app && typeof window.app.updateProUI === 'function') window.app.updateProUI();
         }
         return true;
@@ -433,7 +436,7 @@ class FirebaseService {
               username: uData.username || foundKey,
               email: localUser.email,
               displayName: displayName,
-              role: 'student',
+              role: uData.role === 'co_admin' ? 'co_admin' : 'student',
               plan: uData.plan || 'pro',
               createdAt: uData.createdAt || new Date().toISOString()
             };
@@ -513,8 +516,16 @@ class FirebaseService {
     );
   }
 
+  isCoAdmin() {
+    return !!(this.currentUserDoc && this.currentUserDoc.role === 'co_admin');
+  }
+
+  canAccessAdminPanel() {
+    return this.isAdmin() || this.isCoAdmin();
+  }
+
   isProUser() {
-    if (this.isAdmin()) return true;
+    if (this.isAdmin() || this.isCoAdmin()) return true;
     if (this.currentUserDoc && this.currentUserDoc.plan === 'pro') return true;
     try {
       const lic = JSON.parse(localStorage.getItem('ekys_pro_license_v1') || 'null');
@@ -599,7 +610,7 @@ class FirebaseService {
             username: data.username,
             email: data.email || `${data.username}@ekysrota.local`,
             displayName: data.displayName || data.username,
-            role: 'student',
+            role: data.role === 'co_admin' ? 'co_admin' : 'student',
             plan: data.plan || 'pro',
             password: decodedPass,
             createdAt: data.createdAt || new Date().toISOString()
@@ -642,6 +653,7 @@ class FirebaseService {
       if (mainAppEl) mainAppEl.style.display = 'flex';
 
       const isUserAdmin = this.isAdmin();
+      const isUserCoAdmin = this.isCoAdmin();
       const uKey = isUserAdmin 
         ? 'master_admin' 
         : ((this.currentUserDoc && (this.currentUserDoc.username || this.currentUserDoc.displayName || this.currentUserDoc.uid)) || (user && user.uid) || 'student');
@@ -652,7 +664,9 @@ class FirebaseService {
       this.setupUserRealtimeSync();
 
       const displayName = (this.currentUserDoc && this.currentUserDoc.displayName) || (isUserAdmin ? 'Gökhan Eker (Yönetici)' : 'Öğrenci');
-      const roleLabel = isUserAdmin ? '👑 Yönetici' : '🎓 Öğrenci';
+      const roleLabel = isUserAdmin
+        ? '👑 Yönetici'
+        : (isUserCoAdmin ? '🛡️ Yardımcı Yönetici' : (this.isProUser() ? '👑 Pro Üye' : '🎁 Ücretsiz'));
       const initial = (displayName.charAt(0) || 'U').toUpperCase();
 
       if (userProfileEl) {
@@ -675,7 +689,7 @@ class FirebaseService {
       }
 
       if (adminNavEl) {
-        adminNavEl.style.display = isUserAdmin ? 'flex' : 'none';
+        adminNavEl.style.display = this.canAccessAdminPanel() ? 'flex' : 'none';
       }
       if (settingsNavEl) {
         settingsNavEl.style.display = isUserAdmin ? 'flex' : 'none';

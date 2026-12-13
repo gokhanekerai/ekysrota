@@ -93,8 +93,11 @@ class EKYSApp {
       }
     }
 
-    // Yetki Kontrolü: Ayarlar & Yönetici Paneline sadece Yönetici (Admin) erişebilir
-    if ((viewId === 'settings' || viewId === 'admin-panel') && window.firebaseService && !window.firebaseService.isAdmin()) {
+    // Yetki Kontrolü: Ayarlar sadece Ana Yöneticiye; Yönetici Paneli Ana Yönetici + Yardımcı Yöneticiye açık
+    if (viewId === 'settings' && window.firebaseService && !window.firebaseService.isAdmin()) {
+      viewId = 'dashboard';
+    }
+    if (viewId === 'admin-panel' && window.firebaseService && !(typeof window.firebaseService.canAccessAdminPanel === 'function' ? window.firebaseService.canAccessAdminPanel() : window.firebaseService.isAdmin())) {
       viewId = 'dashboard';
     }
 
@@ -8195,6 +8198,8 @@ class EKYSApp {
           <tbody>
             ${allUsers.map(u => {
               const isAdm = (u.role === 'admin' || u.username === 'admin' || u.username === 'gokhaneker');
+              const isCoAdm = u.role === 'co_admin';
+              const viewerIsMaster = window.firebaseService && typeof window.firebaseService.isAdmin === 'function' && window.firebaseService.isAdmin();
               const uPlan = u.plan || 'pro';
               return `
               <tr>
@@ -8203,20 +8208,22 @@ class EKYSApp {
                 <td>
                   ${isAdm
                     ? '<span class="badge badge-warning" style="padding: 2px 8px; font-size: 0.75rem;">👑 Yönetici</span>'
-                    : (uPlan === 'pro'
-                      ? '<span class="badge badge-success" style="padding: 2px 8px; font-size: 0.75rem; background: rgba(16,185,129,0.2); color: #34d399;">👑 Pro</span>'
-                      : '<span class="badge badge-info" style="padding: 2px 8px; font-size: 0.75rem; background: rgba(245,158,11,0.2); color: #fbbf24;">🎁 Ücretsiz</span>')}
+                    : (isCoAdm
+                      ? '<span class="badge badge-warning" style="padding: 2px 8px; font-size: 0.75rem; background: rgba(99,102,241,0.22); color: #a5b4fc;">🛡️ Yardımcı Yönetici</span>'
+                      : (uPlan === 'pro'
+                        ? '<span class="badge badge-success" style="padding: 2px 8px; font-size: 0.75rem; background: rgba(16,185,129,0.2); color: #34d399;">👑 Pro</span>'
+                        : '<span class="badge badge-info" style="padding: 2px 8px; font-size: 0.75rem; background: rgba(245,158,11,0.2); color: #fbbf24;">🎁 Ücretsiz</span>'))}
                 </td>
                 <td>${u.createdAt ? new Date(u.createdAt).toLocaleDateString('tr-TR') : 'Aktif'}</td>
                 <td style="display: flex; gap: 6px; flex-wrap: wrap;">
-                  ${isAdm ? '<span style="color: var(--text-secondary); font-size: 0.8rem;">(Ana Yönetici)</span>' : `
+                  ${isAdm ? '<span style="color: var(--text-secondary); font-size: 0.8rem;">(Ana Yönetici)</span>' : (isCoAdm && !viewerIsMaster ? '<span style="color: var(--text-secondary); font-size: 0.8rem;">(Yardımcı Yönetici)</span>' : `
                     <button class="btn btn-sm" style="background: ${uPlan === 'pro' ? 'rgba(245,158,11,0.2)' : 'rgba(16,185,129,0.2)'}; color: ${uPlan === 'pro' ? '#fbbf24' : '#34d399'}; border: 1px solid ${uPlan === 'pro' ? 'rgba(245,158,11,0.4)' : 'rgba(16,185,129,0.4)'};" onclick="app.handleAdminTogglePlan('${u.username || u.id}', '${uPlan}')">
                       ${uPlan === 'pro' ? '🔒 Ücretsiz Yap' : '👑 Pro Yap'}
                     </button>
                     <button class="btn btn-danger btn-sm" onclick="app.handleAdminDeleteUser('${u.username || u.id}', '${u.username || u.displayName || u.id}')">
                       🗑️ Sil
                     </button>
-                  `}
+                  `)}
                 </td>
               </tr>
             `;
