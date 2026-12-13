@@ -240,6 +240,24 @@ module.exports = async function handler(req, res) {
         : '📚 Tüm soruların 4 parçalı çözümleri ve 3.235+ soruluk soru bankası aşağıda; ayrıca bottan istediğiniz an tek tıkla ekstra soru ve hap bilgi alabilirsiniz 👇',
       reply_markup: isPromoSlot ? shareButtons() : buttons()
     });
+
+    // Gizli cevap anahtarını sadece kanal sahibinin özel Telegram'ına gönder
+    try {
+      const ownerId = process.env.OWNER_CHAT_ID || '1127831335';
+      const letters = ['A', 'B', 'C', 'D', 'E'];
+      const keyLines = [`🔑 Gizli Cevap Anahtarı — ${qTitles[topic] || qTitles.all}\n`];
+      chosen.forEach((item, i) => {
+        const l = letters[item.a] || String(item.a + 1);
+        const optTxt = (item.o && item.o[item.a]) ? item.o[item.a] : '';
+        keyLines.push(`${i + 1}) ${l} — ${optTxt}`);
+      });
+      await tgCall(token, 'sendMessage', {
+        chat_id: ownerId,
+        text: keyLines.join('\n'),
+        disable_web_page_preview: true
+      });
+    } catch (_) {}
+
     return res.status(200).json({ ok: true, type, topic, sent: chosen.length });
   } catch (err) {
     console.error('Cron error:', err);
