@@ -202,7 +202,8 @@ module.exports = async function handler(req, res) {
       return res.status(200).json({ ok: true, type, topic, sent: chosen.length });
     }
 
-    // Default: quiz
+    // Default: quiz -> doğrudan @ekysrota_sohbet canlı test grubuna (is_anonymous: false, isimli!) + kanala "Grupta Cevapla" duyurusu
+    const group = '@ekysrota_sohbet';
     const filtered = topic === 'all' ? pool.quizzes : pool.quizzes.filter((q) => q.t && q.t.includes(topic));
     const chosen = sampleUnique(filtered.length ? filtered : pool.quizzes, count);
     const qTitles = {
@@ -212,9 +213,11 @@ module.exports = async function handler(req, res) {
       cikmis: 'Çıkmış EKYS Soruları (2019-2026)',
       all: 'Günün Karma EKYS 2027 Quiz Turu'
     };
+    const qTitle = qTitles[topic] || qTitles.all;
+
     await tgCall(token, 'sendMessage', {
-      chat_id: channel,
-      text: `🎯 ${qTitles[topic] || qTitles.all} (${chosen.length} Soru)\n💡 Cevabı seçince kısa açıklamayı görebilirsiniz.`
+      chat_id: group,
+      text: `🎯 ${qTitle} (${chosen.length} Soru)\n💡 Cevabı seçince kısa açıklamayı anında görebilirsiniz.`
     });
     for (let i = 0; i < chosen.length; i++) {
       const item = chosen[i];
@@ -222,10 +225,10 @@ module.exports = async function handler(req, res) {
       const qText = (prefix + item.q).length <= 300 ? prefix + item.q : item.q;
       await sleep(300);
       await tgCall(token, 'sendPoll', {
-        chat_id: channel,
+        chat_id: group,
         question: qText,
         options: item.o.map((t) => ({ text: t })),
-        is_anonymous: true,
+        is_anonymous: false,
         type: 'quiz',
         correct_option_id: item.a,
         explanation: item.e
@@ -234,11 +237,26 @@ module.exports = async function handler(req, res) {
     await sleep(300);
     const isPromoSlot = topic === 'mevzuat' || topic === 'egitim';
     await tgCall(token, 'sendMessage', {
-      chat_id: channel,
+      chat_id: group,
       text: isPromoSlot
         ? '📚 3.235+ soruluk EKYSrota 2027 uygulamamıza kişisel şifreli üyelik/demo için @gokhaneker hesabına yazabilirsiniz.\n🤝 Faydalı bulduysanız aşağıdaki butondan 1 meslektaşınıza göndererek büyümemize destek olabilirsiniz 👇'
         : '📚 Tüm soruların 4 parçalı çözümleri ve 3.235+ soruluk soru bankası aşağıda; ayrıca bottan istediğiniz an tek tıkla ekstra soru ve hap bilgi alabilirsiniz 👇',
       reply_markup: isPromoSlot ? shareButtons() : buttons()
+    });
+
+    // Kanala tek tıkla "Grupta Cevapla / Testi Çöz" yönlendirme duyurusu
+    await sleep(300);
+    await tgCall(token, 'sendMessage', {
+      chat_id: channel,
+      text: `🎯 <b>${qTitle} (${chosen.length} Soru) Canlı Test Grubumuzda Başladı!</b>\n\n👇 Soruları çözmek, diğer adaylarla tartışmak ve sonuçları anında görmek için tek tıkla gruba geçin:`,
+      parse_mode: 'HTML',
+      disable_web_page_preview: true,
+      reply_markup: {
+        inline_keyboard: [
+          [{ text: `🏆 Grupta Cevapla / Testi Çöz (${chosen.length} Soru)`, url: 'https://t.me/ekysrota_sohbet' }],
+          [{ text: '🎁 20 Soru Ücretsiz Deneme (Web)', url: 'https://ekysrota.web.app' }]
+        ]
+      }
     });
 
     // Gizli cevap anahtarını sadece kanal sahibinin özel Telegram'ına gönder
