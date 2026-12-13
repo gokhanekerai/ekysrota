@@ -1877,6 +1877,22 @@ class EKYSApp {
             badge: '🔥 YENİ • 12 Soru'
           },
           {
+            id: 'egitim_yeterlilik_t1',
+            name: '🎯 Eğitim Yöneticilerinin Yeterlilik Alanları Test 1 (18 Soru)',
+            icon: '🎯',
+            desc: 'Yönetici-Lider Ayrımı, Katz Yeterlilikleri, Johari Penceresi, İletişim ve Liderlik Yaklaşımları (18 Soru • Çözümlü).',
+            filterKey: 'egitim_yeterlilik_t1',
+            badge: '🔥 YENİ • 18 Soru'
+          },
+          {
+            id: 'egitim_yeterlilik_t2',
+            name: '🎯 Eğitim Yöneticilerinin Yeterlilik Alanları Test 2 (17 Soru)',
+            icon: '🎯',
+            desc: 'French & Raven Güç Kaynakları, Mentorluk, Koçluk, Akran Denetimi ve Güdümlü Liderlik Aşamaları (17 Soru • Çözümlü).',
+            filterKey: 'egitim_yeterlilik_t2',
+            badge: '🔥 YENİ • 17 Soru'
+          },
+          {
             id: 'egitim_guvenli_okul_kriz_1_eb',
             name: '🛡️ Güvenli Okul, Akran Zorbalığı ve Kriz Yönetimi Testi (16 Soru)',
             icon: '🛡️',
