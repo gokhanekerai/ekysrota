@@ -34,6 +34,22 @@ function buttons() {
   };
 }
 
+function shareButtons() {
+  const shareUrl = 'https://t.me/share/url?url=' +
+    encodeURIComponent('https://t.me/ekysrota') +
+    '&text=' +
+    encodeURIComponent('EKYS 2027 günlük çıkmış sorular, hap bilgiler, infografikler ve 7/24 AI asistan kanalı: @ekysrota');
+  return {
+    inline_keyboard: [
+      [{ text: '📤 Meslektaşına Gönder (Tek Tık)', url: shareUrl }],
+      [
+        { text: '🔑 Uygulama Üyeliği İste', url: 'https://t.me/gokhaneker' },
+        { text: '🌐 EKYSrota Web', url: 'https://ekysrota.web.app' }
+      ]
+    ]
+  };
+}
+
 function sampleUnique(arr, n) {
   const copy = arr.slice();
   for (let i = copy.length - 1; i > 0; i--) {
@@ -57,7 +73,7 @@ const MOTIVATIONS = {
     '⏱️ Çalışma Motivasyonu:\n\n"Bugün 15 dakika çalışsam ne olur ki?" demeyin; haftada 7 gün 15 dakika, ayda yüzlerce soru demektir. Haydi masaya, akşam turlarımız da burada! 🔥📖\n\n🌐 https://ekysrota.web.app'
   ],
   support: [
-    '🤝 Öğretmen Dayanışmasıyla Büyüyoruz! ({count}/25)\n\nBüyük gruplarda paylaşım yapmamıza izin verilmese de sizlerin desteğiyle büyüyoruz. Şu an {count} kişiyiz; 25 aboneye sadece {rem} kişi kaldı!\n\n🔥 25 kişi olduğumuz gün ÖDÜLLÜ CANLI EKYS YARIŞMALARINA başlıyoruz!\nMemnun kaldıysanız kanalımızı 1–2 meslektaşınızla paylaşarak canlı testleri erkene çekebilirsiniz. 🙏❤️\n\n📲 @ekysrota | 🌐 https://ekysrota.web.app'
+    '🤝 Öğretmen Dayanışmasıyla Büyüyoruz! ({count}/25)\n\nŞu an {count} kişiyiz; 25 aboneye sadece {rem} kişi kaldı! 25 kişi olduğumuz gün ÖDÜLLÜ CANLI EKYS YARIŞMALARINA başlıyoruz. 🔥\n\n📢 Kanalımızı faydalı buluyorsanız aşağıdaki butondan 1–2 meslektaşınıza tek tıkla gönderebilirsiniz.\n🔑 3.235+ soruluk EKYSrota 2027 uygulamamıza kişisel şifreli üyelik ve demo erişim için 👉 @gokhaneker\n\n📲 @ekysrota | 🌐 https://ekysrota.web.app'
   ],
   night: [
     '🌙 Bugün gerçekten güzel iş çıkardık!\n\nGün boyu çözdüğünüz her soru, okuduğunuz her madde hedefinize atılmış sağlam bir adımdı. Şimdi zihni dinlendirme vakti. Yarın daha zinde devam etmek üzere herkese iyi geceler! ✨😴',
@@ -81,6 +97,18 @@ module.exports = async function handler(req, res) {
 
   if (!token) return res.status(500).json({ ok: false, error: 'Missing TELEGRAM_BOT_TOKEN' });
   if (providedKey !== cronKey) return res.status(401).json({ ok: false, error: 'Unauthorized' });
+
+  // Sert Türkiye Saati (UTC+3) kuralı: sadece 10:00 - 22:05 arası paylaşım
+  const nowTrt = new Date(Date.now() + 3 * 3600 * 1000);
+  const trtMinutes = nowTrt.getUTCHours() * 60 + nowTrt.getUTCMinutes();
+  const force = String((req.query && req.query.force) || '') === '1';
+  if (!force && (trtMinutes < 10 * 60 || trtMinutes > 22 * 60 + 5)) {
+    return res.status(200).json({
+      ok: true,
+      skipped: 'quiet_hours',
+      trtTime: `${String(nowTrt.getUTCHours()).padStart(2, '0')}:${String(nowTrt.getUTCMinutes()).padStart(2, '0')}`
+    });
+  }
 
   const channel = '@ekysrota';
   const type = String((req.query && req.query.type) || 'quiz').toLowerCase();
@@ -141,7 +169,12 @@ module.exports = async function handler(req, res) {
       const text = variants[dayIdx % variants.length]
         .replace(/\{count\}/g, String(subs))
         .replace(/\{rem\}/g, String(Math.max(1, 25 - subs)));
-      await tgCall(token, 'sendMessage', { chat_id: channel, text, disable_web_page_preview: true });
+      await tgCall(token, 'sendMessage', {
+        chat_id: channel,
+        text,
+        disable_web_page_preview: true,
+        ...(slot === 'support' ? { reply_markup: shareButtons() } : {})
+      });
       return res.status(200).json({ ok: true, type, slot, subs });
     }
 
@@ -198,10 +231,13 @@ module.exports = async function handler(req, res) {
       });
     }
     await sleep(300);
+    const isPromoSlot = topic === 'mevzuat' || topic === 'egitim';
     await tgCall(token, 'sendMessage', {
       chat_id: channel,
-      text: '📚 Tüm soruların 4 parçalı çözümleri ve 3.235+ soruluk ücretsiz soru bankası aşağıda; ayrıca bottan istediğiniz an tek tıkla ekstra soru ve hap bilgi alabilirsiniz 👇',
-      reply_markup: buttons()
+      text: isPromoSlot
+        ? '📚 3.235+ soruluk EKYSrota 2027 uygulamamıza kişisel şifreli üyelik/demo için @gokhaneker hesabına yazabilirsiniz.\n🤝 Faydalı bulduysanız aşağıdaki butondan 1 meslektaşınıza göndererek büyümemize destek olabilirsiniz 👇'
+        : '📚 Tüm soruların 4 parçalı çözümleri ve 3.235+ soruluk soru bankası aşağıda; ayrıca bottan istediğiniz an tek tıkla ekstra soru ve hap bilgi alabilirsiniz 👇',
+      reply_markup: isPromoSlot ? shareButtons() : buttons()
     });
     return res.status(200).json({ ok: true, type, topic, sent: chosen.length });
   } catch (err) {

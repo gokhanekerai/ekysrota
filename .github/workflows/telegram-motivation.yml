@@ -1,17 +1,7 @@
 name: EKYSrota Motivation Posts (Until 25 Subs)
 
 on:
-  schedule:
-    # 08:37 TRT = 05:37 UTC (Sabah Günaydın)
-    - cron: '37 5 * * *'
-    # 13:17 TRT = 10:17 UTC (Başarı Motivasyonu)
-    - cron: '17 10 * * *'
-    # 17:37 TRT = 14:37 UTC (Çalışma Motivasyonu)
-    - cron: '37 14 * * *'
-    # 20:07 TRT = 17:07 UTC (Destek ve Arkadaşlarla Paylaşım)
-    - cron: '7 17 * * *'
-    # 22:07 TRT = 19:07 UTC (Güzel İş Çıkardık / İyi Geceler)
-    - cron: '7 19 * * *'
+  # Zamanlama cron-job.org + Vercel'e tasindi (gece gecikmesini onlemek icin kapali)
   workflow_dispatch:
     inputs:
       slot:
