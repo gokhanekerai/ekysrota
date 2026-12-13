@@ -3696,16 +3696,55 @@ class EKYSApp {
   }
 
   getQuestionsForFilter(filterKey) {
-    let allQuestions = [];
     const rawPool = (typeof window !== 'undefined') ? (window.EKYS_EXTRACTED_QUESTIONS || window.QUESTIONS_DB) : null;
+    const poolLen = (rawPool && Array.isArray(rawPool)) ? rawPool.length : 0;
+
+    if (!this._filterCache || this._filterCacheLen !== poolLen) {
+      this._filterCache = new Map();
+      this._filterCacheLen = poolLen;
+      this._byTestId = new Map();
+      if (poolLen > 0) {
+        for (let i = 0; i < poolLen; i++) {
+          const q = rawPool[i];
+          if (q && q.testId) {
+            let arr = this._byTestId.get(q.testId);
+            if (!arr) { arr = []; this._byTestId.set(q.testId, arr); }
+            arr.push(q);
+          }
+        }
+      }
+    }
+
+    const isRandomMock = filterKey === 'all_mock_80' || (filterKey && filterKey.includes('_deneme_') && !this._byTestId.has(filterKey));
+    if (!isRandomMock) {
+      const cacheKey = filterKey || 'all';
+      if (this._filterCache.has(cacheKey)) {
+        return this._filterCache.get(cacheKey);
+      }
+      // Doğrudan testId eşleşmesi (O(1) anında dönüş)
+      if (filterKey && this._byTestId.has(filterKey)) {
+        const direct = this._byTestId.get(filterKey);
+        this._filterCache.set(cacheKey, direct);
+        return direct;
+      }
+      const computed = this._computeQuestionsForFilter(filterKey, rawPool);
+      this._filterCache.set(cacheKey, computed);
+      return computed;
+    }
+
+    return this._computeQuestionsForFilter(filterKey, rawPool);
+  }
+
+  _computeQuestionsForFilter(filterKey, rawPool) {
+    let allQuestions = [];
     if (rawPool && Array.isArray(rawPool) && rawPool.length > 0) {
-      allQuestions = [...rawPool];
+      allQuestions = rawPool;
     } else if (window.storageService && typeof window.storageService.getQuestions === 'function') {
       allQuestions = window.storageService.getQuestions();
     }
 
     if (!filterKey || filterKey === 'all') {
-      return [...allQuestions];
+      return allQuestions.slice();
     }
 
     // 00. 20 Soruluk Sabit Ücretsiz Tanıtım Denemesi (GK 4, Eğitim 4, Maarif 6, Mevzuat 6 — 4 Parçalı Açıklamalı)
@@ -8021,12 +8060,22 @@ class EKYSApp {
         : (user.username || user.displayName || user.uid || 'student');
       window.storageService.setCurrentUser(uKey);
     }
-    this.renderDashboard();
-    this.renderTestHub();
     this.updateProUI();
-    if (typeof this.renderStatsView === 'function') this.renderStatsView();
-    if (typeof this.renderWrongPoolList === 'function') this.renderWrongPoolList();
-    if (typeof this.renderFavoritesList === 'function') this.renderFavoritesList();
+    // Sadece aktif görünümü çiz (açılışta gizli 4 sekmenin gereksiz yeniden çizimini engelle)
+    const activeV = this.currentView || 'dashboard';
+    if (activeV === 'dashboard') {
+      this.renderDashboard();
+    } else if (activeV === 'test-hub') {
+      this.renderTestHub();
+    } else if (activeV === 'stats' && typeof this.renderStatsView === 'function') {
+      this.renderStatsView();
+    } else if (activeV === 'wrong-pool' && typeof this.renderWrongPoolList === 'function') {
+      this.renderWrongPoolList();
+    } else if (activeV === 'favorites' && typeof this.renderFavoritesList === 'function') {
+      this.renderFavoritesList();
+    } else {
+      this.renderDashboard();
+    }
   }
 
   showAuthGate() {
