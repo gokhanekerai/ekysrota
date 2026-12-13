@@ -200,14 +200,27 @@ class FirebaseService {
   }
 
   async verifyActiveStudentSession() {
-    if (!this.db || this.isAdmin() || !this.currentUserDoc || !this.currentUserDoc.username) return true;
+    if (!this.db || this.isAdmin() || !this.currentUserDoc || !this.currentUserDoc.username || this.currentUserDoc.role === 'demo') return true;
     const key = String(this.currentUserDoc.username).trim().toLowerCase();
     if (!key) return true;
     try {
+      let foundData = null;
       const docRef = await this.db.collection('custom_users').doc(key).get();
-      if (docRef.exists) return true;
-      const qSnap = await this.db.collection('custom_users').where('username', '==', key).limit(1).get();
-      if (!qSnap.empty) return true;
+      if (docRef.exists) {
+        foundData = docRef.data();
+      } else {
+        const qSnap = await this.db.collection('custom_users').where('username', '==', key).limit(1).get();
+        if (!qSnap.empty) foundData = qSnap.docs[0].data();
+      }
+      if (foundData) {
+        const latestPlan = foundData.plan || 'pro';
+        if (this.currentUserDoc.plan !== latestPlan) {
+          this.currentUserDoc.plan = latestPlan;
+          localStorage.setItem('ekys_active_session_v3', JSON.stringify(this.currentUserDoc));
+          if (window.app && typeof window.app.updateProUI === 'function') window.app.updateProUI();
+        }
+        return true;
+      }
       // Kullanıcı yönetici tarafından silinmiş -> oturumu sonlandır
       localStorage.removeItem('ekys_active_session_v3');
       await this.logout();
@@ -421,6 +434,7 @@ class FirebaseService {
               email: localUser.email,
               displayName: displayName,
               role: 'student',
+              plan: uData.plan || 'pro',
               createdAt: uData.createdAt || new Date().toISOString()
             };
             localStorage.setItem('ekys_active_session_v3', JSON.stringify(this.currentUserDoc));
@@ -499,6 +513,45 @@ class FirebaseService {
     );
   }
 
+  isProUser() {
+    if (this.isAdmin()) return true;
+    if (this.currentUserDoc && this.currentUserDoc.plan === 'pro') return true;
+    try {
+      const lic = JSON.parse(localStorage.getItem('ekys_pro_license_v1') || 'null');
+      if (lic && lic.valid && lic.email && lic.code) return true;
+    } catch (e) {}
+    return false;
+  }
+
+  enterDemoGuestMode() {
+    const demoUser = {
+      uid: 'uid_demo_guest',
+      username: 'misafir_demo',
+      email: 'misafir@ekysrota.local',
+      displayName: 'Misafir (Ücretsiz Tanıtım)',
+      role: 'demo',
+      plan: 'free',
+      createdAt: new Date().toISOString()
+    };
+    this.currentUser = demoUser;
+    this.currentUserDoc = demoUser;
+    localStorage.setItem('ekys_active_session_v3', JSON.stringify(demoUser));
+    this.onAuthChange(this.currentUser);
+    return demoUser;
+  }
+
+  async updateUserPlan(uidOrUsername, newPlan) {
+    if (!this.db) return false;
+    try {
+      const key = String(uidOrUsername).trim().toLowerCase();
+      await this.db.collection('custom_users').doc(key).set({ plan: newPlan }, { merge: true });
+      return true;
+    } catch (e) {
+      console.warn('updateUserPlan hatası:', e);
+      return false;
+    }
+  }
+
   // --- YÖNETİCİ (ADMIN) İŞLEMLERİ: KULLANICI LİSTELE / EKLE / ÇIKAR ---
   async saveCustomUserCloud(userData) {
     if (!this.db) return false;
@@ -511,6 +564,7 @@ class FirebaseService {
         passwordEnc: this.encodeStudentPass(rawPass),
         displayName: userData.displayName || userData.name || uname,
         role: 'student',
+        plan: userData.plan || 'pro',
         createdAt: userData.createdAt || new Date().toISOString()
       });
       return true;
@@ -527,6 +581,7 @@ class FirebaseService {
       email: 'admin@ekysrota.com',
       displayName: 'Gökhan Eker (Ana Yönetici)',
       role: 'admin',
+      plan: 'pro',
       password: '•••••••• (SHA-256 Korumalı)',
       createdAt: new Date().toISOString()
     }];
@@ -545,6 +600,7 @@ class FirebaseService {
             email: data.email || `${data.username}@ekysrota.local`,
             displayName: data.displayName || data.username,
             role: 'student',
+            plan: data.plan || 'pro',
             password: decodedPass,
             createdAt: data.createdAt || new Date().toISOString()
           });

@@ -19,6 +19,7 @@ class EKYSApp {
     this.startExamCountdown();
     this.renderDashboard();
     this.renderTestHub();
+    this.updateProUI();
     this.renderWrongPoolList();
     this.renderFavoritesList();
     this.renderStatsView();
@@ -79,6 +80,17 @@ class EKYSApp {
       }
       this.stopQuizTimer();
       this.activeQuiz = null;
+    }
+
+    // Pro Kilit Kontrolü: Ücretsiz/Demo kullanıcılar sadece 20 soruluk Tanıtım Denemesi + kendi Yanlış/Favori havuzunu çözebilir
+    if (viewId === 'quiz-active' && this.activeQuiz && !this.isProUser()) {
+      const allowed = ['ucretsiz_tanitim', 'wrong-pool', 'favorites'];
+      if (!allowed.includes(this.activeQuiz.filterKey || '') && !allowed.includes(this.activeQuiz.topicId || '')) {
+        this.stopQuizTimer();
+        this.activeQuiz = null;
+        this.openProModal();
+        return;
+      }
     }
 
     // Yetki Kontrolü: Ayarlar & Yönetici Paneline sadece Yönetici (Admin) erişebilir
@@ -3693,6 +3705,18 @@ class EKYSApp {
       return [...allQuestions];
     }
 
+    // 00. 20 Soruluk Sabit Ücretsiz Tanıtım Denemesi (GK 4, Eğitim 4, Maarif 6, Mevzuat 6 — 4 Parçalı Açıklamalı)
+    if (filterKey === 'ucretsiz_tanitim') {
+      const DEMO_IDS = [
+        'ekys_2023_q18', 'tarih17_q17', 'cogr_hafta4_3-q1', 'ekys_2024_q12',
+        'egitim_yonetimi_kuram_3_q2', 'ekys_2024_q63', 'ekys_2023_q59', 'egitim_yonetimi_kuram_4_q2',
+        'egitim_tymm1-q2', 'egitim_tymm3-q12', 'egitim_tymm5-q11', 'egitim_tymm2-q12', 'egitim_tymm4-q12', 'egitim_tymm1-q8',
+        'anayasa_2027_test_7_2_q4', 'mevzuat_1cbk_t4_1_q10', 'ekys2025-q73', 'anayasa_2027_test_6_1_q13', 'mevzuat_657_t3_q13', 'anayasa_2027_test_7_3_q18'
+      ];
+      const byId = new Map(allQuestions.map(q => [q.id, q]));
+      return DEMO_IDS.map(id => byId.get(id)).filter(Boolean);
+    }
+
     // 0. Resmî EKYS Deneme Sınavları (80 Soruluk Genel Deneme & Branş Denemeleri)
     if (filterKey === 'all_mock_80') {
       const gk = [], ink = [], egt = [], mrf = [], mvz = [];
@@ -4387,6 +4411,15 @@ class EKYSApp {
   }
 
   startSubTopicQuiz(filterKey, title, mode = 'practice') {
+    if (filterKey !== 'ucretsiz_tanitim' && !this.isProUser()) {
+      const modal = document.getElementById('subtopic-modal');
+      if (modal) {
+        modal.classList.remove('active');
+        modal.style.display = 'none';
+      }
+      this.openProModal();
+      return;
+    }
     const modal = document.getElementById('subtopic-modal');
     if (modal) {
       modal.classList.remove('active');
@@ -7987,6 +8020,7 @@ class EKYSApp {
     }
     this.renderDashboard();
     this.renderTestHub();
+    this.updateProUI();
     if (typeof this.renderStatsView === 'function') this.renderStatsView();
     if (typeof this.renderWrongPoolList === 'function') this.renderWrongPoolList();
     if (typeof this.renderFavoritesList === 'function') this.renderFavoritesList();
@@ -8153,31 +8187,40 @@ class EKYSApp {
             <tr>
               <th>Kullanıcı Adı</th>
               <th>Giriş Şifresi</th>
-              <th>Yetki Rolü</th>
+              <th>Paket / Yetki</th>
               <th>Kayıt Tarihi</th>
               <th>İşlem</th>
             </tr>
           </thead>
           <tbody>
-            ${allUsers.map(u => `
+            ${allUsers.map(u => {
+              const isAdm = (u.role === 'admin' || u.username === 'admin' || u.username === 'gokhaneker');
+              const uPlan = u.plan || 'pro';
+              return `
               <tr>
                 <td><strong style="color: #a5b4fc; font-size: 0.95rem;">👤 ${u.username || u.name}</strong></td>
                 <td><code style="font-family: monospace; font-size: 0.9rem; color: #34d399; background: rgba(52, 211, 153, 0.1); padding: 3px 8px; border-radius: 4px;">${u.password || '••••••'}</code></td>
                 <td>
-                  <span class="badge ${u.role === 'admin' ? 'badge-warning' : 'badge-info'}" style="padding: 2px 8px; font-size: 0.75rem;">
-                    ${u.role === 'admin' ? '👑 Yönetici' : '🎓 Öğrenci'}
-                  </span>
+                  ${isAdm
+                    ? '<span class="badge badge-warning" style="padding: 2px 8px; font-size: 0.75rem;">👑 Yönetici</span>'
+                    : (uPlan === 'pro'
+                      ? '<span class="badge badge-success" style="padding: 2px 8px; font-size: 0.75rem; background: rgba(16,185,129,0.2); color: #34d399;">👑 Pro</span>'
+                      : '<span class="badge badge-info" style="padding: 2px 8px; font-size: 0.75rem; background: rgba(245,158,11,0.2); color: #fbbf24;">🎁 Ücretsiz</span>')}
                 </td>
                 <td>${u.createdAt ? new Date(u.createdAt).toLocaleDateString('tr-TR') : 'Aktif'}</td>
-                <td>
-                  ${(u.role === 'admin' || u.username === 'admin' || u.username === 'gokhaneker') ? '<span style="color: var(--text-secondary); font-size: 0.8rem;">(Ana Yönetici)</span>' : `
+                <td style="display: flex; gap: 6px; flex-wrap: wrap;">
+                  ${isAdm ? '<span style="color: var(--text-secondary); font-size: 0.8rem;">(Ana Yönetici)</span>' : `
+                    <button class="btn btn-sm" style="background: ${uPlan === 'pro' ? 'rgba(245,158,11,0.2)' : 'rgba(16,185,129,0.2)'}; color: ${uPlan === 'pro' ? '#fbbf24' : '#34d399'}; border: 1px solid ${uPlan === 'pro' ? 'rgba(245,158,11,0.4)' : 'rgba(16,185,129,0.4)'};" onclick="app.handleAdminTogglePlan('${u.username || u.id}', '${uPlan}')">
+                      ${uPlan === 'pro' ? '🔒 Ücretsiz Yap' : '👑 Pro Yap'}
+                    </button>
                     <button class="btn btn-danger btn-sm" onclick="app.handleAdminDeleteUser('${u.username || u.id}', '${u.username || u.displayName || u.id}')">
-                      🗑️ Çıkar / Sil
+                      🗑️ Sil
                     </button>
                   `}
                 </td>
               </tr>
-            `).join('')}
+            `;
+            }).join('')}
           </tbody>
         </table>
       `;
@@ -8465,6 +8508,95 @@ class EKYSApp {
       this.showToast(`Günlük soru hedefiniz ${val} soru olarak kaydedildi! 🎯`, 'success');
     } else {
       this.showToast('Lütfen en az 5 olacak şekilde geçerli bir hedef soru sayısı giriniz.', 'error');
+    }
+  }
+
+  // --- PRO ÜYELİK, ÜCRETSİZ TANITIM DENEMESİ & AKTİVASYON ---
+  isProUser() {
+    if (window.firebaseService && typeof window.firebaseService.isProUser === 'function') {
+      return window.firebaseService.isProUser();
+    }
+    return false;
+  }
+
+  enterDemoGuest() {
+    if (window.firebaseService && typeof window.firebaseService.enterDemoGuestMode === 'function') {
+      window.firebaseService.enterDemoGuestMode();
+      this.updateProUI();
+      this.showToast('🎁 Ücretsiz Tanıtım moduna hoş geldiniz! 20 soruluk karma deneme açık.', 'success');
+    }
+  }
+
+  startDemoQuiz() {
+    this.startSubTopicQuiz('ucretsiz_tanitim', '🎁 Ücretsiz Tanıtım Denemesi (20 Soru Karma)', 'practice');
+  }
+
+  openProModal() {
+    const m = document.getElementById('pro-upgrade-modal');
+    if (m) m.style.display = 'flex';
+  }
+
+  closeProModal() {
+    const m = document.getElementById('pro-upgrade-modal');
+    if (m) m.style.display = 'none';
+  }
+
+  updateProUI() {
+    const showFree = !this.isProUser();
+    ['pro-banner-dashboard', 'pro-banner-testhub', 'pro-result-cta'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.style.display = showFree ? 'block' : 'none';
+    });
+  }
+
+  async activateProCode(e) {
+    e.preventDefault();
+    const emailEl = document.getElementById('pro-act-email');
+    const codeEl = document.getElementById('pro-act-code');
+    const btn = document.getElementById('pro-act-submit');
+    const email = (emailEl ? emailEl.value : '').trim().toLowerCase();
+    const code = (codeEl ? codeEl.value : '').trim().toUpperCase();
+    if (!email || !code) {
+      this.showToast('Lütfen e-posta ve aktivasyon kodunu giriniz.', 'error');
+      return;
+    }
+    if (btn) { btn.disabled = true; btn.textContent = '⏳ Doğrulanıyor...'; }
+    try {
+      const resp = await fetch('https://ekysrota.vercel.app/api/pro-verify', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, code })
+      });
+      const data = await resp.json();
+      if (data && data.ok && data.valid) {
+        localStorage.setItem('ekys_pro_license_v1', JSON.stringify({ valid: true, email, code, activatedAt: new Date().toISOString() }));
+        if (window.firebaseService && window.firebaseService.currentUserDoc) {
+          window.firebaseService.currentUserDoc.plan = 'pro';
+          localStorage.setItem('ekys_active_session_v3', JSON.stringify(window.firebaseService.currentUserDoc));
+        }
+        this.closeProModal();
+        this.updateProUI();
+        this.showToast('🎉 Tebrikler! EKYSrota 2027 Pro tüm 3.235+ soruyla açıldı!', 'success');
+      } else {
+        this.showToast((data && data.error) || 'Aktivasyon kodu geçersiz. Lütfen kontrol ediniz.', 'error');
+      }
+    } catch (err) {
+      this.showToast('Doğrulama sunucusuna ulaşılamadı. İnternet bağlantınızı kontrol ediniz.', 'error');
+    } finally {
+      if (btn) { btn.disabled = false; btn.textContent = '🔓 Aktivasyon Koduyla Pro\'yu Aç'; }
+    }
+  }
+
+  async handleAdminTogglePlan(username, currentPlan) {
+    const nextPlan = currentPlan === 'pro' ? 'free' : 'pro';
+    if (window.firebaseService && typeof window.firebaseService.updateUserPlan === 'function') {
+      const ok = await window.firebaseService.updateUserPlan(username, nextPlan);
+      if (ok) {
+        this.showToast(`${username} → ${nextPlan === 'pro' ? '👑 Pro (Tam Erişim)' : '🎁 Ücretsiz Tanıtım'} yapıldı.`, 'success');
+        await this.renderAdminUsersList();
+      } else {
+        this.showToast('Paket güncellenemedi.', 'error');
+      }
     }
   }
 

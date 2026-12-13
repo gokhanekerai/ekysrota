@@ -1,5 +1,17 @@
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
+
+function makeProCode(token, rawId) {
+  const norm = String(rawId || '').trim().toLowerCase();
+  const hex = crypto
+    .createHmac('sha256', `ekysrota-pro|${token}`)
+    .update(norm)
+    .digest('hex')
+    .slice(0, 8)
+    .toUpperCase();
+  return `EKYS-${hex.slice(0, 4)}-${hex.slice(4, 8)}`;
+}
 
 let POOL = null;
 function getPool() {
@@ -131,6 +143,41 @@ module.exports = async function handler(req, res) {
     if (chatType === 'private') {
       if (text === '/id') {
         await tgCall(token, 'sendMessage', { chat_id: chatId, text: `Telegram Chat ID'niz: <code>${chatId}</code>`, parse_mode: 'HTML' });
+        return res.status(200).json({ ok: true });
+      }
+      if (/^\/pro(\s+|$)/i.test(text)) {
+        const adminChatId = String(ownerId || '1127831335');
+        if (String(chatId) !== adminChatId) {
+          await tgCall(token, 'sendMessage', {
+            chat_id: chatId,
+            text: '🔑 EKYSrota Pro üyelik ve aktivasyon kodu almak için yöneticimize yazabilirsiniz: @gokhaneker'
+          });
+          return res.status(200).json({ ok: true });
+        }
+        const target = text.replace(/^\/pro\s*/i, '').trim().toLowerCase();
+        if (!target || target.length < 3) {
+          await tgCall(token, 'sendMessage', {
+            chat_id: chatId,
+            text: 'Kullanım: <code>/pro ornek@mail.com</code> veya <code>/pro kullaniciadi</code>',
+            parse_mode: 'HTML'
+          });
+          return res.status(200).json({ ok: true });
+        }
+        const code = makeProCode(token, target);
+        await tgCall(token, 'sendMessage', {
+          chat_id: chatId,
+          text:
+            `👑 <b>EKYSrota Pro Aktivasyon Kodu Hazır!</b>\n\n` +
+            `👤 <b>Kullanıcı / E-posta:</b> <code>${target}</code>\n` +
+            `🔑 <b>Aktivasyon Kodu:</b> <code>${code}</code>\n\n` +
+            `<i>Üyeye iletebileceğiniz hazır mesaj:</i>\n` +
+            `EKYSrota 2027 Pro aktivasyon bilgileriniz:\n` +
+            `• E-posta / Ad: ${target}\n` +
+            `• Aktivasyon Kodu: ${code}\n` +
+            `• Giriş: https://ekysrota.web.app (Ücretsiz Tanıtım → Pro'ya Geç → Aktivasyon Kodu Gir)`,
+          parse_mode: 'HTML',
+          disable_web_page_preview: true
+        });
         return res.status(200).json({ ok: true });
       }
       if (text === '/quiz') {
