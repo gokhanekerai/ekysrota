@@ -73,7 +73,7 @@ const MOTIVATIONS = {
     '⏱️ Çalışma Motivasyonu:\n\n"Bugün 15 dakika çalışsam ne olur ki?" demeyin; haftada 7 gün 15 dakika, ayda yüzlerce soru demektir. Haydi masaya, akşam turlarımız da burada! 🔥📖\n\n🌐 https://ekysrota.web.app'
   ],
   support: [
-    '🔥 21:00\'de Canlı Test Maratonumuz Başlıyor! ({count}/25)\n\nEKYS 2027 günlük çıkmış sorular, hap bilgiler, infografikler ve 7/24 AI asistan kanalı — 25 kişide ücretsiz Tek Sayfalık 657 DMK PDF hediye! (Sadece {rem} kişi kaldı 🎁)\n\n👇 21:00 • 21:30 • 22:00 canlı turlarından önce 1 meslektaşınıza tek tıkla gönderip gruba katılabilirsiniz:\n🏆 https://t.me/ekysrota_sohbet | 📲 @ekysrota'
+    '🔥 20:30\'da Akşam Canlı Test Maratonumuz Başlıyor! ({count}/25)\n\nEKYS 2027 günlük çıkmış sorular, hap bilgiler, infografikler ve 7/24 AI asistan kanalı — 25 kişide ücretsiz Tek Sayfalık 657 DMK PDF hediye! (Sadece {rem} kişi kaldı 🎁)\n\n👇 20:30 • 21:00 • 21:30 • 22:00 canlı turlarından önce 1 meslektaşınıza tek tıkla gönderip gruba katılabilirsiniz:\n🏆 https://t.me/ekysrota_sohbet | 📲 @ekysrota'
   ],
   night: [
     '🌙 Bugün gerçekten güzel iş çıkardık!\n\nGün boyu çözdüğünüz her soru, okuduğunuz her madde 21 Şubat 2027 hedefinize atılmış sağlam bir adımdı. Şimdi zihni dinlendirme vakti. Yarın yeni turlarda görüşmek üzere herkese iyi geceler değerli hocalarım! ✨😴\n\n🎁 Şifresiz 20 Soruluk Deneme: https://ekysrota.web.app',
