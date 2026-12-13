@@ -73,11 +73,11 @@ const MOTIVATIONS = {
     '⏱️ Çalışma Motivasyonu:\n\n"Bugün 15 dakika çalışsam ne olur ki?" demeyin; haftada 7 gün 15 dakika, ayda yüzlerce soru demektir. Haydi masaya, akşam turlarımız da burada! 🔥📖\n\n🌐 https://ekysrota.web.app'
   ],
   support: [
-    '🤝 Öğretmen Dayanışmasıyla Büyüyoruz! ({count}/25)\n\nŞu an {count} kişiyiz; 25 aboneye sadece {rem} kişi kaldı! 25 kişi olduğumuz gün ÖDÜLLÜ CANLI EKYS YARIŞMALARINA başlıyoruz. 🔥\n\n📢 Kanalımızı faydalı buluyorsanız aşağıdaki butondan 1–2 meslektaşınıza tek tıkla gönderebilirsiniz.\n🔑 3.235+ soruluk EKYSrota 2027 uygulamamıza kişisel şifreli üyelik ve demo erişim için 👉 @gokhaneker\n\n📲 @ekysrota | 🌐 https://ekysrota.web.app'
+    '🔥 21:00\'de Canlı Test Maratonumuz Başlıyor! ({count}/25)\n\nEKYS 2027 günlük çıkmış sorular, hap bilgiler, infografikler ve 7/24 AI asistan kanalı — 25 kişide ücretsiz Tek Sayfalık 657 DMK PDF hediye! (Sadece {rem} kişi kaldı 🎁)\n\n👇 21:00 • 21:30 • 22:00 canlı turlarından önce 1 meslektaşınıza tek tıkla gönderip gruba katılabilirsiniz:\n🏆 https://t.me/ekysrota_sohbet | 📲 @ekysrota'
   ],
   night: [
-    '🌙 Bugün gerçekten güzel iş çıkardık!\n\nGün boyu çözdüğünüz her soru, okuduğunuz her madde hedefinize atılmış sağlam bir adımdı. Şimdi zihni dinlendirme vakti. Yarın daha zinde devam etmek üzere herkese iyi geceler! ✨😴',
-    '✨ Günü Kapatırken:\n\nBugün elinizden gelenin en iyisini yaptınız. Öğrenme uyurken pekişir; telefonları bırakıp güzelce dinlenin. Yarın sabah yeni enerji ve yeni sorularla görüşmek üzere, iyi geceler değerli hocalarım! 🌙📘'
+    '🌙 Bugün gerçekten güzel iş çıkardık!\n\nGün boyu çözdüğünüz her soru, okuduğunuz her madde 21 Şubat 2027 hedefinize atılmış sağlam bir adımdı. Şimdi zihni dinlendirme vakti. Yarın yeni turlarda görüşmek üzere herkese iyi geceler değerli hocalarım! ✨😴\n\n🎁 Şifresiz 20 Soruluk Deneme: https://ekysrota.web.app',
+    '✨ Günü Kapatırken:\n\nBugün elinizden gelenin en iyisini yaptınız. Öğrenme uyurken pekişir; telefonları bırakıp güzelce dinlenin. Yarın sabah yeni enerji ve yeni sorularla görüşmek üzere, iyi geceler! 🌙📘\n\n🎁 Şifresiz 20 Soruluk Deneme: https://ekysrota.web.app'
   ]
 };
 
@@ -98,11 +98,11 @@ module.exports = async function handler(req, res) {
   if (!token) return res.status(500).json({ ok: false, error: 'Missing TELEGRAM_BOT_TOKEN' });
   if (providedKey !== cronKey) return res.status(401).json({ ok: false, error: 'Unauthorized' });
 
-  // Sert Türkiye Saati (UTC+3) kuralı: sadece 10:00 - 22:05 arası paylaşım
+  // Sert Türkiye Saati (UTC+3) kuralı: sadece 10:00 - 22:35 arası paylaşım
   const nowTrt = new Date(Date.now() + 3 * 3600 * 1000);
   const trtMinutes = nowTrt.getUTCHours() * 60 + nowTrt.getUTCMinutes();
   const force = String((req.query && req.query.force) || '') === '1';
-  if (!force && (trtMinutes < 10 * 60 || trtMinutes > 22 * 60 + 5)) {
+  if (!force && (trtMinutes < 10 * 60 || trtMinutes > 22 * 60 + 35)) {
     return res.status(200).json({
       ok: true,
       skipped: 'quiet_hours',
@@ -160,11 +160,11 @@ module.exports = async function handler(req, res) {
     }
 
     if (type === 'motivation') {
+      const slot = String((req.query && req.query.slot) || 'noon').toLowerCase();
       const subs = await tgCall(token, 'getChatMemberCount', { chat_id: channel });
-      if (subs >= 25) {
+      if (slot !== 'night' && subs >= 25) {
         return res.status(200).json({ ok: true, skipped: 'target_25_reached', subs });
       }
-      const slot = String((req.query && req.query.slot) || 'noon').toLowerCase();
       const variants = MOTIVATIONS[slot] || MOTIVATIONS.noon;
       const dayIdx = Math.floor(Date.now() / 86400000);
       const text = variants[dayIdx % variants.length]
@@ -174,7 +174,7 @@ module.exports = async function handler(req, res) {
         chat_id: channel,
         text,
         disable_web_page_preview: true,
-        ...(slot === 'support' ? { reply_markup: shareButtons() } : {})
+        ...(slot === 'support' ? { reply_markup: shareButtons() } : (slot === 'night' ? { reply_markup: buttons() } : {}))
       });
       return res.status(200).json({ ok: true, type, slot, subs });
     }
