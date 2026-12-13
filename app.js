@@ -4083,9 +4083,14 @@ class EKYSApp {
       }
 
       // 3. Tam Yıl Çıkmış Sınavlar (Örn: ekys_2026, ekys_2025, ekys_2024, ekys_2023)
-      if (filterKey.startsWith('ekys_')) {
+      if (/^ekys_\d{4}$/.test(filterKey)) {
         const year = filterKey.replace('ekys_', '');
-        return tName.includes(year) || tId.includes(year) || (q.testId && q.testId.includes(year)) || (q.id && q.id.includes(year));
+        return q.testId === `ekys${year}_tam`;
+      }
+      if (filterKey.startsWith('ekys_')) {
+        if (q.testId === 'cogr_test_cikmis_secki') return false;
+        const year = filterKey.replace('ekys_', '');
+        return (q.testId && q.testId.includes(year)) || (q.id && q.id.includes(year));
       }
 
       // 4. Genel Alan Filtreleri (Tüm Yıllar Karma Testler)
