@@ -185,6 +185,7 @@ class FirebaseService {
             }
           }
           this.onAuthChange(this.currentUser);
+          this.verifyActiveStudentSession().catch(() => {});
         });
       }
     } catch (err) {
@@ -194,7 +195,30 @@ class FirebaseService {
     // İlk yüklemede oturum durumunu güncelle
     setTimeout(() => {
       this.onAuthChange(this.currentUser);
+      this.verifyActiveStudentSession().catch(() => {});
     }, 100);
+  }
+
+  async verifyActiveStudentSession() {
+    if (!this.db || this.isAdmin() || !this.currentUserDoc || !this.currentUserDoc.username) return true;
+    const key = String(this.currentUserDoc.username).trim().toLowerCase();
+    if (!key) return true;
+    try {
+      const docRef = await this.db.collection('custom_users').doc(key).get();
+      if (docRef.exists) return true;
+      const qSnap = await this.db.collection('custom_users').where('username', '==', key).limit(1).get();
+      if (!qSnap.empty) return true;
+      // Kullanıcı yönetici tarafından silinmiş -> oturumu sonlandır
+      localStorage.removeItem('ekys_active_session_v3');
+      await this.logout();
+      if (window.app && typeof window.app.showToast === 'function') {
+        window.app.showToast('Hesabınızın erişimi yönetici tarafından sonlandırıldı.', 'error');
+      }
+      return false;
+    } catch (e) {
+      // Çevrimdışı / ağ hatasında oturumu düşürme
+      return true;
+    }
   }
 
   // --- CANLI GERÇEK ZAMANLI SENKRONİZASYON (KULLANICI BAZLI İZOLE) ---

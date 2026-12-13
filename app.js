@@ -3968,56 +3968,52 @@ class EKYSApp {
         // 1. Tarih (2024'te Soru 1-6; diğer yıllarda Soru 1-5)
         if (sub === 'tarih') {
           if (q.testId === 'cogr_test_cikmis_secki') return false;
+          if (tId.includes('tarih') && !tId.includes('inkilap')) return true;
           if (year === '2024') return qNum >= 1 && qNum <= 6;
           return qNum >= 1 && qNum <= 5;
         }
         if (sub === 'tarih_all' || sub === 'tarih_tam' || sub === 'tarih_inkilap') {
           if (q.testId === 'cogr_test_cikmis_secki') return false;
-          if (year === '2024') return (qNum >= 1 && qNum <= 6) || (qNum >= 17 && qNum <= 28);
-          return (qNum >= 1 && qNum <= 5) || (qNum >= 17 && qNum <= 28);
+          return tId.includes('tarih') || tId.includes('inkilap');
         }
 
-        // 2. Coğrafya (2024'te Soru 7-10 ve Soru 12; 2022'de Soru 6-12; diğer yıllarda Soru 6-10)
+        // 2. Coğrafya
         if (sub === 'cogr' || sub === 'cografya') {
           if (q.testId === 'cogr_test_cikmis_secki') return false; // Münferit seçki havuzunu engelle
-          if (year === '2024') return (qNum >= 7 && qNum <= 10) || qNum === 12;
-          if (year === '2022') return qNum >= 6 && qNum <= 12;
-          return qNum >= 6 && qNum <= 10;
+          return tId.includes('cogr');
         }
 
-        // 3. Temel Yurttaşlık (2022'de Soru 13-14; 2024'te Soru 11, 13, 14; diğer yıllarda Soru 11-14)
+        // 3. Temel Yurttaşlık
         if (sub === 'yurttaslik') {
           if (q.testId === 'cogr_test_cikmis_secki') return false;
-          if (year === '2022') return qNum === 13 || qNum === 14;
-          if (year === '2024') return qNum === 11 || qNum === 13 || qNum === 14;
-          return qNum >= 11 && qNum <= 14;
+          return tId.includes('yurttaslik');
         }
 
-        // 4. Güncel ve Kültürel Olaylar (Tüm yıllarda Soru 15-16)
+        // 4. Güncel ve Kültürel Olaylar
         if (sub === 'guncel') {
           if (q.testId === 'cogr_test_cikmis_secki') return false;
-          return qNum === 15 || qNum === 16;
+          return tId.includes('guncel');
         }
         const isOfficialYr = (q.testId && q.testId.startsWith('ekys')) || (q.id && q.id.startsWith('ekys'));
-        if (sub === 'inkilap') return isOfficialYr && qNum >= 17 && qNum <= 28;
-        if (sub === 'degerler') return isOfficialYr && qNum >= 29 && qNum <= 32;
-        if (sub === 'egitim') return isOfficialYr && qNum >= 33 && qNum <= 40;
-        if (sub === 'yonetim') return isOfficialYr && qNum >= 41 && qNum <= 64;
+        if (sub === 'inkilap') return isOfficialYr && tId.includes('inkilap');
+        if (sub === 'degerler') return isOfficialYr && tId.includes('degerler');
+        if (sub === 'egitim') return isOfficialYr && ((tId.includes('egitim') && !tId.includes('yonetim')) || tId.includes('etik'));
+        if (sub === 'yonetim') return isOfficialYr && tId.includes('yonetim');
         if (sub === 'egitim_all' || sub === 'egitim_tam' || sub === 'egitim_yonetim') {
-          if (year === '2026') return isOfficialYr && qNum >= 29 && qNum <= 40;
-          return isOfficialYr && qNum >= 29 && qNum <= 64;
+          if (year === '2026') return isOfficialYr && tId.includes('yonetim');
+          return isOfficialYr && (tId.includes('degerler') || tId.includes('etik') || tId.includes('egitim') || tId.includes('yonetim'));
         }
-        if (sub === 'mevzuat_anayasa') return qNum === 65 || qNum === 66 || tId.includes('anayasa') || qText.includes('anayasa') || qText.includes('1982');
-        if (sub === 'mevzuat_657') return qNum === 67 || qNum === 68 || qNum === 80 || tId.includes('657') || qText.includes('657');
-        if (sub === 'mevzuat_1739') return qNum === 69 || qNum === 70 || tId.includes('1739') || qText.includes('1739');
-        if (sub === 'mevzuat_222') return qNum === 71 || qNum === 72 || tId.includes('222') || qText.includes('222');
-        if (sub === 'mevzuat_5018') return qNum === 73 || tId.includes('5018') || qText.includes('5018');
-        if (sub === 'mevzuat_4483') return qNum === 74 || (qNum === 80 && year !== '2023') || tId.includes('4483') || qText.includes('4483');
-        if (sub === 'mevzuat_4688') return qNum === 75 || tId.includes('4688') || qText.includes('4688');
-        if (sub === 'mevzuat_5442') return qNum === 76 || tId.includes('5442') || qText.includes('5442');
-        if (sub === 'mevzuat_3071') return qNum === 77 || tId.includes('3071') || qText.includes('3071');
-        if (sub === 'mevzuat_1cbk') return qNum === 78 || qNum === 79 || (qNum === 80 && year === '2026') || tId.includes('1cbk') || qText.includes('cbk') || qText.includes('kararname');
-        if (sub === 'mevzuat_all' || sub === 'mevzuat_tam') return (qNum >= 65 && qNum <= 80);
+        if (sub === 'mevzuat_anayasa') return isOfficialYr && tId.includes('mevzuat_anayasa');
+        if (sub === 'mevzuat_657') return isOfficialYr && tId.includes('mevzuat_657');
+        if (sub === 'mevzuat_1739') return isOfficialYr && tId.includes('mevzuat_1739');
+        if (sub === 'mevzuat_222') return isOfficialYr && tId.includes('mevzuat_222');
+        if (sub === 'mevzuat_5018') return isOfficialYr && tId.includes('mevzuat_5018');
+        if (sub === 'mevzuat_4483') return isOfficialYr && tId.includes('mevzuat_4483');
+        if (sub === 'mevzuat_4688') return isOfficialYr && tId.includes('mevzuat_4688');
+        if (sub === 'mevzuat_5442') return isOfficialYr && tId.includes('mevzuat_5442');
+        if (sub === 'mevzuat_3071') return isOfficialYr && tId.includes('mevzuat_3071');
+        if (sub === 'mevzuat_1cbk') return isOfficialYr && tId.includes('mevzuat_1cbk');
+        if (sub === 'mevzuat_all' || sub === 'mevzuat_tam') return isOfficialYr && tId.includes('mevzuat');
       }
 
       // 3. Tam Yıl Çıkmış Sınavlar (Örn: ekys_2026, ekys_2025, ekys_2024, ekys_2023)
@@ -4045,21 +4041,17 @@ class EKYSApp {
       }
 
       if (filterKey === 'yurttaslik') {
-        if (isCikmis && qNum >= 11 && qNum <= 14) return true;
         if (tId.includes('yurttaslik') || qText.includes('yurttaşlık') || qText.includes('normlar') || qText.includes('hukuk') || qText.includes('hsk')) return true;
         return false;
       }
 
       if (filterKey === 'guncel') {
-        if (isCikmis && qNum >= 15 && qNum <= 16) return true;
         if (tId.includes('guncel') || qText.includes('unesco') || qText.includes('nobel') || qText.includes('güncel') || qText.includes('gordion') || qText.includes('mevlânâ') || qText.includes('togg')) return true;
         return false;
       }
 
       if (filterKey === 'inkilap') {
         if (tId.includes('cogr') || tName.includes('coğrafya')) return false;
-        const isOfficialInkilap = (q.testId && q.testId.startsWith('ekys')) || (q.id && q.id.startsWith('ekys'));
-        if (isOfficialInkilap && qNum >= 17 && qNum <= 28) return true;
         if (tId.includes('inkilap') || qText.includes('atatürk') || qText.includes('nutuk') || qText.includes('lozan') || qText.includes('amasya') || qText.includes('erzurum') || qText.includes('sivas') || qText.includes('cumhuriyetçilik') || qText.includes('laiklik')) return true;
         return false;
       }
@@ -4067,20 +4059,16 @@ class EKYSApp {
       if (filterKey === 'inkilap_cikmis' || filterKey === 'tarih_cikmis') {
         const isOfficialTarih = (q.testId && q.testId.startsWith('ekys')) || (q.id && q.id.startsWith('ekys'));
         if (!isOfficialTarih) return false;
-        const is2024Tarih = tName.includes('2024') || (q.testId && q.testId.includes('2024'));
-        return (is2024Tarih ? (qNum >= 1 && qNum <= 6) : (qNum >= 1 && qNum <= 5)) || (qNum >= 17 && qNum <= 28);
+        return tId.includes('tarih') || tId.includes('inkilap');
       }
 
       if (filterKey === 'tarih_tum') {
         if (tId.includes('cogr') || tName.includes('coğrafya')) return false;
-        const isOfficialTarih = (q.testId && q.testId.startsWith('ekys')) || (q.id && q.id.startsWith('ekys'));
-        const is2024Tarih = tName.includes('2024') || (q.testId && q.testId.includes('2024'));
-        const isOfficialQ = isOfficialTarih && ((is2024Tarih ? (qNum >= 1 && qNum <= 6) : (qNum >= 1 && qNum <= 5)) || (qNum >= 17 && qNum <= 28));
-        return isOfficialQ || tId.includes('tarih') || tId.includes('inkilap');
+        return tId.includes('tarih') || tId.includes('inkilap');
       }
 
       if (filterKey === 'genel_kultur_tum') {
-        return (isCikmis && qNum >= 6 && qNum <= 16) || tId.includes('cogr') || tId.includes('yurttaslik') || tId.includes('guncel');
+        return tId.includes('cogr') || tId.includes('yurttaslik') || tId.includes('guncel');
       }
 
       const isOfficialEgitim = (q.testId && q.testId.startsWith('ekys')) || (q.id && q.id.startsWith('ekys'));
@@ -4088,78 +4076,74 @@ class EKYSApp {
 
       if (filterKey === 'degerler' || filterKey === 'degerler_egitimi') {
         if (isNonEgitimTest) return false;
-        if (isOfficialEgitim && qNum >= 29 && qNum <= 32) return true;
-        if (tId.includes('degerler')) return true;
-        return false;
+        return tId.includes('degerler');
       }
 
       const is2026 = tName.includes('2026') || tId.includes('2026') || (q.id && q.id.includes('2026'));
 
       if (filterKey === 'egitim_bilimleri' || filterKey === 'egitim') {
         if (isNonEgitimTest) return false;
-        if (isOfficialEgitim && qNum >= 33 && qNum <= 40) return true;
+        if (isOfficialEgitim && ((tId.includes('egitim') && !tId.includes('yonetim')) || tId.includes('etik'))) return true;
         if (tId.includes('egitim_bilimleri') || (q.testId && q.testId.startsWith('egitim'))) return true;
         return false;
       }
 
       if (filterKey === 'egitim_yonetimi' || filterKey === 'yonetim') {
         if (isNonEgitimTest) return false;
-        if (isOfficialEgitim && !is2026 && qNum >= 41 && qNum <= 64) return true;
         if (tId.includes('egitim_yonetimi') || tId.includes('yonetim')) return true;
         return false;
       }
 
       if (filterKey === 'maarif' || filterKey === 'maarif_2026') {
-        return isOfficialEgitim && is2026 && qNum >= 41 && qNum <= 64;
+        return isOfficialEgitim && is2026 && tId.includes('maarif');
       }
 
       if (filterKey === 'egitim_cikmis') {
-        return isOfficialEgitim && ((qNum >= 29 && qNum <= 40) || (!is2026 && qNum >= 41 && qNum <= 64));
+        return isOfficialEgitim && (tId.includes('degerler') || tId.includes('etik') || tId.includes('egitim') || tId.includes('yonetim'));
       }
 
       if (filterKey === 'egitim_tum') {
         if (isNonEgitimTest) return false;
-        return (isOfficialEgitim && ((qNum >= 29 && qNum <= 40) || (!is2026 && qNum >= 41 && qNum <= 64))) || tId.includes('egitim') || tId.includes('yonetim') || tId.includes('degerler');
+        return tId.includes('egitim') || tId.includes('yonetim') || tId.includes('degerler') || tId.includes('etik');
       }
 
       // 5. Kanun Bazlı Karma Filtreler
+      const qTestId = (q.testId || '').toLowerCase();
       if (filterKey === 'mevzuat_anayasa') {
-        return (isCikmis && (qNum === 65 || qNum === 66)) || tId.includes('anayasa') || qText.includes('anayasa') || qText.includes('1982');
+        return tId.includes('anayasa') || qTestId.includes('anayasa');
       }
       if (filterKey === 'mevzuat_657') {
-        return (isCikmis && (qNum === 67 || qNum === 68 || qNum === 80)) || tId.includes('657') || qText.includes('657');
+        return tId.includes('657') || qTestId.includes('657');
       }
       if (filterKey === 'mevzuat_1739') {
-        return (isCikmis && (qNum === 69 || qNum === 70)) || tId.includes('1739') || qText.includes('1739');
+        return tId.includes('1739') || qTestId.includes('1739');
       }
       if (filterKey === 'mevzuat_222') {
-        return (isCikmis && (qNum === 71 || qNum === 72)) || tId.includes('222') || qText.includes('222');
+        return tId.includes('222') || qTestId.includes('222');
       }
       if (filterKey === 'mevzuat_5018') {
-        return (isCikmis && qNum === 73) || tId.includes('5018') || qText.includes('5018');
+        return tId.includes('5018') || qTestId.includes('5018');
       }
       if (filterKey === 'mevzuat_4483') {
-        return (isCikmis && (qNum === 74 || qNum === 80)) || tId.includes('4483') || qText.includes('4483');
+        return tId.includes('4483') || qTestId.includes('4483');
       }
       if (filterKey === 'mevzuat_4688') {
-        return (isCikmis && qNum === 75) || tId.includes('4688') || qText.includes('4688');
+        return tId.includes('4688') || qTestId.includes('4688');
       }
       if (filterKey === 'mevzuat_5442') {
-        return (isCikmis && qNum === 76) || tId.includes('5442') || qText.includes('5442');
+        return tId.includes('5442') || qTestId.includes('5442');
       }
       if (filterKey === 'mevzuat_3071') {
-        return (isCikmis && qNum === 77) || tId.includes('3071') || qText.includes('3071');
+        return tId.includes('3071') || qTestId.includes('3071');
       }
       if (filterKey === 'mevzuat_1cbk') {
-        return (isCikmis && (qNum === 78 || qNum === 79 || qNum === 80)) || tId.includes('1cbk') || qText.includes('kararname') || qText.includes('cbk');
+        return tId.includes('1cbk') || qTestId.includes('1cbk');
       }
       if (filterKey === 'mevzuat' || filterKey === 'mevzuat_tum') {
-        if (isCikmis && qNum >= 65 && qNum <= 80) return true;
-        if (tId.includes('mevzuat') || qText.includes('kanun') || qText.includes('mevzuat') || qText.includes('yönetmelik')) return true;
-        return false;
+        return tId.includes('mevzuat') || tId.includes('anayasa') || qTestId.includes('mevzuat') || qTestId.includes('anayasa');
       }
       if (filterKey === 'inkilap_tum') {
-        return (isCikmis && qNum >= 17 && qNum <= 28) || tId.includes('inkilap');
+        return tId.includes('inkilap');
       }
 
       return q.testId === filterKey || q.topicId === filterKey;
