@@ -2326,10 +2326,10 @@ class EKYSApp {
             id: 'mevzuat_5018',
             name: '5018 Sayılı Kamu Mali Yönetimi Kanunu',
             icon: '💰',
-            desc: 'Bütçe İlkeleri, Harcama Yetkilisi, Gerçekleştirme Görevlisi ve İç Kontrol.',
+            desc: 'Kamu Bütçesi, I–IV Cetveller, Harcama Yetkilisi, İç Kontrol ve Sayıştay Denetimi (6 Mini Test • 82 Soru + Çıkmış).',
             filterKey: 'mevzuat_5018',
             targetSubtopic: 'mevzuat-5018-subtopics',
-            badge: 'Çıkmış Sorular'
+            badge: '6 Mini Test + Çıkmış'
           },
           {
             id: 'mevzuat_4483',
@@ -2897,8 +2897,56 @@ class EKYSApp {
       'mevzuat-5018-subtopics': {
         parentKey: 'mevzuat',
         title: '💰 5018 Sayılı Kamu Mali Yönetimi Kanunu Testleri',
-        desc: '5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu ile ilgili çıkmış sınav soruları:',
+        desc: '5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu 2027 güncel konu testleri (6 Mini Test • 82 Soru) ve çıkmış sınav soruları:',
         items: [
+          {
+            id: 'mevzuat_5018_t1',
+            name: '💰 5018 Sayılı Kanun Test 1: Kapsam, Temel İlkeler & Sorumluluk',
+            icon: '📘',
+            desc: 'Amaç, kapsam, temel kavramlar, mali saydamlık ve hesap verme sorumluluğu (14 Soru).',
+            filterKey: 'mevzuat_5018_t1',
+            badge: '2027 Yeni • 14 Soru'
+          },
+          {
+            id: 'mevzuat_5018_t2',
+            name: '💰 5018 Sayılı Kanun Test 2: I–IV Sayılı Cetveller & Bütçe Türleri',
+            icon: '📊',
+            desc: 'Genel, özel, DDK ve sosyal güvenlik bütçeleri ile cetvel kapsamları (14 Soru).',
+            filterKey: 'mevzuat_5018_t2',
+            badge: '2027 Yeni • 14 Soru'
+          },
+          {
+            id: 'mevzuat_5018_t3',
+            name: '💰 5018 Sayılı Kanun Test 3: Bütçe Süreci, Ödenek & Yüklenme',
+            icon: '📅',
+            desc: 'OVP, bütçe hazırlama/görüşme takvimi, ödenek aktarma, yedek/örtülü ödenek ve yüklenme (14 Soru).',
+            filterKey: 'mevzuat_5018_t3',
+            badge: '2027 Yeni • 14 Soru'
+          },
+          {
+            id: 'mevzuat_5018_t4',
+            name: '💰 5018 Sayılı Kanun Test 4: Harcama Yetkilisi, Gerçekleştirme & Muhasebe',
+            icon: '👥',
+            desc: 'Üst yönetici, harcama talimatı, gerçekleştirme görevlisi, muhasebe yetkilisi ve DMSK (14 Soru).',
+            filterKey: 'mevzuat_5018_t4',
+            badge: '2027 Yeni • 14 Soru'
+          },
+          {
+            id: 'mevzuat_5018_t5',
+            name: '💰 5018 Sayılı Kanun Test 5: Faaliyet Raporları, Kesin Hesap & İstatistik',
+            icon: '📑',
+            desc: 'Birim/idare faaliyet raporları, kesin hesap kanunu, genel uygunluk bildirimi ve malî istatistikler (13 Soru).',
+            filterKey: 'mevzuat_5018_t5',
+            badge: '2027 Yeni • 13 Soru'
+          },
+          {
+            id: 'mevzuat_5018_t6',
+            name: '💰 5018 Sayılı Kanun Test 6: İç Kontrol, İç Denetim, Sayıştay & Kamu Zararı',
+            icon: '🔍',
+            desc: 'Ön malî kontrol, iç denetim, İDKK, Sayıştay dış denetimi, kamu zararı ve zamanaşımı (13 Soru).',
+            filterKey: 'mevzuat_5018_t6',
+            badge: '2027 Yeni • 13 Soru'
+          },
           {
             id: 'ekys_2026_mevzuat_5018',
             name: '2026 EKYS 5018 Çıkmış Soruları',

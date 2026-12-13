@@ -88,6 +88,7 @@ const INFOGRAPHIC_CAPTIONS = {
   '04_anayasa_yargi_ozet.png': '🏛️ <b>1982 Anayasası — Yargı Organları Özet Tablosu</b>',
   '05_anayasa_idare_ozet.png': '📜 <b>1982 Anayasası — İdare & Temel İlkeler Özeti</b>',
   '06_yonetim_kuramlari_ozet.png': '🧠 <b>Eğitim Yönetimi Kuramları — Tek Bakışta Karşılaştırma</b>',
+  '07_5018_cetveller_ozet.png': '💰 <b>5018 Sayılı Kanun — I–IV Sayılı Cetveller, Bütçe &amp; Mali Aktörler Özeti</b>',
 };
 
 module.exports = async function handler(req, res) {
