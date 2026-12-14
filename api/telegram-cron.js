@@ -44,7 +44,7 @@ function shareButtons() {
     inline_keyboard: [
       [{ text: '📤 Meslektaşına Gönder (Tek Tık)', url: shareUrl }],
       [
-        { text: '🔑 Uygulama Üyeliği İste', url: 'https://t.me/gokhaneker' },
+        { text: '🔑 Uygulama Üyeliği İste', url: 'https://t.me/ekysrotadestek' },
         { text: '🌐 EKYSrota Web', url: 'https://ekysrota.web.app' }
       ]
     ]
@@ -281,7 +281,7 @@ module.exports = async function handler(req, res) {
     await tgCall(token, 'sendMessage', {
       chat_id: group,
       text: isPromoSlot
-        ? '📚 3.350+ soruluk EKYSrota 2027 uygulamamıza kişisel şifreli üyelik/demo için @gokhaneker hesabına yazabilirsiniz.\n🤝 Faydalı bulduysanız aşağıdaki butondan 1 meslektaşınıza göndererek büyümemize destek olabilirsiniz 👇'
+        ? '📚 3.350+ soruluk EKYSrota 2027 uygulamamıza kişisel şifreli üyelik/demo için @ekysrotadestek hesabına yazabilirsiniz.\n🤝 Faydalı bulduysanız aşağıdaki butondan 1 meslektaşınıza göndererek büyümemize destek olabilirsiniz 👇'
         : '📚 Tüm soruların 4 parçalı çözümleri ve 3.350+ soruluk soru bankası aşağıda; ayrıca bottan istediğiniz an tek tıkla ekstra soru ve hap bilgi alabilirsiniz 👇',
       reply_markup: isPromoSlot ? shareButtons() : buttons()
     });

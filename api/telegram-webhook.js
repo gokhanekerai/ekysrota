@@ -185,7 +185,7 @@ module.exports = async function handler(req, res) {
         if (String(chatId) !== adminChatId) {
           await tgCall(token, 'sendMessage', {
             chat_id: chatId,
-            text: '🔑 EKYSrota Pro üyelik ve aktivasyon kodu almak için yöneticimize yazabilirsiniz: @gokhaneker'
+            text: '🔑 EKYSrota Pro üyelik ve aktivasyon kodu almak için yöneticimize yazabilirsiniz: @ekysrotadestek'
           });
           return res.status(200).json({ ok: true });
         }
