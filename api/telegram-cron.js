@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { savePollMeta, buildLeaderboardMessage, todayTrtKey } = require('./_tg-leaderboard');
 
 let POOL = null;
 function getPool() {
@@ -161,6 +162,22 @@ module.exports = async function handler(req, res) {
       return res.status(200).json({ ok: true, type, file: chosenFile });
     }
 
+    if (type === 'leaderboard') {
+      const group = '@ekysrota_sohbet';
+      const lbMsg = await buildLeaderboardMessage(todayTrtKey(), 'GÜNÜN CANLI TEST LİDERLİK TABLOSU');
+      if (!lbMsg) {
+        return res.status(200).json({ ok: true, type, skipped: 'no_answers_today' });
+      }
+      await tgCall(token, 'sendMessage', {
+        chat_id: group,
+        text: lbMsg,
+        parse_mode: 'HTML',
+        disable_web_page_preview: true,
+        reply_markup: buttons()
+      });
+      return res.status(200).json({ ok: true, type, sent: true });
+    }
+
     if (type === 'motivation') {
       const slot = String((req.query && req.query.slot) || 'noon').toLowerCase();
       const subs = await tgCall(token, 'getChatMemberCount', { chat_id: channel });
@@ -178,7 +195,26 @@ module.exports = async function handler(req, res) {
         disable_web_page_preview: true,
         ...(slot === 'support' ? { reply_markup: shareButtons() } : (slot === 'night' ? { reply_markup: buttons() } : {}))
       });
-      return res.status(200).json({ ok: true, type, slot, subs });
+      // 22:25 kapanışında (night) gruptaki günün liderlik tablosunu da otomatik açıkla
+      let leaderboardSent = false;
+      if (slot === 'night') {
+        try {
+          const lbMsg = await buildLeaderboardMessage(todayTrtKey(), 'GÜNÜN CANLI TEST LİDERLİK TABLOSU');
+          if (lbMsg) {
+            await tgCall(token, 'sendMessage', {
+              chat_id: '@ekysrota_sohbet',
+              text: lbMsg,
+              parse_mode: 'HTML',
+              disable_web_page_preview: true,
+              reply_markup: buttons()
+            });
+            leaderboardSent = true;
+          }
+        } catch (lbErr) {
+          console.error('Night leaderboard error:', lbErr);
+        }
+      }
+      return res.status(200).json({ ok: true, type, slot, subs, leaderboardSent });
     }
 
     const pool = getPool();
@@ -221,12 +257,13 @@ module.exports = async function handler(req, res) {
       chat_id: group,
       text: `🎯 ${qTitle} (${chosen.length} Soru)\n💡 Cevabı seçince kısa açıklamayı anında görebilirsiniz.`
     });
+    const dateKey = todayTrtKey();
     for (let i = 0; i < chosen.length; i++) {
       const item = chosen[i];
       const prefix = `${i + 1}/${chosen.length}) `;
       const qText = (prefix + item.q).length <= 300 ? prefix + item.q : item.q;
       await sleep(300);
-      await tgCall(token, 'sendPoll', {
+      const pollMsg = await tgCall(token, 'sendPoll', {
         chat_id: group,
         question: qText,
         options: item.o.map((t) => ({ text: t })),
@@ -235,6 +272,9 @@ module.exports = async function handler(req, res) {
         correct_option_id: item.a,
         explanation: item.e
       });
+      if (pollMsg && pollMsg.poll && pollMsg.poll.id) {
+        await savePollMeta(pollMsg.poll.id, item.a, dateKey).catch((e) => console.error('savePollMeta err:', e));
+      }
     }
     await sleep(300);
     const isPromoSlot = topic === 'mevzuat' || topic === 'egitim';

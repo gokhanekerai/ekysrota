@@ -18,6 +18,14 @@ service cloud.firestore {
       allow create: if true;
       allow read, update, delete: if false;
     }
+    match /tg_polls/{pollId} {
+      allow get, create, update: if true;
+      allow list, delete: if false;
+    }
+    match /tg_scores/{scoreId} {
+      allow get, list, create, update: if true;
+      allow delete: if false;
+    }
     match /{document=**} {
       allow read, write: if false;
     }

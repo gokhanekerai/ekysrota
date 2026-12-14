@@ -1,6 +1,7 @@
 const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
+const { recordPollAnswer, buildLeaderboardMessage, todayTrtKey } = require('./_tg-leaderboard');
 
 function makeProCode(token, rawId) {
   const norm = String(rawId || '').trim().toLowerCase();
@@ -118,6 +119,12 @@ module.exports = async function handler(req, res) {
   try {
     const update = req.body || {};
 
+    // Canlı test anket yanıtlarını (poll_answer) otomatik puanla ve Firestore'a kaydet
+    if (update.poll_answer) {
+      await recordPollAnswer(update.poll_answer).catch((e) => console.error('poll_answer err:', e));
+      return res.status(200).json({ ok: true });
+    }
+
     if (update.callback_query) {
       const cq = update.callback_query;
       const chatId = cq.message && cq.message.chat && cq.message.chat.id;
@@ -216,6 +223,16 @@ module.exports = async function handler(req, res) {
         await sendHap(token, chatId);
         return res.status(200).json({ ok: true });
       }
+      if (/^\/siralama(@\w+)?$/i.test(text)) {
+        const lbMsg = await buildLeaderboardMessage(todayTrtKey(), 'ANLIK CANLI TEST SIRALAMASI');
+        await tgCall(token, 'sendMessage', {
+          chat_id: chatId,
+          text: lbMsg || '📊 Bugün henüz canlı test puanı kaydedilmedi. 20:30 / 21:00 / 21:30 / 22:00 turlarında sorular cevaplandıkça sıralama burada güncellenir!',
+          parse_mode: 'HTML',
+          disable_web_page_preview: true
+        });
+        return res.status(200).json({ ok: true });
+      }
 
       const isGreeting = /^(\/start|\/menu|merhaba|selam|slm|mrb|hey|iyi akşamlar|günaydın)/i.test(text);
       if (isGreeting) {
@@ -257,6 +274,16 @@ module.exports = async function handler(req, res) {
         reply_markup: menuKeyboard(),
       });
     } else if (chatType === 'group' || chatType === 'supergroup') {
+      if (/^\/siralama(@ekysrota_yayin_bot)?$/i.test(text)) {
+        const lbMsg = await buildLeaderboardMessage(todayTrtKey(), 'ANLIK CANLI TEST SIRALAMASI');
+        await tgCall(token, 'sendMessage', {
+          chat_id: chatId,
+          text: lbMsg || '📊 Bu turdan itibaren cevaplanan tüm sorular otomatik puanlanacak! İlk sonuçlar birazdan burada olacak 🏆',
+          parse_mode: 'HTML',
+          disable_web_page_preview: true
+        });
+        return res.status(200).json({ ok: true });
+      }
       const mentioned = /@ekysrota_yayin_bot\b/i.test(text);
       const replyToBot = msg.reply_to_message && msg.reply_to_message.from && msg.reply_to_message.from.is_bot;
       if (mentioned || replyToBot) {
