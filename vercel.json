@@ -1,10 +1,12 @@
 {
   "functions": {
     "api/telegram-webhook.js": {
-      "includeFiles": "api/quiz-hap-pool.json"
+      "includeFiles": "api/quiz-hap-pool.json",
+      "maxDuration": 60
     },
     "api/telegram-cron.js": {
-      "includeFiles": "{api/quiz-hap-pool.json,api/reels/**,.github/infographics/**}"
+      "includeFiles": "{api/quiz-hap-pool.json,api/reels/**,.github/infographics/**}",
+      "maxDuration": 60
     }
   }
 }

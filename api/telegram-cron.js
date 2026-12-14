@@ -330,12 +330,13 @@ module.exports = async function handler(req, res) {
       text: `🎯 ${qTitle}\n💡 Cevabı seçince kısa açıklamayı anında görebilirsiniz. (40 soruluk liderlik tablosu 22:25'te!)`
     });
     const dateKey = todayTrtKey();
-    const delayMs = chosen.length >= 8 ? 750 : 300;
+    const delayMs = chosen.length >= 8 ? 350 : 250;
+    const metaPromises = [];
     for (let i = 0; i < chosen.length; i++) {
       const item = chosen[i];
       const prefix = `${i + 1}/${chosen.length}) `;
       const qText = (prefix + item.q).length <= 300 ? prefix + item.q : item.q;
-      await sleep(delayMs);
+      if (i > 0) await sleep(delayMs);
       const pollMsg = await tgCall(token, 'sendPoll', {
         chat_id: group,
         question: qText,
@@ -346,8 +347,11 @@ module.exports = async function handler(req, res) {
         explanation: item.e
       });
       if (pollMsg && pollMsg.poll && pollMsg.poll.id) {
-        await savePollMeta(pollMsg.poll.id, item.a, dateKey).catch((e) => console.error('savePollMeta err:', e));
+        metaPromises.push(savePollMeta(pollMsg.poll.id, item.a, dateKey).catch((e) => console.error('savePollMeta err:', e)));
       }
+    }
+    if (metaPromises.length) {
+      await Promise.allSettled(metaPromises);
     }
     await sleep(300);
     const isPromoSlot = topic === 'mevzuat' || topic === 'egitim';
