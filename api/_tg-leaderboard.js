@@ -96,13 +96,32 @@ async function recordPollAnswer(pollAnswer) {
   return { dateKey, userId, name: fullName, correct, total, isCorrect };
 }
 
-async function fetchLeaderboardRows(dateKey = todayTrtKey()) {
-  const url = `${FS_BASE}/tg_scores?pageSize=200`;
+async function countPollsForDate(dateKey = todayTrtKey()) {
+  const url = `${FS_BASE}/tg_polls?pageSize=200`;
   const res = await fetch(url);
-  if (!res.ok) return [];
+  if (!res.ok) return 0;
   const data = await res.json();
   const docs = Array.isArray(data.documents) ? data.documents : [];
+  let count = 0;
+  for (const d of docs) {
+    const f = d.fields || {};
+    if (f.dateKey && f.dateKey.stringValue === dateKey) {
+      count += 1;
+    }
+  }
+  return count;
+}
+
+async function fetchLeaderboardRows(dateKey = todayTrtKey()) {
+  const [scoresRes, askedCountRaw] = await Promise.all([
+    fetch(`${FS_BASE}/tg_scores?pageSize=200`),
+    countPollsForDate(dateKey)
+  ]);
+  if (!scoresRes.ok) return { rows: [], totalAsked: askedCountRaw || 0 };
+  const data = await scoresRes.json();
+  const docs = Array.isArray(data.documents) ? data.documents : [];
   const rows = [];
+  let maxAnswered = 0;
   for (const d of docs) {
     const f = d.fields || {};
     const dk = f.dateKey && f.dateKey.stringValue;
@@ -111,27 +130,32 @@ async function fetchLeaderboardRows(dateKey = todayTrtKey()) {
     const total = parseInt((f.total && f.total.integerValue) || '0', 10);
     const name = (f.name && f.name.stringValue) || 'Aday';
     if (total > 0) {
-      rows.push({ name, correct, total, pct: Math.round((correct / total) * 100) });
+      if (total > maxAnswered) maxAnswered = total;
+      rows.push({ name, correct, total });
     }
   }
-  rows.sort((a, b) => (b.correct - a.correct) || (b.pct - a.pct) || (b.total - a.total));
-  return rows;
+  const totalAsked = Math.max(askedCountRaw || 0, maxAnswered, 1);
+  rows.forEach((r) => {
+    r.pct = Math.round((r.correct / totalAsked) * 100);
+  });
+  rows.sort((a, b) => (b.correct - a.correct) || (b.total - a.total));
+  return { rows, totalAsked };
 }
 
 async function buildLeaderboardMessage(dateKey = todayTrtKey(), title = 'GÜNÜN CANLI TEST LİDERLİK TABLOSU') {
-  const rows = await fetchLeaderboardRows(dateKey);
+  const { rows, totalAsked } = await fetchLeaderboardRows(dateKey);
   if (!rows.length) return null;
 
   const medals = ['🥇', '🥈', '🥉'];
   const lines = [
     `🏆 <b>${escapeHtml(title)}</b>`,
-    `📅 <i>${dateKey.split('-').reverse().join('.')} — Katılımcı: ${rows.length} öğretmen</i>\n`
+    `📅 <i>${dateKey.split('-').reverse().join('.')} • Toplam ${totalAsked} soru • ${rows.length} katılımcı</i>\n`
   ];
   rows.slice(0, 10).forEach((r, idx) => {
     const badge = medals[idx] || `${idx + 1}.`;
-    lines.push(`${badge} <b>${escapeHtml(r.name)}</b> — <b>${r.correct}/${r.total}</b> doğru (%${r.pct})`);
+    lines.push(`${badge} <b>${escapeHtml(r.name)}</b> — <b>${r.correct}/${totalAsked}</b> doğru (%${r.pct})`);
   });
-  lines.push('\n👏 Katılan tüm hocalarımızı tebrik ederiz! Yarın 20:30\'da yeni turlarda görüşmek üzere 🚀');
+  lines.push('\n👏 Katılan tüm hocalarımızı tebrik ederiz! Yeni turlarda görüşmek üzere 🚀');
   lines.push('🎁 Şifresiz 20 Soruluk Deneme: https://ekysrota.web.app');
   return lines.join('\n');
 }
