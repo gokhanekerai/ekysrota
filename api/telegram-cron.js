@@ -116,13 +116,14 @@ module.exports = async function handler(req, res) {
   const channel = '@ekysrota';
   const type = String((req.query && req.query.type) || 'quiz').toLowerCase();
   const topic = String((req.query && req.query.topic) || 'all').toLowerCase();
-  const maxCount = type === 'hap' ? 5 : 5;
-  const count = Math.min(maxCount, Math.max(1, parseInt((req.query && req.query.count) || (type === 'hap' ? '3' : '5'), 10)));
+  const roundNum = parseInt((req.query && req.query.round) || '0', 10);
+  const maxCount = type === 'hap' ? 5 : 16;
+  const count = Math.min(maxCount, Math.max(1, parseInt((req.query && req.query.count) || (type === 'hap' ? '3' : (roundNum ? '10' : '5')), 10)));
 
   try {
     if (type === 'infographic') {
       const infoDir = path.join(process.cwd(), '.github', 'infographics');
-      const files = fs.readdirSync(infoDir).filter((f) => f.endsWith('.png')).sort();
+      const files = fs.readdirSync(infoDir).filter((f) => f.endsWith('.png') && /^\d{2}_/.test(f)).sort();
       if (!files.length) return res.status(404).json({ ok: false, error: 'No infographic PNGs found' });
       const dayIdx = Math.floor(Date.now() / 86400000);
       const chosenFile = files[dayIdx % files.length];
@@ -181,8 +182,47 @@ module.exports = async function handler(req, res) {
     if (type === 'motivation') {
       const slot = String((req.query && req.query.slot) || 'noon').toLowerCase();
       const subs = await tgCall(token, 'getChatMemberCount', { chat_id: channel });
-      if (slot === 'support' && subs >= 50) {
-        return res.status(200).json({ ok: true, skipped: 'target_50_reached', subs });
+      if (slot === 'support') {
+        const posterPath = path.join(process.cwd(), '.github', 'infographics', 'aksam_40_soru_deneme.png');
+        const rem = Math.max(0, 50 - subs);
+        const targetLine = rem > 0
+          ? `\n🎁 <b>50 Abone Hedefi ({count}/50 — {rem} kişi kaldı):</b> 5018 Sayılı Kanun Özet PDF hediye!`
+          : '';
+        const caption = (
+          '🎯 <b>HER AKŞAM 20:30\'DA GERÇEK EKYS 2027 ORANLI 40 SORULUK CANLI DENEME!</b> 🔥\n\n' +
+          'Rastgele veya tek kanuna sıkışmış testler değil; <b>2027 MEB EKYS müfredat oranlarına %100 birebir sadık</b> 4 tur × 10 soru = <b>40 soruluk tam deneme temposu</b>:\n' +
+          '• 🌍 Genel Kültür: <b>8 soru (%20)</b> (Tarih, Coğrafya, Yurttaşlık)\n' +
+          '• 🇹🇷 İnkılap Tarihi: <b>6 soru (%15)</b>\n' +
+          '• 🌟 Maarif Modeli: <b>12 soru (%30)</b>\n' +
+          '• 📚 Eğitim Bilimleri: <b>6 soru (%15)</b>\n' +
+          '• ⚖️ Mevzuat: <b>8 soru (%20)</b> (Anayasa, 657, 5018, 4688, ÖMK...)\n\n' +
+          '⏱️ <b>Turlar:</b> 20:30 • 21:00 • 21:30 • 22:00 | 🏆 <b>22:25:</b> 40 soru liderlik tablosu!' +
+          targetLine.replace(/\{count\}/g, String(subs)).replace(/\{rem\}/g, String(rem))
+        );
+        const shareUrl = 'https://t.me/share/url?url=' +
+          encodeURIComponent('https://t.me/ekysrota_sohbet') +
+          '&text=' +
+          encodeURIComponent('Her akşam 20:30\'da %100 2027 EKYS müfredat oranlı 40 soruluk canlı deneme ve otomatik liderlik tablosu! Katıl:');
+        const kb = {
+          inline_keyboard: [
+            [{ text: '🏆 Canlı Test Grubuna Katıl (20:30 Başlıyor!)', url: 'https://t.me/ekysrota_sohbet' }],
+            [{ text: '📤 Meslektaşına Gönder (Tek Tık)', url: shareUrl }],
+            [{ text: '🎁 20 Soru Ücretsiz Deneme', url: 'https://ekysrota.web.app' }]
+          ]
+        };
+        if (fs.existsSync(posterPath)) {
+          const buf = fs.readFileSync(posterPath);
+          const form = new FormData();
+          form.append('chat_id', channel);
+          form.append('photo', new Blob([buf], { type: 'image/png' }), 'aksam_40_soru_deneme.png');
+          form.append('caption', caption);
+          form.append('parse_mode', 'HTML');
+          form.append('reply_markup', JSON.stringify(kb));
+          const tgRes = await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, { method: 'POST', body: form });
+          const tgData = await tgRes.json();
+          if (!tgData.ok) throw new Error(`TG sendPhoto support failed: ${JSON.stringify(tgData)}`);
+          return res.status(200).json({ ok: true, type, slot, subs, photo: true });
+        }
       }
       const variants = MOTIVATIONS[slot] || MOTIVATIONS.noon;
       const dayIdx = Math.floor(Date.now() / 86400000);
@@ -242,27 +282,60 @@ module.exports = async function handler(req, res) {
 
     // Default: quiz -> doğrudan @ekysrota_sohbet canlı test grubuna (is_anonymous: false, isimli!) + kanala "Grupta Cevapla" duyurusu
     const group = '@ekysrota_sohbet';
-    const filtered = topic === 'all' ? pool.quizzes : pool.quizzes.filter((q) => q.t && q.t.includes(topic));
-    const chosen = sampleUnique(filtered.length ? filtered : pool.quizzes, count);
-    const qTitles = {
-      mevzuat: 'Mevzuat: Tüm Kanunlar',
-      egitim: 'Eğitim Bilimleri & Maarif Modeli',
-      gk: 'Genel Kültür: Tarih & Coğrafya',
-      cikmis: 'Çıkmış EKYS Soruları (2019-2026)',
-      all: 'Günün Karma EKYS 2027 Quiz Turu'
+    const ROUND_PLANS = {
+      1: {
+        title: '1. Tur (10 Soru): Genel Kültür (8) + İnkılap Tarihi (2)',
+        mix: [['gk_tarih', 3], ['gk_cografya', 3], ['gk_yurttaslik', 2], ['inkilap', 2]]
+      },
+      2: {
+        title: '2. Tur (10 Soru): İnkılap Tarihi (4) + Maarif Modeli (6)',
+        mix: [['inkilap', 4], ['maarif', 6]]
+      },
+      3: {
+        title: '3. Tur (10 Soru): Maarif Modeli (6) + Eğitim Bilimleri (4)',
+        mix: [['maarif', 6], ['egitim_only', 4]]
+      },
+      4: {
+        title: '4. Tur Final (10 Soru): Eğitim Bilimleri (2) + Mevzuat (8)',
+        mix: [['egitim_only', 2], ['mevzuat', 8]]
+      }
     };
-    const qTitle = qTitles[topic] || qTitles.all;
+
+    let chosen = [];
+    let qTitle = '';
+    if (roundNum >= 1 && roundNum <= 4 && ROUND_PLANS[roundNum]) {
+      const plan = ROUND_PLANS[roundNum];
+      qTitle = plan.title;
+      const usedSet = new Set();
+      for (const [tag, n] of plan.mix) {
+        const sub = pool.quizzes.filter((q) => q.t && q.t.includes(tag) && !usedSet.has(q.q));
+        const picked = sampleUnique(sub.length ? sub : pool.quizzes, n);
+        picked.forEach((p) => { usedSet.add(p.q); chosen.push(p); });
+      }
+    } else {
+      const filtered = topic === 'all' ? pool.quizzes : pool.quizzes.filter((q) => q.t && q.t.includes(topic));
+      chosen = sampleUnique(filtered.length ? filtered : pool.quizzes, count);
+      const qTitles = {
+        mevzuat: 'Mevzuat: Tüm Kanunlar',
+        egitim: 'Eğitim Bilimleri & Maarif Modeli',
+        gk: 'Genel Kültür: Tarih & Coğrafya',
+        cikmis: 'Çıkmış EKYS Soruları (2019-2026)',
+        all: 'Günün Karma EKYS 2027 Quiz Turu'
+      };
+      qTitle = qTitles[topic] || qTitles.all;
+    }
 
     await tgCall(token, 'sendMessage', {
       chat_id: group,
-      text: `🎯 ${qTitle} (${chosen.length} Soru)\n💡 Cevabı seçince kısa açıklamayı anında görebilirsiniz.`
+      text: `🎯 ${qTitle}\n💡 Cevabı seçince kısa açıklamayı anında görebilirsiniz. (40 soruluk liderlik tablosu 22:25'te!)`
     });
     const dateKey = todayTrtKey();
+    const delayMs = chosen.length >= 8 ? 750 : 300;
     for (let i = 0; i < chosen.length; i++) {
       const item = chosen[i];
       const prefix = `${i + 1}/${chosen.length}) `;
       const qText = (prefix + item.q).length <= 300 ? prefix + item.q : item.q;
-      await sleep(300);
+      await sleep(delayMs);
       const pollMsg = await tgCall(token, 'sendPoll', {
         chat_id: group,
         question: qText,
