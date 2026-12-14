@@ -8701,7 +8701,7 @@ class EKYSApp {
         }
         this.closeProModal();
         this.updateProUI();
-        this.showToast('🎉 Tebrikler! EKYSrota 2027 Pro tüm 3.235+ soruyla açıldı!', 'success');
+        this.showToast('🎉 Tebrikler! EKYSrota 2027 Pro tüm 3.350+ soruyla açıldı!', 'success');
       } else {
         this.showToast((data && data.error) || 'Aktivasyon kodu geçersiz. Lütfen kontrol ediniz.', 'error');
       }
@@ -8725,6 +8725,92 @@ class EKYSApp {
     }
   }
 
+  initContentProtection() {
+    const isAdminSession = () => {
+      const doc = window.firebaseService && window.firebaseService.currentUserDoc;
+      return Boolean(doc && doc.role === 'admin');
+    };
+
+    if (!document.getElementById('ekys-protect-style')) {
+      const st = document.createElement('style');
+      st.id = 'ekys-protect-style';
+      st.textContent = [
+        'body.ekys-protected #view-quiz-active .quiz-card,',
+        'body.ekys-protected #view-quiz-active .quiz-question-text,',
+        'body.ekys-protected #view-quiz-active .options-list,',
+        'body.ekys-protected #view-quiz-active #quiz-explanation-box,',
+        'body.ekys-protected #view-quiz-result .review-card {',
+        '  -webkit-user-select: none !important;',
+        '  -moz-user-select: none !important;',
+        '  user-select: none !important;',
+        '  -webkit-touch-callout: none !important;',
+        '}',
+        '#view-quiz-active .quiz-card { position: relative; overflow: hidden; }',
+        '#view-quiz-active .quiz-card > * { position: relative; z-index: 1; }',
+        '.ekys-wm-layer {',
+        '  position: absolute !important; inset: 0; pointer-events: none; z-index: 0 !important;',
+        '  background-repeat: repeat; opacity: 0.065;',
+        '}'
+      ].join('\n');
+      document.head.appendChild(st);
+    }
+
+    const applyWatermarkAndLock = () => {
+      const admin = isAdminSession();
+      document.body.classList.toggle('ekys-protected', !admin);
+      const card = document.querySelector('#view-quiz-active .quiz-card');
+      if (!card) return;
+      let wm = card.querySelector('.ekys-wm-layer');
+      if (!wm) {
+        wm = document.createElement('div');
+        wm.className = 'ekys-wm-layer';
+        card.insertBefore(wm, card.firstChild);
+      }
+      if (admin) {
+        wm.style.display = 'none';
+        return;
+      }
+      wm.style.display = 'block';
+      const doc = window.firebaseService && window.firebaseService.currentUserDoc;
+      const who = (doc && !doc.isDemoGuest && (doc.displayName || doc.username)) ? String(doc.displayName || doc.username).slice(0, 22) : '@ekysrota';
+      const safeWho = who.replace(/[<>&"']/g, '');
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="320" height="170"><g transform="rotate(-22 160 85)" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-weight="700"><text x="14" y="74" font-size="14">EKYSrota 2027 • ekysrota.web.app</text><text x="46" y="100" font-size="12">${safeWho}</text></g></svg>`;
+      wm.style.backgroundImage = `url("data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}")`;
+    };
+
+    applyWatermarkAndLock();
+    setInterval(applyWatermarkAndLock, 4000);
+
+    const isInProtectedArea = (target) => {
+      if (!target || !target.closest) return false;
+      if (target.closest('input, textarea, [contenteditable="true"]')) return false;
+      return Boolean(target.closest('#view-quiz-active .quiz-card, #view-quiz-result'));
+    };
+
+    document.addEventListener('contextmenu', (e) => {
+      if (!isAdminSession() && isInProtectedArea(e.target)) {
+        e.preventDefault();
+      }
+    });
+
+    document.addEventListener('copy', (e) => {
+      if (!isAdminSession() && isInProtectedArea(e.target)) {
+        e.preventDefault();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (isAdminSession()) return;
+      const quizOpen = document.getElementById('view-quiz-active')?.classList.contains('active');
+      if (!quizOpen) return;
+      if (e.target && e.target.closest && e.target.closest('input, textarea')) return;
+      const k = (e.key || '').toLowerCase();
+      if ((e.ctrlKey || e.metaKey) && (k === 'c' || k === 'x' || k === 'u' || k === 's' || k === 'p')) {
+        e.preventDefault();
+      }
+    });
+  }
+
   showToast(msg, type = 'info') {
     const container = document.getElementById('toast-container');
     if (!container) return;
@@ -8741,4 +8827,7 @@ class EKYSApp {
 
 document.addEventListener('DOMContentLoaded', () => {
   window.app = new EKYSApp();
+  if (typeof window.app.initContentProtection === 'function') {
+    window.app.initContentProtection();
+  }
 });
