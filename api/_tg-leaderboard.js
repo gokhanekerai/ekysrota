@@ -39,12 +39,29 @@ async function getDoc(col, id) {
   return res.json();
 }
 
+async function listAllDocs(col) {
+  const all = [];
+  let pageToken = '';
+  for (let i = 0; i < 10; i++) {
+    const q = pageToken ? `pageSize=300&pageToken=${encodeURIComponent(pageToken)}` : 'pageSize=300';
+    const res = await fetch(`${FS_BASE}/${col}?${q}`);
+    if (!res.ok) break;
+    const data = await res.json();
+    if (Array.isArray(data.documents)) all.push(...data.documents);
+    if (!data.nextPageToken) break;
+    pageToken = data.nextPageToken;
+  }
+  return all;
+}
+
+// Çakışmasız (race-condition-free) atomik kayıt: her (tarih, kullanıcı, soru) için ayrı benzersiz doküman
 async function recordPollAnswer(pollAnswer) {
   if (!pollAnswer || !pollAnswer.poll_id || !pollAnswer.user) return null;
   const optionIds = Array.isArray(pollAnswer.option_ids) ? pollAnswer.option_ids : [];
-  if (!optionIds.length) return null; // oy geri çekildiyse yoksay
+  if (!optionIds.length) return null;
 
-  const pollDoc = await getDoc('tg_polls', pollAnswer.poll_id);
+  const pollId = String(pollAnswer.poll_id);
+  const pollDoc = await getDoc('tg_polls', pollId);
   if (!pollDoc || !pollDoc.fields) return null;
 
   const correctOptionId = parseInt(pollDoc.fields.correctOptionId && pollDoc.fields.correctOptionId.integerValue, 10);
@@ -54,87 +71,89 @@ async function recordPollAnswer(pollAnswer) {
   const u = pollAnswer.user;
   const userId = String(u.id);
   const fullName = [u.first_name, u.last_name].filter(Boolean).join(' ').trim() || (u.username ? `@${u.username}` : 'Aday');
-  const scoreDocId = `${dateKey}_${userId}`;
 
-  const existing = await getDoc('tg_scores', scoreDocId);
-  let correct = 0;
-  let total = 0;
-  let seen = [];
-  if (existing && existing.fields) {
-    correct = parseInt((existing.fields.correct && existing.fields.correct.integerValue) || '0', 10);
-    total = parseInt((existing.fields.total && existing.fields.total.integerValue) || '0', 10);
-    const seenStr = (existing.fields.seenPolls && existing.fields.seenPolls.stringValue) || '';
-    seen = seenStr ? seenStr.split(',').filter(Boolean) : [];
-  }
-
-  if (seen.includes(String(pollAnswer.poll_id))) {
-    return { skipped: true };
-  }
-  seen.push(String(pollAnswer.poll_id));
-  if (seen.length > 60) seen = seen.slice(-60);
-
-  total += 1;
-  if (isCorrect) correct += 1;
-
-  const patchUrl = `${FS_BASE}/tg_scores/${encodeURIComponent(scoreDocId)}`;
+  const ansDocId = `${dateKey}_${userId}_${pollId}`;
+  const patchUrl = `${FS_BASE}/tg_scores/${encodeURIComponent(ansDocId)}`;
   await fetch(patchUrl, {
     method: 'PATCH',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
       fields: {
+        kind: { stringValue: 'ans' },
         dateKey: { stringValue: dateKey },
         userId: { stringValue: userId },
+        pollId: { stringValue: pollId },
         name: { stringValue: fullName },
-        correct: { integerValue: String(correct) },
-        total: { integerValue: String(total) },
-        seenPolls: { stringValue: seen.join(',') },
+        isCorrect: { booleanValue: isCorrect },
         updatedAt: { integerValue: String(Date.now()) }
       }
     })
   });
 
-  return { dateKey, userId, name: fullName, correct, total, isCorrect };
-}
-
-async function countPollsForDate(dateKey = todayTrtKey()) {
-  const url = `${FS_BASE}/tg_polls?pageSize=200`;
-  const res = await fetch(url);
-  if (!res.ok) return 0;
-  const data = await res.json();
-  const docs = Array.isArray(data.documents) ? data.documents : [];
-  let count = 0;
-  for (const d of docs) {
-    const f = d.fields || {};
-    if (f.dateKey && f.dateKey.stringValue === dateKey) {
-      count += 1;
-    }
-  }
-  return count;
+  return { dateKey, userId, pollId, name: fullName, isCorrect };
 }
 
 async function fetchLeaderboardRows(dateKey = todayTrtKey()) {
-  const [scoresRes, askedCountRaw] = await Promise.all([
-    fetch(`${FS_BASE}/tg_scores?pageSize=200`),
-    countPollsForDate(dateKey)
+  const [scoreDocs, pollDocs] = await Promise.all([
+    listAllDocs('tg_scores'),
+    listAllDocs('tg_polls')
   ]);
-  if (!scoresRes.ok) return { rows: [], totalAsked: askedCountRaw || 0 };
-  const data = await scoresRes.json();
-  const docs = Array.isArray(data.documents) ? data.documents : [];
-  const rows = [];
-  let maxAnswered = 0;
-  for (const d of docs) {
+
+  let askedCount = 0;
+  for (const p of pollDocs) {
+    const f = p.fields || {};
+    if (f.dateKey && f.dateKey.stringValue === dateKey) askedCount += 1;
+  }
+
+  // Kullanıcı bazlı birleştirme (hem yeni atomik 'ans' kayıtları hem eski özet kayıtları destekler)
+  const byUser = new Map();
+  const ensureUser = (uid, name) => {
+    if (!byUser.has(uid)) {
+      byUser.set(uid, { name: name || 'Aday', legacyCorrect: 0, legacyTotal: 0, legacySeen: new Set(), ansMap: new Map() });
+    } else if (name) {
+      byUser.get(uid).name = name;
+    }
+    return byUser.get(uid);
+  };
+
+  for (const d of scoreDocs) {
     const f = d.fields || {};
-    const dk = f.dateKey && f.dateKey.stringValue;
-    if (dk !== dateKey) continue;
-    const correct = parseInt((f.correct && f.correct.integerValue) || '0', 10);
-    const total = parseInt((f.total && f.total.integerValue) || '0', 10);
+    if ((f.dateKey && f.dateKey.stringValue) !== dateKey) continue;
+    const uid = (f.userId && f.userId.stringValue) || '';
+    if (!uid) continue;
     const name = (f.name && f.name.stringValue) || 'Aday';
-    if (total > 0) {
-      if (total > maxAnswered) maxAnswered = total;
-      rows.push({ name, correct, total });
+    const kind = (f.kind && f.kind.stringValue) || '';
+    const rec = ensureUser(uid, name);
+
+    if (kind === 'ans') {
+      const pid = (f.pollId && f.pollId.stringValue) || '';
+      const ok = Boolean(f.isCorrect && f.isCorrect.booleanValue);
+      if (pid) rec.ansMap.set(pid, ok);
+    } else {
+      rec.legacyCorrect = parseInt((f.correct && f.correct.integerValue) || '0', 10);
+      rec.legacyTotal = parseInt((f.total && f.total.integerValue) || '0', 10);
+      const seenStr = (f.seenPolls && f.seenPolls.stringValue) || '';
+      seenStr.split(',').filter(Boolean).forEach((pid) => rec.legacySeen.add(pid));
     }
   }
-  const totalAsked = Math.max(askedCountRaw || 0, maxAnswered, 1);
+
+  const rows = [];
+  let maxAnswered = 0;
+  for (const rec of byUser.values()) {
+    let correct = rec.legacyCorrect;
+    let total = rec.legacyTotal;
+    for (const [pid, ok] of rec.ansMap.entries()) {
+      if (rec.legacySeen.has(pid)) continue;
+      total += 1;
+      if (ok) correct += 1;
+    }
+    if (total > 0) {
+      if (total > maxAnswered) maxAnswered = total;
+      rows.push({ name: rec.name, correct, total });
+    }
+  }
+
+  const totalAsked = Math.max(askedCount, maxAnswered, 1);
   rows.forEach((r) => {
     r.pct = Math.round((r.correct / totalAsked) * 100);
   });
