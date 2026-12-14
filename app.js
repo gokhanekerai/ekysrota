@@ -1893,6 +1893,22 @@ class EKYSApp {
             badge: '🔥 YENİ • 17 Soru'
           },
           {
+            id: 'egitim_iky_t1',
+            name: '👥 Eğitimde İnsan Kaynakları Yönetimi Test 1 (11 Soru)',
+            icon: '👥',
+            desc: 'Personel Yönetimi vs İKY, Kaizen, İKY İlkeleri (Kariyer, Eşitlik, Tarafsızlık) ve Örgütsel Çatışma Yönetimi (11 Soru • Çözümlü).',
+            filterKey: 'egitim_iky_t1',
+            badge: '🔥 YENİ • 11 Soru'
+          },
+          {
+            id: 'egitim_iky_t2',
+            name: '👥 Eğitimde İnsan Kaynakları Yönetimi Test 2 (10 Soru)',
+            icon: '👥',
+            desc: 'İş Analizi, İş Tasarımı (Zenginleştirme/Basitleştirme), Eğitim Planlaması, Eğitim Ekonomisi, Sıfır Tabanlı Bütçe ve OAB (10 Soru • Çözümlü).',
+            filterKey: 'egitim_iky_t2',
+            badge: '🔥 YENİ • 10 Soru'
+          },
+          {
             id: 'egitim_guvenli_okul_kriz_1_eb',
             name: '🛡️ Güvenli Okul, Akran Zorbalığı ve Kriz Yönetimi Testi (16 Soru)',
             icon: '🛡️',

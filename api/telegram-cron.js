@@ -91,6 +91,7 @@ const INFOGRAPHIC_CAPTIONS = {
   '06_yonetim_kuramlari_ozet.png': '🧠 <b>Eğitim Yönetimi Kuramları — Tek Bakışta Karşılaştırma</b>',
   '07_5018_cetveller_ozet.png': '💰 <b>5018 Sayılı Kanun — I–IV Sayılı Cetveller, Bütçe &amp; Mali Aktörler Özeti</b>',
   '08_yeterlilik_alanlari_ozet.png': '🎯 <b>Eğitim Yöneticilerinin Yeterlilik Alanları — Johari, Liderlik &amp; Güç Kaynakları Özeti</b>',
+  '09_insan_kaynaklari_ozet.png': '👥 <b>Eğitimde İnsan Kaynakları Yönetimi — İKY, Çatışma, İş Tasarımı, Bütçe &amp; OAB Özeti</b>',
 };
 
 module.exports = async function handler(req, res) {
