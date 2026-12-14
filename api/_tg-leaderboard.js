@@ -1,5 +1,5 @@
 const FS_BASE = 'https://firestore.googleapis.com/v1/projects/ekysrota/databases/(default)/documents';
-const IGNORED_TG_IDS = new Set(['136817688', '1087968824', '777000']);
+const IGNORED_TG_IDS = new Set(['136817688', '1087968824', '777000', '1127831335']);
 
 function isIgnoredVoter(userId, name, isBot) {
   if (isBot) return true;
