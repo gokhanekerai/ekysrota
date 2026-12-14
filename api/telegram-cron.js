@@ -73,7 +73,7 @@ const MOTIVATIONS = {
     '⏱️ Çalışma Motivasyonu:\n\n"Bugün 15 dakika çalışsam ne olur ki?" demeyin; haftada 7 gün 15 dakika, ayda yüzlerce soru demektir. Haydi masaya, akşam turlarımız da burada! 🔥📖\n\n🌐 https://ekysrota.web.app'
   ],
   support: [
-    '🔥 20:30\'da Akşam Canlı Test Maratonumuz Başlıyor! ({count}/25)\n\nEKYS 2027 günlük çıkmış sorular, hap bilgiler, infografikler ve 7/24 AI asistan kanalı — 25 kişide ücretsiz Tek Sayfalık 657 DMK PDF hediye! (Sadece {rem} kişi kaldı 🎁)\n\n👇 20:30 • 21:00 • 21:30 • 22:00 canlı turlarından önce 1 meslektaşınıza tek tıkla gönderip gruba katılabilirsiniz:\n🏆 https://t.me/ekysrota_sohbet | 📲 @ekysrota'
+    '🔥 20:30\'da Akşam Canlı Test Maratonumuz Başlıyor! ({count}/50)\n\nEKYS 2027 günlük çıkmış sorular, hap bilgiler, infografikler ve 7/24 AI asistan kanalı — 50 kişide ücretsiz Tek Sayfalık 5018 Sayılı Kanun Özet PDF hediye! (Sadece {rem} kişi kaldı 🎁)\n\n👇 20:30 • 21:00 • 21:30 • 22:00 canlı turlarından önce 1 meslektaşınıza tek tıkla gönderip gruba katılabilirsiniz:\n🏆 https://t.me/ekysrota_sohbet | 📲 @ekysrota'
   ],
   night: [
     '🌙 Bugün gerçekten güzel iş çıkardık!\n\nGün boyu çözdüğünüz her soru, okuduğunuz her madde 21 Şubat 2027 hedefinize atılmış sağlam bir adımdı. Şimdi zihni dinlendirme vakti. Yarın yeni turlarda görüşmek üzere herkese iyi geceler değerli hocalarım! ✨😴\n\n🎁 Şifresiz 20 Soruluk Deneme: https://ekysrota.web.app',
@@ -164,14 +164,14 @@ module.exports = async function handler(req, res) {
     if (type === 'motivation') {
       const slot = String((req.query && req.query.slot) || 'noon').toLowerCase();
       const subs = await tgCall(token, 'getChatMemberCount', { chat_id: channel });
-      if (slot !== 'night' && subs >= 25) {
-        return res.status(200).json({ ok: true, skipped: 'target_25_reached', subs });
+      if (slot === 'support' && subs >= 50) {
+        return res.status(200).json({ ok: true, skipped: 'target_50_reached', subs });
       }
       const variants = MOTIVATIONS[slot] || MOTIVATIONS.noon;
       const dayIdx = Math.floor(Date.now() / 86400000);
       const text = variants[dayIdx % variants.length]
         .replace(/\{count\}/g, String(subs))
-        .replace(/\{rem\}/g, String(Math.max(1, 25 - subs)));
+        .replace(/\{rem\}/g, String(Math.max(1, 50 - subs)));
       await tgCall(token, 'sendMessage', {
         chat_id: channel,
         text,
@@ -241,8 +241,8 @@ module.exports = async function handler(req, res) {
     await tgCall(token, 'sendMessage', {
       chat_id: group,
       text: isPromoSlot
-        ? '📚 3.235+ soruluk EKYSrota 2027 uygulamamıza kişisel şifreli üyelik/demo için @gokhaneker hesabına yazabilirsiniz.\n🤝 Faydalı bulduysanız aşağıdaki butondan 1 meslektaşınıza göndererek büyümemize destek olabilirsiniz 👇'
-        : '📚 Tüm soruların 4 parçalı çözümleri ve 3.235+ soruluk soru bankası aşağıda; ayrıca bottan istediğiniz an tek tıkla ekstra soru ve hap bilgi alabilirsiniz 👇',
+        ? '📚 3.350+ soruluk EKYSrota 2027 uygulamamıza kişisel şifreli üyelik/demo için @gokhaneker hesabına yazabilirsiniz.\n🤝 Faydalı bulduysanız aşağıdaki butondan 1 meslektaşınıza göndererek büyümemize destek olabilirsiniz 👇'
+        : '📚 Tüm soruların 4 parçalı çözümleri ve 3.350+ soruluk soru bankası aşağıda; ayrıca bottan istediğiniz an tek tıkla ekstra soru ve hap bilgi alabilirsiniz 👇',
       reply_markup: isPromoSlot ? shareButtons() : buttons()
     });
 
