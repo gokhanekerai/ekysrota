@@ -3013,11 +3013,11 @@ class EKYSApp {
           },
           {
             id: 'mevzuat_5018_t7',
-            name: '🔥 5018 Sayılı Kanun Test 7: Pekiştirme & Bitirme Testi (18 Özgün Soru)',
+            name: '🔥 5018 Sayılı Kanun Test 7: Pekiştirme & Bitirme Testi (20 Özgün Soru)',
             icon: '🏆',
-            desc: 'Malî istatistikler, ertesi yıla yüklenme, ödenek üstü para cezası (2 katı), taşınmaz satış/tahsis ve stratejik plan (18 Benzersiz Soru).',
+            desc: 'Malî istatistikler, ertesi yıla yüklenme, FATİH 15 yıl, ödenek üstü para cezası (2 katı), taşınmaz satış/tahsis ve stratejik plan (20 Benzersiz Soru).',
             filterKey: 'mevzuat_5018_t7',
-            badge: '🔥 YENİ • 18 Soru'
+            badge: '🔥 YENİ • 20 Soru'
           },
           {
             id: 'ekys_2026_mevzuat_5018',
