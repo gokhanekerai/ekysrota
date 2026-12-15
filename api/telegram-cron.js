@@ -383,7 +383,7 @@ module.exports = async function handler(req, res) {
     try {
       const ownerId = process.env.OWNER_CHAT_ID || '1127831335';
       const letters = ['A', 'B', 'C', 'D', 'E'];
-      const keyLines = [`🔑 Gizli Cevap Anahtarı — ${qTitles[topic] || qTitles.all}\n`];
+      const keyLines = [`🔑 Gizli Cevap Anahtarı — ${qTitle}\n`];
       chosen.forEach((item, i) => {
         const l = letters[item.a] || String(item.a + 1);
         const optTxt = (item.o && item.o[item.a]) ? item.o[item.a] : '';
