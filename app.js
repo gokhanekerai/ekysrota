@@ -3012,6 +3012,14 @@ class EKYSApp {
             badge: '2027 Yeni • 13 Soru'
           },
           {
+            id: 'mevzuat_5018_t7',
+            name: '🔥 5018 Sayılı Kanun Test 7: Pekiştirme & Bitirme Testi (18 Özgün Soru)',
+            icon: '🏆',
+            desc: 'Malî istatistikler, ertesi yıla yüklenme, ödenek üstü para cezası (2 katı), taşınmaz satış/tahsis ve stratejik plan (18 Benzersiz Soru).',
+            filterKey: 'mevzuat_5018_t7',
+            badge: '🔥 YENİ • 18 Soru'
+          },
+          {
             id: 'ekys_2026_mevzuat_5018',
             name: '2026 EKYS 5018 Çıkmış Soruları',
             icon: '📜',
