@@ -122,6 +122,83 @@ module.exports = async function handler(req, res) {
   const count = Math.min(maxCount, Math.max(1, parseInt((req.query && req.query.count) || (type === 'hap' ? '3' : (roundNum ? '10' : '5')), 10)));
 
   try {
+    if (type === 'promo') {
+      const item = String((req.query && req.query.item) || 'takvim').toLowerCase();
+      const PROMOS = {
+        takvim: {
+          file: 'promo_gunluk_takvim.png',
+          caption:
+            '📅 <b>EKYSrota 2027 — GÜNLÜK YAYIN &amp; CANLI TEST TAKVİMİMİZ</b> 🚀\n\n' +
+            'Her gün <b>10:00 – 22:25</b> arası tam otomatik işleyen programımız:\n' +
+            '• ☀️ <b>Gündüz:</b> Hap bilgiler, tek bakışta infografikler, 14 sn video sorular ve 10:30 / 15:00 mini testleri\n' +
+            '• 🔥 <b>Akşam (20:30 – 22:00):</b> %100 2027 MEB EKYS müfredat oranlı <b>4 Tur × 10 Soru = 40 Soruluk Gerçek Deneme</b>\n' +
+            '• 🏆 <b>22:25:</b> Otomatik Liderlik Tablosu &amp; Günün Şampiyonları!',
+          kb: {
+            inline_keyboard: [
+              [{ text: '🏆 Canlı Test Grubuna Katıl (20:30 Başlıyor)', url: 'https://t.me/ekysrota_sohbet' }],
+              [
+                { text: '🎁 20 Soru Ücretsiz Deneme', url: 'https://ekysrota.web.app' },
+                { text: '📢 Soru & PDF Kanalı', url: 'https://t.me/ekysrota' }
+              ]
+            ]
+          }
+        },
+        kamp67: {
+          file: 'promo_67_gun_kamp.png',
+          caption:
+            '🗓️ <b>67 GÜNDE SIFIRDAN EKYS 2027 ÇALIŞMA KAMPI PROGRAMI!</b> (16 Aralık – 21 Şubat) 🚀\n\n' +
+            'Hiç geç kalmadınız! 2027 MEB EKYS müfredat ağırlıklarına göre hazırlanan 20 adımlık gün gün çalışma takvimimiz:\n' +
+            '• ⚖️ <b>16 Ara – 2 Oca:</b> Tüm Mevzuat Kanunları\n' +
+            '• 📚 <b>3 – 19 Oca:</b> Eğitim Yönetimi, Yeterlilik, İKY, Güvenli Okul &amp; Ölçme\n' +
+            '• 🌟 <b>20 – 27 Oca:</b> Türkiye Yüzyılı Maarif Modeli (%30!)\n' +
+            '• 🌍 <b>28 Oca – 12 Şub:</b> Tarih, İnkılap, Coğrafya &amp; Yurttaşlık\n' +
+            '• 🏆 <b>13 – 20 Şub:</b> 2019–2026 Çıkmış Sınavlar &amp; 80 Soruluk Tam Deneme Kampı',
+          kb: {
+            inline_keyboard: [
+              [{ text: '🏆 Canlı Test Grubuna Katıl (Her Akşam 20:30)', url: 'https://t.me/ekysrota_sohbet' }],
+              [{ text: '🎁 3.373+ Soruluk EKYSrota Web', url: 'https://ekysrota.web.app' }]
+            ]
+          }
+        },
+        pro299: {
+          file: 'promo_299_pro.png',
+          caption:
+            '👑 <b>EKYSrota 2027 PRO — İLK 30 KURUCU ÜYE FIRSATI!</b> 🔥\n\n' +
+            'Aramıza ilk katılan öğretmenlerimize özel:\n' +
+            '• <b>İlk 30 Üye:</b> <s>599 TL</s> yerine sadece <b>299 TL</b> <i>(aylık değil, 21 Şubat 2027 sınavına kadar tek seferlik!)</i>\n' +
+            '• <b>30. üyeden sonra:</b> Standart <b>599 TL</b> tarifesine geçilecektir.\n\n' +
+            '✅ 3.373+ güncel EKYS sorusu + 2019–2026 çıkmış sınavlar + 4 parçalı detaylı çözümler\n' +
+            '🎁 Önce aşağıdan <b>şifresiz 20 soruluk ücretsiz denemeyi</b> çözün, beğenirseniz ilk 30 kontenjanından yerinizi ayırtın 👇',
+          kb: {
+            inline_keyboard: [
+              [{ text: '🎁 Şifresiz 20 Soru Ücretsiz Deneme', url: 'https://ekysrota.web.app' }],
+              [{ text: '👑 İlk 30 Kontenjan (299 TL) İçin Yaz', url: 'https://t.me/ekysrotadestek' }],
+              [{ text: '🏆 Akşam Canlı Test Grubuna Katıl', url: 'https://t.me/ekysrota_sohbet' }]
+            ]
+          }
+        }
+      };
+      const cfg = PROMOS[item] || PROMOS.takvim;
+      const imgPath = path.join(process.cwd(), '.github', 'infographics', cfg.file);
+      if (!fs.existsSync(imgPath)) return res.status(404).json({ ok: false, error: `Missing ${cfg.file}` });
+      const buf = fs.readFileSync(imgPath);
+      const targets = [channel, '@ekysrota_sohbet'];
+      const results = [];
+      for (const targetChat of targets) {
+        const form = new FormData();
+        form.append('chat_id', targetChat);
+        form.append('photo', new Blob([buf], { type: 'image/png' }), cfg.file);
+        form.append('caption', cfg.caption);
+        form.append('parse_mode', 'HTML');
+        form.append('reply_markup', JSON.stringify(cfg.kb));
+        const tgRes = await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, { method: 'POST', body: form });
+        const tgData = await tgRes.json();
+        results.push({ chat: targetChat, ok: tgData.ok, mid: tgData.result && tgData.result.message_id });
+        await sleep(300);
+      }
+      return res.status(200).json({ ok: true, type, item, results });
+    }
+
     if (type === 'infographic') {
       const infoDir = path.join(process.cwd(), '.github', 'infographics');
       const files = fs.readdirSync(infoDir).filter((f) => f.endsWith('.png') && /^\d{2}_/.test(f)).sort();
