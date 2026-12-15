@@ -189,10 +189,122 @@ async function buildLeaderboardMessage(dateKey = todayTrtKey(), title = 'GÜNÜN
   return lines.join('\n');
 }
 
+async function buildRoundAndOverallMessage(dateKey = todayTrtKey(), prevRoundNum = 3, nextRoundNum = 4, roundSize = 10) {
+  const [scoreDocs, pollDocs] = await Promise.all([
+    listAllDocs('tg_scores'),
+    listAllDocs('tg_polls')
+  ]);
+
+  const todayPolls = [];
+  for (const p of pollDocs) {
+    const f = p.fields || {};
+    if (f.dateKey && f.dateKey.stringValue === dateKey) {
+      const pid = p.name.split('/').pop();
+      const ts = parseInt((f.createdAt && f.createdAt.integerValue) || '0', 10);
+      todayPolls.push({ ts, pid });
+    }
+  }
+  todayPolls.sort((a, b) => a.ts - b.ts);
+  if (!todayPolls.length) return null;
+
+  const lastSlice = todayPolls.slice(-roundSize);
+  const lastPids = new Set(lastSlice.map((x) => x.pid));
+  const lastCount = Math.max(lastPids.size, 1);
+  const totalAsked = todayPolls.length;
+
+  const rUsers = new Map();
+  const byUser = new Map();
+
+  for (const d of scoreDocs) {
+    const f = d.fields || {};
+    if ((f.dateKey && f.dateKey.stringValue) !== dateKey) continue;
+    const uid = (f.userId && f.userId.stringValue) || '';
+    if (!uid) continue;
+    const name = (f.name && f.name.stringValue) || 'Aday';
+    if (isIgnoredVoter(uid, name, false)) continue;
+    const kind = (f.kind && f.kind.stringValue) || '';
+
+    if (!byUser.has(uid)) {
+      byUser.set(uid, { name, legacyCorrect: 0, legacyTotal: 0, legacySeen: new Set(), ansMap: new Map() });
+    } else {
+      byUser.get(uid).name = name;
+    }
+    const rec = byUser.get(uid);
+
+    if (kind === 'ans') {
+      const pid = (f.pollId && f.pollId.stringValue) || '';
+      const ok = Boolean(f.isCorrect && f.isCorrect.booleanValue);
+      if (pid) {
+        rec.ansMap.set(pid, ok);
+        if (lastPids.has(pid)) {
+          if (!rUsers.has(uid)) rUsers.set(uid, { name, correct: 0, total: 0 });
+          const ru = rUsers.get(uid);
+          ru.name = name;
+          ru.total += 1;
+          if (ok) ru.correct += 1;
+        }
+      }
+    } else {
+      rec.legacyCorrect = parseInt((f.correct && f.correct.integerValue) || '0', 10);
+      rec.legacyTotal = parseInt((f.total && f.total.integerValue) || '0', 10);
+      const seenStr = (f.seenPolls && f.seenPolls.stringValue) || '';
+      seenStr.split(',').filter(Boolean).forEach((pid) => rec.legacySeen.add(pid));
+    }
+  }
+
+  const rRows = Array.from(rUsers.values()).sort((a, b) => (b.correct - a.correct) || (b.total - a.total));
+  const ovRows = [];
+  for (const rec of byUser.values()) {
+    let correct = rec.legacyCorrect;
+    let total = rec.legacyTotal;
+    for (const [pid, ok] of rec.ansMap.entries()) {
+      if (rec.legacySeen.has(pid)) continue;
+      total += 1;
+      if (ok) correct += 1;
+    }
+    if (total > 0) ovRows.push({ name: rec.name, correct, total });
+  }
+  ovRows.sort((a, b) => (b.correct - a.correct) || (b.total - a.total));
+  if (!ovRows.length) return null;
+
+  const medals = ['🥇', '🥈', '🥉'];
+  const lines = [];
+
+  if (rRows.length) {
+    lines.push(`🏆 <b>${prevRoundNum}. TUR SONUÇLARI (${lastCount} Soru)</b>`);
+    rRows.slice(0, 10).forEach((r, idx) => {
+      const b = medals[idx] || `${idx + 1}.`;
+      const pct = Math.round((r.correct / lastCount) * 100);
+      lines.push(`${b} <b>${escapeHtml(r.name)}</b> — <b>${r.correct}/${lastCount}</b> doğru (%${pct})`);
+    });
+    lines.push('');
+  }
+
+  const ovHeader = nextRoundNum
+    ? `📊 <b>GENEL TOPLAM SIRALAMA (${totalAsked} Soru • ${ovRows.length} Katılımcı)</b>`
+    : `🏆 <b>GÜNÜN FİNAL LİDERLİK TABLOSU (${totalAsked} Soru • ${ovRows.length} Katılımcı)</b>`;
+  lines.push(ovHeader);
+  ovRows.slice(0, 10).forEach((r, idx) => {
+    const b = medals[idx] || `${idx + 1}.`;
+    const pct = Math.round((r.correct / totalAsked) * 100);
+    lines.push(`${b} <b>${escapeHtml(r.name)}</b> — <b>${r.correct}/${totalAsked}</b> doğru (%${pct})`);
+  });
+
+  lines.push('');
+  if (nextRoundNum) {
+    lines.push(`🔥 <b>${nextRoundNum}. Tur şimdi başlıyor, başarılar hocalarım!</b> 🚀`);
+  } else {
+    lines.push('👏 Katılan tüm hocalarımızı tebrik ederiz! Yarın 20:30\'da yeni turlarda görüşmek üzere 🚀');
+    lines.push('🎁 Şifresiz 20 Soruluk Deneme: https://ekysrota.web.app');
+  }
+  return lines.join('\n');
+}
+
 module.exports = {
   todayTrtKey,
   savePollMeta,
   recordPollAnswer,
   fetchLeaderboardRows,
-  buildLeaderboardMessage
+  buildLeaderboardMessage,
+  buildRoundAndOverallMessage
 };

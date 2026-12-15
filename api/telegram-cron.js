@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-const { savePollMeta, buildLeaderboardMessage, todayTrtKey } = require('./_tg-leaderboard');
+const { savePollMeta, buildLeaderboardMessage, buildRoundAndOverallMessage, todayTrtKey } = require('./_tg-leaderboard');
 
 let POOL = null;
 function getPool() {
@@ -236,11 +236,11 @@ module.exports = async function handler(req, res) {
         disable_web_page_preview: true,
         ...(slot === 'support' ? { reply_markup: shareButtons() } : (slot === 'night' ? { reply_markup: buttons() } : {}))
       });
-      // 22:25 kapanışında (night) gruptaki günün liderlik tablosunu da otomatik açıkla
+      // 22:25 kapanışında (night) 4. tur + günün final liderlik tablosunu otomatik açıkla
       let leaderboardSent = false;
       if (slot === 'night') {
         try {
-          const lbMsg = await buildLeaderboardMessage(todayTrtKey(), 'GÜNÜN CANLI TEST LİDERLİK TABLOSU');
+          const lbMsg = await buildRoundAndOverallMessage(todayTrtKey(), 4, 0, 10);
           if (lbMsg) {
             await tgCall(token, 'sendMessage', {
               chat_id: '@ekysrota_sohbet',
@@ -324,6 +324,24 @@ module.exports = async function handler(req, res) {
         all: 'Günün Karma EKYS 2027 Quiz Turu'
       };
       qTitle = qTitles[topic] || qTitles.all;
+    }
+
+    // 2., 3. ve 4. tur başlamadan hemen önce önceki turun sonucu + genel toplamı otomatik yayınla
+    if (roundNum >= 2 && roundNum <= 4) {
+      try {
+        const interimMsg = await buildRoundAndOverallMessage(todayTrtKey(), roundNum - 1, roundNum, 10);
+        if (interimMsg) {
+          await tgCall(token, 'sendMessage', {
+            chat_id: group,
+            text: interimMsg,
+            parse_mode: 'HTML',
+            disable_web_page_preview: true
+          });
+          await sleep(500);
+        }
+      } catch (e) {
+        console.error('Interim leaderboard err:', e);
+      }
     }
 
     await tgCall(token, 'sendMessage', {
