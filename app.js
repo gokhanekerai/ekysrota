@@ -2139,6 +2139,38 @@ class EKYSApp {
         desc: 'Liderlik Modelleri, Örgütsel Davranış, Okul Güvenliği, Kriz Yönetimi ve Okul Denetimi testleri:',
         items: [
           {
+            id: 'egitim_iky_t1_ey',
+            name: '👥 Eğitimde İnsan Kaynakları Yönetimi Test 1 (11 Soru)',
+            icon: '👥',
+            desc: 'Personel Yönetimi vs İKY, Kaizen, İKY İlkeleri (Kariyer, Eşitlik, Tarafsızlık) ve Örgütsel Çatışma Yönetimi (11 Soru • Çözümlü).',
+            filterKey: 'egitim_iky_t1',
+            badge: '🔥 YENİ • 11 Soru'
+          },
+          {
+            id: 'egitim_iky_t2_ey',
+            name: '👥 Eğitimde İnsan Kaynakları Yönetimi Test 2 (10 Soru)',
+            icon: '👥',
+            desc: 'İş Analizi, İş Tasarımı (Zenginleştirme/Basitleştirme), Eğitim Planlaması, Eğitim Ekonomisi, Sıfır Tabanlı Bütçe ve OAB (10 Soru • Çözümlü).',
+            filterKey: 'egitim_iky_t2',
+            badge: '🔥 YENİ • 10 Soru'
+          },
+          {
+            id: 'egitim_yeterlilik_t1_ey',
+            name: '🎯 Eğitim Yöneticilerinin Yeterlilik Alanları Test 1 (18 Soru)',
+            icon: '🎯',
+            desc: 'Yönetici-Lider Ayrımı, Katz Yeterlilikleri, Johari Penceresi, İletişim ve Liderlik Yaklaşımları (18 Soru • Çözümlü).',
+            filterKey: 'egitim_yeterlilik_t1',
+            badge: '🔥 YENİ • 18 Soru'
+          },
+          {
+            id: 'egitim_yeterlilik_t2_ey',
+            name: '🎯 Eğitim Yöneticilerinin Yeterlilik Alanları Test 2 (17 Soru)',
+            icon: '🎯',
+            desc: 'French & Raven Güç Kaynakları, Mentorluk, Koçluk, Akran Denetimi ve Güdümlü Liderlik Aşamaları (17 Soru • Çözümlü).',
+            filterKey: 'egitim_yeterlilik_t2',
+            badge: '🔥 YENİ • 17 Soru'
+          },
+          {
             id: 'egitim_guvenli_okul_kriz_1',
             name: '🛡️ Güvenli Okul, Akran Zorbalığı ve Kriz Yönetimi Testi (16 Soru)',
             icon: '🛡️',
@@ -3418,6 +3450,38 @@ class EKYSApp {
         title: '🎓 Eğitim Bilimleri ve Yönetimi Testleri',
         desc: 'ÖYT ve Program Okuryazarlığı Sunu Testleri, Video Tarama Testleri, Eğitim Yönetimi ve Çıkmış Sorular:',
         items: [
+          {
+            id: 'egitim_iky_t1_main',
+            name: '👥 Eğitimde İnsan Kaynakları Yönetimi Test 1 (11 Soru)',
+            icon: '👥',
+            desc: 'Personel Yönetimi vs İKY, Kaizen, İKY İlkeleri (Kariyer, Eşitlik, Tarafsızlık) ve Örgütsel Çatışma Yönetimi (11 Soru • Çözümlü).',
+            filterKey: 'egitim_iky_t1',
+            badge: '🔥 YENİ • 11 Soru'
+          },
+          {
+            id: 'egitim_iky_t2_main',
+            name: '👥 Eğitimde İnsan Kaynakları Yönetimi Test 2 (10 Soru)',
+            icon: '👥',
+            desc: 'İş Analizi, İş Tasarımı (Zenginleştirme/Basitleştirme), Eğitim Planlaması, Eğitim Ekonomisi, Sıfır Tabanlı Bütçe ve OAB (10 Soru • Çözümlü).',
+            filterKey: 'egitim_iky_t2',
+            badge: '🔥 YENİ • 10 Soru'
+          },
+          {
+            id: 'egitim_yeterlilik_t1_main',
+            name: '🎯 Eğitim Yöneticilerinin Yeterlilik Alanları Test 1 (18 Soru)',
+            icon: '🎯',
+            desc: 'Yönetici-Lider Ayrımı, Katz Yeterlilikleri, Johari Penceresi, İletişim ve Liderlik Yaklaşımları (18 Soru • Çözümlü).',
+            filterKey: 'egitim_yeterlilik_t1',
+            badge: '🔥 YENİ • 18 Soru'
+          },
+          {
+            id: 'egitim_yeterlilik_t2_main',
+            name: '🎯 Eğitim Yöneticilerinin Yeterlilik Alanları Test 2 (17 Soru)',
+            icon: '🎯',
+            desc: 'French & Raven Güç Kaynakları, Mentorluk, Koçluk, Akran Denetimi ve Güdümlü Liderlik Aşamaları (17 Soru • Çözümlü).',
+            filterKey: 'egitim_yeterlilik_t2',
+            badge: '🔥 YENİ • 17 Soru'
+          },
           {
             id: 'egitim_olcme_test_1',
             name: '📊 Ölçme ve Değerlendirme Testi 1 (YENİ)',

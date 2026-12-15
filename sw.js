@@ -1,5 +1,5 @@
 // EKYSrota Service Worker (Network-First for HTML, Stale-While-Revalidate for Assets)
-const CACHE_NAME = 'ekysrota-v365.0';
+const CACHE_NAME = 'ekysrota-v366.0';
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();
