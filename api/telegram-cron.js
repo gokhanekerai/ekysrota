@@ -60,6 +60,107 @@ function sampleUnique(arr, n) {
   return copy.slice(0, n);
 }
 
+function escapeHtml(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function cleanPollHtml(s) {
+  return String(s || '')
+    .replace(/<br\s*\/?>/gi, ' ')
+    .replace(/<\/?(?:strong|b|em|i|u)>/gi, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+const STEM_START_RE = /\s+(?=(?:Yukarıda(?:ki|kilerden)?|Buna\s+göre|Bu\s+(?:bilgi|durum|özellik|ifade|gelişme|uygulama|kurum|metin|örnek|verilen|doğrultuda|kapsamda|çerçevede|amaçlar?)|Verilen(?:ler|lerden)?|verilen(?:ler|lerden)?|gibi\s+(?:özellik|durum|nitelik|unsur|faktör|konu|husus|uygulama|etken|kavram|faaliyet|işlem|ilke)|Aşağıdaki(?:ler|lerden)?|aşağıdaki(?:ler|lerden)?|Hangisi|Hangileri|hangisi|hangileri|Kaç\s+tanesi|kaç\s+tanesi|uygulamalarında|657\s+[Ss]ayılı|5018\s+[Ss]ayılı|4688\s+[Ss]ayılı|1739\s+[Ss]ayılı|222\s+[Ss]ayılı|4483\s+[Ss]ayılı|3071\s+[Ss]ayılı|5442\s+[Ss]ayılı|1982\s+Anayasa|1\s+[Ss]ayılı|Türkiye\s+ile\s+ilgili|Türkiye'de|Türkiye’de|Osmanlı\s+Devleti|Mill[îi]\s+Eğitim|MEB|Öğretmenlik\s+Mesleği|Devlet\s+Memurları|Söz\s+konusu|İfade\s+edilen))/;
+
+function splitLastPremiseAndStem(tail) {
+  const m = tail.match(STEM_START_RE);
+  if (m && m.index > 2) {
+    const prem = tail.slice(0, m.index).trim().replace(/[•·]+$/, '').trim();
+    const stem = tail.slice(m.index).trim();
+    if (prem.length >= 2 && stem.length >= 15) return { prem, stem };
+  }
+  const dotMatches = [...tail.matchAll(/\.\s+(?=[A-ZÇĞİÖŞÜ0-9])/g)];
+  if (dotMatches.length > 0) {
+    const lastDot = dotMatches[dotMatches.length - 1];
+    const prem = tail.slice(0, lastDot.index + 1).trim();
+    const stem = tail.slice(lastDot.index + lastDot[0].length).trim();
+    if (prem.length >= 4 && stem.length >= 15 && stem.includes('?')) return { prem, stem };
+  }
+  return null;
+}
+
+function splitOnculluQuestion(rawQ) {
+  const q = cleanPollHtml(rawQ);
+  if (!q) return null;
+
+  const hasI = /(?:^|[\s:;•-])I\.\s+/.test(q);
+  const hasII = /(?:^|[\s:;•-])II\.\s+/.test(q);
+  if (hasI && hasII) {
+    const romanTokenRe = /(?:^|(?<=[\s:;•]))(I|II|III|IV|V)\.\s+/g;
+    const matches = [...q.matchAll(romanTokenRe)].filter((m) => {
+      const after = q.slice(m.index + m[0].length);
+      return !/^(?:Dünya|TBMM|Meşrutiyet|İnönü|Mahmut|Abdülhamit|Murat|Mehmet|Selim|Bayezid|Balkan|Viyana|Jeolojik|Beş\s+Yıllık|Büyük\s+Millet)/i.test(after);
+    });
+    const idxI = matches.findIndex((m) => m[1] === 'I');
+    if (idxI !== -1) {
+      const seq = [matches[idxI]];
+      const order = ['I', 'II', 'III', 'IV', 'V'];
+      for (let k = idxI + 1; k < matches.length; k++) {
+        if (matches[k][1] === order[seq.length]) seq.push(matches[k]);
+      }
+      if (seq.length >= 2) {
+        const intro = q.slice(0, seq[0].index).trim().replace(/[•·]+$/, '').trim();
+        const items = [];
+        for (let i = 0; i < seq.length - 1; i++) {
+          const start = seq[i].index + seq[i][0].length;
+          const end = seq[i + 1].index;
+          items.push({ label: `${seq[i][1]}.`, text: q.slice(start, end).trim().replace(/[•·]+$/, '').trim() });
+        }
+        const last = seq[seq.length - 1];
+        const split = splitLastPremiseAndStem(q.slice(last.index + last[0].length).trim());
+        if (split) {
+          items.push({ label: `${last[1]}.`, text: split.prem });
+          let stem = split.stem;
+          if (/^[a-zçğıöşü]/.test(stem)) stem = stem.charAt(0).toLocaleUpperCase('tr-TR') + stem.slice(1);
+          return { intro, items, stem };
+        }
+      }
+    }
+  }
+
+  const bulletCount = (q.match(/•/g) || []).length;
+  if (bulletCount >= 2) {
+    const parts = q.split(/\s*•\s*/);
+    const intro = parts[0].trim();
+    const bulletBodies = parts.slice(1).map((s) => s.trim()).filter(Boolean);
+    if (bulletBodies.length >= 2) {
+      const split = splitLastPremiseAndStem(bulletBodies[bulletBodies.length - 1]);
+      if (split) {
+        const items = bulletBodies.slice(0, -1).map((b) => ({ label: '•', text: b }));
+        items.push({ label: '•', text: split.prem });
+        let stem = split.stem;
+        if (/^[a-zçğıöşü]/.test(stem)) stem = stem.charAt(0).toLocaleUpperCase('tr-TR') + stem.slice(1);
+        return { intro, items, stem };
+      }
+    }
+  }
+  return null;
+}
+
+function buildPremiseMessageHtml(idx, total, parsed) {
+  const lines = [`📌 <b>Soru ${idx}/${total}</b>`];
+  if (parsed.intro) {
+    lines.push(escapeHtml(parsed.intro));
+  }
+  lines.push('');
+  for (const it of parsed.items) {
+    lines.push(`<b>${escapeHtml(it.label)}</b> ${escapeHtml(it.text)}`);
+  }
+  return lines.join('\n');
+}
+
 const MOTIVATIONS = {
   morning: [
     '☀️ Günaydın değerli öğretmen arkadaşlarım!\n\nYeni bir gün, hedefinize bir adım daha yaklaşmak için yeni bir fırsat. Bugün çözeceğiniz 10 nitelikli soru bile sınav gününde büyük fark yaratır. Zihniniz açık, dersleriniz bereketli olsun! 🌱📚\n\n🌐 https://ekysrota.web.app',
@@ -431,8 +532,22 @@ module.exports = async function handler(req, res) {
     for (let i = 0; i < chosen.length; i++) {
       const item = chosen[i];
       const prefix = `${i + 1}/${chosen.length}) `;
-      const qText = (prefix + item.q).length <= 300 ? prefix + item.q : item.q;
+      const cleanQ = cleanPollHtml(item.q);
+      const parsed = splitOnculluQuestion(cleanQ);
       if (i > 0) await sleep(delayMs);
+      let qText;
+      if (parsed) {
+        await tgCall(token, 'sendMessage', {
+          chat_id: group,
+          text: buildPremiseMessageHtml(i + 1, chosen.length, parsed),
+          parse_mode: 'HTML',
+          disable_web_page_preview: true
+        });
+        await sleep(300);
+        qText = (prefix + parsed.stem).length <= 300 ? prefix + parsed.stem : parsed.stem.slice(0, 300);
+      } else {
+        qText = (prefix + cleanQ).length <= 300 ? prefix + cleanQ : cleanQ.slice(0, 300);
+      }
       const pollMsg = await tgCall(token, 'sendPoll', {
         chat_id: group,
         question: qText,
