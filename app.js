@@ -1893,6 +1893,14 @@ class EKYSApp {
             badge: '🔥 YENİ • 17 Soru'
           },
           {
+            id: 'egitim_yeterlilik_t3',
+            name: '🎯 Eğitim Yöneticilerinin Yeterlilik Alanları Test 3: Pekiştirme (10 Soru)',
+            icon: '🎯',
+            desc: 'İşgören Geliştirme Teknikleri (Günlük Tutma, Yansıtma, Evrak Sepeti), Mentörlük Aşamaları, Liderlik Kuramları ve Disiplin Türleri (10 Soru • Çözümlü).',
+            filterKey: 'egitim_yeterlilik_t3',
+            badge: '🔥 YENİ • 10 Soru'
+          },
+          {
             id: 'egitim_iky_t1',
             name: '👥 Eğitimde İnsan Kaynakları Yönetimi Test 1 (11 Soru)',
             icon: '👥',
@@ -2169,6 +2177,14 @@ class EKYSApp {
             desc: 'French & Raven Güç Kaynakları, Mentorluk, Koçluk, Akran Denetimi ve Güdümlü Liderlik Aşamaları (17 Soru • Çözümlü).',
             filterKey: 'egitim_yeterlilik_t2',
             badge: '🔥 YENİ • 17 Soru'
+          },
+          {
+            id: 'egitim_yeterlilik_t3_ey',
+            name: '🎯 Eğitim Yöneticilerinin Yeterlilik Alanları Test 3: Pekiştirme (10 Soru)',
+            icon: '🎯',
+            desc: 'İşgören Geliştirme Teknikleri (Günlük Tutma, Yansıtma, Evrak Sepeti), Mentörlük Aşamaları, Liderlik Kuramları ve Disiplin Türleri (10 Soru • Çözümlü).',
+            filterKey: 'egitim_yeterlilik_t3',
+            badge: '🔥 YENİ • 10 Soru'
           },
           {
             id: 'egitim_guvenli_okul_kriz_1',
@@ -3489,6 +3505,14 @@ class EKYSApp {
             desc: 'French & Raven Güç Kaynakları, Mentorluk, Koçluk, Akran Denetimi ve Güdümlü Liderlik Aşamaları (17 Soru • Çözümlü).',
             filterKey: 'egitim_yeterlilik_t2',
             badge: '🔥 YENİ • 17 Soru'
+          },
+          {
+            id: 'egitim_yeterlilik_t3_main',
+            name: '🎯 Eğitim Yöneticilerinin Yeterlilik Alanları Test 3: Pekiştirme (10 Soru)',
+            icon: '🎯',
+            desc: 'İşgören Geliştirme Teknikleri (Günlük Tutma, Yansıtma, Evrak Sepeti), Mentörlük Aşamaları, Liderlik Kuramları ve Disiplin Türleri (10 Soru • Çözümlü).',
+            filterKey: 'egitim_yeterlilik_t3',
+            badge: '🔥 YENİ • 10 Soru'
           },
           {
             id: 'egitim_olcme_test_1',
