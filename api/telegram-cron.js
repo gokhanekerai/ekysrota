@@ -224,7 +224,11 @@ module.exports = async function handler(req, res) {
 
   try {
     if (type === 'promo') {
-      const item = String((req.query && req.query.item) || 'takvim').toLowerCase();
+      const item = String((req.query && req.query.item) || 'kamp67').toLowerCase();
+      // Bildirim yorgunluğunu önlemek için günlük sadece 18:45 kamp67 afişi gönderilir (force=1 ile manuel test hariç)
+      if (!force && item !== 'kamp67') {
+        return res.status(200).json({ ok: true, type, item, skipped: 'daily_promo_only_kamp67' });
+      }
       const PROMOS = {
         takvim: {
           file: 'promo_gunluk_takvim.png',
@@ -257,7 +261,7 @@ module.exports = async function handler(req, res) {
           kb: {
             inline_keyboard: [
               [{ text: '🏆 Canlı Test Grubuna Katıl (Her Akşam 20:30)', url: 'https://t.me/ekysrota_sohbet' }],
-              [{ text: '🎁 3.373+ Soruluk EKYSrota Web', url: 'https://ekysrota.web.app' }]
+              [{ text: '🎁 3.413+ Soruluk EKYSrota Web', url: 'https://ekysrota.web.app' }]
             ]
           }
         },
@@ -291,6 +295,7 @@ module.exports = async function handler(req, res) {
         form.append('photo', new Blob([buf], { type: 'image/png' }), cfg.file);
         form.append('caption', cfg.caption);
         form.append('parse_mode', 'HTML');
+        form.append('disable_notification', 'true');
         form.append('reply_markup', JSON.stringify(cfg.kb));
         const tgRes = await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, { method: 'POST', body: form });
         const tgData = await tgRes.json();
