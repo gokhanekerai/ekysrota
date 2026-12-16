@@ -124173,5 +124173,365 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "category": "Eğitim Bilimleri - Yönetici Yeterlilik Alanları",
     "hasImage": false,
     "image": null
+  },
+  {
+    "questionNumber": 1,
+    "questionText": "İnsan kaynakları yönetimini etkileyen faktörler iç ve dış çevresel etmenler olarak ikiye ayrılır. Aşağıdakilerden hangisi okul yönetimi tarafından doğrudan kontrol edilemeyen dış çevresel etmenler arasında yer alır?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sendikalar ve yasal düzenlemeler"
+      },
+      {
+        "key": "B",
+        "text": "Örgütün vizyon, misyon ve amaçları"
+      },
+      {
+        "key": "C",
+        "text": "Kurum politikaları ve örgüt kültürü"
+      },
+      {
+        "key": "D",
+        "text": "İşin nitelikleri ve örgütsel özellikler"
+      },
+      {
+        "key": "E",
+        "text": "Okul içindeki bireyler arası ilişkiler"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Sendikalar ve yasal düzenlemeler)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>İKY'yi Etkileyen Çevresel Etmenler: Örgüt yönetimi tarafından kontrol edilebilen unsurlar <em>iç çevresel etmenler</em>; örgüt dışından gelen ve müdahale edilemeyen unsurlar ise <em>dış çevresel etmenler</em>dir.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Şıklar örgüt yönetiminin kontrol yetkisine göre değerlendirildiğinde:<br><br>• <strong>A) Sendikalar ve yasal düzenlemeler:</strong> Yasalar, sendikalar, rakipler, halk ve toplumsal/teknolojik gelişmeler örgüt yönetiminin kontrolü dışındadır; dış çevresel etmendir. (Doğru Cevap ✔️)<br>• <strong>B) Örgütün vizyon, misyon ve amaçları:</strong> Kurum yönetimi tarafından belirlendiği için iç çevresel etmendir. ❌<br>• <strong>C) Kurum politikaları ve örgüt kültürü:</strong> Örgüt içinde şekillenen ve denetlenebilen iç çevresel etmenlerdir. ❌<br>• <strong>D) İşin nitelikleri ve örgütsel özellikler:</strong> Örgüt yapısına bağlı iç çevresel faktörlerdir. ❌<br>• <strong>E) Okul içindeki bireyler arası ilişkiler:</strong> Kurum içi dinamiklere bağlı iç çevresel etmendir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Kurum yöneticisinin müdahale edebildiği her unsur <strong>iç çevre</strong>; kanun, sendika, teknoloji ve iş gücü piyasası gibi kurumu aşan unsurlar <strong>dış çevre</strong>dir.",
+    "id": "egitim_iky_t3_q1",
+    "testId": "egitim_iky_t3",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "topicId": "egitim_iky_t3",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 2,
+    "questionText": "Geleneksel personel yönetimi ile çağdaş insan kaynakları yönetimi (İKY) karşılaştırıldığında aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Personel yönetimi iş odaklı, İKY ise insan odaklıdır."
+      },
+      {
+        "key": "B",
+        "text": "İKY, statik bir yapı içinde kısa vadeli kayıt sistemine odaklanır."
+      },
+      {
+        "key": "C",
+        "text": "Personel yönetimi insanı maliyet unsuru, İKY ise değerli bir kaynak olarak görür."
+      },
+      {
+        "key": "D",
+        "text": "Personel yönetiminde kalıplar ve normlar, İKY'de misyon ve değerler esastır."
+      },
+      {
+        "key": "E",
+        "text": "Personel yönetimi klasik yönetime, İKY ise toplam kalite yönetimine dayanır."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (İKY, statik bir yapı içinde kısa vadeli kayıt sistemine odaklanır.)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>Personel Yönetimi vs İKY: Personel yönetimi geleneksel, statik, operasyonel ve kısa vadeli kayıt sistemine dayanırken; İKY çağdaş, dinamik, danışmanlık ve uzun vadeli stratejik planlama odaklıdır.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>İki yaklaşımın temel farkları şıklar üzerinden incelendiğinde:<br><br>• <strong>A) Personel yönetimi iş odaklı, İKY ise insan odaklıdır:</strong> Doğru bir karşılaştırmadır. ❌<br>• <strong>B) İKY, statik bir yapı içinde kısa vadeli kayıt sistemine odaklanır:</strong> Yanlıştır; statik yapı ve kısa vadeli kayıt sistemi <em>personel yönetimine</em> aittir, İKY ise dinamik ve uzun vadeli stratejik planlama odaklıdır. (Doğru Cevap ✔️)<br>• <strong>C) Maliyet unsuru vs değerli kaynak:</strong> Personel yönetimi insanı maliyet/pazarlık unsuru, İKY ise önemli bir girdi/kaynak görür. ❌<br>• <strong>D) Kalıplar ve normlar vs misyon ve değerler:</strong> Doğru bir ayrımdır. ❌<br>• <strong>E) Klasik yönetim vs toplam kalite yönetimi:</strong> Doğru bir karşılaştırmadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Personel yönetimi</strong> = Statik, kayıt, maliyet, operasyonel, kısa vadeli. <strong>İKY</strong> = Dinamik, kaynak arayışı, danışmanlık, stratejik planlama, uzun vadeli.",
+    "id": "egitim_iky_t3_q2",
+    "testId": "egitim_iky_t3",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "topicId": "egitim_iky_t3",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 3,
+    "questionText": "Yüz çalışanın bulunduğu bir eğitim kurumunda on personelin gönüllülük esasına dayalı olarak düzenli aralıklarla bir araya gelip karşılaşılan sorunları belirlemesi ve çözüm önerileri geliştirmesi aşağıdakilerden hangisine örnektir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Toplam kalite yönetimi"
+      },
+      {
+        "key": "B",
+        "text": "Kaizen yaklaşımı"
+      },
+      {
+        "key": "C",
+        "text": "Kalite kontrol çemberi"
+      },
+      {
+        "key": "D",
+        "text": "Pareto analizi"
+      },
+      {
+        "key": "E",
+        "text": "Akış diyagramı"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Kalite kontrol çemberi)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>Kalite Kontrol Çemberi: Kurum çalışanlarından gönüllülük esasına göre oluşturulan küçük çalışma gruplarının düzenli aralıklarla toplanarak sorunlara çözüm üretmesidir.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Soruda tüm kurumun değil, gönüllü küçük bir grubun düzenli toplanarak çözüm üretmesi vurgulanmaktadır:<br><br>• <strong>A) Toplam kalite yönetimi:</strong> Küçük bir grubun değil, kurumdaki tüm birim ve çalışanların ortak katılımıyla tüm süreçlerde kaliteyi hedeflemesidir. ❌<br>• <strong>B) Kaizen yaklaşımı:</strong> 'En iyi, iyinin düşmanıdır' anlayışıyla sürekli, küçük ve kademeli iyileştirmeler yapmaktır. ❌<br>• <strong>C) Kalite kontrol çemberi:</strong> Gönüllü personelden oluşan küçük bir grubun düzenli aralıklarla toplanıp sorunlara çözüm üretmesidir. (Doğru Cevap ✔️)<br>• <strong>D) Pareto analizi:</strong> 20/80 kuralıyla küçük bir değişimin büyük etki doğurmasını inceleyen analizdir. ❌<br>• <strong>E) Akış diyagramı:</strong> Yapılacak işlerin adım adım sıraya sokulmasıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Gönüllü küçük grup</strong> = Kalite Kontrol Çemberi; <strong>tüm birimler ve çalışanlar</strong> = Toplam Kalite Yönetimi; <strong>sürekli kademeli iyileştirme</strong> = Kaizen.",
+    "id": "egitim_iky_t3_q3",
+    "testId": "egitim_iky_t3",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "topicId": "egitim_iky_t3",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 4,
+    "questionText": "Bir eğitim programının geliştirilmesinde sırasıyla 'ihtiyaçların belirlenmesi → hedeflerin yazılması → içeriğin seçilmesi → eğitim durumları → sınama durumları' şeklinde yapılacak işlemlerin aşamalı biçimde sıralanması aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pareto analizi"
+      },
+      {
+        "key": "B",
+        "text": "Kalite kontrol çemberi"
+      },
+      {
+        "key": "C",
+        "text": "Kaizen yaklaşımı"
+      },
+      {
+        "key": "D",
+        "text": "Akış diyagramı"
+      },
+      {
+        "key": "E",
+        "text": "Beyin fırtınası"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Akış diyagramı)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>Kalite Araçları — Akış Diyagramı: Bir işin veya sürecin hangi basamaklardan geçeceğini adım adım ve aşamalı sırayla gösteren planlama aracıdır.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Soruda önce hangi işlemin, ardından hangi basamağın uygulanacağının adım adım sıraya dizilmesi anlatılmaktadır:<br><br>• <strong>A) Pareto analizi:</strong> 20/80 kuralı olarak bilinir; sorunların büyük kısmının az sayıdaki temel nedenden kaynaklandığını gösterir. ❌<br>• <strong>B) Kalite kontrol çemberi:</strong> Gönüllü çalışanlardan oluşan küçük sorun çözme gruplarıdır. ❌<br>• <strong>C) Kaizen yaklaşımı:</strong> Sürekli ve kademeli iyileştirme felsefesidir. ❌<br>• <strong>D) Akış diyagramı:</strong> Yapılacak bir işin basamaklarını 'önce şu, sonra bu' biçiminde sıraya sokan süreç şemasıdır. (Doğru Cevap ✔️)<br>• <strong>E) Beyin fırtınası:</strong> Eleştirisiz ortamda kısa sürede çok sayıda yaratıcı fikir üretme tekniğidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>20/80 kuralı</strong> = Pareto Analizi; <strong>işlerin adım adım sıraya sokulması</strong> = Akış Diyagramı.",
+    "id": "egitim_iky_t3_q4",
+    "testId": "egitim_iky_t3",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "topicId": "egitim_iky_t3",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 5,
+    "questionText": "Bir okul müdürünün öğretmenlerin uzman öğretmenlik, başöğretmenlik, maaş, ek ders ve diğer yasal özlük haklarını yakından takip ederek bu hakların mevzuata uygun biçimde kullanılmasını sağlaması İKY'nin hangi işlevine örnektir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Verimlilik"
+      },
+      {
+        "key": "B",
+        "text": "İş hayatının kalitesi"
+      },
+      {
+        "key": "C",
+        "text": "Rekabet avantajı sağlamak"
+      },
+      {
+        "key": "D",
+        "text": "İş gücünün uyum yeteneği"
+      },
+      {
+        "key": "E",
+        "text": "Hukuksal uyum"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Hukuksal uyum)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>İKY'nin 5 Temel Amacı/İşlevi: Verimlilik, iş hayatının kalitesi, hukuksal uyum, rekabet avantajı sağlamak ve iş gücünün uyum yeteneği.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Soruda yasal düzenlemelerin takibi ve çalışanların mevzuattan doğan özlük haklarının korunması ön plana çıkarılmıştır:<br><br>• <strong>A) Verimlilik:</strong> Kurumun insan kaynağını etkin kullanarak belirlenen hedeflere ulaşma derecesidir. ❌<br>• <strong>B) İş hayatının kalitesi:</strong> İş ortamının çalışanlar için daha cazip, insani ve motive edici hâle getirilmesidir. ❌<br>• <strong>C) Rekabet avantajı sağlamak:</strong> Kurumun benzer kurumlar karşısında ayakta kalması ve öne çıkmasıdır. ❌<br>• <strong>D) İş gücünün uyum yeteneği:</strong> Personelin yeniliklere ve değişimlere hızlı biçimde adapte olabilmesidir. ❌<br>• <strong>E) Hukuksal uyum:</strong> Yasal düzenlemelerin takip edilmesi ve çalışanların özlük haklarının koruyucu/geliştirici biçimde uygulanmasıdır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Hedefe ulaşma = <strong>Verimlilik</strong>; ortamı cazip kılma = <strong>İş Hayatının Kalitesi</strong>; mevzuat/özlük hakları = <strong>Hukuksal Uyum</strong>.",
+    "id": "egitim_iky_t3_q5",
+    "testId": "egitim_iky_t3",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "topicId": "egitim_iky_t3",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 6,
+    "questionText": "Bir okulda yeni bir öğretim programı ve dijital ölçme sistemi uygulamaya konulduğunda öğretmenlerin bu yenilikleri kısa sürede benimseyip okul süreçlerine kolayca adapte edebilmesi İKY'nin hangi amacıyla doğrudan ilişkilidir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hukuksal uyum"
+      },
+      {
+        "key": "B",
+        "text": "İş gücünün uyum yeteneği"
+      },
+      {
+        "key": "C",
+        "text": "İş hayatının kalitesi"
+      },
+      {
+        "key": "D",
+        "text": "Verimlilik"
+      },
+      {
+        "key": "E",
+        "text": "Rekabet avantajı sağlamak"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (İş gücünün uyum yeteneği)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>İKY Amaçları — İş Gücünün Uyum Yeteneği: Personelin eğitimde veya teknolojide ortaya çıkan yeniliklere ve değişimlere kolaylıkla adapte olabilme becerisidir.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Öğretmenlerin yeni program ve dijital uygulamalara hızla uyum sağlaması doğrudan iş gücünün esnekliği ve uyum yeteneğiyle ilgilidir:<br><br>• <strong>A) Hukuksal uyum:</strong> Yasal düzenlemelere uygun hareket edilmesi ve özlük haklarının gözetilmesidir. ❌<br>• <strong>B) İş gücünün uyum yeteneği:</strong> Çalışanların yenilik ve değişimlere hızlı biçimde adapte olabilmesidir. (Doğru Cevap ✔️)<br>• <strong>C) İş hayatının kalitesi:</strong> Fiziksel ve sosyal iş ortamının personel için daha cazip ve sağlıklı hâle getirilmesidir. ❌<br>• <strong>D) Verimlilik:</strong> Belirlenen kurumsal hedeflere (ör. başarı oranlarına) ulaşma düzeyidir. ❌<br>• <strong>E) Rekabet avantajı sağlamak:</strong> Kurumun piyasa ve diğer okullar arasında üstün konum elde etmesidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru kökünde 'yeniliklere adapte olma, değişime hızla ayak uydurma' vurgusu varsa cevap doğrudan <strong>İş Gücünün Uyum Yeteneği</strong>dir.",
+    "id": "egitim_iky_t3_q6",
+    "testId": "egitim_iky_t3",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "topicId": "egitim_iky_t3",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 7,
+    "questionText": "Eğitim kurumlarında tüm öğretmenlere yöneticilik sınavına girerek yükselme imkânı tanınması ve bu makamlara görevi en iyi biçimde yürütecek hak eden kişilerin seçilmesi sırasıyla İKY'nin hangi iki ilkesini ifade eder?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kariyer – Liyakat"
+      },
+      {
+        "key": "B",
+        "text": "Liyakat – Kariyer"
+      },
+      {
+        "key": "C",
+        "text": "Eşitlik – Tarafsızlık"
+      },
+      {
+        "key": "D",
+        "text": "Güvence – Açıklık"
+      },
+      {
+        "key": "E",
+        "text": "İnsana saygı – Bilimsellik"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Kariyer – Liyakat)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>İKY İlkeleri — Kariyer ve Liyakat Ayrımı: Personele yükselme ve ilerleme imkânının tanınması <em>kariyer</em>; bu kademelere görevi layıkıyla yapacak hak eden kişinin seçilmesi ise <em>liyakat</em> ilkesidir.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Sınavlarda en çok karıştırılan iki ilke sıralama bakımından incelendiğinde:<br><br>• <strong>A) Kariyer – Liyakat:</strong> Yükselme imkânının açık olması kariyer; hak edenin/ehil olanın göreve getirilmesi liyakat ilkesidir. (Doğru Cevap ✔️)<br>• <strong>B) Liyakat – Kariyer:</strong> Kavramların sırası ters verilmiştir. ❌<br>• <strong>C) Eşitlik – Tarafsızlık:</strong> Herkese aynı mesafede durmak ve siyasi/kişisel kayırmacılık yapmamakla ilgilidir. ❌<br>• <strong>D) Güvence – Açıklık:</strong> İş/makam güvencesi ile kararların şeffaf paylaşımını ifade eder. ❌<br>• <strong>E) İnsana saygı – Bilimsellik:</strong> Çalışana değer verme ve bilimsel yöntemleri örgüte uyarlamadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Yükselme yolu/imkânı</strong> = Kariyer; <strong>o makama layık olanın/hak edenin seçilmesi</strong> = Liyakat.",
+    "id": "egitim_iky_t3_q7",
+    "testId": "egitim_iky_t3",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "topicId": "egitim_iky_t3",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 8,
+    "questionText": "İnsan kaynakları yönetiminde güvence ilkesi iş güvencesi ve makam güvencesi olarak iki boyutta ele alınır. Buna göre haklı bir neden olmaksızın bir okul yöneticisinin bulunduğu yöneticilik görevinden alınamaması hangisini ifade eder?",
+    "options": [
+      {
+        "key": "A",
+        "text": "İş güvencesi"
+      },
+      {
+        "key": "B",
+        "text": "Kariyer ilkesi"
+      },
+      {
+        "key": "C",
+        "text": "Makam güvencesi"
+      },
+      {
+        "key": "D",
+        "text": "Hukuksal uyum"
+      },
+      {
+        "key": "E",
+        "text": "Açıklık ilkesi"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Makam güvencesi)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>İKY İlkeleri — Güvence İlkesi: Haklı bir neden olmadan kişinin işten çıkarılamaması <em>iş güvencesi</em>; haklı bir neden olmadan bulunduğu yönetim makamından alınamaması ise <em>makam güvencesi</em>dir.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Soruda çalışanın memuriyetten çıkarılması değil, bulunduğu yöneticilik makamından haklı neden olmadan alınamaması vurgulanmaktadır:<br><br>• <strong>A) İş güvencesi:</strong> Kişinin haklı bir neden olmaksızın tamamen işten/memuriyetten çıkarılamamasıdır. ❌<br>• <strong>B) Kariyer ilkesi:</strong> Çalışana mesleğinde ilerleme ve yükselme olanağı sunulmasıdır. ❌<br>• <strong>C) Makam güvencesi:</strong> Haklı bir neden olmaksızın kişinin yürüttüğü yöneticilik makamından alınamamasıdır. (Doğru Cevap ✔️)<br>• <strong>D) Hukuksal uyum:</strong> Yasal mevzuata uygun hareket etme ve özlük haklarını gözetme işlevidir. ❌<br>• <strong>E) Açıklık ilkesi:</strong> Kurumsal karar ve sonuçların çalışanlarla şeffafça paylaşılmasıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>İşten çıkarılamama</strong> = İş Güvencesi; <strong>bulunduğu idari makamdan alınamama</strong> = Makam Güvencesi.",
+    "id": "egitim_iky_t3_q8",
+    "testId": "egitim_iky_t3",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "topicId": "egitim_iky_t3",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 9,
+    "questionText": "Bir okul müdürünün örgütsel amaçları, alınan kararları ve yürütülen çalışmaların sonuçlarını bilgi panoları ve kısa toplantılar yoluyla tüm öğretmenlerle şeffaf biçimde paylaşması İKY'nin hangi ilkesine uygundur?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bilimsellik ilkesi"
+      },
+      {
+        "key": "B",
+        "text": "Liyakat ilkesi"
+      },
+      {
+        "key": "C",
+        "text": "Tarafsızlık ilkesi"
+      },
+      {
+        "key": "D",
+        "text": "Açıklık ilkesi"
+      },
+      {
+        "key": "E",
+        "text": "Kariyer ilkesi"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Açıklık ilkesi)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>İKY İlkeleri — Açıklık İlkesi: Örgütsel amaçların, işin yapılma biçiminin, alınan kararların ve sonuçların çalışanlarla şeffaf biçimde paylaşılmasıdır.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Bilgi panosu ve toplantılarla sürecin tüm personele şeffaf biçimde duyurulması açıklık ilkesinin gereğidir:<br><br>• <strong>A) Bilimsellik ilkesi:</strong> İKY uygulamalarında bilimsel yeniliklerin takip edilip örgüte uyarlanmasıdır. ❌<br>• <strong>B) Liyakat ilkesi:</strong> Göreve en ehil ve hak eden kişinin seçilmesidir. ❌<br>• <strong>C) Tarafsızlık ilkesi:</strong> Siyasi görüş, sendika veya kişisel yakınlık gözetmeden objektif davranılmasıdır. ❌<br>• <strong>D) Açıklık ilkesi:</strong> Kararların, amaçların ve çalışma sonuçlarının çalışanlarla şeffafça paylaşılmasıdır. (Doğru Cevap ✔️)<br>• <strong>E) Kariyer ilkesi:</strong> Çalışanlara yükselme ve mesleki ilerleme olanağı sağlanmasıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru kökünde 'şeffaf paylaşım, bilgi panosu, kararların personele duyurulması' ifadeleri doğrudan <strong>Açıklık İlkesi</strong>ni verir.",
+    "id": "egitim_iky_t3_q9",
+    "testId": "egitim_iky_t3",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "topicId": "egitim_iky_t3",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 10,
+    "questionText": "Derslere geç giren bir öğretmene doğrudan ceza vermek veya baskı uygulamak yerine, derslere zamanında girmenin önemini anlatarak öğretmeni bilgilendiren ve olumlu yönde yönlendiren bir okul müdürü hangi disiplin tutumunu sergilemektedir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kinci tutum"
+      },
+      {
+        "key": "B",
+        "text": "Cezalandırıcı tutum"
+      },
+      {
+        "key": "C",
+        "text": "Caydırıcı tutum"
+      },
+      {
+        "key": "D",
+        "text": "Öz denetim yerleştirici tutum"
+      },
+      {
+        "key": "E",
+        "text": "İyileştirici (sağaltımcı) tutum"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (İyileştirici / sağaltımcı tutum)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>Yöneticilerin Disipline İlişkin Tutumları: Kinci, cezalandırıcı, caydırıcı, iyileştirici (sağaltımcı) ve öz denetim yerleştirici tutum olarak 5 grupta incelenir.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Okul müdürünün ceza/baskı yerine yapılan yanlışla ilgili bilgilendirme ve yönlendirme yapması iyileştirici tutumu gösterir:<br><br>• <strong>A) Kinci tutum:</strong> Yaşanan sorunu kişiselleştirip intikam duygusuyla (ör. ders programını zorlaştırarak) hareket etmektir. ❌<br>• <strong>B) Cezalandırıcı tutum:</strong> Doğrudan yönetmelik maddesini işletip ceza vermeyi amaçlamaktır. ❌<br>• <strong>C) Caydırıcı tutum:</strong> Korkutma, tehdit ve yaptırım baskısıyla çalışanı tedirgin etmektir. ❌<br>• <strong>D) Öz denetim yerleştirici tutum:</strong> Eğitimler ve destekle çalışanın görevini tamamen içselleştirip kendi kendini denetlemesini sağlamaktır. ❌<br>• <strong>E) İyileştirici (sağaltımcı) tutum:</strong> Yapılan yanlışlar konusunda personeli bilgilendirerek ve yönlendirerek davranışı düzeltmeyi hedefler. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Kişiselleştirme = <strong>Kinci</strong>; korkutma/baskı = <strong>Caydırıcı</strong>; bilgilendirme/yönlendirme = <strong>İyileştirici</strong>; içselleştirme = <strong>Öz Denetim Yerleştirici</strong>.",
+    "id": "egitim_iky_t3_q10",
+    "testId": "egitim_iky_t3",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "topicId": "egitim_iky_t3",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 3: Pekiştirme (Çevresel Etmenler, TKY, İKY İşlev & İlkeleri)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
   }
 ];
