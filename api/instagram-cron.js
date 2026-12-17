@@ -3,11 +3,55 @@ const path = require('path');
 
 const GRAPH_BASE = 'https://graph.facebook.com/v21.0';
 const PUBLIC_REEL_BASE = 'https://ekysrota.web.app/reels';
+const PUBLIC_INFO_BASE = 'https://ekysrota.web.app/infographics';
 
-const CAPTIONS = [
+const REEL_CAPTIONS = [
   '🎯 2027 MEB EKYS 14 Saniyelik Hızlı Test!\n\n⏱️ Süre bitmeden cevabını yorumlara yaz, bakalım kaç kişi doğru bilecek? 👇\n\n📚 3.423+ çözümlü güncel soru, 2019–2026 çıkmış sınavlar ve her akşam 20:30 canlı denemeler biyografideki linkte (ekysrota.web.app) 🚀\n\n#ekys #ekys2027 #mebekys #muduryardimciligi #okulmuduru #egitimbilimleri #maarifmodeli #mevzuat #ogretmen #ekysrota',
   '⚖️ Sınavda Çıkabilecek Altın EKYS 2027 Sorusu!\n\n💡 Doğru cevabı kaç saniyede buldun? Yorumda paylaş, sınava hazırlanan meslektaşına gönder! 📩\n\n🎁 Şifresiz 20 soruluk ücretsiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #ekys #meb #yoneticiatama #657dmk #5018 #tymm #egitimyonetimi #ogretmenler #ekysrota',
   '🔥 EKYS 2027 Hazırlıkta Bugünün 14 Saniyelik Sorusu!\n\n✅ Takip et + kaydet, her gün yeni video soru ile bilgilerini taze tut!\n🌐 3.423+ soruluk akıllı soru bankası: ekysrota.web.app\n\n#ekys #ekys2027 #turkiyeyuzyilimaarifmodeli #egitimbilimleri #mevzuat #mudurluksinavi #ogretmen #ekysrota'
+];
+
+const INFOGRAPHICS = [
+  {
+    file: '01_657_disiplin_tablosu.jpg',
+    caption: '⚖️ 657 DMK Disiplin Cezaları & İtiraz Süreleri — Tek Bakışta Özet Tablo!\n\n💾 Sınav öncesi son tekrar için mutlaka KAYDET ve sınava hazırlanan meslektaşına GÖNDER! 📩\n🌐 3.423+ çözümlü EKYS 2027 sorusu biyografide: ekysrota.web.app\n\n#ekys #ekys2027 #657dmk #mevzuat #mebekys #muduryardimciligi #okulmuduru #ekysrota'
+  },
+  {
+    file: '02_657_derece_kademe.jpg',
+    caption: '📊 657 DMK Derece & Kademe Giriş Tablosu — Tek Bakışta Özet!\n\n💾 Kaydetmeyi unutma! Her akşam 20:30 canlı 40 soruluk denemeler ve 3.423+ çözümlü soru biyografide: ekysrota.web.app 🚀\n\n#ekys #ekys2027 #657dmk #mevzuat #yoneticiatama #meb #ogretmen #ekysrota'
+  },
+  {
+    file: '03_4688_sendikalar_ozet.jpg',
+    caption: '🤝 4688 Sayılı Kamu Görevlileri Sendikaları Kanunu — Tek Bakışta Özet!\n\n💾 Kaydet, tekrar et, netini garantiye al! 🎁 Şifresiz 20 soruluk deneme biyografide: ekysrota.web.app\n\n#ekys2027 #ekys #4688 #mevzuat #mebekys #ogretmen #ekysrota'
+  },
+  {
+    file: '04_anayasa_yargi_ozet.jpg',
+    caption: '🏛️ 1982 Anayasası — Yargı Organları Tek Bakışta Özet Tablo!\n\n💾 Yüksek mahkemeler ve üye sayıları tek kartta — kaydet ve arkadaşınla paylaş! 👇\n🌐 ekysrota.web.app\n\n#ekys #ekys2027 #anayasa #mevzuat #mebekys #mudurluksinavi #ekysrota'
+  },
+  {
+    file: '05_anayasa_idare_ozet.jpg',
+    caption: '📜 1982 Anayasası — İdare & Temel İlkeler Tek Bakışta Özet!\n\n💾 Sınavda en çok karıştırılan idare ayrımları tek kartta — KAYDET! 🎯\n🌐 3.423+ çözümlü soru: ekysrota.web.app\n\n#ekys #ekys2027 #anayasa #idarehukuku #mevzuat #ekysrota'
+  },
+  {
+    file: '06_yonetim_kuramlari_ozet.jpg',
+    caption: '🧠 Eğitim Yönetimi Kuramları — Tek Bakışta Karşılaştırma!\n\n💾 Klasik, Neo-Klasik ve Çağdaş yaklaşımlar tek tabloda — kaydet ve tekrar et! 📚\n🌐 ekysrota.web.app\n\n#ekys2027 #ekys #egitimbilimleri #egitimyonetimi #mebekys #ekysrota'
+  },
+  {
+    file: '07_5018_cetveller_ozet.jpg',
+    caption: '💰 5018 Sayılı Kanun — I–IV Sayılı Cetveller, Bütçe & Mali Aktörler Özeti!\n\n💾 Her yıl banko soru gelen 5018 tablosunu mutlaka KAYDET! 🔥\n🌐 3.423+ çözümlü EKYS 2027 sorusu biyografide: ekysrota.web.app\n\n#ekys #ekys2027 #5018 #mevzuat #mebekys #ekysrota'
+  },
+  {
+    file: '08_yeterlilik_alanlari_ozet.jpg',
+    caption: '🎯 Eğitim Yöneticilerinin Yeterlilik Alanları — Liderlik, Johari & Güç Kaynakları Özeti!\n\n💾 Tek bakışta net kazandıran özet kartı KAYDET ve meslektaşına gönder! 📩\n🌐 ekysrota.web.app\n\n#ekys2027 #ekys #egitimbilimleri #liderlik #mebekys #ekysrota'
+  },
+  {
+    file: '09_insan_kaynaklari_ozet.jpg',
+    caption: '👥 Eğitimde İnsan Kaynakları Yönetimi — İKY, Çatışma, İş Tasarımı & Bütçe Özeti!\n\n💾 Sınav öncesi altın özet kartı KAYDET! 🎁 20 soruluk şifresiz deneme biyografide: ekysrota.web.app\n\n#ekys #ekys2027 #egitimbilimleri #iky #mebekys #ekysrota'
+  },
+  {
+    file: 'promo_67_gun_kamp.jpg',
+    caption: '🗓️ 67 Günde Sıfırdan EKYS 2027 Çalışma Kampı Programı!\n\nHiç geç kalmadınız! 2027 MEB EKYS müfredat ağırlıklarına (%30 Maarif, %20 Mevzuat, %20 GK, %15 Eğitim, %15 İnkılap) göre gün gün plan 👇\n💾 Programı KAYDET, 3.423+ çözümlü soru için biyografideki linke tıkla: ekysrota.web.app 🚀\n\n#ekys2027 #ekys #calismaprogrami #mebekys #muduryardimciligi #ekysrota'
+  }
 ];
 
 function sleep(ms) {
@@ -38,6 +82,23 @@ async function graphGet(endpoint, params) {
   return data;
 }
 
+async function waitForContainer(creationId, igToken, maxAttempts = 14) {
+  let statusCode = 'IN_PROGRESS';
+  for (let attempt = 0; attempt < maxAttempts; attempt++) {
+    await sleep(3000);
+    const st = await graphGet(`/${creationId}`, {
+      fields: 'status_code,status',
+      access_token: igToken
+    });
+    statusCode = st.status_code || 'IN_PROGRESS';
+    if (statusCode === 'FINISHED') return statusCode;
+    if (statusCode === 'ERROR' || statusCode === 'EXPIRED') {
+      throw new Error(`Container processing failed: ${JSON.stringify(st)}`);
+    }
+  }
+  return statusCode;
+}
+
 module.exports = async function handler(req, res) {
   const cronKey = process.env.CRON_SECRET || 'ekysrota_2027_cron';
   const providedKey = (req.query && req.query.key) || (req.headers && req.headers['x-cron-key']);
@@ -54,22 +115,66 @@ module.exports = async function handler(req, res) {
     });
   }
 
+  const type = String((req.query && req.query.type) || 'reel').toLowerCase();
+  const dayIdx = Math.floor(Date.now() / 86400000);
+
   try {
+    // 1. STORY MODU (Her akşam 20:00 — Akşam 40 Soruluk Canlı Deneme Hikayesi)
+    if (type === 'story') {
+      const imageUrl = `${PUBLIC_INFO_BASE}/story_aksam_deneme.jpg`;
+      const created = await graphPost(`/${igUserId}/media`, {
+        media_type: 'STORIES',
+        image_url: imageUrl,
+        access_token: igToken
+      });
+      const statusCode = await waitForContainer(created.id, igToken, 8);
+      if (statusCode !== 'FINISHED') {
+        return res.status(202).json({ ok: false, pending: true, type, creationId: created.id, statusCode });
+      }
+      const published = await graphPost(`/${igUserId}/media_publish`, {
+        creation_id: created.id,
+        access_token: igToken
+      });
+      return res.status(200).json({ ok: true, type, imageUrl, mediaId: published.id });
+    }
+
+    // 2. INFOGRAPHIC MODU (Her gün 18:00 — Tek Bakışta İnfografik Feed Gönderisi)
+    if (type === 'infographic') {
+      const manualIdx = parseInt((req.query && req.query.idx) || '0', 10);
+      const item = manualIdx >= 1 && manualIdx <= INFOGRAPHICS.length
+        ? INFOGRAPHICS[manualIdx - 1]
+        : INFOGRAPHICS[dayIdx % INFOGRAPHICS.length];
+      const imageUrl = `${PUBLIC_INFO_BASE}/${item.file}`;
+      const created = await graphPost(`/${igUserId}/media`, {
+        image_url: imageUrl,
+        caption: item.caption,
+        access_token: igToken
+      });
+      const statusCode = await waitForContainer(created.id, igToken, 8);
+      if (statusCode !== 'FINISHED') {
+        return res.status(202).json({ ok: false, pending: true, type, creationId: created.id, statusCode });
+      }
+      const published = await graphPost(`/${igUserId}/media_publish`, {
+        creation_id: created.id,
+        access_token: igToken
+      });
+      return res.status(200).json({ ok: true, type, file: item.file, imageUrl, mediaId: published.id });
+    }
+
+    // 3. REEL MODU (Varsayılan — Her gün 12:00 Müzikli EKYS 2027 Video Sorusu)
     const reelDir = path.join(process.cwd(), 'api', 'reels');
     const files = fs.existsSync(reelDir)
       ? fs.readdirSync(reelDir).filter((f) => f.endsWith('.mp4')).sort()
       : ['reel_01.mp4', 'reel_02.mp4', 'reel_03.mp4', 'reel_04.mp4', 'reel_05.mp4', 'reel_06.mp4', 'reel_07.mp4'];
 
-    const dayIdx = Math.floor(Date.now() / 86400000);
     const manualIdx = parseInt((req.query && req.query.reel) || '0', 10);
     const chosenFile = manualIdx >= 1 && manualIdx <= files.length
       ? files[manualIdx - 1]
       : files[dayIdx % files.length];
 
     const videoUrl = `${PUBLIC_REEL_BASE}/${chosenFile}`;
-    const caption = CAPTIONS[dayIdx % CAPTIONS.length];
+    const caption = REEL_CAPTIONS[dayIdx % REEL_CAPTIONS.length];
 
-    // 1. Reels container oluştur
     const created = await graphPost(`/${igUserId}/media`, {
       media_type: 'REELS',
       video_url: videoUrl,
@@ -77,48 +182,25 @@ module.exports = async function handler(req, res) {
       share_to_feed: 'true',
       access_token: igToken
     });
-    const creationId = created.id;
-
-    // 2. Meta'nın videoyu işlemesini bekle (en fazla ~42 sn)
-    let statusCode = 'IN_PROGRESS';
-    for (let attempt = 0; attempt < 14; attempt++) {
-      await sleep(3000);
-      const st = await graphGet(`/${creationId}`, {
-        fields: 'status_code,status',
-        access_token: igToken
-      });
-      statusCode = st.status_code || 'IN_PROGRESS';
-      if (statusCode === 'FINISHED') break;
-      if (statusCode === 'ERROR' || statusCode === 'EXPIRED') {
-        throw new Error(`Container processing failed: ${JSON.stringify(st)}`);
-      }
-    }
-
+    const statusCode = await waitForContainer(created.id, igToken, 14);
     if (statusCode !== 'FINISHED') {
-      return res.status(202).json({
-        ok: false,
-        pending: true,
-        creationId,
-        statusCode,
-        videoUrl
-      });
+      return res.status(202).json({ ok: false, pending: true, type: 'reel', creationId: created.id, statusCode, videoUrl });
     }
-
-    // 3. Reels'i yayınla
     const published = await graphPost(`/${igUserId}/media_publish`, {
-      creation_id: creationId,
+      creation_id: created.id,
       access_token: igToken
     });
 
     return res.status(200).json({
       ok: true,
+      type: 'reel',
       file: chosenFile,
       videoUrl,
-      creationId,
+      creationId: created.id,
       mediaId: published.id
     });
   } catch (err) {
     console.error('instagram-cron error:', err);
-    return res.status(500).json({ ok: false, error: err.message });
+    return res.status(500).json({ ok: false, type, error: err.message });
   }
 };
