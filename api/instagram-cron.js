@@ -4,6 +4,40 @@ const path = require('path');
 const GRAPH_BASE = 'https://graph.facebook.com/v21.0';
 const PUBLIC_REEL_BASE = 'https://ekysrota.web.app/reels';
 const PUBLIC_INFO_BASE = 'https://ekysrota.web.app/infographics';
+const PUBLIC_HAP_BASE = 'https://ekysrota.web.app/hap_cards';
+
+function buildHapCards() {
+  const cats = [
+    {
+      key: 'mevzuat',
+      caption: (n) =>
+        `⚖️ EKYS 2027 Mevzuat Hap Bilgi Kartı #${n} — Günün 3 Altın Sınav Tuzağı!\n\n💾 Sınav öncesi hızlı tekrar için mutlaka KAYDET ve sınava hazırlanan meslektaşına GÖNDER! 📩\n🌐 3.423+ çözümlü soru ve her akşam 20:30 canlı deneme biyografide: ekysrota.web.app 🚀\n\n#ekys #ekys2027 #mevzuat #657dmk #5018 #anayasa #mebekys #muduryardimciligi #ekysrota`
+    },
+    {
+      key: 'egitim',
+      caption: (n) =>
+        `📚 EKYS 2027 Eğitim & Maarif Hap Bilgi Kartı #${n} — Günün 3 Altın Notu!\n\n💾 %45 sınav ağırlıklı Eğitim Bilimleri & Maarif Modeli kartını KAYDET, tekrar et! 🎯\n🎁 20 soruluk şifresiz deneme biyografide: ekysrota.web.app\n\n#ekys #ekys2027 #egitimbilimleri #maarifmodeli #tymm #mebekys #ogretmen #ekysrota`
+    },
+    {
+      key: 'gk',
+      caption: (n) =>
+        `🌍 EKYS 2027 Tarih & Coğrafya Hap Bilgi Kartı #${n} — Günün 3 Altın Kodlaması!\n\n💾 Genel Kültür & İnkılap'ta net kazandıran hap kartı KAYDET ve arkadaşınla paylaş! 📩\n🌐 3.423+ çözümlü soru: ekysrota.web.app 🚀\n\n#ekys #ekys2027 #genelkultur #inkilaptarihi #cografya #mebekys #ekysrota`
+    }
+  ];
+  const list = [];
+  for (let i = 1; i <= 10; i++) {
+    const num = String(i).padStart(2, '0');
+    for (const c of cats) {
+      list.push({
+        file: `hap_${c.key}_${num}.jpg`,
+        url: `${PUBLIC_HAP_BASE}/hap_${c.key}_${num}.jpg`,
+        caption: c.caption(num)
+      });
+    }
+  }
+  return list;
+}
+const HAP_CARDS = buildHapCards();
 
 const REEL_CAPTIONS = [
   '🎯 2027 MEB EKYS 14 Saniyelik Hızlı Test!\n\n⏱️ Süre bitmeden cevabını yorumlara yaz, bakalım kaç kişi doğru bilecek? 👇\n\n📚 3.423+ çözümlü güncel soru, 2019–2026 çıkmış sınavlar ve her akşam 20:30 canlı denemeler biyografideki linkte (ekysrota.web.app) 🚀\n\n#ekys #ekys2027 #mebekys #muduryardimciligi #okulmuduru #egitimbilimleri #maarifmodeli #mevzuat #ogretmen #ekysrota',
@@ -138,15 +172,14 @@ module.exports = async function handler(req, res) {
       return res.status(200).json({ ok: true, type, imageUrl, mediaId: published.id });
     }
 
-    // 2. INFOGRAPHIC MODU (Her gün 18:00 — Tek Bakışta İnfografik Feed Gönderisi)
-    if (type === 'infographic') {
+    // 2A. HAP BİLGİ KARTI MODU (1080×1350 — 30 Günlük Mevzuat/Eğitim/GK Hap Kartı)
+    if (type === 'hap') {
       const manualIdx = parseInt((req.query && req.query.idx) || '0', 10);
-      const item = manualIdx >= 1 && manualIdx <= INFOGRAPHICS.length
-        ? INFOGRAPHICS[manualIdx - 1]
-        : INFOGRAPHICS[dayIdx % INFOGRAPHICS.length];
-      const imageUrl = `${PUBLIC_INFO_BASE}/${item.file}`;
+      const item = manualIdx >= 1 && manualIdx <= HAP_CARDS.length
+        ? HAP_CARDS[manualIdx - 1]
+        : HAP_CARDS[dayIdx % HAP_CARDS.length];
       const created = await graphPost(`/${igUserId}/media`, {
-        image_url: imageUrl,
+        image_url: item.url,
         caption: item.caption,
         access_token: igToken
       });
@@ -158,7 +191,41 @@ module.exports = async function handler(req, res) {
         creation_id: created.id,
         access_token: igToken
       });
-      return res.status(200).json({ ok: true, type, file: item.file, imageUrl, mediaId: published.id });
+      return res.status(200).json({ ok: true, type, file: item.file, imageUrl: item.url, mediaId: published.id });
+    }
+
+    // 2B. INFOGRAPHIC MODU (Her gün 18:00 — 10 Büyük İnfografik + 30 Hap Bilgi Kartı Dönüşümlü = 40 Günlük Seri)
+    if (type === 'infographic') {
+      const combined = [];
+      for (let i = 0; i < INFOGRAPHICS.length; i++) {
+        combined.push({
+          file: INFOGRAPHICS[i].file,
+          url: `${PUBLIC_INFO_BASE}/${INFOGRAPHICS[i].file}`,
+          caption: INFOGRAPHICS[i].caption
+        });
+        for (let k = 0; k < 3; k++) {
+          const h = HAP_CARDS[i * 3 + k];
+          if (h) combined.push(h);
+        }
+      }
+      const manualIdx = parseInt((req.query && req.query.idx) || '0', 10);
+      const item = manualIdx >= 1 && manualIdx <= combined.length
+        ? combined[manualIdx - 1]
+        : combined[dayIdx % combined.length];
+      const created = await graphPost(`/${igUserId}/media`, {
+        image_url: item.url,
+        caption: item.caption,
+        access_token: igToken
+      });
+      const statusCode = await waitForContainer(created.id, igToken, 8);
+      if (statusCode !== 'FINISHED') {
+        return res.status(202).json({ ok: false, pending: true, type, creationId: created.id, statusCode });
+      }
+      const published = await graphPost(`/${igUserId}/media_publish`, {
+        creation_id: created.id,
+        access_token: igToken
+      });
+      return res.status(200).json({ ok: true, type, file: item.file, imageUrl: item.url, mediaId: published.id });
     }
 
     // 3. REEL MODU (Varsayılan — Her gün 12:00 Müzikli EKYS 2027 Video Sorusu)

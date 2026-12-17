@@ -499,25 +499,44 @@ module.exports = async function handler(req, res) {
 
     const pool = getPool();
     if (type === 'hap') {
-      const filtered = topic === 'all' ? pool.haps : pool.haps.filter((h) => h.t && h.t.includes(topic));
-      const chosen = sampleUnique(filtered.length ? filtered : pool.haps, count);
+      const dayIdx = Math.floor(Date.now() / 86400000);
+      const validCats = ['mevzuat', 'egitim', 'gk'];
+      const catKey = validCats.includes(topic) ? topic : validCats[dayIdx % validCats.length];
+      const cardNum = String((validCats.includes(topic) ? (dayIdx % 10) : (Math.floor(dayIdx / 3) % 10)) + 1).padStart(2, '0');
+      const cardFile = `hap_${catKey}_${cardNum}.jpg`;
+      const cardUrl = `https://ekysrota.web.app/hap_cards/${cardFile}`;
       const titles = {
-        mevzuat: 'Mevzuat Hap Bilgileri',
-        egitim: 'Eğitim & Maarif Hap Bilgileri',
-        gk: 'Tarih & Coğrafya Hap Bilgileri',
+        mevzuat: 'Mevzuat — Günün 3 Altın Sınav Tuzağı',
+        egitim: 'Eğitim & Maarif — Günün 3 Altın Hap Notu',
+        gk: 'Tarih & Coğrafya — Günün 3 Altın Genel Kültür Notu',
         all: 'Altın Sınav Tuzakları (Karma)'
       };
-      const icons = ['1️⃣', '2️⃣', '3️⃣', '4️⃣', '5️⃣'];
-      const lines = [`💊 <b>EKYS 2027 HAP BİLGİLER — ${titles[topic] || titles.all}</b>\n`];
-      chosen.forEach((it, i) => lines.push(`${icons[i] || `${i + 1})`} <b>${it.l}:</b> ${it.b}\n`));
-      await tgCall(token, 'sendMessage', {
-        chat_id: channel,
-        text: lines.join('\n'),
-        parse_mode: 'HTML',
-        disable_web_page_preview: true,
-        reply_markup: buttons()
-      });
-      return res.status(200).json({ ok: true, type, topic, sent: chosen.length });
+      const caption = `💊 <b>EKYS 2027 HAP BİLGİ KARTI #${cardNum}</b>\n📌 ${titles[catKey] || titles.all}\n\n💾 Kaydedip öğretmen arkadaşlarınızla paylaşabilirsiniz!\n📲 @ekysrota | 🌐 https://ekysrota.web.app`;
+      try {
+        await tgCall(token, 'sendPhoto', {
+          chat_id: channel,
+          photo: cardUrl,
+          caption,
+          parse_mode: 'HTML',
+          reply_markup: buttons()
+        });
+        return res.status(200).json({ ok: true, type, topic: catKey, card: cardFile, photo: true });
+      } catch (photoErr) {
+        console.error('Hap card photo fallback:', photoErr);
+        const filtered = topic === 'all' ? pool.haps : pool.haps.filter((h) => h.t && h.t.includes(topic));
+        const chosen = sampleUnique(filtered.length ? filtered : pool.haps, count);
+        const icons = ['1️⃣', '2️⃣', '3️⃣', '4️⃣', '5️⃣'];
+        const lines = [`💊 <b>EKYS 2027 HAP BİLGİLER — ${titles[topic] || titles.all}</b>\n`];
+        chosen.forEach((it, i) => lines.push(`${icons[i] || `${i + 1})`} <b>${it.l}:</b> ${it.b}\n`));
+        await tgCall(token, 'sendMessage', {
+          chat_id: channel,
+          text: lines.join('\n'),
+          parse_mode: 'HTML',
+          disable_web_page_preview: true,
+          reply_markup: buttons()
+        });
+        return res.status(200).json({ ok: true, type, topic, sent: chosen.length, fallback: true });
+      }
     }
 
     // Default: quiz -> doğrudan @ekysrota_sohbet canlı test grubuna (is_anonymous: false, isimli!) + kanala "Grupta Cevapla" duyurusu
