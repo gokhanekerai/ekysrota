@@ -241,9 +241,9 @@ module.exports = async function handler(req, res) {
   try {
     if (type === 'promo') {
       const item = String((req.query && req.query.item) || 'kamp67').toLowerCase();
-      // Bildirim yorgunluğunu önlemek için günlük sadece 18:45 kamp67 afişi gönderilir (force=1 ile manuel test hariç)
-      if (!force && item !== 'kamp67') {
-        return res.status(200).json({ ok: true, type, item, skipped: 'daily_promo_only_kamp67' });
+      // Tam minimalist akış: gündüz/akşamüstü ayrı promo afişleri kapalı (kamp67 yalnızca 22:25 final sonuçlarından sonra gönderilir; force=1 manuel test hariç)
+      if (!force) {
+        return res.status(200).json({ ok: true, type, item, skipped: 'minimalist_promo_moved_to_2225_night' });
       }
       const PROMOS = {
         takvim: {
@@ -381,6 +381,10 @@ module.exports = async function handler(req, res) {
 
     if (type === 'motivation') {
       const slot = String((req.query && req.query.slot) || 'noon').toLowerCase();
+      // Tam minimalist akış: 20:15 akşam afişi/duyurusu kapalı (force=1 manuel test hariç)
+      if (slot === 'support' && !force) {
+        return res.status(200).json({ ok: true, type, slot, skipped: 'minimalist_no_support_poster' });
+      }
       const subs = await tgCall(token, 'getChatMemberCount', { chat_id: channel });
       if (slot === 'support') {
         const posterPath = path.join(process.cwd(), '.github', 'infographics', 'aksam_40_soru_deneme.png');
@@ -435,8 +439,9 @@ module.exports = async function handler(req, res) {
         disable_web_page_preview: true,
         ...(slot === 'support' ? { reply_markup: shareButtons() } : (slot === 'night' ? { reply_markup: buttons() } : {}))
       });
-      // 22:25 kapanışında (night) 4. tur + günün final liderlik tablosunu otomatik açıkla
+      // 22:25 kapanışında (night) önce 4. tur + günün final liderlik tablosu, hemen ardından sessiz 67 Günlük Kamp infografiği
       let leaderboardSent = false;
+      let kamp67Sent = false;
       if (slot === 'night') {
         try {
           const lbMsg = await buildRoundAndOverallMessage(todayTrtKey(), 4, 0, 10);
@@ -453,8 +458,43 @@ module.exports = async function handler(req, res) {
         } catch (lbErr) {
           console.error('Night leaderboard error:', lbErr);
         }
+        try {
+          const kampPath = path.join(process.cwd(), '.github', 'infographics', 'promo_67_gun_kamp.png');
+          if (fs.existsSync(kampPath)) {
+            await sleep(1000);
+            const buf = fs.readFileSync(kampPath);
+            const kampCaption =
+              '🗓️ <b>67 GÜNDE SIFIRDAN EKYS 2027 ÇALIŞMA KAMPI PROGRAMI!</b> (16 Aralık – 21 Şubat) 🚀\n\n' +
+              'Hiç geç kalmadınız! 2027 MEB EKYS müfredat ağırlıklarına göre hazırlanan 20 adımlık gün gün çalışma takvimimiz:\n' +
+              '• ⚖️ <b>16 Ara – 2 Oca:</b> Tüm Mevzuat Kanunları\n' +
+              '• 📚 <b>3 – 19 Oca:</b> Eğitim Yönetimi, Yeterlilik, İKY, Güvenli Okul &amp; Ölçme\n' +
+              '• 🌟 <b>20 – 27 Oca:</b> Türkiye Yüzyılı Maarif Modeli (%30!)\n' +
+              '• 🌍 <b>28 Oca – 12 Şub:</b> Tarih, İnkılap, Coğrafya &amp; Yurttaşlık\n' +
+              '• 🏆 <b>13 – 20 Şub:</b> 2019–2026 Çıkmış Sınavlar &amp; 80 Soruluk Tam Deneme Kampı';
+            const kampKb = {
+              inline_keyboard: [
+                [{ text: '🏆 Canlı Test Grubuna Katıl (Her Akşam 20:30)', url: 'https://t.me/ekysrota_sohbet' }],
+                [{ text: '🎁 3.423+ Soruluk EKYSrota Web', url: 'https://ekysrota.web.app' }]
+              ]
+            };
+            for (const targetChat of ['@ekysrota_sohbet', channel]) {
+              const form = new FormData();
+              form.append('chat_id', targetChat);
+              form.append('photo', new Blob([buf], { type: 'image/png' }), 'promo_67_gun_kamp.png');
+              form.append('caption', kampCaption);
+              form.append('parse_mode', 'HTML');
+              form.append('disable_notification', 'true');
+              form.append('reply_markup', JSON.stringify(kampKb));
+              await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, { method: 'POST', body: form });
+              await sleep(300);
+            }
+            kamp67Sent = true;
+          }
+        } catch (kErr) {
+          console.error('Night kamp67 error:', kErr);
+        }
       }
-      return res.status(200).json({ ok: true, type, slot, subs, leaderboardSent });
+      return res.status(200).json({ ok: true, type, slot, subs, leaderboardSent, kamp67Sent });
     }
 
     const pool = getPool();
