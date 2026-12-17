@@ -11,15 +11,31 @@ function getPool() {
   return POOL;
 }
 
-async function tgCall(token, method, body) {
-  const res = await fetch(`https://api.telegram.org/bot${token}/${method}`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(body),
-  });
-  const data = await res.json();
-  if (!data.ok) throw new Error(`TG ${method} failed: ${JSON.stringify(data)}`);
-  return data.result;
+async function tgCall(token, method, body, maxRetries = 3) {
+  let lastErr;
+  for (let attempt = 1; attempt <= maxRetries; attempt++) {
+    try {
+      const res = await fetch(`https://api.telegram.org/bot${token}/${method}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+      });
+      const data = await res.json().catch(() => ({ ok: false, error_code: res.status, description: `HTTP ${res.status}` }));
+      if (data.ok) return data.result;
+      const retryAfter = data.parameters && Number(data.parameters.retry_after);
+      const isRetryable = res.status >= 500 || data.error_code === 429 || data.error_code >= 500;
+      lastErr = new Error(`TG ${method} failed: ${JSON.stringify(data)}`);
+      if (!isRetryable || attempt === maxRetries) throw lastErr;
+      const waitMs = retryAfter ? Math.min(retryAfter * 1000 + 250, 8000) : attempt * 700;
+      await sleep(waitMs);
+    } catch (err) {
+      lastErr = err;
+      const isTgPermanent = String(err.message || '').startsWith('TG ') && !String(err.message).includes('429') && !String(err.message).includes('50');
+      if (isTgPermanent || attempt === maxRetries) throw err;
+      await sleep(attempt * 700);
+    }
+  }
+  throw lastErr;
 }
 
 function sleep(ms) {
@@ -534,37 +550,46 @@ module.exports = async function handler(req, res) {
     const dateKey = todayTrtKey();
     const delayMs = chosen.length >= 8 ? 350 : 250;
     const metaPromises = [];
+    let sentCount = 0;
     for (let i = 0; i < chosen.length; i++) {
       const item = chosen[i];
       const prefix = `${i + 1}/${chosen.length}) `;
       const cleanQ = cleanPollHtml(item.q);
       const parsed = splitOnculluQuestion(cleanQ);
       if (i > 0) await sleep(delayMs);
-      let qText;
-      if (parsed) {
-        await tgCall(token, 'sendMessage', {
+      try {
+        let qText;
+        if (parsed) {
+          await tgCall(token, 'sendMessage', {
+            chat_id: group,
+            text: buildPremiseMessageHtml(i + 1, chosen.length, parsed),
+            parse_mode: 'HTML',
+            disable_web_page_preview: true
+          });
+          await sleep(300);
+          qText = (prefix + parsed.stem).length <= 300 ? prefix + parsed.stem : parsed.stem.slice(0, 300);
+        } else {
+          qText = (prefix + cleanQ).length <= 300 ? prefix + cleanQ : cleanQ.slice(0, 300);
+        }
+        const pollMsg = await tgCall(token, 'sendPoll', {
           chat_id: group,
-          text: buildPremiseMessageHtml(i + 1, chosen.length, parsed),
-          parse_mode: 'HTML',
-          disable_web_page_preview: true
+          question: qText,
+          options: item.o.map((t) => ({ text: t })),
+          is_anonymous: false,
+          type: 'quiz',
+          correct_option_id: item.a,
+          explanation: item.e
         });
-        await sleep(300);
-        qText = (prefix + parsed.stem).length <= 300 ? prefix + parsed.stem : parsed.stem.slice(0, 300);
-      } else {
-        qText = (prefix + cleanQ).length <= 300 ? prefix + cleanQ : cleanQ.slice(0, 300);
+        sentCount += 1;
+        if (pollMsg && pollMsg.poll && pollMsg.poll.id) {
+          metaPromises.push(savePollMeta(pollMsg.poll.id, item.a, dateKey, roundNum || 0).catch((e) => console.error('savePollMeta err:', e)));
+        }
+      } catch (pollErr) {
+        console.error(`Poll ${i + 1}/${chosen.length} error:`, pollErr);
       }
-      const pollMsg = await tgCall(token, 'sendPoll', {
-        chat_id: group,
-        question: qText,
-        options: item.o.map((t) => ({ text: t })),
-        is_anonymous: false,
-        type: 'quiz',
-        correct_option_id: item.a,
-        explanation: item.e
-      });
-      if (pollMsg && pollMsg.poll && pollMsg.poll.id) {
-        metaPromises.push(savePollMeta(pollMsg.poll.id, item.a, dateKey).catch((e) => console.error('savePollMeta err:', e)));
-      }
+    }
+    if (sentCount === 0) {
+      throw new Error(`No polls could be sent for ${qTitle}`);
     }
     if (metaPromises.length) {
       await Promise.allSettled(metaPromises);
@@ -614,6 +639,17 @@ module.exports = async function handler(req, res) {
     return res.status(200).json({ ok: true, type, topic, sent: chosen.length });
   } catch (err) {
     console.error('Cron error:', err);
+    try {
+      const ownerId = process.env.OWNER_CHAT_ID || '1127831335';
+      await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          chat_id: ownerId,
+          text: `⚠️ EKYSrota Telegram Cron Hatası\n• Tür: ${type}${roundNum ? ` (Tur ${roundNum})` : ''}\n• Hata: ${String(err.message || err).slice(0, 350)}`
+        })
+      });
+    } catch (_) {}
     return res.status(500).json({ ok: false, error: err.message });
   }
 };

@@ -23,13 +23,14 @@ function escapeHtml(s) {
     .replace(/>/g, '&gt;');
 }
 
-async function savePollMeta(pollId, correctOptionId, dateKey = todayTrtKey()) {
+async function savePollMeta(pollId, correctOptionId, dateKey = todayTrtKey(), roundNum = 0) {
   if (!pollId) return;
   const url = `${FS_BASE}/tg_polls/${encodeURIComponent(String(pollId))}`;
   const body = {
     fields: {
       correctOptionId: { integerValue: String(correctOptionId) },
       dateKey: { stringValue: String(dateKey) },
+      roundNum: { integerValue: String(Number.isFinite(Number(roundNum)) ? Number(roundNum) : 0) },
       createdAt: { integerValue: String(Date.now()) }
     }
   };
@@ -201,13 +202,24 @@ async function buildRoundAndOverallMessage(dateKey = todayTrtKey(), prevRoundNum
     if (f.dateKey && f.dateKey.stringValue === dateKey) {
       const pid = p.name.split('/').pop();
       const ts = parseInt((f.createdAt && f.createdAt.integerValue) || '0', 10);
-      todayPolls.push({ ts, pid });
+      const rNum = (f.roundNum && f.roundNum.integerValue !== undefined)
+        ? parseInt(f.roundNum.integerValue, 10)
+        : -1;
+      todayPolls.push({ ts, pid, roundNum: rNum });
     }
   }
   todayPolls.sort((a, b) => a.ts - b.ts);
   if (!todayPolls.length) return null;
 
-  const lastSlice = todayPolls.slice(-roundSize);
+  const hasRoundTags = todayPolls.some((x) => x.roundNum >= 0);
+  let lastSlice;
+  if (hasRoundTags && prevRoundNum >= 1) {
+    lastSlice = todayPolls.filter((x) => x.roundNum === prevRoundNum);
+    // Önceki tur gerçekten hiç yayımlanmadıysa gündüz testlerini sahte "Tur Sonucu" olarak basma
+    if (!lastSlice.length && nextRoundNum > 0) return null;
+  } else {
+    lastSlice = todayPolls.slice(-roundSize);
+  }
   const lastPids = new Set(lastSlice.map((x) => x.pid));
   const lastCount = Math.max(lastPids.size, 1);
   const totalAsked = todayPolls.length;
