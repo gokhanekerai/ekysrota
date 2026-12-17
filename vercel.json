@@ -7,6 +7,10 @@
     "api/telegram-cron.js": {
       "includeFiles": "{api/quiz-hap-pool.json,api/reels/**,.github/infographics/**}",
       "maxDuration": 60
+    },
+    "api/instagram-cron.js": {
+      "includeFiles": "api/reels/**",
+      "maxDuration": 60
     }
   }
 }
