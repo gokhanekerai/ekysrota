@@ -5,6 +5,7 @@ const GRAPH_BASE = 'https://graph.facebook.com/v21.0';
 const PUBLIC_REEL_BASE = 'https://ekysrota.web.app/reels';
 const PUBLIC_INFO_BASE = 'https://ekysrota.web.app/infographics';
 const PUBLIC_HAP_BASE = 'https://ekysrota.web.app/hap_cards';
+const DEFAULT_FB_PAGE_ID = '1576201545574156';
 
 function buildHapCards() {
   const cats = [
@@ -133,6 +134,36 @@ async function waitForContainer(creationId, igToken, maxAttempts = 14) {
   return statusCode;
 }
 
+async function publishToFacebookPage(pageId, sysToken, kind, mediaUrl, caption) {
+  if (!pageId || !sysToken) return { ok: false, skipped: 'missing_config' };
+  try {
+    const pageInfo = await graphGet(`/${pageId}`, {
+      fields: 'access_token',
+      access_token: sysToken
+    });
+    const pageToken = pageInfo && pageInfo.access_token;
+    if (!pageToken) return { ok: false, error: 'missing_page_token' };
+
+    if (kind === 'video') {
+      const fbRes = await graphPost(`/${pageId}/videos`, {
+        file_url: mediaUrl,
+        description: caption,
+        access_token: pageToken
+      });
+      return { ok: true, id: fbRes.id };
+    }
+    const fbRes = await graphPost(`/${pageId}/photos`, {
+      url: mediaUrl,
+      caption,
+      access_token: pageToken
+    });
+    return { ok: true, id: fbRes.post_id || fbRes.id };
+  } catch (err) {
+    console.error('Facebook cross-post error:', err.message);
+    return { ok: false, error: err.message };
+  }
+}
+
 module.exports = async function handler(req, res) {
   const cronKey = process.env.CRON_SECRET || 'ekysrota_2027_cron';
   const providedKey = (req.query && req.query.key) || (req.headers && req.headers['x-cron-key']);
@@ -142,6 +173,7 @@ module.exports = async function handler(req, res) {
 
   const igUserId = process.env.IG_USER_ID;
   const igToken = process.env.IG_ACCESS_TOKEN;
+  const fbPageId = process.env.FB_PAGE_ID || DEFAULT_FB_PAGE_ID;
   if (!igUserId || !igToken) {
     return res.status(500).json({
       ok: false,
@@ -191,7 +223,8 @@ module.exports = async function handler(req, res) {
         creation_id: created.id,
         access_token: igToken
       });
-      return res.status(200).json({ ok: true, type, file: item.file, imageUrl: item.url, mediaId: published.id });
+      const fb = await publishToFacebookPage(fbPageId, igToken, 'photo', item.url, item.caption);
+      return res.status(200).json({ ok: true, type, file: item.file, imageUrl: item.url, mediaId: published.id, facebook: fb });
     }
 
     // 2B. INFOGRAPHIC MODU (Her gün 18:00 — 10 Büyük İnfografik + 30 Hap Bilgi Kartı Dönüşümlü = 40 Günlük Seri)
@@ -225,7 +258,8 @@ module.exports = async function handler(req, res) {
         creation_id: created.id,
         access_token: igToken
       });
-      return res.status(200).json({ ok: true, type, file: item.file, imageUrl: item.url, mediaId: published.id });
+      const fb = await publishToFacebookPage(fbPageId, igToken, 'photo', item.url, item.caption);
+      return res.status(200).json({ ok: true, type, file: item.file, imageUrl: item.url, mediaId: published.id, facebook: fb });
     }
 
     // 3. REEL MODU (Varsayılan — Her gün 12:00 Müzikli EKYS 2027 Video Sorusu)
@@ -257,6 +291,7 @@ module.exports = async function handler(req, res) {
       creation_id: created.id,
       access_token: igToken
     });
+    const fb = await publishToFacebookPage(fbPageId, igToken, 'video', videoUrl, caption);
 
     return res.status(200).json({
       ok: true,
@@ -264,7 +299,8 @@ module.exports = async function handler(req, res) {
       file: chosenFile,
       videoUrl,
       creationId: created.id,
-      mediaId: published.id
+      mediaId: published.id,
+      facebook: fb
     });
   } catch (err) {
     console.error('instagram-cron error:', err);
