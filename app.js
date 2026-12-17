@@ -1925,6 +1925,14 @@ class EKYSApp {
             badge: '🔥 YENİ • 10 Soru'
           },
           {
+            id: 'egitim_iky_t4',
+            name: '👥 Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (10 Soru)',
+            icon: '👥',
+            desc: 'Örgütsel Çatışma Türleri & Stilleri, İş Tasarımı (Genişletme/Basitleştirme), Performans Yönetimi, Eğitim Planlaması ve Torba Bütçe (10 Soru • Çözümlü).',
+            filterKey: 'egitim_iky_t4',
+            badge: '🔥 YENİ • 10 Soru'
+          },
+          {
             id: 'egitim_guvenli_okul_kriz_1_eb',
             name: '🛡️ Güvenli Okul, Akran Zorbalığı ve Kriz Yönetimi Testi (16 Soru)',
             icon: '🛡️',
@@ -2176,6 +2184,14 @@ class EKYSApp {
             icon: '👥',
             desc: 'İç/Dış Çevresel Etmenler, Personel Yönetimi–İKY, Kalite Çemberi & Akış Diyagramı, İKY İşlev/İlkeleri ve Disiplin Tutumları (10 Soru • Çözümlü).',
             filterKey: 'egitim_iky_t3',
+            badge: '🔥 YENİ • 10 Soru'
+          },
+          {
+            id: 'egitim_iky_t4_ey',
+            name: '👥 Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (10 Soru)',
+            icon: '👥',
+            desc: 'Örgütsel Çatışma Türleri & Stilleri, İş Tasarımı (Genişletme/Basitleştirme), Performans Yönetimi, Eğitim Planlaması ve Torba Bütçe (10 Soru • Çözümlü).',
+            filterKey: 'egitim_iky_t4',
             badge: '🔥 YENİ • 10 Soru'
           },
           {
@@ -3512,6 +3528,14 @@ class EKYSApp {
             icon: '👥',
             desc: 'İç/Dış Çevresel Etmenler, Personel Yönetimi–İKY, Kalite Çemberi & Akış Diyagramı, İKY İşlev/İlkeleri ve Disiplin Tutumları (10 Soru • Çözümlü).',
             filterKey: 'egitim_iky_t3',
+            badge: '🔥 YENİ • 10 Soru'
+          },
+          {
+            id: 'egitim_iky_t4_main',
+            name: '👥 Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (10 Soru)',
+            icon: '👥',
+            desc: 'Örgütsel Çatışma Türleri & Stilleri, İş Tasarımı (Genişletme/Basitleştirme), Performans Yönetimi, Eğitim Planlaması ve Torba Bütçe (10 Soru • Çözümlü).',
+            filterKey: 'egitim_iky_t4',
             badge: '🔥 YENİ • 10 Soru'
           },
           {

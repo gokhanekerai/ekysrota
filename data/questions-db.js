@@ -124533,5 +124533,365 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
     "hasImage": false,
     "image": null
+  },
+  {
+    "questionNumber": 1,
+    "questionText": "Bir zümre toplantısında iki öğretmenin farklı öğretim yöntemlerini savunarak tartışması ve bu tartışma sonucunda öğrenci başarısını artıran daha etkili ortak bir yöntem geliştirmeleri hangi çatışma türüne örnektir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fonksiyonel (işlevsel) çatışma"
+      },
+      {
+        "key": "B",
+        "text": "Fonksiyonel olmayan çatışma"
+      },
+      {
+        "key": "C",
+        "text": "Dikey çatışma"
+      },
+      {
+        "key": "D",
+        "text": "Örgüt-çevre çatışması"
+      },
+      {
+        "key": "E",
+        "text": "Rol çatışması"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Fonksiyonel / işlevsel çatışma)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>İşlevselliğine Göre Çatışma Türleri: Örgütü güçlendiren, yenilik ve gelişmeye katkı sağlayan çatışmalar <em>fonksiyonel (işlevsel) çatışma</em>; kurumsal işleyişe zarar verip morali düşüren çatışmalar ise <em>fonksiyonel olmayan çatışma</em>dır.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Soruda fikir ayrılığının yıkıcı değil, daha etkili bir yöntem üretilerek kurumsal gelişime katkı sağladığı vurgulanmaktadır:<br><br>• <strong>A) Fonksiyonel (işlevsel) çatışma:</strong> Yapıcı tartışma yoluyla örgütün yenilik üretmesine ve ilerlemesine katkı sağlar. (Doğru Cevap ✔️)<br>• <strong>B) Fonksiyonel olmayan çatışma:</strong> Kararları geciktiren, kurum içi morali düşüren ve işleyişe zarar veren çatışmadır. ❌<br>• <strong>C) Dikey çatışma:</strong> Ast-üst (ör. müdür–öğretmen) arasında gerçekleşen hiyerarşik çatışmadır; sorudaki iki öğretmen aynı düzeydedir. ❌<br>• <strong>D) Örgüt-çevre çatışması:</strong> Okul ile veli veya çevre unsurları arasında yaşanan çatışmadır. ❌<br>• <strong>E) Rol çatışması:</strong> Bireyin farklı rolleri (ör. öğretmenlik ile aile sorumluluğu) arasında yaşadığı uyumsuzluktur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Örgüte katkı, yenilik ve gelişme sağlayan tartışma = <strong>Fonksiyonel Çatışma</strong>; didişme, gecikme ve moral kaybı = <strong>Fonksiyonel Olmayan Çatışma</strong>.",
+    "id": "egitim_iky_t4_q1",
+    "testId": "egitim_iky_t4",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "topicId": "egitim_iky_t4",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 2,
+    "questionText": "Bir öğretmenin gerçekte nöbet dağılımı eşit olmasına rağmen kendisine daha fazla nöbet verildiğini düşünmeye başlaması ve bu durum karşısında kırgınlık ile kızgınlık duyması sırasıyla hangi iki çatışma aşamasıdır?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Potansiyel çatışma – Açık çatışma"
+      },
+      {
+        "key": "B",
+        "text": "Algılanan çatışma – Hissedilen çatışma"
+      },
+      {
+        "key": "C",
+        "text": "Hissedilen çatışma – Açık çatışma"
+      },
+      {
+        "key": "D",
+        "text": "Potansiyel çatışma – Algılanan çatışma"
+      },
+      {
+        "key": "E",
+        "text": "Algılanan çatışma – Açık çatışma"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Algılanan çatışma – Hissedilen çatışma)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>Ortaya Çıkış Şekline Göre 4 Çatışma Aşaması: (1) Potansiyel → (2) Algılanan → (3) Hissedilen → (4) Açık çatışma.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Sorudaki sıralama adım adım incelendiğinde:<br><br>• <strong>A) Potansiyel – Açık:</strong> Potansiyel, çatışmayı doğurabilecek kaynak kıtlığı gibi ön koşullardır; açık ise fiilen söz ve eylemle tartışmaya dönüşmüş hâldir. ❌<br>• <strong>B) Algılanan – Hissedilen:</strong> Kendisine fazla nöbet verildiğini düşünmesi <em>algılanan çatışma</em>; bunun sonucunda kırgınlık ve kızgınlık duyması ise <em>hissedilen çatışma</em>dır. (Doğru Cevap ✔️)<br>• <strong>C) Hissedilen – Açık:</strong> Soruda fiilen yüksek sesle tartışma (açık çatışma) henüz gerçekleşmemiştir. ❌<br>• <strong>D) Potansiyel – Algılanan:</strong> Duygu boyutunu (kırgınlık/kızgınlık) karşılamaz. ❌<br>• <strong>E) Algılanan – Açık:</strong> İkinci aşama fiili tartışma değil, duygusal gerilim (hissedilen) aşamasıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Ön koşul = <strong>Potansiyel</strong>; fark etme/düşünme = <strong>Algılanan</strong>; kırgınlık/kızgınlık = <strong>Hissedilen</strong>; fiili tartışma = <strong>Açık Çatışma</strong>.",
+    "id": "egitim_iky_t4_q2",
+    "testId": "egitim_iky_t4",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "topicId": "egitim_iky_t4",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 3,
+    "questionText": "İki öğretmenin sınav salon görevini paylaşırken karşılıklı özveriyle 'bu hafta senin, gelecek hafta benim tercihim olsun' diyerek ortak paydada buluşması aşağıdaki çatışma yönetim stillerinden hangisidir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bütünleştirme"
+      },
+      {
+        "key": "B",
+        "text": "Ödün verme"
+      },
+      {
+        "key": "C",
+        "text": "Uzlaşma"
+      },
+      {
+        "key": "D",
+        "text": "Hükmetme"
+      },
+      {
+        "key": "E",
+        "text": "Kaçınma"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Uzlaşma)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>5 Çatışma Yönetim Stili: Bütünleştirme, hükmetme, ödün verme, kaçınma ve uzlaşma.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Her iki tarafın da isteklerinin bir kısmından karşılıklı taviz vererek orta yolda buluşması uzlaşmayı tanımlar:<br><br>• <strong>A) Bütünleştirme:</strong> Karşılıklı taviz olmaksızın her iki tarafın da <em>tüm</em> ihtiyaç ve isteklerinin tamamen karşılanmasıdır (kazan-kazan). ❌<br>• <strong>B) Ödün verme:</strong> Tek tarafın kendi isteğinden tamamen vazgeçip karşı tarafın isteğini kabul etmesidir. ❌<br>• <strong>C) Uzlaşma:</strong> Her iki tarafın da karşılıklı özveride bulunup bazı isteklerinden taviz vererek orta yolda buluşmasıdır. (Doğru Cevap ✔️)<br>• <strong>D) Hükmetme:</strong> Yalnızca kendi çıkar ve kararını yetkiye dayanarak karşı tarafa dayatmaktır. ❌<br>• <strong>E) Kaçınma:</strong> Çatışmayı görmezden gelme, erteleme ve her iki tarafın da isteğine kayıtsız kalmadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Karşılıklı taviz + orta yol</strong> = Uzlaşma; <strong>tek taraflı vazgeçme</strong> = Ödün Verme; <strong>iki tarafın da tüm isteklerinin tam karşılanması</strong> = Bütünleştirme.",
+    "id": "egitim_iky_t4_q3",
+    "testId": "egitim_iky_t4",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "topicId": "egitim_iky_t4",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 4,
+    "questionText": "Bir okul müdürünün aralarında gerginlik yaşayan iki öğretmeni farklı görev ve sorumluluk alanlarına yönlendirerek çatışma odağını dağıtması aşağıdaki çatışma çözme tekniklerinden hangisidir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Yumuşatma"
+      },
+      {
+        "key": "B",
+        "text": "İnandırma"
+      },
+      {
+        "key": "C",
+        "text": "Arabuluculuk"
+      },
+      {
+        "key": "D",
+        "text": "Meşgul etme"
+      },
+      {
+        "key": "E",
+        "text": "Politik yaklaşma"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Meşgul etme)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>Çatışma Çözme Teknikleri: Yumuşatma, meşgul etme, kayıtsız kalma, inandırma, politik yaklaşma, problem çözme, arabuluculuk ve uzlaşma.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Yöneticinin tartışan taraflara farklı görevler vererek dikkati çatışmadan uzaklaştırması meşgul etme tekniğidir:<br><br>• <strong>A) Yumuşatma:</strong> İlişkileri korumak ve gerilimi düşürmek için ortak yönleri öne çıkarıp fedakârlık yapmaktır. ❌<br>• <strong>B) İnandırma:</strong> Mantık, kanıt ve ortak değerler sunarak tarafları ikna etmektir. ❌<br>• <strong>C) Arabuluculuk:</strong> Tarafsız bir üçüncü kişinin sürece katılarak tarafların arasını bulmasıdır. ❌<br>• <strong>D) Meşgul etme:</strong> Tarafları farklı iş, görev ve sorumluluklara yönlendirerek çatışma odağını dağıtmaktır. (Doğru Cevap ✔️)<br>• <strong>E) Politik yaklaşma:</strong> Acil durumlarda resmi yetki ve otorite kullanarak kesin karar vermektir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>'Farklı görevlere yönlendirip odağı dağıtma' = <strong>Meşgul Etme</strong>; 'mantık/kanıtla ikna' = <strong>İnandırma</strong>; 'tarafsız 3. kişi' = <strong>Arabuluculuk</strong>.",
+    "id": "egitim_iky_t4_q4",
+    "testId": "egitim_iky_t4",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "topicId": "egitim_iky_t4",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 5,
+    "questionText": "Bir okulda yalnızca yazı işlerine bakan memura yetki ve özerklik düzeyi artırılmadan arşiv ve evrak işlerinin de ek görev olarak verilmesi aşağıdaki iş tasarımı yöntemlerinden hangisine örnektir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "İş basitleştirme"
+      },
+      {
+        "key": "B",
+        "text": "İş zenginleştirme"
+      },
+      {
+        "key": "C",
+        "text": "İş rotasyonu"
+      },
+      {
+        "key": "D",
+        "text": "İş analizi"
+      },
+      {
+        "key": "E",
+        "text": "İş genişletme"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (İş genişletme)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>4 İş Tasarımı Yöntemi: İş basitleştirme (işi azaltma), iş rotasyonu (görev değiştirme), iş zenginleştirme (yetki/sorumluluk artırma — dikey), iş genişletme (yetki artırmadan ek görev verme — yatay).<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Soruda memurun yetkisinde hiçbir artış olmadan görev sayısının artırıldığı açıkça belirtilmektedir:<br><br>• <strong>A) İş basitleştirme:</strong> İşi en küçük parçalara ayırarak ve yükü azaltarak uzmanlaşmayı artırmaktır. ❌<br>• <strong>B) İş zenginleştirme:</strong> İşin içeriğinde dikey değişiklik yaparak çalışanın <em>yetki, karar gücü ve özerkliğini</em> artırmaktır. ❌<br>• <strong>C) İş rotasyonu:</strong> Monotonluğu azaltmak için personelin belirli dönemlerde farklı görevlere yönlendirilmesidir. ❌<br>• <strong>D) İş analizi:</strong> İş tasarımı yöntemi değil; işin niteliğini, gereklerini ve koşullarını inceleme sürecidir. ❌<br>• <strong>E) İş genişletme:</strong> Yetkide artış olmaksızın çalışanın tek görev yerine birden fazla görevi birden üstlenmesidir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Yetki artışı</strong> = İş Zenginleştirme; <strong>yetki artmadan sadece iş yükü/görev artışı</strong> = İş Genişletme.",
+    "id": "egitim_iky_t4_q5",
+    "testId": "egitim_iky_t4",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "topicId": "egitim_iky_t4",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 6,
+    "questionText": "Bir okulda kayıt-kabul işlemlerinin her biri yalnızca belirli bir aşamadan sorumlu görevlilerce yürütülerek işin küçük parçalara ayrılması, uzmanlaşmanın artırılması ve yeni personelin kolay eğitilmesi hangi iş tasarımı yöntemidir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "İş basitleştirme"
+      },
+      {
+        "key": "B",
+        "text": "İş genişletme"
+      },
+      {
+        "key": "C",
+        "text": "İş zenginleştirme"
+      },
+      {
+        "key": "D",
+        "text": "İş rotasyonu"
+      },
+      {
+        "key": "E",
+        "text": "Performans değerleme"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (İş basitleştirme)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>İş Tasarımı — İş Basitleştirme: İşi en küçük parçalara bölerek uzmanlaşmayı artırmak, eğitimi kolaylaştırmak ve maliyeti/iş yükünü düşürmektir.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Kayıt-kabul sürecinin alt aşamalara bölünüp her görevlinin tek bir aşamada uzmanlaşması iş basitleştirmenin doğrudan örneğidir:<br><br>• <strong>A) İş basitleştirme:</strong> İşi küçük parçalara ayırıp iş bölümü ve uzmanlaşma sağlayarak kolaylaştırmaktır. (Doğru Cevap ✔️)<br>• <strong>B) İş genişletme:</strong> Çalışana yetki artırmadan ek görevler yüklemektir. ❌<br>• <strong>C) İş zenginleştirme:</strong> Çalışana karar alma yetkisi, özerklik ve üst sorumluluk vermektir. ❌<br>• <strong>D) İş rotasyonu:</strong> Monotonluğu önlemek için belirli aralıklarla görev yerlerinin değiştirilmesidir. ❌<br>• <strong>E) Performans değerleme:</strong> Çalışanın ortaya koyduğu iş performansının standartlarla ölçülmesidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İşi bölme/azaltma/kolaylaştırma = <strong>İş Basitleştirme</strong>; periyodik görev değişimi = <strong>İş Rotasyonu</strong>.",
+    "id": "egitim_iky_t4_q6",
+    "testId": "egitim_iky_t4",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "topicId": "egitim_iky_t4",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 7,
+    "questionText": "Performans yönetimi ile performans değerlendirme karşılaştırıldığında aşağıdakilerden hangisi doğrudan performans yönetimine ait bir özelliktir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnızca insan kaynakları birimi tarafından yürütülmesi"
+      },
+      {
+        "key": "B",
+        "text": "Yöneticilerce yürütülen, kurum başarısına odaklanan sürekli bir süreç olması"
+      },
+      {
+        "key": "C",
+        "text": "Sadece yılda bir kez ücret belirleme amacıyla yapılması"
+      },
+      {
+        "key": "D",
+        "text": "Çalışanlara mutlaka sayısal değerlendirme notu verilmesi"
+      },
+      {
+        "key": "E",
+        "text": "Performans değerlendirmeden tamamen kopuk ve zıt bir yapı olması"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Yöneticilerce yürütülen, kurum başarısına odaklanan sürekli bir süreç olması)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>Performans Yönetimi vs Performans Değerlendirme: Performans değerlendirme, performans yönetiminin bir parçasıdır. Performans yönetimi sürekli ve bütüncül; performans değerlendirme ise dönemsel ve daha çok not/ücret bağlantılıdır.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>İki kavram arasındaki temel farklar şıklar üzerinden incelendiğinde:<br><br>• <strong>A) Yalnızca İK birimi tarafından yürütülmesi:</strong> Bu özellik performans değerlendirmeye aittir; performans yönetimi yöneticiler tarafından yürütülür. ❌<br>• <strong>B) Yöneticilerce yürütülen, kurum başarısına odaklanan sürekli bir süreç olması:</strong> Doğru göreve doğru kişiyi yönlendirerek sürekli kurumsal başarıyı hedefler. (Doğru Cevap ✔️)<br>• <strong>C) Sadece yılda bir kez ücret amacıyla yapılması:</strong> Dönemsel ve ücret bağlantılı uygulama performans değerlendirmedir. ❌<br>• <strong>D) Mutlaka sayısal değerlendirme notu verilmesi:</strong> Değerlendirme notu performans değerlendirmede kullanılır; performans yönetiminde not verilmez. ❌<br>• <strong>E) Tamamen zıt bir yapı olması:</strong> Zıt değildir; performans değerlendirme, performans yönetiminin alt parçasıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Performans Yönetimi</strong> = Yöneticiler + sürekli süreç + kurum başarısı + not yok. <strong>Performans Değerlendirme</strong> = İK birimi + dönemsel + bireysel not/ücret.",
+    "id": "egitim_iky_t4_q7",
+    "testId": "egitim_iky_t4",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "topicId": "egitim_iky_t4",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 8,
+    "questionText": "Eğitim planlaması modellerinden hangisi eğitim harcamalarında en düşük maliyetle en yüksek verimliliği elde etmeyi esas alır?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Toplumsal istem modeli"
+      },
+      {
+        "key": "B",
+        "text": "İnsan gücü gereksinimi modeli"
+      },
+      {
+        "key": "C",
+        "text": "Maliyet-etkililik modeli"
+      },
+      {
+        "key": "D",
+        "text": "Stratejik planlama modeli"
+      },
+      {
+        "key": "E",
+        "text": "Talep tabanlı planlama"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Maliyet-etkililik modeli)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>Eğitim Planlama Modelleri: Toplumsal istem, insan gücü gereksinimi, maliyet-yarar, maliyet-etkililik, stratejik planlama ve talep tabanlı planlama.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>En az maliyetle en yüksek verimlilik ve etkililiğe ulaşmayı hedefleyen yaklaşım maliyet-etkililik modelidir:<br><br>• <strong>A) Toplumsal istem modeli:</strong> Sosyal talepleri ve bireylerin eğitim hakkı beklentilerini merkeze alır. ❌<br>• <strong>B) İnsan gücü gereksinimi modeli:</strong> Ekonominin ve kurumların nitelikli eleman ihtiyacına göre planlama yapar. ❌<br>• <strong>C) Maliyet-etkililik modeli:</strong> Harcamaların verimliliğe etkisine odaklanarak en düşük maliyetle en yüksek verimliliği amaçlar. (Doğru Cevap ✔️)<br>• <strong>D) Stratejik planlama modeli:</strong> Detaylı analizlerle uzun vadeli vizyon ve yol haritaları çizer. ❌<br>• <strong>E) Talep tabanlı planlama:</strong> Öğrenci ve okul tercihlerine göre kaynak dağıtımını esas alır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Parasal getiri karşılaştırması</strong> = Maliyet-Yarar; <strong>en düşük maliyetle en yüksek verimlilik</strong> = Maliyet-Etkililik; <strong>nitelikli eleman ihtiyacı</strong> = İnsan Gücü Gereksinimi.",
+    "id": "egitim_iky_t4_q8",
+    "testId": "egitim_iky_t4",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "topicId": "egitim_iky_t4",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 9,
+    "questionText": "Hızlı fiyat artışları ve ekonomik koşullardaki değişimler nedeniyle çalışanlara yıl içinde ara zam veya ek ücret düzenlemesi yapılması ücret yönetiminin hangi ilkesiyle doğrudan ilişkilidir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Eşitlik ilkesi"
+      },
+      {
+        "key": "B",
+        "text": "Pozisyona göre ücret ilkesi"
+      },
+      {
+        "key": "C",
+        "text": "Bütünlük ilkesi"
+      },
+      {
+        "key": "D",
+        "text": "Esneklik ilkesi"
+      },
+      {
+        "key": "E",
+        "text": "Nesnellik ilkesi"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Esneklik ilkesi)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>Ücret Yönetimi İlkeleri: Eşitlik, dengeli ücret, pozisyona göre ücret, bütünlük, nesnellik ve esneklik ilkeleri.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Ücret sisteminin ekonomik değişimlere ve güncel koşullara göre uyarlanabilmesi esneklik ilkesinin gereğidir:<br><br>• <strong>A) Eşitlik ilkesi:</strong> Eşit değerdeki işe eşit ücret verilmesini ifade eder. ❌<br>• <strong>B) Pozisyona göre ücret ilkesi:</strong> İşin sorumluluk, risk ve nitelik düzeyine göre ücretlendirilmesidir. ❌<br>• <strong>C) Bütünlük ilkesi:</strong> Ücret politikasının performans, kariyer ve diğer İK politikalarıyla uyumlu olmasıdır. ❌<br>• <strong>D) Esneklik ilkesi:</strong> Ekonomik değişimlere ve performansa bağlı olarak ara zam veya düzeltmelerle uyum sağlanmasıdır. (Doğru Cevap ✔️)<br>• <strong>E) Nesnellik ilkesi:</strong> Ücret artışlarında kişisel yargı yerine somut, nesnel ölçütlerin esas alınmasıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Ekonomik değişimlere göre ara zam / uyarlama = <strong>Esneklik</strong>; eşit işe eşit ücret = <strong>Eşitlik</strong>; sorumluluk ve riske göre = <strong>Pozisyona Göre Ücret</strong>.",
+    "id": "egitim_iky_t4_q9",
+    "testId": "egitim_iky_t4",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "topicId": "egitim_iky_t4",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
+  },
+  {
+    "questionNumber": 10,
+    "questionText": "Okul giderlerinin ayrı ayrı kalemlere bölünmeden toplu bir ödenek hâlinde verilmesi ve okul idaresinin bu kaynağı kendi öncelik ve planlamasına göre esnek biçimde harcayabilmesi hangi bütçe sistemidir?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Geleneksel bütçe"
+      },
+      {
+        "key": "B",
+        "text": "Performans bütçe"
+      },
+      {
+        "key": "C",
+        "text": "Sıfır tabanlı bütçe"
+      },
+      {
+        "key": "D",
+        "text": "Planlama-programlama bütçesi"
+      },
+      {
+        "key": "E",
+        "text": "Torba bütçe"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Torba bütçe)<br><br>📐 <strong>Kavram & Konu Koordinatı:</strong><br>Bütçe Sistemleri: Geleneksel bütçe, performans bütçe, torba bütçe, planlama-programlama bütçesi ve sıfır tabanlı bütçe.<br><br>🔍 <strong>Detaylı Hukuki ve Pedagojik Analiz:</strong><br>Bütçenin kalem kalem sınırlandırılmadan toplu olarak tahsis edilip yöneticiye harcama esnekliği tanınması torba bütçedir:<br><br>• <strong>A) Geleneksel bütçe:</strong> Harcamaların girdi/malzeme kalemlerine ayrıldığı ve önceki yıl bütçesinin artırılarak gelir-gider dengesi kurulduğu klasik sistemdir. ❌<br>• <strong>B) Performans bütçe:</strong> Ödeneğin girdilere göre değil, ortaya konulan performansa göre belirlendiği sistemdir. ❌<br>• <strong>C) Sıfır tabanlı bütçe:</strong> Önceki yılın bütçesinin sıfırlanarak her yıl tüm harcamaların yeni baştan planlandığı sistemdir. ❌<br>• <strong>D) Planlama-programlama bütçesi:</strong> Uzun vadeli plan ve programlara bağlı olarak bütçe kaynaklarının oluşturulduğu sistemdir. ❌<br>• <strong>E) Torba bütçe:</strong> Toplu ödenek verilerek yöneticinin kaynağı kurum ihtiyaçlarına göre esnek biçimde kullanmasına olanak tanır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Toplu ödenek + harcama esnekliği = <strong>Torba Bütçe</strong>; her yıl sıfırdan planlama = <strong>Sıfır Tabanlı Bütçe</strong>; gelir-gider kalem dengesi = <strong>Geleneksel Bütçe</strong>.",
+    "id": "egitim_iky_t4_q10",
+    "testId": "egitim_iky_t4",
+    "testTitle": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "topicId": "egitim_iky_t4",
+    "topicName": "Eğitimde İnsan Kaynakları Yönetimi Test 4: Pekiştirme (Çatışma, İş Tasarımı, Performans & Bütçe)",
+    "category": "Eğitim Bilimleri - İnsan Kaynakları Yönetimi",
+    "hasImage": false,
+    "image": null
   }
 ];
