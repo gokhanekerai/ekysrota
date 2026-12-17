@@ -142,6 +142,16 @@ module.exports = async function handler(req, res) {
       return res.status(200).json({ ok: true });
     }
 
+    // Bağlı kanaldan tartışma grubuna otomatik iletilen gönderilerin Telegram tarafından sabitlenmesini kaldır
+    if (msg.is_automatic_forward && msg.message_id) {
+      try {
+        await tgCall(token, 'unpinChatMessage', { chat_id: msg.chat.id, message_id: msg.message_id });
+      } catch (unpinErr) {
+        console.error('Auto-unpin error:', unpinErr);
+      }
+      return res.status(200).json({ ok: true, unpinned: msg.message_id });
+    }
+
     // Gruba yeni üye katıldığında otomatik sıcak karşılama
     if ((msg.chat.type === 'group' || msg.chat.type === 'supergroup') && Array.isArray(msg.new_chat_members) && msg.new_chat_members.length) {
       const humans = msg.new_chat_members.filter((m) => m && !m.is_bot);
