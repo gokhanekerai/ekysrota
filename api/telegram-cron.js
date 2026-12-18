@@ -633,7 +633,14 @@ module.exports = async function handler(req, res) {
       if (i > 0) await sleep(delayMs);
       try {
         let qText;
-        if (parsed) {
+        if (item.img) {
+          await tgCall(token, 'sendPhoto', {
+            chat_id: group,
+            photo: `https://ekysrota.web.app/q_cards/${item.img}`
+          });
+          await sleep(300);
+          qText = `📌 [${i + 1}/${chosen.length}] Yukarıdaki sorunun doğru cevabı hangisidir?`;
+        } else if (parsed) {
           await tgCall(token, 'sendMessage', {
             chat_id: group,
             text: buildPremiseMessageHtml(i + 1, chosen.length, parsed),
