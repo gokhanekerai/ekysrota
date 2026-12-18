@@ -117,10 +117,10 @@ async function graphGet(endpoint, params) {
   return data;
 }
 
-async function waitForContainer(creationId, igToken, maxAttempts = 14) {
+async function waitForContainer(creationId, igToken, maxAttempts = 12) {
   let statusCode = 'IN_PROGRESS';
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
-    await sleep(3000);
+    await sleep(2000);
     const st = await graphGet(`/${creationId}`, {
       fields: 'status_code,status',
       access_token: igToken
@@ -210,6 +210,7 @@ module.exports = async function handler(req, res) {
       const item = manualIdx >= 1 && manualIdx <= HAP_CARDS.length
         ? HAP_CARDS[manualIdx - 1]
         : HAP_CARDS[dayIdx % HAP_CARDS.length];
+      const fbPromise = publishToFacebookPage(fbPageId, igToken, 'photo', item.url, item.caption);
       const created = await graphPost(`/${igUserId}/media`, {
         image_url: item.url,
         caption: item.caption,
@@ -217,13 +218,13 @@ module.exports = async function handler(req, res) {
       });
       const statusCode = await waitForContainer(created.id, igToken, 8);
       if (statusCode !== 'FINISHED') {
-        return res.status(202).json({ ok: false, pending: true, type, creationId: created.id, statusCode });
+        const fb = await fbPromise;
+        return res.status(202).json({ ok: false, pending: true, type, creationId: created.id, statusCode, facebook: fb });
       }
-      const published = await graphPost(`/${igUserId}/media_publish`, {
-        creation_id: created.id,
-        access_token: igToken
-      });
-      const fb = await publishToFacebookPage(fbPageId, igToken, 'photo', item.url, item.caption);
+      const [published, fb] = await Promise.all([
+        graphPost(`/${igUserId}/media_publish`, { creation_id: created.id, access_token: igToken }),
+        fbPromise
+      ]);
       return res.status(200).json({ ok: true, type, file: item.file, imageUrl: item.url, mediaId: published.id, facebook: fb });
     }
 
@@ -245,6 +246,7 @@ module.exports = async function handler(req, res) {
       const item = manualIdx >= 1 && manualIdx <= combined.length
         ? combined[manualIdx - 1]
         : combined[dayIdx % combined.length];
+      const fbPromise = publishToFacebookPage(fbPageId, igToken, 'photo', item.url, item.caption);
       const created = await graphPost(`/${igUserId}/media`, {
         image_url: item.url,
         caption: item.caption,
@@ -252,13 +254,13 @@ module.exports = async function handler(req, res) {
       });
       const statusCode = await waitForContainer(created.id, igToken, 8);
       if (statusCode !== 'FINISHED') {
-        return res.status(202).json({ ok: false, pending: true, type, creationId: created.id, statusCode });
+        const fb = await fbPromise;
+        return res.status(202).json({ ok: false, pending: true, type, creationId: created.id, statusCode, facebook: fb });
       }
-      const published = await graphPost(`/${igUserId}/media_publish`, {
-        creation_id: created.id,
-        access_token: igToken
-      });
-      const fb = await publishToFacebookPage(fbPageId, igToken, 'photo', item.url, item.caption);
+      const [published, fb] = await Promise.all([
+        graphPost(`/${igUserId}/media_publish`, { creation_id: created.id, access_token: igToken }),
+        fbPromise
+      ]);
       return res.status(200).json({ ok: true, type, file: item.file, imageUrl: item.url, mediaId: published.id, facebook: fb });
     }
 
@@ -276,6 +278,8 @@ module.exports = async function handler(req, res) {
     const videoUrl = `${PUBLIC_REEL_BASE}/${chosenFile}`;
     const caption = REEL_CAPTIONS[dayIdx % REEL_CAPTIONS.length];
 
+    // Instagram Reels işlenirken Facebook video yüklemesini paralel başlat (~33s -> ~16s, 30s cron timeout önlenir)
+    const fbPromise = publishToFacebookPage(fbPageId, igToken, 'video', videoUrl, caption);
     const created = await graphPost(`/${igUserId}/media`, {
       media_type: 'REELS',
       video_url: videoUrl,
@@ -283,15 +287,15 @@ module.exports = async function handler(req, res) {
       share_to_feed: 'true',
       access_token: igToken
     });
-    const statusCode = await waitForContainer(created.id, igToken, 14);
+    const statusCode = await waitForContainer(created.id, igToken, 11);
     if (statusCode !== 'FINISHED') {
-      return res.status(202).json({ ok: false, pending: true, type: 'reel', creationId: created.id, statusCode, videoUrl });
+      const fb = await fbPromise;
+      return res.status(202).json({ ok: false, pending: true, type: 'reel', creationId: created.id, statusCode, videoUrl, facebook: fb });
     }
-    const published = await graphPost(`/${igUserId}/media_publish`, {
-      creation_id: created.id,
-      access_token: igToken
-    });
-    const fb = await publishToFacebookPage(fbPageId, igToken, 'video', videoUrl, caption);
+    const [published, fb] = await Promise.all([
+      graphPost(`/${igUserId}/media_publish`, { creation_id: created.id, access_token: igToken }),
+      fbPromise
+    ]);
 
     return res.status(200).json({
       ok: true,
