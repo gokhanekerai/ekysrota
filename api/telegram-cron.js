@@ -477,7 +477,8 @@ module.exports = async function handler(req, res) {
                 [{ text: '🎁 3.423+ Soruluk EKYSrota Web', url: 'https://ekysrota.web.app' }]
               ]
             };
-            for (const targetChat of ['@ekysrota_sohbet', channel]) {
+            // Yalnızca @ekysrota kanalına gönder (bağlı tartışma grubuna Telegram otomatik 1 kez aktarır -> çift paylaşım olmaz)
+            for (const targetChat of [channel]) {
               const form = new FormData();
               form.append('chat_id', targetChat);
               form.append('photo', new Blob([buf], { type: 'image/png' }), 'promo_67_gun_kamp.png');
