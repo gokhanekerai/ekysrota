@@ -6346,6 +6346,7 @@ class EKYSApp {
       this.wrongPoolStageFilter = 'ALL';
       this.wrongPoolSearchQuery = '';
     }
+    this.wrongPoolVisibleCount = 20;
 
     this.renderWrongPoolList();
 
@@ -6451,11 +6452,58 @@ class EKYSApp {
     this.renderCurrentQuestion();
   }
 
+  loadMoreWrongPool() {
+    this.wrongPoolVisibleCount = (this.wrongPoolVisibleCount || 20) + 20;
+    this.renderWrongPoolList();
+  }
+
+  _buildWrongCardDetailHtml(q) {
+    const options = this.getNormalizedQuestionOptions(q);
+    const expHtml = (q.explanation && q.explanation.trim())
+      ? `<div class="explanation-text">${this.formatExplanationHTML(q.explanation)}</div>`
+      : 'Bu soru için detaylı açıklama bulunmuyor.';
+    return `
+      <div style="font-size: 0.78rem; font-weight: 700; color: #94a3b8; margin-bottom: 6px;">📋 Tüm Seçenekler:</div>
+      <div style="display: flex; flex-direction: column; gap: 5px; margin-bottom: 12px;">
+        ${options.map(opt => {
+          const isCorr = opt.key === q.correctAnswer;
+          const isUserWrong = q.lastUserAnswer && opt.key === q.lastUserAnswer && !isCorr;
+          const bg = isCorr
+            ? 'rgba(16, 185, 129, 0.16)'
+            : (isUserWrong ? 'rgba(239, 68, 68, 0.15)' : 'rgba(30, 41, 59, 0.5)');
+          const bdr = isCorr
+            ? 'rgba(16, 185, 129, 0.45)'
+            : (isUserWrong ? 'rgba(239, 68, 68, 0.4)' : 'rgba(148, 163, 184, 0.15)');
+          const clr = isCorr ? '#6ee7b7' : (isUserWrong ? '#fca5a5' : '#cbd5e1');
+          return `
+            <div style="padding: 6px 10px; border-radius: 6px; background: ${bg}; border: 1px solid ${bdr}; color: ${clr}; font-size: 0.82rem;">
+              <strong>${opt.key})</strong> ${opt.text}
+              ${isCorr ? ' <strong style="float: right;">✅ Doğru</strong>' : ''}
+              ${isUserWrong ? ' <strong style="float: right;">❌ Son Cevabın</strong>' : ''}
+            </div>
+          `;
+        }).join('')}
+      </div>
+      <div style="font-size: 0.84rem; line-height: 1.6; color: #e2e8f0; padding-top: 10px; border-top: 1px solid rgba(148, 163, 184, 0.18);">
+        <div style="font-weight: 800; color: #38bdf8; margin-bottom: 6px;">💡 Pedagojik Çözüm ve Analiz:</div>
+        <div>${expHtml}</div>
+      </div>
+    `;
+  }
+
   toggleWrongCardDetail(id) {
     const el = document.getElementById(`wrong-detail-${id}`);
     const btn = document.getElementById(`btn-wrong-detail-${id}`);
     if (!el) return;
     const isHidden = el.style.display === 'none' || !el.style.display;
+    if (isHidden && !el.dataset.loaded) {
+      const pool = window.storageService ? window.storageService.getWrongPool() : [];
+      const q = pool.find(item => item && item.id === id);
+      if (q) {
+        el.innerHTML = this._buildWrongCardDetailHtml(q);
+        el.dataset.loaded = '1';
+      }
+    }
     el.style.display = isHidden ? 'block' : 'none';
     if (btn) {
       btn.innerHTML = isHidden ? '🔼 Çözümü Gizle' : '📖 Şıkları ve Çözümü Gör';
@@ -6542,9 +6590,15 @@ class EKYSApp {
       }
     }
 
-    // Çözümü otomatik aç
+    // Çözümü otomatik aç (lazy-loaded ise anında doldur)
     const detEl = document.getElementById(`wrong-detail-${id}`);
-    if (detEl) detEl.style.display = 'block';
+    if (detEl) {
+      if (!detEl.dataset.loaded) {
+        detEl.innerHTML = this._buildWrongCardDetailHtml(q);
+        detEl.dataset.loaded = '1';
+      }
+      detEl.style.display = 'block';
+    }
   }
 
   graduateWrongItem(id) {
@@ -6609,6 +6663,9 @@ class EKYSApp {
     const hasActiveFilter = currentTopicFilter !== 'ALL' || currentStageFilter !== 'ALL' || currentSearch.trim() !== '';
 
     const filteredPool = this.getFilteredWrongPool(pool);
+    const visibleLimit = Math.max(20, this.wrongPoolVisibleCount || 20);
+    const visiblePool = filteredPool.slice(0, visibleLimit);
+    const remainingCount = Math.max(0, filteredPool.length - visiblePool.length);
 
     listEl.innerHTML = `
       <!-- 1 - 7 - 30 GÜN ARALIKLI TEKRAR PANELİ -->
@@ -6711,7 +6768,7 @@ class EKYSApp {
         </div>
       ` : `
         <div class="grid-cards">
-          ${filteredPool.map(q => {
+          ${visiblePool.map(q => {
             const stg = q.srsStage || 1;
             const stageWCount = Number(q.wrongCount) || 1;
             const totalWCount = Math.max(Number(q.totalWrongCount) || 1, stageWCount);
@@ -6748,10 +6805,6 @@ class EKYSApp {
             const wrongBadgeLabel = isCrit
               ? `⚠️ ${totalWCount} Kez Yanlış - Kritik Soru`
               : (totalWCount >= 2 ? `❌ Toplam ${totalWCount} Kez Yanlış` : `❌ 1 Kez Yanlış`);
-
-            const expHtml = (q.explanation && q.explanation.trim())
-              ? `<div class="explanation-text">${this.formatExplanationHTML(q.explanation)}</div>`
-              : 'Bu soru için detaylı açıklama bulunmuyor.';
 
             return `
               <div class="card" style="${isCrit ? 'border: 1px solid rgba(239, 68, 68, 0.5); box-shadow: 0 0 14px rgba(239, 68, 68, 0.12);' : ''}">
@@ -6811,34 +6864,8 @@ class EKYSApp {
                   <div id="wrong-prac-feedback-${q.id}" style="display: none;"></div>
                 </div>
 
-                <!-- ADIM 2: Açılır Şıklar ve Pedagojik Çözüm Akordeonu -->
-                <div id="wrong-detail-${q.id}" style="display: none; margin-bottom: 10px; padding: 12px; border-radius: 10px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.25);">
-                  <div style="font-size: 0.78rem; font-weight: 700; color: #94a3b8; margin-bottom: 6px;">📋 Tüm Seçenekler:</div>
-                  <div style="display: flex; flex-direction: column; gap: 5px; margin-bottom: 12px;">
-                    ${options.map(opt => {
-                      const isCorr = opt.key === q.correctAnswer;
-                      const isUserWrong = q.lastUserAnswer && opt.key === q.lastUserAnswer && !isCorr;
-                      const bg = isCorr
-                        ? 'rgba(16, 185, 129, 0.16)'
-                        : (isUserWrong ? 'rgba(239, 68, 68, 0.15)' : 'rgba(30, 41, 59, 0.5)');
-                      const bdr = isCorr
-                        ? 'rgba(16, 185, 129, 0.45)'
-                        : (isUserWrong ? 'rgba(239, 68, 68, 0.4)' : 'rgba(148, 163, 184, 0.15)');
-                      const clr = isCorr ? '#6ee7b7' : (isUserWrong ? '#fca5a5' : '#cbd5e1');
-                      return `
-                        <div style="padding: 6px 10px; border-radius: 6px; background: ${bg}; border: 1px solid ${bdr}; color: ${clr}; font-size: 0.82rem;">
-                          <strong>${opt.key})</strong> ${opt.text}
-                          ${isCorr ? ' <strong style="float: right;">✅ Doğru</strong>' : ''}
-                          ${isUserWrong ? ' <strong style="float: right;">❌ Son Cevabın</strong>' : ''}
-                        </div>
-                      `;
-                    }).join('')}
-                  </div>
-                  <div style="font-size: 0.84rem; line-height: 1.6; color: #e2e8f0; padding-top: 10px; border-top: 1px solid rgba(148, 163, 184, 0.18);">
-                    <div style="font-weight: 800; color: #38bdf8; margin-bottom: 6px;">💡 Pedagojik Çözüm ve Analiz:</div>
-                    <div>${expHtml}</div>
-                  </div>
-                </div>
+                <!-- ADIM 2: Açılır Şıklar ve Pedagojik Çözüm Akordeonu (Mobilde performans için tıklandığında yüklenir) -->
+                <div id="wrong-detail-${q.id}" style="display: none; margin-bottom: 10px; padding: 12px; border-radius: 10px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.25);"></div>
 
                 <!-- Kart Alt Aksiyon Çubuğu -->
                 <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.06);">
@@ -6856,6 +6883,13 @@ class EKYSApp {
             `;
           }).join('')}
         </div>
+        ${remainingCount > 0 ? `
+          <div style="text-align: center; margin-top: 18px;">
+            <button class="btn btn-primary" onclick="app.loadMoreWrongPool()" style="padding: 12px 24px; font-weight: 700; background: linear-gradient(135deg, #3b82f6, #6366f1); border: none;">
+              ⬇️ Daha Fazla Göster (Kalan ${remainingCount} Soru)
+            </button>
+          </div>
+        ` : ''}
       `}
     `;
   }

@@ -758,7 +758,7 @@ class FirebaseService {
       await this.ensureAuth();
     } catch (e) {}
 
-    const data = window.storageService.exportAllData();
+    const data = window.storageService.exportAllData(true);
     const isUserAdmin = this.isAdmin();
     const rawUid = (this.currentUser && this.currentUser.uid) ? this.currentUser.uid : (isUserAdmin ? 'uid_master_admin' : 'uid_guest');
     const email = (this.currentUser && this.currentUser.email) ? this.currentUser.email.toLowerCase() : (isUserAdmin ? 'admin@ekysrota.com' : `${rawUid}@ekysrota.local`);

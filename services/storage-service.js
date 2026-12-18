@@ -22,6 +22,20 @@ class StorageService {
     this.setCurrentUser(initialUser);
     this.cleanupOldVersions();
     this.initDefaults();
+
+    if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+      const flushPendingWrongPool = () => {
+        if (this._wrongPoolWriteTimer) {
+          clearTimeout(this._wrongPoolWriteTimer);
+          this._wrongPoolWriteTimer = null;
+          try {
+            localStorage.setItem(this.KEYS.WRONG_POOL, JSON.stringify(this._wrongPoolCache || []));
+          } catch (e) {}
+        }
+      };
+      window.addEventListener('pagehide', flushPendingWrongPool);
+      window.addEventListener('beforeunload', flushPendingWrongPool);
+    }
   }
 
   normalizeUserKey(userId) {
@@ -303,6 +317,9 @@ class StorageService {
 
   // --- YANLIŞ HAVUZU (YANLIŞ DEFTERİ) ---
   getWrongPool() {
+    if (Array.isArray(this._wrongPoolCache)) {
+      return this._wrongPoolCache;
+    }
     try {
       const pool = JSON.parse(localStorage.getItem(this.KEYS.WRONG_POOL)) || [];
       let changed = false;
@@ -354,6 +371,8 @@ class StorageService {
           if (freshQ.topicName && item.topicName !== freshQ.topicName) item.topicName = freshQ.topicName;
           if (freshQ.category && item.category !== freshQ.category) item.category = freshQ.category;
           if (freshQ.testTitle && item.testTitle !== freshQ.testTitle) item.testTitle = freshQ.testTitle;
+          if (freshQ.hasImage && !item.hasImage) item.hasImage = freshQ.hasImage;
+          if (freshQ.image && !item.image) item.image = freshQ.image;
         }
       });
 
@@ -363,30 +382,81 @@ class StorageService {
       if (changed) {
         localStorage.setItem(this.KEYS.WRONG_POOL, JSON.stringify(pool));
       }
+      this._wrongPoolCache = pool;
       return pool;
     } catch (e) {
       return [];
     }
   }
 
-  addToWrongPool(question, userAnswer) {
+  _persistWrongPoolAsync(pool) {
+    this._wrongPoolCache = pool;
+    if (this._wrongPoolWriteTimer) {
+      clearTimeout(this._wrongPoolWriteTimer);
+    }
+    this._wrongPoolWriteTimer = setTimeout(() => {
+      this._wrongPoolWriteTimer = null;
+      try {
+        localStorage.setItem(this.KEYS.WRONG_POOL, JSON.stringify(this._wrongPoolCache || []));
+      } catch (e) {}
+    }, 0);
+  }
+
+  _getRemovedWrongPoolKey() {
+    return `ekys_wrong_pool_removed_v1_${this.currentUserId || 'master_admin'}`;
+  }
+
+  _getRemovedWrongPoolMap() {
+    try {
+      return JSON.parse(localStorage.getItem(this._getRemovedWrongPoolKey()) || '{}') || {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  _markRemovedFromWrongPool(questionId, ts = Date.now()) {
+    if (!questionId) return;
+    try {
+      const map = this._getRemovedWrongPoolMap();
+      map[questionId] = ts;
+      localStorage.setItem(this._getRemovedWrongPoolKey(), JSON.stringify(map));
+    } catch (e) {}
+  }
+
+  _clearRemovedFromWrongPool(questionId) {
+    if (!questionId) return;
+    try {
+      const map = this._getRemovedWrongPoolMap();
+      if (map[questionId]) {
+        delete map[questionId];
+        localStorage.setItem(this._getRemovedWrongPoolKey(), JSON.stringify(map));
+      }
+    } catch (e) {}
+  }
+
+  addToWrongPool(question, userAnswer, options = {}) {
     const pool = this.getWrongPool();
     const existing = pool.find(item => item.id === question.id);
     const nowMs = Date.now();
+    this._lastLocalWrongPoolUpdate = nowMs;
+    this._clearRemovedFromWrongPool(question.id);
     const nowIso = new Date(nowMs).toISOString();
     const nextDayIso = new Date(nowMs + 24 * 60 * 60 * 1000).toISOString(); // 1. Gün tekrarı
+    const preserveStage = Boolean(options && options.preserveStage);
 
     if (existing) {
       const prevStageWrong = Number(existing.wrongCount) || 1;
       const prevTotalWrong = Math.max(Number(existing.totalWrongCount) || 1, prevStageWrong);
       existing.wrongCount = prevStageWrong + 1;
       existing.totalWrongCount = prevTotalWrong + 1;
-      existing.srsStage = 1; // Tekrar yanlış yapıldığında 1. Aşamaya (1. Gün) sıfırlanır
-      existing.isCritical = existing.wrongCount >= 2;
-      existing.firstPassDone = false;
-      existing.earlyReviewDone = false;
+      if (!preserveStage) {
+        existing.srsStage = 1; // Tekrar yanlış yapıldığında 1. Aşamaya (1. Gün) sıfırlanır
+        existing.isCritical = existing.wrongCount >= 2;
+        existing.firstPassDone = false;
+        existing.earlyReviewDone = false;
+        existing.nextReviewDate = nextDayIso;
+      }
       existing.lastWrongDate = nowIso;
-      existing.nextReviewDate = nextDayIso;
       existing.lastUserAnswer = userAnswer;
     } else {
       pool.push({
@@ -404,7 +474,7 @@ class StorageService {
       });
     }
 
-    localStorage.setItem(this.KEYS.WRONG_POOL, JSON.stringify(pool));
+    this._persistWrongPoolAsync(pool);
     this.syncCloud();
     return pool;
   }
@@ -428,7 +498,7 @@ class StorageService {
       const daysLeft = Math.max(1, Math.ceil((nextTime - now) / (1000 * 60 * 60 * 24)));
       item.earlyReviewDone = true;
       item.lastReviewedDate = new Date(now).toISOString();
-      localStorage.setItem(this.KEYS.WRONG_POOL, JSON.stringify(pool));
+      this._persistWrongPoolAsync(pool);
       return { status: 'not_due_yet', stage: currentStage, daysLeft };
     }
     this._lastLocalWrongPoolUpdate = now;
@@ -445,7 +515,7 @@ class StorageService {
       item.earlyReviewDone = false;
       item.lastReviewedDate = new Date(now).toISOString();
       item.nextReviewDate = new Date(now + 7 * 24 * 60 * 60 * 1000).toISOString();
-      localStorage.setItem(this.KEYS.WRONG_POOL, JSON.stringify(pool));
+      this._persistWrongPoolAsync(pool);
       this.syncCloudImmediate();
       return { status: 'advanced', stage: 2, days: 7 };
     } else if (currentStage === 2) {
@@ -456,28 +526,32 @@ class StorageService {
       item.earlyReviewDone = false;
       item.lastReviewedDate = new Date(now).toISOString();
       item.nextReviewDate = new Date(now + 30 * 24 * 60 * 60 * 1000).toISOString();
-      localStorage.setItem(this.KEYS.WRONG_POOL, JSON.stringify(pool));
+      this._persistWrongPoolAsync(pool);
       this.syncCloudImmediate();
       return { status: 'advanced', stage: 3, days: 30 };
     } else {
       // 3. Aşamayı da doğru tamamladı -> Mezun oldu!
       pool.splice(idx, 1);
-      localStorage.setItem(this.KEYS.WRONG_POOL, JSON.stringify(pool));
+      this._markRemovedFromWrongPool(questionId, now);
+      this._persistWrongPoolAsync(pool);
       this.syncCloudImmediate();
       return { status: 'graduated', stage: 4, days: 0 };
     }
   }
 
   removeFromWrongPool(questionId) {
-    this._lastLocalWrongPoolUpdate = Date.now();
-    let pool = this.getWrongPool();
-    pool = pool.filter(item => item.id !== questionId);
+    const now = Date.now();
+    this._lastLocalWrongPoolUpdate = now;
+    this._markRemovedFromWrongPool(questionId, now);
+    let pool = this.getWrongPool().filter(item => item.id !== questionId);
+    this._wrongPoolCache = pool;
     localStorage.setItem(this.KEYS.WRONG_POOL, JSON.stringify(pool));
     this.syncCloudImmediate();
     return pool;
   }
 
   clearWrongPool() {
+    this._wrongPoolCache = [];
     localStorage.setItem(this.KEYS.WRONG_POOL, JSON.stringify([]));
     this.syncCloudImmediate();
     return [];
@@ -485,6 +559,9 @@ class StorageService {
 
   // --- FAVORİ (YILDIZLI) SORULAR ---
   getFavorites() {
+    if (Array.isArray(this._favoritesCache)) {
+      return this._favoritesCache;
+    }
     try {
       const favs = JSON.parse(localStorage.getItem(this.KEYS.FAVORITES)) || [];
       const qMap = this.getQuestionMap();
@@ -500,6 +577,8 @@ class StorageService {
           item.category = freshQ.category || item.category;
         }
       });
+      this._favoritesCache = favs;
+      this._favoriteIdSet = new Set(favs.map(item => item && item.id).filter(Boolean));
       return favs;
     } catch (e) {
       return [];
@@ -519,14 +598,18 @@ class StorageService {
       isFav = true;
     }
 
+    this._favoritesCache = favs;
+    this._favoriteIdSet = new Set(favs.map(item => item && item.id).filter(Boolean));
     localStorage.setItem(this.KEYS.FAVORITES, JSON.stringify(favs));
     this.syncCloudImmediate();
     return isFav;
   }
 
   isFavorite(questionId) {
-    const favs = this.getFavorites();
-    return favs.some(item => item.id === questionId);
+    if (!this._favoriteIdSet) {
+      this.getFavorites();
+    }
+    return this._favoriteIdSet ? this._favoriteIdSet.has(questionId) : false;
   }
 
   // --- SINAV VE TEST GEÇMİŞİ ---
@@ -691,11 +774,35 @@ class StorageService {
     }
   }
 
-  exportAllData() {
-    // 2.8 MB soru bankasını ayrıştırmadan sadece kullanıcının kişisel durumunu (15 KB) anında döndürür
+  _compactWrongItemForCloud(item, qMap) {
+    if (!item || !item.id) return item;
+    // Soru zaten yerleşik questions-db.js içinde varsa dev metin/şık/çözüm HTML'ini buluta kopyalama (1 MiB Firestore limit koruması)
+    if (qMap && qMap.has(item.id)) {
+      const compact = { id: item.id };
+      const keepKeys = [
+        'lastUserAnswer', 'srsStage', 'wrongCount', 'totalWrongCount', 'isCritical',
+        'addedDate', 'lastWrongDate', 'lastReviewedDate', 'nextReviewDate',
+        'firstPassDone', 'earlyReviewDone', 'topicId', 'topicName', 'category', 'testTitle'
+      ];
+      keepKeys.forEach(k => {
+        if (item[k] !== undefined && item[k] !== null) compact[k] = item[k];
+      });
+      return compact;
+    }
+    return item;
+  }
+
+  exportAllData(forCloud = false) {
+    // 2.8 MB soru bankasını ayrıştırmadan sadece kullanıcının kişisel durumunu anında döndürür
+    const rawWrongPool = this.getWrongPool();
+    const qMap = forCloud ? this.getQuestionMap() : null;
+    const wrongPoolOut = forCloud
+      ? rawWrongPool.map(item => this._compactWrongItemForCloud(item, qMap))
+      : rawWrongPool;
     return {
       customQuestions: [],
-      wrongPool: this.getWrongPool(),
+      wrongPool: wrongPoolOut,
+      removedWrongPool: this._getRemovedWrongPoolMap(),
       favorites: this.getFavorites(),
       quizHistory: this.getQuizHistory(),
       sources: this.getSources(),
@@ -705,9 +812,13 @@ class StorageService {
 
   // --- TÜM SORU ÇÖZÜM & TEST VERİLERİNİ SIFIRLAMA ---
   clearAllQuizData() {
+    this._wrongPoolCache = [];
+    this._favoritesCache = [];
+    this._favoriteIdSet = new Set();
     localStorage.setItem(this.KEYS.QUIZ_HISTORY, JSON.stringify([]));
     localStorage.setItem(this.KEYS.WRONG_POOL, JSON.stringify([]));
     localStorage.setItem(this.KEYS.FAVORITES, JSON.stringify([]));
+    try { localStorage.setItem(this._getRemovedWrongPoolKey(), JSON.stringify({})); } catch (e) {}
     
     // Bulut senkronizasyonunu da anında sıfırla
     if (typeof window !== 'undefined' && window.firebaseService) {
@@ -720,6 +831,9 @@ class StorageService {
 
     // Eğer veri temizlenmiş veya sıfırlanmışsa doğrudan sıfırla
     if (data.isCleanWipe) {
+      this._wrongPoolCache = [];
+      this._favoritesCache = [];
+      this._favoriteIdSet = new Set();
       localStorage.setItem(this.KEYS.QUIZ_HISTORY, JSON.stringify([]));
       localStorage.setItem(this.KEYS.WRONG_POOL, JSON.stringify([]));
       localStorage.setItem(this.KEYS.FAVORITES, JSON.stringify([]));
@@ -764,19 +878,54 @@ class StorageService {
       }
     }
 
-    // 2. Yanlış Havuzunu Senkronize Et (Her zaman birleştir, en güncel tekrar aşamasını koru)
+    // 2. Yanlış Havuzunu Senkronize Et (Silinen/mezun olan kayıtları da bulutla eşitle)
     if (Array.isArray(data.wrongPool) && !(isRealtimeSync && this._lastLocalWrongPoolUpdate && (Date.now() - this._lastLocalWrongPoolUpdate < 10000))) {
       const localWrong = this.getWrongPool();
+      const localRemovedMap = this._getRemovedWrongPoolMap();
+      const cloudRemovedMap = (data.removedWrongPool && typeof data.removedWrongPool === 'object') ? data.removedWrongPool : {};
+
+      // Yerel ve buluttaki silme/mezuniyet kayıtlarını birleştir (en yeni zaman damgası kazanır)
+      const removedMap = { ...localRemovedMap };
+      let hasNewerLocalRemoval = false;
+      Object.keys(cloudRemovedMap).forEach(qid => {
+        const tsCloud = Number(cloudRemovedMap[qid]) || 0;
+        const tsLocal = Number(removedMap[qid]) || 0;
+        if (tsCloud > tsLocal) removedMap[qid] = tsCloud;
+      });
+      Object.keys(localRemovedMap).forEach(qid => {
+        const tsLocal = Number(localRemovedMap[qid]) || 0;
+        const tsCloud = Number(cloudRemovedMap[qid]) || 0;
+        if (tsLocal > tsCloud) hasNewerLocalRemoval = true;
+      });
+      try {
+        localStorage.setItem(this._getRemovedWrongPoolKey(), JSON.stringify(removedMap));
+      } catch (e) {}
+
       const map = new Map();
-      localWrong.forEach(q => { if (q && q.id) map.set(q.id, q); });
+      localWrong.forEach(q => {
+        if (q && q.id) {
+          const tLocal = new Date(q.lastReviewedDate || q.lastWrongDate || q.addedDate || 0).getTime();
+          const removedAt = Number(removedMap[q.id]) || 0;
+          if (removedAt && tLocal <= removedAt) {
+            return;
+          }
+          map.set(q.id, q);
+        }
+      });
+      const cloudIdSet = new Set();
       data.wrongPool.forEach(q => {
         if (q && q.id) {
+          cloudIdSet.add(q.id);
+          const tCloud = new Date(q.lastReviewedDate || q.lastWrongDate || q.addedDate || 0).getTime();
+          const removedAt = Number(removedMap[q.id]) || 0;
+          if (removedAt && tCloud <= removedAt) {
+            return;
+          }
           const existing = map.get(q.id);
           if (!existing) {
-            if (!isRealtimeSync) map.set(q.id, q);
+            map.set(q.id, q);
           } else {
             const tLocal = new Date(existing.lastReviewedDate || existing.lastWrongDate || existing.addedDate || 0).getTime();
-            const tCloud = new Date(q.lastReviewedDate || q.lastWrongDate || q.addedDate || 0).getTime();
             if (tCloud > tLocal) {
               map.set(q.id, { ...existing, ...q });
             }
@@ -790,7 +939,17 @@ class StorageService {
         }
         return item;
       });
+      const hasLocalExtraWrong = mergedWrongs.some(item => item && item.id && !cloudIdSet.has(item.id));
+      const hadHeavyCloudPayload = data.wrongPool.some(q => q && q.explanation && q.explanation.length > 200);
+      this._wrongPoolCache = null;
       localStorage.setItem(this.KEYS.WRONG_POOL, JSON.stringify(mergedWrongs));
+      // Compact bulut kayıtlarını questions-db.js ile anında zenginleştir
+      this.getWrongPool();
+
+      // Yerelde bulutta olmayan yanlış/silme kaydı varsa veya bulut eski ağır formattaysa sıkıştırılmış hâlini buluta yaz
+      if ((hasNewerLocalRemoval || hasLocalExtraWrong || (!isRealtimeSync && hadHeavyCloudPayload)) && typeof window !== 'undefined' && window.firebaseService) {
+        window.firebaseService.syncAllDataToCloud(false);
+      }
     }
 
     // 3. Yıldızlı Soruları Senkronize Et (Her zaman birleştir, yerel favoriler ASLA silinmez)
@@ -799,6 +958,8 @@ class StorageService {
       const map = new Map();
       localFav.forEach(q => { if (q && q.id) map.set(q.id, q); });
       data.favorites.forEach(q => { if (q && q.id) map.set(q.id, q); });
+      this._favoritesCache = null;
+      this._favoriteIdSet = null;
       localStorage.setItem(this.KEYS.FAVORITES, JSON.stringify(Array.from(map.values())));
     }
 
