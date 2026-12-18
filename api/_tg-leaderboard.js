@@ -312,11 +312,56 @@ async function buildRoundAndOverallMessage(dateKey = todayTrtKey(), prevRoundNum
   return lines.join('\n');
 }
 
+function hashQuestion(text) {
+  const s = String(text || '').replace(/\s+/g, ' ').trim().toLowerCase();
+  let h = 0x811c9dc5;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 0x01000193);
+  }
+  return (h >>> 0).toString(16).padStart(8, '0');
+}
+
+async function loadAskedSet() {
+  try {
+    const doc = await getDoc('tg_polls', '_asked_history');
+    const csv = (doc && doc.fields && doc.fields.askedCsv && doc.fields.askedCsv.stringValue) || '';
+    return new Set(csv.split(',').filter(Boolean));
+  } catch (_) {
+    return new Set();
+  }
+}
+
+async function saveAskedSet(askedSet) {
+  if (!askedSet) return;
+  try {
+    const arr = Array.from(askedSet).slice(-3500);
+    const url = `${FS_BASE}/tg_polls/_asked_history`;
+    await fetch(url, {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        fields: {
+          kind: { stringValue: 'asked_history' },
+          askedCsv: { stringValue: arr.join(',') },
+          count: { integerValue: String(arr.length) },
+          updatedAt: { integerValue: String(Date.now()) }
+        }
+      })
+    });
+  } catch (e) {
+    console.error('saveAskedSet err:', e);
+  }
+}
+
 module.exports = {
   todayTrtKey,
   savePollMeta,
   recordPollAnswer,
   fetchLeaderboardRows,
   buildLeaderboardMessage,
-  buildRoundAndOverallMessage
+  buildRoundAndOverallMessage,
+  hashQuestion,
+  loadAskedSet,
+  saveAskedSet
 };

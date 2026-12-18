@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-const { savePollMeta, buildLeaderboardMessage, buildRoundAndOverallMessage, todayTrtKey } = require('./_tg-leaderboard');
+const { savePollMeta, buildLeaderboardMessage, buildRoundAndOverallMessage, todayTrtKey, hashQuestion, loadAskedSet, saveAskedSet } = require('./_tg-leaderboard');
 
 let POOL = null;
 function getPool() {
@@ -562,18 +562,33 @@ module.exports = async function handler(req, res) {
 
     let chosen = [];
     let qTitle = '';
+    const askedSet = await loadAskedSet();
+    const pickWithoutRepeat = (candidates, n, usedSet) => {
+      const poolSub = candidates.filter((q) => !usedSet.has(q.q));
+      const fresh = poolSub.filter((q) => !askedSet.has(hashQuestion(q.q)));
+      if (fresh.length >= n) {
+        return sampleUnique(fresh, n);
+      }
+      // Kategori tamamen tükendiyse: kalan taze soruları al, bu kategorinin hafızasını sıfırla ve eksiği tamamla
+      const out = sampleUnique(fresh, fresh.length);
+      const outSet = new Set(out.map((x) => x.q));
+      poolSub.forEach((q) => askedSet.delete(hashQuestion(q.q)));
+      const refill = sampleUnique(poolSub.filter((q) => !outSet.has(q.q)), Math.max(0, n - out.length));
+      return out.concat(refill);
+    };
+
     if (roundNum >= 1 && roundNum <= 4 && ROUND_PLANS[roundNum]) {
       const plan = ROUND_PLANS[roundNum];
       qTitle = plan.title;
       const usedSet = new Set();
       for (const [tag, n] of plan.mix) {
         const sub = pool.quizzes.filter((q) => q.t && q.t.includes(tag) && !usedSet.has(q.q));
-        const picked = sampleUnique(sub.length ? sub : pool.quizzes, n);
+        const picked = pickWithoutRepeat(sub.length ? sub : pool.quizzes, n, usedSet);
         picked.forEach((p) => { usedSet.add(p.q); chosen.push(p); });
       }
     } else {
       const filtered = topic === 'all' ? pool.quizzes : pool.quizzes.filter((q) => q.t && q.t.includes(topic));
-      chosen = sampleUnique(filtered.length ? filtered : pool.quizzes, count);
+      chosen = pickWithoutRepeat(filtered.length ? filtered : pool.quizzes, count, new Set());
       const qTitles = {
         mevzuat: 'Mevzuat: Tüm Kanunlar',
         egitim: 'Eğitim Bilimleri & Maarif Modeli',
@@ -653,6 +668,9 @@ module.exports = async function handler(req, res) {
     if (metaPromises.length) {
       await Promise.allSettled(metaPromises);
     }
+    // Sorulan soruları sıfır-tekrar hafızasına kaydet
+    chosen.forEach((it) => askedSet.add(hashQuestion(it.q)));
+    await saveAskedSet(askedSet);
     await sleep(300);
     const isPromoSlot = topic === 'mevzuat' || topic === 'egitim';
     await tgCall(token, 'sendMessage', {
