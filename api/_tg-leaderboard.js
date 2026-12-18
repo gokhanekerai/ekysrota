@@ -1,5 +1,6 @@
 const FS_BASE = 'https://firestore.googleapis.com/v1/projects/ekysrota/databases/(default)/documents';
-const IGNORED_TG_IDS = new Set(['136817688', '1087968824', '777000', '1127831335']);
+const IGNORED_TG_IDS = new Set(['136817688', '1087968824', '777000']);
+const DISPLAY_NAME_OVERRIDES = { '1127831335': 'Gökhan Eker' };
 
 function isIgnoredVoter(userId, name, isBot) {
   if (isBot) return true;
@@ -79,7 +80,7 @@ async function recordPollAnswer(pollAnswer) {
 
   const u = pollAnswer.user;
   const userId = String(u.id);
-  const fullName = [u.first_name, u.last_name].filter(Boolean).join(' ').trim() || (u.username ? `@${u.username}` : 'Aday');
+  const fullName = DISPLAY_NAME_OVERRIDES[userId] || [u.first_name, u.last_name].filter(Boolean).join(' ').trim() || (u.username ? `@${u.username}` : 'Aday');
   if (isIgnoredVoter(userId, fullName, Boolean(u.is_bot))) return null;
 
   const ansDocId = `${dateKey}_${userId}_${pollId}`;
@@ -131,7 +132,7 @@ async function fetchLeaderboardRows(dateKey = todayTrtKey()) {
     if ((f.dateKey && f.dateKey.stringValue) !== dateKey) continue;
     const uid = (f.userId && f.userId.stringValue) || '';
     if (!uid) continue;
-    const name = (f.name && f.name.stringValue) || 'Aday';
+    const name = DISPLAY_NAME_OVERRIDES[uid] || (f.name && f.name.stringValue) || 'Aday';
     if (isIgnoredVoter(uid, name, false)) continue;
     const kind = (f.kind && f.kind.stringValue) || '';
     const rec = ensureUser(uid, name);
@@ -232,7 +233,7 @@ async function buildRoundAndOverallMessage(dateKey = todayTrtKey(), prevRoundNum
     if ((f.dateKey && f.dateKey.stringValue) !== dateKey) continue;
     const uid = (f.userId && f.userId.stringValue) || '';
     if (!uid) continue;
-    const name = (f.name && f.name.stringValue) || 'Aday';
+    const name = DISPLAY_NAME_OVERRIDES[uid] || (f.name && f.name.stringValue) || 'Aday';
     if (isIgnoredVoter(uid, name, false)) continue;
     const kind = (f.kind && f.kind.stringValue) || '';
 
