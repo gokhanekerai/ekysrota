@@ -640,17 +640,26 @@ module.exports = async function handler(req, res) {
           });
           await sleep(300);
           qText = `📌 [${i + 1}/${chosen.length}] Yukarıdaki sorunun doğru cevabı hangisidir?`;
-        } else if (parsed) {
-          await tgCall(token, 'sendMessage', {
-            chat_id: group,
-            text: buildPremiseMessageHtml(i + 1, chosen.length, parsed),
-            parse_mode: 'HTML',
-            disable_web_page_preview: true
-          });
-          await sleep(300);
-          qText = (prefix + parsed.stem).length <= 300 ? prefix + parsed.stem : parsed.stem.slice(0, 300);
         } else {
-          qText = (prefix + cleanQ).length <= 300 ? prefix + cleanQ : cleanQ.slice(0, 300);
+          if (item.mapImg) {
+            await tgCall(token, 'sendPhoto', {
+              chat_id: group,
+              photo: `https://ekysrota.web.app/${String(item.mapImg).replace(/^\/+/, '')}`
+            });
+            await sleep(300);
+          }
+          if (parsed) {
+            await tgCall(token, 'sendMessage', {
+              chat_id: group,
+              text: buildPremiseMessageHtml(i + 1, chosen.length, parsed),
+              parse_mode: 'HTML',
+              disable_web_page_preview: true
+            });
+            await sleep(300);
+            qText = (prefix + parsed.stem).length <= 300 ? prefix + parsed.stem : parsed.stem.slice(0, 300);
+          } else {
+            qText = (prefix + cleanQ).length <= 300 ? prefix + cleanQ : cleanQ.slice(0, 300);
+          }
         }
         const pollMsg = await tgCall(token, 'sendPoll', {
           chat_id: group,
