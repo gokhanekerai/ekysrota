@@ -182,6 +182,7 @@ module.exports = async function handler(req, res) {
   }
 
   const type = String((req.query && req.query.type) || 'reel').toLowerCase();
+  const skipFb = String((req.query && req.query.skipFb) || '') === '1';
   const dayIdx = Math.floor(Date.now() / 86400000);
 
   try {
@@ -278,8 +279,10 @@ module.exports = async function handler(req, res) {
     const videoUrl = `${PUBLIC_REEL_BASE}/${chosenFile}`;
     const caption = REEL_CAPTIONS[dayIdx % REEL_CAPTIONS.length];
 
-    // Instagram Reels işlenirken Facebook video yüklemesini paralel başlat (~33s -> ~16s, 30s cron timeout önlenir)
-    const fbPromise = publishToFacebookPage(fbPageId, igToken, 'video', videoUrl, caption);
+    // Instagram Reels işlenirken Facebook video yüklemesini paralel başlat (Reels bekleme: 22x2s = 44s, Vercel maxDuration 60s)
+    const fbPromise = skipFb
+      ? Promise.resolve({ ok: true, skipped: 'skipFb' })
+      : publishToFacebookPage(fbPageId, igToken, 'video', videoUrl, caption);
     const created = await graphPost(`/${igUserId}/media`, {
       media_type: 'REELS',
       video_url: videoUrl,
@@ -287,7 +290,7 @@ module.exports = async function handler(req, res) {
       share_to_feed: 'true',
       access_token: igToken
     });
-    const statusCode = await waitForContainer(created.id, igToken, 11);
+    const statusCode = await waitForContainer(created.id, igToken, 22);
     if (statusCode !== 'FINISHED') {
       const fb = await fbPromise;
       return res.status(202).json({ ok: false, pending: true, type: 'reel', creationId: created.id, statusCode, videoUrl, facebook: fb });
