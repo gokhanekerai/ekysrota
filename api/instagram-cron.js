@@ -12,17 +12,17 @@ function buildHapCards() {
     {
       key: 'mevzuat',
       caption: (n) =>
-        `⚖️ EKYS 2027 Mevzuat Hap Bilgi Kartı #${n} — Günün 3 Altın Sınav Tuzağı!\n\n💾 Sınav öncesi hızlı tekrar için mutlaka KAYDET ve sınava hazırlanan meslektaşına GÖNDER! 📩\n🌐 3.423+ çözümlü soru ve her akşam 20:30 canlı deneme biyografide: ekysrota.web.app 🚀\n\n#ekys #ekys2027 #mevzuat #657dmk #5018 #anayasa #mebekys #muduryardimciligi #ekysrota`
+        `⚖️ EKYS 2027 Mevzuat Hap Bilgi Kartı #${n} — Günün 3 Altın Sınav Tuzağı!\n\nMEB Müdür ve Müdür Yardımcılığı sınavında (657 DMK, 5018, Anayasa, 4688) en çok karıştırılan 3 bilgi tek kartta.\n📩 Sınava hazırlanan 1 meslektaşına DM'den gönder ve sınav öncesi tekrar için KAYDET!\n🌐 3.423+ çözümlü soru biyografide: ekysrota.web.app\n\n#ekys2027 #ekys #mevzuat #mebekys #ekysrota`
     },
     {
       key: 'egitim',
       caption: (n) =>
-        `📚 EKYS 2027 Eğitim & Maarif Hap Bilgi Kartı #${n} — Günün 3 Altın Notu!\n\n💾 %45 sınav ağırlıklı Eğitim Bilimleri & Maarif Modeli kartını KAYDET, tekrar et! 🎯\n🎁 20 soruluk şifresiz deneme biyografide: ekysrota.web.app\n\n#ekys #ekys2027 #egitimbilimleri #maarifmodeli #tymm #mebekys #ogretmen #ekysrota`
+        `📚 EKYS 2027 Eğitim Bilimleri & Maarif Modeli Hap Kartı #${n} — Günün 3 Altın Notu!\n\n2027 MEB EKYS müfredatında %45 ağırlığa sahip Türkiye Yüzyılı Maarif Modeli ve Eğitim Yönetimi notları.\n📩 Sınava hazırlanan 1 arkadaşına DM'den gönder + KAYDET!\n🎁 20 soruluk şifresiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #maarifmodeli #egitimbilimleri #mebekys #ekysrota`
     },
     {
       key: 'gk',
       caption: (n) =>
-        `🌍 EKYS 2027 Tarih & Coğrafya Hap Bilgi Kartı #${n} — Günün 3 Altın Kodlaması!\n\n💾 Genel Kültür & İnkılap'ta net kazandıran hap kartı KAYDET ve arkadaşınla paylaş! 📩\n🌐 3.423+ çözümlü soru: ekysrota.web.app 🚀\n\n#ekys #ekys2027 #genelkultur #inkilaptarihi #cografya #mebekys #ekysrota`
+        `🌍 EKYS 2027 Tarih, İnkılap & Coğrafya Hap Kartı #${n} — Günün 3 Altın Kodlaması!\n\nMEB EKYS Genel Kültür ve İnkılap Tarihi bölümünde net kazandıran pratik sınav şifreleri.\n📩 Sınava hazırlanan 1 meslektaşına DM'den gönder + KAYDET!\n🌐 3.423+ çözümlü soru biyografide: ekysrota.web.app\n\n#ekys2027 #genelkultur #inkilaptarihi #mebekys #ekysrota`
     }
   ];
   const list = [];
@@ -41,51 +41,51 @@ function buildHapCards() {
 const HAP_CARDS = buildHapCards();
 
 const REEL_CAPTIONS = [
-  '🎯 2027 MEB EKYS 14 Saniyelik Hızlı Test!\n\n⏱️ Süre bitmeden cevabını yorumlara yaz, bakalım kaç kişi doğru bilecek? 👇\n\n📚 3.423+ çözümlü güncel soru, 2019–2026 çıkmış sınavlar ve her akşam 20:30 canlı denemeler biyografideki linkte (ekysrota.web.app) 🚀\n\n#ekys #ekys2027 #mebekys #muduryardimciligi #okulmuduru #egitimbilimleri #maarifmodeli #mevzuat #ogretmen #ekysrota',
-  '⚖️ Sınavda Çıkabilecek Altın EKYS 2027 Sorusu!\n\n💡 Doğru cevabı kaç saniyede buldun? Yorumda paylaş, sınava hazırlanan meslektaşına gönder! 📩\n\n🎁 Şifresiz 20 soruluk ücretsiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #ekys #meb #yoneticiatama #657dmk #5018 #tymm #egitimyonetimi #ogretmenler #ekysrota',
-  '🔥 EKYS 2027 Hazırlıkta Bugünün 14 Saniyelik Sorusu!\n\n✅ Takip et + kaydet, her gün yeni video soru ile bilgilerini taze tut!\n🌐 3.423+ soruluk akıllı soru bankası: ekysrota.web.app\n\n#ekys #ekys2027 #turkiyeyuzyilimaarifmodeli #egitimbilimleri #mevzuat #mudurluksinavi #ogretmen #ekysrota'
+  '🎯 2027 MEB EKYS 14 Saniyelik Hızlı Soru!\n\n⏱️ 7 saniyede doğru cevabı bulabildin mi? Sınava hazırlanan 1 meslektaşına DM\'den gönder, bakalım o bilecek mi! 📩\n📚 3.423+ çözümlü EKYS 2027 sorusu, 2019–2026 çıkmış sınavlar ve her akşam 20:30 canlı deneme biyografide: ekysrota.web.app\n\n#ekys2027 #ekys #mebekys #muduryardimciligi #ekysrota',
+  '⚖️ MEB Müdür ve Müdür Yardımcılığı Sınavında Çıkabilecek Altın Soru!\n\n📩 Bu soruyu sınava hazırlanan arkadaşına DM\'den gönder + son tekrar için KAYDET!\n🎁 Şifresiz 20 soruluk ücretsiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #mebekys #egitimyonetimi #mevzuat #ekysrota',
+  '🔥 EKYS 2027 Hazırlıkta Bugünün 14 Saniyelik Video Sorusu!\n\n📩 Cevabı kaç saniyede buldun? Meslektaşına DM\'den at + her gün yeni soru için takip et!\n🌐 3.423+ çözümlü güncel soru bankası biyografide: ekysrota.web.app\n\n#ekys2027 #maarifmodeli #egitimbilimleri #mebekys #ekysrota'
 ];
 
 const INFOGRAPHICS = [
   {
     file: '01_657_disiplin_tablosu.jpg',
-    caption: '⚖️ 657 DMK Disiplin Cezaları & İtiraz Süreleri — Tek Bakışta Özet Tablo!\n\n💾 Sınav öncesi son tekrar için mutlaka KAYDET ve sınava hazırlanan meslektaşına GÖNDER! 📩\n🌐 3.423+ çözümlü EKYS 2027 sorusu biyografide: ekysrota.web.app\n\n#ekys #ekys2027 #657dmk #mevzuat #mebekys #muduryardimciligi #okulmuduru #ekysrota'
+    caption: '⚖️ 657 DMK Disiplin Cezaları & İtiraz Süreleri — EKYS 2027 Tek Bakışta Özet Tablo!\n\n📩 Sınava hazırlanan 1 meslektaşına DM\'den gönder ve son tekrar için mutlaka KAYDET!\n🌐 3.423+ çözümlü EKYS 2027 sorusu biyografide: ekysrota.web.app\n\n#ekys2027 #657dmk #mevzuat #mebekys #ekysrota'
   },
   {
     file: '02_657_derece_kademe.jpg',
-    caption: '📊 657 DMK Derece & Kademe Giriş Tablosu — Tek Bakışta Özet!\n\n💾 Kaydetmeyi unutma! Her akşam 20:30 canlı 40 soruluk denemeler ve 3.423+ çözümlü soru biyografide: ekysrota.web.app 🚀\n\n#ekys #ekys2027 #657dmk #mevzuat #yoneticiatama #meb #ogretmen #ekysrota'
+    caption: '📊 657 DMK Derece & Kademe Giriş Tablosu — EKYS 2027 Tek Bakışta Özet!\n\n📩 Sınava hazırlanan 1 arkadaşına DM\'den gönder + KAYDET! Her akşam 20:30 canlı 40 soruluk deneme biyografide: ekysrota.web.app\n\n#ekys2027 #657dmk #mevzuat #mebekys #ekysrota'
   },
   {
     file: '03_4688_sendikalar_ozet.jpg',
-    caption: '🤝 4688 Sayılı Kamu Görevlileri Sendikaları Kanunu — Tek Bakışta Özet!\n\n💾 Kaydet, tekrar et, netini garantiye al! 🎁 Şifresiz 20 soruluk deneme biyografide: ekysrota.web.app\n\n#ekys2027 #ekys #4688 #mevzuat #mebekys #ogretmen #ekysrota'
+    caption: '🤝 4688 Sayılı Kamu Görevlileri Sendikaları Kanunu — EKYS 2027 Tek Bakışta Özet!\n\n📩 Meslektaşına DM\'den gönder + KAYDET! 🎁 20 soruluk şifresiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #4688 #mevzuat #mebekys #ekysrota'
   },
   {
     file: '04_anayasa_yargi_ozet.jpg',
-    caption: '🏛️ 1982 Anayasası — Yargı Organları Tek Bakışta Özet Tablo!\n\n💾 Yüksek mahkemeler ve üye sayıları tek kartta — kaydet ve arkadaşınla paylaş! 👇\n🌐 ekysrota.web.app\n\n#ekys #ekys2027 #anayasa #mevzuat #mebekys #mudurluksinavi #ekysrota'
+    caption: '🏛️ 1982 Anayasası Yargı Organları — EKYS 2027 Tek Bakışta Özet Tablo!\n\n📩 Yüksek mahkemeler ve üye sayıları tek kartta — meslektaşına DM\'den gönder + KAYDET!\n🌐 ekysrota.web.app\n\n#ekys2027 #anayasa #mevzuat #mebekys #ekysrota'
   },
   {
     file: '05_anayasa_idare_ozet.jpg',
-    caption: '📜 1982 Anayasası — İdare & Temel İlkeler Tek Bakışta Özet!\n\n💾 Sınavda en çok karıştırılan idare ayrımları tek kartta — KAYDET! 🎯\n🌐 3.423+ çözümlü soru: ekysrota.web.app\n\n#ekys #ekys2027 #anayasa #idarehukuku #mevzuat #ekysrota'
+    caption: '📜 1982 Anayasası İdare & Temel İlkeler — EKYS 2027 Tek Bakışta Özet!\n\n📩 Sınavda en çok karıştırılan idare ayrımları tek kartta — arkadaşına DM\'den gönder + KAYDET!\n🌐 3.423+ çözümlü soru: ekysrota.web.app\n\n#ekys2027 #anayasa #mevzuat #mebekys #ekysrota'
   },
   {
     file: '06_yonetim_kuramlari_ozet.jpg',
-    caption: '🧠 Eğitim Yönetimi Kuramları — Tek Bakışta Karşılaştırma!\n\n💾 Klasik, Neo-Klasik ve Çağdaş yaklaşımlar tek tabloda — kaydet ve tekrar et! 📚\n🌐 ekysrota.web.app\n\n#ekys2027 #ekys #egitimbilimleri #egitimyonetimi #mebekys #ekysrota'
+    caption: '🧠 Eğitim Yönetimi Kuramları — EKYS 2027 Tek Bakışta Karşılaştırma!\n\n📩 Klasik, Neo-Klasik ve Çağdaş yaklaşımlar tek tabloda — arkadaşına DM\'den gönder + KAYDET!\n🌐 ekysrota.web.app\n\n#ekys2027 #egitimbilimleri #egitimyonetimi #mebekys #ekysrota'
   },
   {
     file: '07_5018_cetveller_ozet.jpg',
-    caption: '💰 5018 Sayılı Kanun — I–IV Sayılı Cetveller, Bütçe & Mali Aktörler Özeti!\n\n💾 Her yıl banko soru gelen 5018 tablosunu mutlaka KAYDET! 🔥\n🌐 3.423+ çözümlü EKYS 2027 sorusu biyografide: ekysrota.web.app\n\n#ekys #ekys2027 #5018 #mevzuat #mebekys #ekysrota'
+    caption: '💰 5018 Sayılı Kanun I–IV Sayılı Cetveller & Bütçe Özeti — EKYS 2027!\n\n📩 Her yıl banko soru gelen 5018 tablosunu meslektaşına DM\'den gönder + KAYDET!\n🌐 3.423+ çözümlü soru biyografide: ekysrota.web.app\n\n#ekys2027 #5018 #mevzuat #mebekys #ekysrota'
   },
   {
     file: '08_yeterlilik_alanlari_ozet.jpg',
-    caption: '🎯 Eğitim Yöneticilerinin Yeterlilik Alanları — Liderlik, Johari & Güç Kaynakları Özeti!\n\n💾 Tek bakışta net kazandıran özet kartı KAYDET ve meslektaşına gönder! 📩\n🌐 ekysrota.web.app\n\n#ekys2027 #ekys #egitimbilimleri #liderlik #mebekys #ekysrota'
+    caption: '🎯 Eğitim Yöneticilerinin Yeterlilik Alanları — Liderlik, Johari & Güç Kaynakları Özeti!\n\n📩 Tek bakışta net kazandıran özet kartı meslektaşına DM\'den gönder + KAYDET!\n🌐 ekysrota.web.app\n\n#ekys2027 #egitimbilimleri #egitimyonetimi #mebekys #ekysrota'
   },
   {
     file: '09_insan_kaynaklari_ozet.jpg',
-    caption: '👥 Eğitimde İnsan Kaynakları Yönetimi — İKY, Çatışma, İş Tasarımı & Bütçe Özeti!\n\n💾 Sınav öncesi altın özet kartı KAYDET! 🎁 20 soruluk şifresiz deneme biyografide: ekysrota.web.app\n\n#ekys #ekys2027 #egitimbilimleri #iky #mebekys #ekysrota'
+    caption: '👥 Eğitimde İnsan Kaynakları Yönetimi — İKY, Çatışma, İş Tasarımı & Bütçe Özeti!\n\n📩 Sınav öncesi altın özet kartı arkadaşına DM\'den gönder + KAYDET!\n🎁 20 soruluk şifresiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #egitimbilimleri #iky #mebekys #ekysrota'
   },
   {
     file: 'promo_67_gun_kamp.jpg',
-    caption: '🗓️ 67 Günde Sıfırdan EKYS 2027 Çalışma Kampı Programı!\n\nHiç geç kalmadınız! 2027 MEB EKYS müfredat ağırlıklarına (%30 Maarif, %20 Mevzuat, %20 GK, %15 Eğitim, %15 İnkılap) göre gün gün plan 👇\n💾 Programı KAYDET, 3.423+ çözümlü soru için biyografideki linke tıkla: ekysrota.web.app 🚀\n\n#ekys2027 #ekys #calismaprogrami #mebekys #muduryardimciligi #ekysrota'
+    caption: '🗓️ 67 Günde Sıfırdan EKYS 2027 Çalışma Kampı Programı!\n\n2027 MEB EKYS müfredat ağırlıklarına (%30 Maarif, %20 Mevzuat, %20 GK, %15 Eğitim, %15 İnkılap) göre gün gün plan.\n📩 Birlikte hazırlandığın arkadaşına DM\'den gönder + KAYDET!\n🌐 3.423+ çözümlü soru biyografide: ekysrota.web.app\n\n#ekys2027 #ekys #mebekys #muduryardimciligi #ekysrota'
   }
 ];
 
