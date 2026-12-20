@@ -164,6 +164,24 @@ async function publishToFacebookPage(pageId, sysToken, kind, mediaUrl, caption) 
   }
 }
 
+async function notifyOwnerTelegram(text) {
+  try {
+    const tgToken = process.env.TELEGRAM_BOT_TOKEN;
+    const ownerId = process.env.OWNER_CHAT_ID || '1127831335';
+    if (!tgToken || !ownerId) return;
+    await fetch(`https://api.telegram.org/bot${tgToken}/sendMessage`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        chat_id: ownerId,
+        text: String(text || '').slice(0, 3800)
+      })
+    });
+  } catch (e) {
+    console.error('Telegram alert failed:', e.message);
+  }
+}
+
 module.exports = async function handler(req, res) {
   const cronKey = process.env.CRON_SECRET || 'ekysrota_2027_cron';
   const providedKey = (req.query && req.query.key) || (req.headers && req.headers['x-cron-key']);
@@ -184,11 +202,14 @@ module.exports = async function handler(req, res) {
   const type = String((req.query && req.query.type) || 'reel').toLowerCase();
   const skipFb = String((req.query && req.query.skipFb) || '') === '1';
   const dayIdx = Math.floor(Date.now() / 86400000);
+  let currentFile = '';
+  let publishedMediaId = null;
 
   try {
     // 1. STORY MODU (Her akşam 20:00 — Akşam 40 Soruluk Canlı Deneme Hikayesi)
     if (type === 'story') {
-      const imageUrl = `${PUBLIC_INFO_BASE}/story_aksam_deneme.jpg`;
+      currentFile = 'story_aksam_deneme.jpg';
+      const imageUrl = `${PUBLIC_INFO_BASE}/${currentFile}`;
       const created = await graphPost(`/${igUserId}/media`, {
         media_type: 'STORIES',
         image_url: imageUrl,
@@ -196,12 +217,14 @@ module.exports = async function handler(req, res) {
       });
       const statusCode = await waitForContainer(created.id, igToken, 8);
       if (statusCode !== 'FINISHED') {
+        await notifyOwnerTelegram(`⚠️ EKYSrota IG (${type}) zaman aşımı / pending\nDosya: ${currentFile}\nDurum: ${statusCode}`);
         return res.status(202).json({ ok: false, pending: true, type, creationId: created.id, statusCode });
       }
       const published = await graphPost(`/${igUserId}/media_publish`, {
         creation_id: created.id,
         access_token: igToken
       });
+      publishedMediaId = published.id;
       return res.status(200).json({ ok: true, type, imageUrl, mediaId: published.id });
     }
 
@@ -211,6 +234,7 @@ module.exports = async function handler(req, res) {
       const item = manualIdx >= 1 && manualIdx <= HAP_CARDS.length
         ? HAP_CARDS[manualIdx - 1]
         : HAP_CARDS[dayIdx % HAP_CARDS.length];
+      currentFile = item.file;
       const fbPromise = publishToFacebookPage(fbPageId, igToken, 'photo', item.url, item.caption);
       const created = await graphPost(`/${igUserId}/media`, {
         image_url: item.url,
@@ -220,12 +244,14 @@ module.exports = async function handler(req, res) {
       const statusCode = await waitForContainer(created.id, igToken, 8);
       if (statusCode !== 'FINISHED') {
         const fb = await fbPromise;
+        await notifyOwnerTelegram(`⚠️ EKYSrota IG (${type}) pending\nDosya: ${currentFile}\nDurum: ${statusCode}\nFB: ${fb && fb.ok ? 'OK' : (fb && fb.error) || 'ERR'}`);
         return res.status(202).json({ ok: false, pending: true, type, creationId: created.id, statusCode, facebook: fb });
       }
       const [published, fb] = await Promise.all([
         graphPost(`/${igUserId}/media_publish`, { creation_id: created.id, access_token: igToken }),
         fbPromise
       ]);
+      publishedMediaId = published.id;
       return res.status(200).json({ ok: true, type, file: item.file, imageUrl: item.url, mediaId: published.id, facebook: fb });
     }
 
@@ -247,6 +273,7 @@ module.exports = async function handler(req, res) {
       const item = manualIdx >= 1 && manualIdx <= combined.length
         ? combined[manualIdx - 1]
         : combined[dayIdx % combined.length];
+      currentFile = item.file;
       const fbPromise = publishToFacebookPage(fbPageId, igToken, 'photo', item.url, item.caption);
       const created = await graphPost(`/${igUserId}/media`, {
         image_url: item.url,
@@ -256,12 +283,14 @@ module.exports = async function handler(req, res) {
       const statusCode = await waitForContainer(created.id, igToken, 8);
       if (statusCode !== 'FINISHED') {
         const fb = await fbPromise;
+        await notifyOwnerTelegram(`⚠️ EKYSrota IG (${type}) pending\nDosya: ${currentFile}\nDurum: ${statusCode}\nFB: ${fb && fb.ok ? 'OK' : (fb && fb.error) || 'ERR'}`);
         return res.status(202).json({ ok: false, pending: true, type, creationId: created.id, statusCode, facebook: fb });
       }
       const [published, fb] = await Promise.all([
         graphPost(`/${igUserId}/media_publish`, { creation_id: created.id, access_token: igToken }),
         fbPromise
       ]);
+      publishedMediaId = published.id;
       return res.status(200).json({ ok: true, type, file: item.file, imageUrl: item.url, mediaId: published.id, facebook: fb });
     }
 
@@ -275,6 +304,7 @@ module.exports = async function handler(req, res) {
     const chosenFile = manualIdx >= 1 && manualIdx <= files.length
       ? files[manualIdx - 1]
       : files[dayIdx % files.length];
+    currentFile = chosenFile;
 
     const videoUrl = `${PUBLIC_REEL_BASE}/${chosenFile}`;
     const caption = REEL_CAPTIONS[dayIdx % REEL_CAPTIONS.length];
@@ -293,12 +323,14 @@ module.exports = async function handler(req, res) {
     const statusCode = await waitForContainer(created.id, igToken, 22);
     if (statusCode !== 'FINISHED') {
       const fb = await fbPromise;
+      await notifyOwnerTelegram(`⚠️ EKYSrota IG (${type}) pending (44s doldu)\nDosya: ${currentFile}\nDurum: ${statusCode}\nFB: ${fb && fb.ok ? 'OK' : (fb && fb.error) || 'ERR'}`);
       return res.status(202).json({ ok: false, pending: true, type: 'reel', creationId: created.id, statusCode, videoUrl, facebook: fb });
     }
     const [published, fb] = await Promise.all([
       graphPost(`/${igUserId}/media_publish`, { creation_id: created.id, access_token: igToken }),
       fbPromise
     ]);
+    publishedMediaId = published.id;
 
     return res.status(200).json({
       ok: true,
@@ -311,6 +343,15 @@ module.exports = async function handler(req, res) {
     });
   } catch (err) {
     console.error('instagram-cron error:', err);
-    return res.status(500).json({ ok: false, type, error: err.message });
+    const pubNote = publishedMediaId
+      ? `IG Yayın Durumu: YAYINLANDI ✅ (mediaId: ${publishedMediaId})`
+      : 'IG Yayın Durumu: Yayınlanmadan önce hata ❌';
+    await notifyOwnerTelegram(
+      `⚠️ EKYSrota IG Cron Hatası (${type})\n` +
+      `Dosya: ${currentFile || '-'}\n` +
+      `${pubNote}\n` +
+      `Hata: ${String(err.message || err).slice(0, 600)}`
+    );
+    return res.status(500).json({ ok: false, type, file: currentFile, publishedMediaId, error: err.message });
   }
 };
