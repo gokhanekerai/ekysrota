@@ -5,6 +5,8 @@ const GRAPH_BASE = 'https://graph.facebook.com/v21.0';
 const PUBLIC_REEL_BASE = 'https://ekysrota.web.app/reels';
 const PUBLIC_INFO_BASE = 'https://ekysrota.web.app/infographics';
 const PUBLIC_HAP_BASE = 'https://ekysrota.web.app/hap_cards';
+const PUBLIC_STORY_BASE = 'https://ekysrota.web.app/stories';
+const PUBLIC_CAROUSEL_BASE = 'https://ekysrota.web.app/carousels';
 const DEFAULT_FB_PAGE_ID = '1576201545574156';
 
 function buildHapCards() {
@@ -84,8 +86,39 @@ const INFOGRAPHICS = [
     caption: '👥 Eğitimde İnsan Kaynakları Yönetimi — İKY, Çatışma, İş Tasarımı & Bütçe Özeti!\n\n📩 Sınav öncesi altın özet kartı arkadaşına DM\'den gönder + KAYDET!\n🎁 20 soruluk şifresiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #egitimbilimleri #iky #mebekys #ekysrota'
   },
   {
+    file: '10_anayasa_temel_haklar_ozet.jpg',
+    caption: '⚖️ 1982 Anayasası Temel Hak ve Ödevler — EKYS 2027 Tek Bakışta Özet!\n\n📩 Çekirdek haklar, ÇEVO kodlaması ve temel ayrımlar tek kartta — meslektaşına DM\'den gönder + KAYDET!\n🌐 3.423+ çözümlü soru biyografide: ekysrota.web.app\n\n#ekys2027 #anayasa #mevzuat #mebekys #ekysrota'
+  },
+  {
     file: 'promo_67_gun_kamp.jpg',
     caption: '🗓️ 67 Günde Sıfırdan EKYS 2027 Çalışma Kampı Programı!\n\n2027 MEB EKYS müfredat ağırlıklarına (%30 Maarif, %20 Mevzuat, %20 GK, %15 Eğitim, %15 İnkılap) göre gün gün plan.\n📩 Birlikte hazırlandığın arkadaşına DM\'den gönder + KAYDET!\n🌐 3.423+ çözümlü soru biyografide: ekysrota.web.app\n\n#ekys2027 #ekys #mebekys #muduryardimciligi #ekysrota'
+  }
+];
+
+const CAROUSELS = [
+  {
+    id: 'c01',
+    caption: '🔥 657 DMK Disiplin: Sınavda En Çok Çıkan 2 Tuzak! (Sağa Kaydır →)\n\n2 soruda kendini test et, kaç doğru yaptığını yoruma yaz! 👇\n📩 Sınava hazırlanan 1 meslektaşına DM\'den gönder + KAYDET!\n🌐 3.423+ çözümlü soru biyografide: ekysrota.web.app\n\n#ekys2027 #657dmk #mevzuat #mebekys #ekysrota'
+  },
+  {
+    id: 'c02',
+    caption: '🤝 4688 Sendikalar Kanunu: Unutulan 2 Kritik Sayı! (Sağa Kaydır →)\n\n2\'de kaç yaptın? Yoruma yaz! 👇\n📩 Meslektaşına DM\'den gönder + sınav öncesi tekrar için KAYDET!\n🌐 ekysrota.web.app\n\n#ekys2027 #4688 #mevzuat #mebekys #ekysrota'
+  },
+  {
+    id: 'c03',
+    caption: '📚 657 DMK: Adaylık ve İlave Derece Tuzakları! (Sağa Kaydır →)\n\n2 soruda kendini sına, skorunu yoruma bırak! 👇\n📩 Birlikte hazırlandığın arkadaşına DM\'den gönder + KAYDET!\n🌐 3.423+ çözümlü soru: ekysrota.web.app\n\n#ekys2027 #657dmk #mevzuat #mebekys #ekysrota'
+  },
+  {
+    id: 'c04',
+    caption: '🏛️ 1982 Anayasası: AYM & HSK\'da 2 Banko Tuzak! (Sağa Kaydır →)\n\n2\'de 2 yaptın mı? Yoruma yaz! 👇\n📩 Meslektaşına DM\'den gönder + KAYDET!\n🌐 ekysrota.web.app\n\n#ekys2027 #anayasa #mevzuat #mebekys #ekysrota'
+  },
+  {
+    id: 'c05',
+    caption: '⚖️ Temel Haklar: Savaşta Bile Dokunulamayan Haklar & ÇEVO! (Sağa Kaydır →)\n\n2 soruyu kaydırarak çöz, sonucunu yoruma yaz! 👇\n📩 Arkadaşına DM\'den gönder + KAYDET!\n🌐 3.423+ çözümlü soru biyografide: ekysrota.web.app\n\n#ekys2027 #anayasa #mevzuat #mebekys #ekysrota'
+  },
+  {
+    id: 'c06',
+    caption: '💰 5018 Sayılı Kanun: Cetvel ve Bütçe 2 Altın Soru! (Sağa Kaydır →)\n\n2\'de kaç yaptın? Yoruma yaz! 👇\n📩 Meslektaşına DM\'den gönder + KAYDET!\n🌐 ekysrota.web.app\n\n#ekys2027 #5018 #mevzuat #mebekys #ekysrota'
   }
 ];
 
@@ -206,26 +239,29 @@ module.exports = async function handler(req, res) {
   let publishedMediaId = null;
 
   try {
-    // 1. STORY MODU (Her akşam 20:00 — Akşam 40 Soruluk Canlı Deneme Hikayesi)
+    // 1. STORY MODU (Her akşam 20:00 — 14 Günlük Tek Soru / Tek Cevap Animasyonlu + Sesli Video Hikaye)
     if (type === 'story') {
-      currentFile = 'story_aksam_deneme.jpg';
-      const imageUrl = `${PUBLIC_INFO_BASE}/${currentFile}`;
+      const storyCount = 14;
+      const manualIdx = parseInt((req.query && req.query.idx) || '0', 10);
+      const storyNum = String((manualIdx >= 1 && manualIdx <= storyCount ? manualIdx : (dayIdx % storyCount) + 1)).padStart(2, '0');
+      currentFile = `story_${storyNum}.mp4`;
+      const videoUrl = `${PUBLIC_STORY_BASE}/${currentFile}`;
       const created = await graphPost(`/${igUserId}/media`, {
         media_type: 'STORIES',
-        image_url: imageUrl,
+        video_url: videoUrl,
         access_token: igToken
       });
-      const statusCode = await waitForContainer(created.id, igToken, 8);
+      const statusCode = await waitForContainer(created.id, igToken, 22);
       if (statusCode !== 'FINISHED') {
         await notifyOwnerTelegram(`⚠️ EKYSrota IG (${type}) zaman aşımı / pending\nDosya: ${currentFile}\nDurum: ${statusCode}`);
-        return res.status(202).json({ ok: false, pending: true, type, creationId: created.id, statusCode });
+        return res.status(202).json({ ok: false, pending: true, type, file: currentFile, creationId: created.id, statusCode });
       }
       const published = await graphPost(`/${igUserId}/media_publish`, {
         creation_id: created.id,
         access_token: igToken
       });
       publishedMediaId = published.id;
-      return res.status(200).json({ ok: true, type, imageUrl, mediaId: published.id });
+      return res.status(200).json({ ok: true, type, file: currentFile, videoUrl, mediaId: published.id });
     }
 
     // 2A. HAP BİLGİ KARTI MODU (1080×1350 — 30 Günlük Mevzuat/Eğitim/GK Hap Kartı)
@@ -255,7 +291,51 @@ module.exports = async function handler(req, res) {
       return res.status(200).json({ ok: true, type, file: item.file, imageUrl: item.url, mediaId: published.id, facebook: fb });
     }
 
-    // 2B. INFOGRAPHIC MODU (Her gün 18:00 — 10 Büyük İnfografik + 30 Hap Bilgi Kartı Dönüşümlü = 40 Günlük Seri)
+    // 2B. INFOGRAPHIC & CAROUSEL MODU (18:30 — Pzt/Çar/Cum: 6 Slaytlık Carousel, Diğer Günler: İnfografik & Hap Kartı)
+    const nowTrt = new Date(Date.now() + 3 * 3600 * 1000);
+    const trtDay = nowTrt.getUTCDay(); // 0=Paz, 1=Pzt, 3=Çar, 5=Cum
+    const forceCarousel = type === 'carousel';
+    const isAutoCarousel = type === 'infographic' && (trtDay === 1 || trtDay === 3 || trtDay === 5) && !req.query.idx;
+    if (forceCarousel || isAutoCarousel) {
+      const manualIdx = parseInt((req.query && req.query.idx) || '0', 10);
+      const car = manualIdx >= 1 && manualIdx <= CAROUSELS.length
+        ? CAROUSELS[manualIdx - 1]
+        : CAROUSELS[dayIdx % CAROUSELS.length];
+      currentFile = `carousel_${car.id}`;
+      const slideUrls = [1, 2, 3, 4, 5, 6].map((n) => `${PUBLIC_CAROUSEL_BASE}/${car.id}/s${n}.jpg`);
+      const fbPromise = skipFb
+        ? Promise.resolve({ ok: true, skipped: 'skipFb' })
+        : publishToFacebookPage(fbPageId, igToken, 'photo', slideUrls[0], car.caption);
+      const childCreated = await Promise.all(
+        slideUrls.map((image_url) => graphPost(`/${igUserId}/media`, {
+          image_url,
+          is_carousel_item: 'true',
+          access_token: igToken
+        }))
+      );
+      const childIds = childCreated.map((c) => c.id);
+      await Promise.all(childIds.map((id) => waitForContainer(id, igToken, 5)));
+      const parent = await graphPost(`/${igUserId}/media`, {
+        media_type: 'CAROUSEL',
+        children: childIds.join(','),
+        caption: car.caption,
+        access_token: igToken
+      });
+      const statusCode = await waitForContainer(parent.id, igToken, 8);
+      if (statusCode !== 'FINISHED') {
+        const fb = await fbPromise;
+        await notifyOwnerTelegram(`⚠️ EKYSrota IG (carousel) pending\nDosya: ${currentFile}\nDurum: ${statusCode}\nFB: ${fb && fb.ok ? 'OK' : (fb && fb.error) || 'ERR'}`);
+        return res.status(202).json({ ok: false, pending: true, type: 'carousel', file: currentFile, creationId: parent.id, statusCode, facebook: fb });
+      }
+      const [published, fb] = await Promise.all([
+        graphPost(`/${igUserId}/media_publish`, { creation_id: parent.id, access_token: igToken }),
+        fbPromise
+      ]);
+      publishedMediaId = published.id;
+      return res.status(200).json({ ok: true, type: 'carousel', id: car.id, slides: slideUrls.length, mediaId: published.id, facebook: fb });
+    }
+
+    // 2C. INFOGRAPHIC MODU (Sal/Per/Cmt/Paz 18:30 — 11 Büyük İnfografik + 30 Hap Bilgi Kartı = 41 Günlük Seri)
     if (type === 'infographic') {
       const combined = [];
       for (let i = 0; i < INFOGRAPHICS.length; i++) {
