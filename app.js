@@ -671,6 +671,30 @@ class EKYSApp {
             badge: '20 Soru • Gökhan Hoca'
           },
           {
+            id: 'inkilap_bolum1_t1_card',
+            name: '🇹🇷 İnkılap Tarihi Test 1.1: Mustafa Kemal\'in Hayatı ve Fikir Dünyası',
+            icon: '🇹🇷',
+            desc: 'Selanik\'ten Harp Akademisi\'ne eğitim süreci, etkilendiği düşünürler, Vatan ve Hürriyet, 31 Mart ve fikir akımları (15 Soru • Özgün 2027).',
+            filterKey: 'inkilap_bolum1_t1',
+            badge: '🔥 YENİ • 15 Soru • Özgün'
+          },
+          {
+            id: 'inkilap_bolum1_t2_card',
+            name: '🇹🇷 İnkılap Tarihi Test 1.2: Trablusgarp ve I. Balkan Savaşı',
+            icon: '🇹🇷',
+            desc: 'Derne-Tobruk, Uşi Antlaşması, I. Balkan Savaşı nedenleri, Bâb-ı Âli Baskını ve Londra Antlaşması (15 Soru • Özgün 2027).',
+            filterKey: 'inkilap_bolum1_t2',
+            badge: '🔥 YENİ • 15 Soru • Özgün'
+          },
+          {
+            id: 'inkilap_bolum1_t3_card',
+            name: '🇹🇷 İnkılap Tarihi Test 1.3: II. Balkan Savaşı ve Antlaşmalar',
+            icon: '🇹🇷',
+            desc: 'Edirne\'nin kurtuluşu, Bükreş, Atina, İstanbul (1913/1914) antlaşmaları, Sofya Ataşemiliterliği ve bloklaşma (15 Soru • Özgün 2027).',
+            filterKey: 'inkilap_bolum1_t3',
+            badge: '🔥 YENİ • 15 Soru • Özgün'
+          },
+          {
             id: 'tarih15_direct',
             name: '🚩 Genel Tarih Test 15 (Gökhan Hoca: Genel Tarih 2. Deneme)',
             icon: '🚩',
@@ -4243,6 +4267,9 @@ class EKYSApp {
       if (filterKey === 'tarih14') return (q.testId && q.testId.startsWith('tarih14_'));
       if (filterKey === 'tarih15') return (q.testId === 'tarih15');
       if (filterKey === 'tarih16') return (q.testId === 'tarih16');
+      if (filterKey === 'inkilap_bolum1_t1') return (q.testId === 'inkilap_bolum1_t1');
+      if (filterKey === 'inkilap_bolum1_t2') return (q.testId === 'inkilap_bolum1_t2');
+      if (filterKey === 'inkilap_bolum1_t3') return (q.testId === 'inkilap_bolum1_t3');
       if (filterKey === 'tarih17') return (q.testId === 'tarih17');
       if (filterKey === 'tarih_video4') return (q.testId === 'tarih4_2' || q.testId === 'tarih4_3' || q.testId === 'tarih_video4');
       if (filterKey === 'tarih_tarama') return (q.testId && (q.testId.startsWith('tarih') || q.testId.startsWith('tarih_video')));
