@@ -543,42 +543,7 @@ module.exports = async function handler(req, res) {
             });
           } catch (_) {}
         }
-        try {
-          const kampPath = path.join(process.cwd(), '.github', 'infographics', 'promo_67_gun_kamp.png');
-          if (fs.existsSync(kampPath)) {
-            await sleep(1000);
-            const buf = fs.readFileSync(kampPath);
-            const kampCaption =
-              '🗓️ <b>67 GÜNDE SIFIRDAN EKYS 2027 ÇALIŞMA KAMPI PROGRAMI!</b> (16 Aralık – 21 Şubat) 🚀\n\n' +
-              'Hiç geç kalmadınız! 2027 MEB EKYS müfredat ağırlıklarına göre hazırlanan 20 adımlık gün gün çalışma takvimimiz:\n' +
-              '• ⚖️ <b>16 Ara – 2 Oca:</b> Tüm Mevzuat Kanunları\n' +
-              '• 📚 <b>3 – 19 Oca:</b> Eğitim Yönetimi, Yeterlilik, İKY, Güvenli Okul &amp; Ölçme\n' +
-              '• 🌟 <b>20 – 27 Oca:</b> Türkiye Yüzyılı Maarif Modeli (%30!)\n' +
-              '• 🌍 <b>28 Oca – 12 Şub:</b> Tarih, İnkılap, Coğrafya &amp; Yurttaşlık\n' +
-              '• 🏆 <b>13 – 20 Şub:</b> 2019–2026 Çıkmış Sınavlar &amp; 80 Soruluk Tam Deneme Kampı';
-            const kampKb = {
-              inline_keyboard: [
-                [{ text: '🏆 Canlı Test Grubuna Katıl (Her Akşam 20:30)', url: 'https://t.me/ekysrota_sohbet' }],
-                [{ text: '🎁 3.423+ Soruluk EKYSrota Web', url: 'https://ekysrota.web.app' }]
-              ]
-            };
-            // Yalnızca @ekysrota kanalına gönder (bağlı tartışma grubuna Telegram otomatik 1 kez aktarır -> çift paylaşım olmaz)
-            for (const targetChat of [channel]) {
-              const form = new FormData();
-              form.append('chat_id', targetChat);
-              form.append('photo', new Blob([buf], { type: 'image/png' }), 'promo_67_gun_kamp.png');
-              form.append('caption', kampCaption);
-              form.append('parse_mode', 'HTML');
-              form.append('disable_notification', 'true');
-              form.append('reply_markup', JSON.stringify(kampKb));
-              await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, { method: 'POST', body: form });
-              await sleep(300);
-            }
-            kamp67Sent = true;
-          }
-        } catch (kErr) {
-          console.error('Night kamp67 error:', kErr);
-        }
+        // 67 Günlük Kamp afişi artık kanal/grupta sabitli (pin); her gece tekrar gönderilmez.
       }
       return res.status(200).json({ ok: true, type, slot, subs, leaderboardSent, kamp67Sent });
     }
