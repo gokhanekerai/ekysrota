@@ -457,6 +457,17 @@ module.exports = async function handler(req, res) {
           }
         } catch (lbErr) {
           console.error('Night leaderboard error:', lbErr);
+          try {
+            const ownerId = process.env.OWNER_CHAT_ID || '1127831335';
+            await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                chat_id: ownerId,
+                text: `⚠️ EKYSrota 22:25 Final Liderlik Tablosu Hatası:\n${String(lbErr.message || lbErr).slice(0, 350)}`
+              })
+            });
+          } catch (_) {}
         }
         try {
           const kampPath = path.join(process.cwd(), '.github', 'infographics', 'promo_67_gun_kamp.png');
