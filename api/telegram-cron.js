@@ -195,7 +195,15 @@ const MOTIVATIONS = {
   ],
   night: [
     '🌙 Bugün gerçekten güzel iş çıkardık!\n\nGün boyu çözdüğünüz her soru, okuduğunuz her madde 21 Şubat 2027 hedefinize atılmış sağlam bir adımdı. Şimdi zihni dinlendirme vakti. Yarın yeni turlarda görüşmek üzere herkese iyi geceler değerli hocalarım! ✨😴\n\n🎁 Şifresiz 20 Soruluk Deneme: https://ekysrota.web.app',
-    '✨ Günü Kapatırken:\n\nBugün elinizden gelenin en iyisini yaptınız. Öğrenme uyurken pekişir; telefonları bırakıp güzelce dinlenin. Yarın sabah yeni enerji ve yeni sorularla görüşmek üzere, iyi geceler! 🌙📘\n\n🎁 Şifresiz 20 Soruluk Deneme: https://ekysrota.web.app'
+    '✨ Günü Kapatırken:\n\nBugün elinizden gelenin en iyisini yaptınız. Öğrenme uyurken pekişir; telefonları bırakıp güzelce dinlenin. Yarın sabah yeni enerji ve yeni sorularla görüşmek üzere, iyi geceler! 🌙📘\n\n🎁 Şifresiz 20 Soruluk Deneme: https://ekysrota.web.app',
+    '📘 Harika bir akşam maratonunu geride bıraktık!\n\nBugün kaç doğru yaptığınızdan daha önemlisi, masaya oturup istikrarı korumanız. Yarın kaldığımız yerden devam! Huzurlu ve dinlendirici bir gece dilerim. 🌙⭐\n\n🌐 https://ekysrota.web.app',
+    '🌿 Günün emeğine sağlık kıymetli hocalarım!\n\nKüçük ama düzenli tekrarlar sınav gününde büyük fark yaratır. Bugünkü yanlışlarınıza yarın kısa bir göz atıp dinlenmeye geçebilirsiniz. İyi geceler! 😴✨\n\n🌐 https://ekysrota.web.app',
+    '🎯 Bir günü daha hedefe bir adım daha yaklaşarak tamamladık!\n\nOkul ve hayat koşturmacası içinde kendi kariyerinize ayırdığınız bu zaman çok kıymetli. Yarın yeni sorularla buradayız, iyi geceler! 🌙📚\n\n🌐 https://ekysrota.web.app',
+    '💫 İstikrar, başarının en sessiz ama en güçlü anahtarıdır.\n\nBugün çözdüğünüz her soru zihninizde kalıcı bir iz bıraktı. Güzel bir uykuyla bilgileri pekiştirin, yarın görüşmek üzere iyi geceler! 🌙✨\n\n🌐 https://ekysrota.web.app',
+    '☕ Ekranları kapatıp dinlenme vakti!\n\nSınav maratonu kısa bir koşu değil; tempoyu koruyan ve dinlenmesini bilen kazanır. Yarın taze zihinle yeni sorularda buluşalım. İyi geceler hocalarım! 🌙⭐\n\n🌐 https://ekysrota.web.app',
+    '🏆 Bugünün kazananı, vazgeçmeden çalışan herkestir!\n\nLiderlik tablosunda adınız olsa da olmasa da bugün öğrendiğiniz her yeni bilgi size sınavda +1 net olarak dönecek. İyi geceler, tatlı rüyalar! 😴📘\n\n🌐 https://ekysrota.web.app',
+    '🌟 Güzel bir çalışma gününün sonuna geldik!\n\nBazen 10 soru, bazen 40 soru... Önemli olan zinciri kırmamak. Bugün zincir kırılmadı! Yarın yine buradayız, huzurlu geceler dilerim. 🌙✨\n\n🌐 https://ekysrota.web.app',
+    '📖 İyi geceler değerli öğretmen arkadaşlarım!\n\n21 Şubat 2027\'ye giden bu yolda her akşam birlikte ilerlemek büyük güç. Şimdi dinlenme ve enerji toplama zamanı; yarın yeni içeriklerle görüşürüz! 🌙🚀\n\n🌐 https://ekysrota.web.app'
   ]
 };
 
