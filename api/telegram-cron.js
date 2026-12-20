@@ -209,7 +209,28 @@ const INFOGRAPHIC_CAPTIONS = {
   '07_5018_cetveller_ozet.png': '💰 <b>5018 Sayılı Kanun — I–IV Sayılı Cetveller, Bütçe &amp; Mali Aktörler Özeti</b>',
   '08_yeterlilik_alanlari_ozet.png': '🎯 <b>Eğitim Yöneticilerinin Yeterlilik Alanları — Johari, Liderlik &amp; Güç Kaynakları Özeti</b>',
   '09_insan_kaynaklari_ozet.png': '👥 <b>Eğitimde İnsan Kaynakları Yönetimi — İKY, Çatışma, İş Tasarımı, Bütçe &amp; OAB Özeti</b>',
+  '10_anayasa_temel_haklar_ozet.png': '⚖️ <b>1982 Anayasası — Temel Hak ve Ödevler (Çekirdek Haklar &amp; ÇEVO) Özeti</b>',
 };
+
+const TG_CAROUSELS = [
+  { id: 'c01', title: '🔥 <b>657 DMK Disiplin: Sınavda En Çok Çıkan 2 Tuzak!</b> (Sağa Kaydır →)' },
+  { id: 'c02', title: '🤝 <b>4688 Sendikalar Kanunu: Unutulan 2 Kritik Sayı!</b> (Sağa Kaydır →)' },
+  { id: 'c03', title: '📚 <b>657 DMK: Adaylık ve İlave Derece Tuzakları!</b> (Sağa Kaydır →)' },
+  { id: 'c04', title: '🏛️ <b>1982 Anayasası: AYM &amp; HSK\'da 2 Banko Tuzak!</b> (Sağa Kaydır →)' },
+  { id: 'c05', title: '⚖️ <b>Temel Haklar: Savaşta Bile Dokunulamayan Haklar &amp; ÇEVO!</b> (Sağa Kaydır →)' },
+  { id: 'c06', title: '💰 <b>5018 Sayılı Kanun: Cetvel ve Bütçe 2 Altın Soru!</b> (Sağa Kaydır →)' }
+];
+
+const TG_PDF_SUMMARIES = [
+  { file: '01_657_DMK_Ozet.pdf', title: '📘 <b>657 Sayılı Devlet Memurları Kanunu — Tek Bakışta Renkli Özet PDF</b>' },
+  { file: '02_4688_Sendikalar_Ozet.pdf', title: '🤝 <b>4688 Sayılı Kamu Görevlileri Sendikaları Kanunu — Renkli Özet PDF</b>' },
+  { file: '03_5018_Mali_Yonetim_Ozet.pdf', title: '💰 <b>5018 Sayılı Kamu Mali Yönetimi Kanunu — Renkli Özet PDF</b>' },
+  { file: '04_Anayasa_Yargi_Ozet.pdf', title: '🏛️ <b>1982 Anayasası: Yargı Organları — Renkli Özet PDF</b>' },
+  { file: '05_Anayasa_Idare_Ozet.pdf', title: '📜 <b>1982 Anayasası: Türk İdare Sistemi — Renkli Özet PDF</b>' },
+  { file: '06_Yonetim_Kuramlari_Ozet.pdf', title: '🧠 <b>Eğitim Yönetimi Kuramları — Renkli Özet PDF</b>' },
+  { file: '07_Yeterlilik_Alanlari_Ozet.pdf', title: '🎯 <b>Eğitim Yöneticilerinin Yeterlilik Alanları — Renkli Özet PDF</b>' },
+  { file: '08_Insan_Kaynaklari_Ozet.pdf', title: '👥 <b>Eğitimde İnsan Kaynakları Yönetimi — Renkli Özet PDF</b>' }
+];
 
 module.exports = async function handler(req, res) {
   const token = process.env.TELEGRAM_BOT_TOKEN;
@@ -321,6 +342,51 @@ module.exports = async function handler(req, res) {
       return res.status(200).json({ ok: true, type, item, results });
     }
 
+    if (type === 'carousel' || (type === 'infographic' && !req.query.idx && [1, 3, 5].includes(new Date(Date.now() + 3 * 3600 * 1000).getUTCDay()))) {
+      const dayIdx = Math.floor(Date.now() / 86400000);
+      const manualIdx = parseInt((req.query && req.query.idx) || '0', 10);
+      const car = manualIdx >= 1 && manualIdx <= TG_CAROUSELS.length
+        ? TG_CAROUSELS[manualIdx - 1]
+        : TG_CAROUSELS[dayIdx % TG_CAROUSELS.length];
+      const media = [1, 2, 3, 4, 5, 6].map((n) => {
+        const entry = {
+          type: 'photo',
+          media: `https://ekysrota.web.app/carousels/${car.id}/s${n}.jpg`
+        };
+        if (n === 1) {
+          entry.caption = `${car.title}\n\n2 soruda kendini test et, kaç doğru yaptığını gruba yaz!\n💾 Kaydedip öğretmen arkadaşlarınla paylaşabilirsin.\n📲 @ekysrota | 🌐 https://ekysrota.web.app`;
+          entry.parse_mode = 'HTML';
+        }
+        return entry;
+      });
+      const tgData = await tgCall(token, 'sendMediaGroup', { chat_id: channel, media });
+      return res.status(200).json({ ok: true, type: 'carousel', id: car.id, count: Array.isArray(tgData) ? tgData.length : 6 });
+    }
+
+    if (type === 'pdf' || (type === 'infographic' && !req.query.idx && new Date(Date.now() + 3 * 3600 * 1000).getUTCDay() === 0)) {
+      const weekIdx = Math.floor(Date.now() / (7 * 86400000));
+      const manualIdx = parseInt((req.query && req.query.idx) || '0', 10);
+      const pdf = manualIdx >= 1 && manualIdx <= TG_PDF_SUMMARIES.length
+        ? TG_PDF_SUMMARIES[manualIdx - 1]
+        : TG_PDF_SUMMARIES[weekIdx % TG_PDF_SUMMARIES.length];
+      const pdfUrl = `https://ekysrota.web.app/pdfs/${pdf.file}`;
+      const caption = `${pdf.title}\n\n🎁 Haftanın ücretsiz A4 yazdırılabilir özet PDF hediyesi! Sınava hazırlanan öğretmen arkadaşlarına iletebilirsin.\n📲 @ekysrota | 🌐 https://ekysrota.web.app`;
+      const tgRes = await fetch(`https://api.telegram.org/bot${token}/sendDocument`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          chat_id: channel,
+          document: pdfUrl,
+          caption,
+          parse_mode: 'HTML',
+          reply_markup: buttons()
+        })
+      });
+      const tgData = await tgRes.json();
+      if (!tgData.ok) throw new Error(`TG sendDocument failed: ${JSON.stringify(tgData)}`);
+      return res.status(200).json({ ok: true, type: 'pdf', file: pdf.file });
+    }
+
     if (type === 'infographic') {
       const infoDir = path.join(process.cwd(), '.github', 'infographics');
       const files = fs.readdirSync(infoDir).filter((f) => f.endsWith('.png') && /^\d{2}_/.test(f)).sort();
@@ -349,7 +415,7 @@ module.exports = async function handler(req, res) {
       const dayIdx = Math.floor(Date.now() / 86400000);
       const chosenFile = files[dayIdx % files.length];
       const buf = fs.readFileSync(path.join(reelDir, chosenFile));
-      const caption = '🎬 <b>Günün 7 Saniyelik EKYS 2027 Video Sorusu!</b>\n\n⏱️ Süre bitmeden tahminini yap, cevabı videonun sonunda gör!\n📲 @ekysrota | 🌐 https://ekysrota.web.app';
+      const caption = '🎬 <b>Günün Sesli EKYS 2027 Video Sorusu!</b>\n\n⏱️ Süre bitmeden tahminini yap, cevabı videonun sonunda gör!\n📲 @ekysrota | 🌐 https://ekysrota.web.app';
       const form = new FormData();
       form.append('chat_id', channel);
       form.append('video', new Blob([buf], { type: 'video/mp4' }), chosenFile);
