@@ -687,7 +687,8 @@ module.exports = async function handler(req, res) {
         if (item.img) {
           await tgCall(token, 'sendPhoto', {
             chat_id: group,
-            photo: `https://ekysrota.web.app/q_cards/${item.img}`
+            photo: `https://ekysrota.web.app/q_cards/${item.img}`,
+            protect_content: true
           });
           await sleep(300);
           qText = `📌 [${i + 1}/${chosen.length}] Yukarıdaki sorunun doğru cevabı hangisidir?`;
@@ -695,7 +696,8 @@ module.exports = async function handler(req, res) {
           if (item.mapImg) {
             await tgCall(token, 'sendPhoto', {
               chat_id: group,
-              photo: `https://ekysrota.web.app/${String(item.mapImg).replace(/^\/+/, '')}`
+              photo: `https://ekysrota.web.app/${String(item.mapImg).replace(/^\/+/, '')}`,
+              protect_content: true
             });
             await sleep(300);
           }
@@ -704,7 +706,8 @@ module.exports = async function handler(req, res) {
               chat_id: group,
               text: buildPremiseMessageHtml(i + 1, chosen.length, parsed),
               parse_mode: 'HTML',
-              disable_web_page_preview: true
+              disable_web_page_preview: true,
+              protect_content: true
             });
             await sleep(300);
             qText = (prefix + parsed.stem).length <= 300 ? prefix + parsed.stem : parsed.stem.slice(0, 300);
@@ -719,7 +722,8 @@ module.exports = async function handler(req, res) {
           is_anonymous: false,
           type: 'quiz',
           correct_option_id: item.a,
-          explanation: item.e
+          explanation: item.e,
+          protect_content: true
         });
         sentCount += 1;
         if (pollMsg && pollMsg.poll && pollMsg.poll.id) {

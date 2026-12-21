@@ -90,6 +90,7 @@ async function sendQuiz(token, chatId) {
     type: 'quiz',
     correct_option_id: item.a,
     explanation: item.e,
+    protect_content: true,
   });
 }
 
