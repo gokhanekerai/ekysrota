@@ -126513,5 +126513,1085 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     ],
     "correctAnswer": "E",
     "explanation": "✅ <strong>Doğru Cevap: E</strong> (I ve II)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>II. Balkan Savaşı sonuçlarının genel değerlendirmesi (1913).<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>II. Balkan Savaşı, I. Balkan Savaşı'nın ağır kayıplarını tamamen telafi etmese de Osmanlı Devleti için kritik bir kazanım sağlamıştır: Midye–Enez hattının batısında kalan Edirne ve Kırklareli kurtarılmış ve 1913 İstanbul Antlaşması ile Meriç Nehri sınır olarak kabul edilmiştir. Buna karşılık 1913 Atina Antlaşması'nda Ege adaları üzerinde kesin Osmanlı egemenliği sağlanamamış, adaların durumu Büyük Devletler'in kararına havale edilmiştir.<br><br>• <strong>A) Yalnız I...</strong> II. öncül de doğru olduğu için eksiktir. ❌<br>• <strong>B) Yalnız II...</strong> I. öncül de doğru olduğu için eksiktir. ❌<br>• <strong>C) Yalnız III...</strong> III. öncül yanlıştır; Ege adaları Atina Antlaşması'nda kesin olarak Osmanlı'da kalmamıştır. ❌<br>• <strong>D) II ve III...</strong> III. öncül hatalıdır. ❌<br>• <strong>E) I ve II...</strong> Edirne-Kırklareli'nin geri alınması ve Meriç Nehri sınırı tarihsel olarak doğrudur. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Ege adalarının statüsü Balkan Savaşları'nda çözülememiş; Büyük Devletler'in Şubat 1914 kararı, ardından I. Dünya Savaşı ve son olarak 1923 Lozan Antlaşması ile şekillenmiştir."
+  },
+  {
+    "id": "inkilap_b1_t4_q1",
+    "testId": "inkilap_bolum1_t4",
+    "testTitle": "İnkılap Tarihi Test 1.4: Atatürk'ün Hayatı, Eserleri ve Cepheler",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 1,
+    "questionText": "Atatürk'ün hayatını 1881–1919, 1919–1922 ve 1922–1938 dönemleri çerçevesinde üç ciltte inceleyen Tek Adam adlı biyografinin yazarı kimdir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Şevket Süreyya Aydemir"
+      },
+      {
+        "key": "B",
+        "text": "Falih Rıfkı Atay"
+      },
+      {
+        "key": "C",
+        "text": "İlber Ortaylı"
+      },
+      {
+        "key": "D",
+        "text": "Andrew Mango"
+      },
+      {
+        "key": "E",
+        "text": "Klaus Kreiser"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Tek Adam, Şevket Süreyya Aydemir'in eseridir)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>Tek Adam (3 cilt), Atatürk biyografisidir; yazarı Şevket Süreyya Aydemir'dir. Eser 1881–1919, 1919–1922 ve 1922–1938 olmak üzere üç döneme ayrılır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Şevket Süreyya Aydemir</strong> Tek Adam'ın yazarıdır; eser Aydemir'e aittir. (Doğru Cevap ✔️)<br>• <strong>B) Falih Rıfkı Atay</strong> Falih Rıfkı Atay, Çankaya adlı anı kitabıyla bilinir. ❌<br>• <strong>C) İlber Ortaylı</strong> İlber Ortaylı bu üç ciltlik biyografinin yazarı değildir. ❌<br>• <strong>D) Andrew Mango</strong> Andrew Mango, Atatürk adlı biyografinin yazarıdır; Tek Adam'ın değil. ❌<br>• <strong>E) Klaus Kreiser</strong> Klaus Kreiser de Atatürk üzerine çalışmıştır; Tek Adam'ın yazarı değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Eser–yazar eşleşmeleri sık sorulur: Tek Adam – Şevket Süreyya Aydemir; Çankaya – Falih Rıfkı Atay."
+  },
+  {
+    "id": "inkilap_b1_t4_q2",
+    "testId": "inkilap_bolum1_t4",
+    "testTitle": "İnkılap Tarihi Test 1.4: Atatürk'ün Hayatı, Eserleri ve Cepheler",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 2,
+    "questionText": "Atatürk'ün \"benim şahsi meselemdir\" diyerek çözümüne özel önem verdiği dış politika sorunu aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Musul"
+      },
+      {
+        "key": "B",
+        "text": "Boğazlar"
+      },
+      {
+        "key": "C",
+        "text": "Dış borçlar"
+      },
+      {
+        "key": "D",
+        "text": "Nüfus mübadelesi"
+      },
+      {
+        "key": "E",
+        "text": "Hatay"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Hatay sorunu, Atatürk'ün 'şahsi meselem' dediği konudur)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>Hatay (İskenderun Sancağı), Fransız mandasındaki Suriye sınırları içinde kalmıştı; Atatürk bu sorunu 'benim şahsi meselemdir' diyerek sahiplendi. Hatay, 1939'da Türkiye'ye katıldı.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Musul</strong> Musul sorunu 1926 Ankara Antlaşması ile çözüldü; bu söz Musul için söylenmemiştir. ❌<br>• <strong>B) Boğazlar</strong> Boğazlar sorunu 1936 Montrö Sözleşmesi ile çözüldü. ❌<br>• <strong>C) Dış borçlar</strong> Dış borçlar sorunu Düyun-ı Umumiye mirasıyla ilgilidir ve bu sözle anılmaz. ❌<br>• <strong>D) Nüfus mübadelesi</strong> Nüfus mübadelesi Lozan'da kararlaştırıldı; bu söz mübadele için kullanılmadı. ❌<br>• <strong>E) Hatay</strong> Bu söz Hatay için söylenmiştir; sorun 1938 Hatay Devleti ve 1939 katılımla çözüldü. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>'Şahsi mesele' = Hatay. Sorun, Atatürk'ün ölümünden sonra 1939'da çözülmüştür."
+  },
+  {
+    "id": "inkilap_b1_t4_q3",
+    "testId": "inkilap_bolum1_t4",
+    "testTitle": "İnkılap Tarihi Test 1.4: Atatürk'ün Hayatı, Eserleri ve Cepheler",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 3,
+    "questionText": "Mustafa Kemal'in 16. Kolordu Komutanı olarak Rus işgalinden kurtardığı şehirler aşağıdakilerin hangisinde birlikte verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Erzurum ve Erzincan"
+      },
+      {
+        "key": "B",
+        "text": "Kars ve Ardahan"
+      },
+      {
+        "key": "C",
+        "text": "Van ve Erzurum"
+      },
+      {
+        "key": "D",
+        "text": "Muş ve Bitlis"
+      },
+      {
+        "key": "E",
+        "text": "Bitlis ve Van"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Mustafa Kemal Muş ve Bitlis'i kurtardı)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>1916'da 16. Kolordu Komutanı olarak Doğu Cephesi'nde Rus ilerleyişini durdurdu; Ağustos 1916'da Muş ve Bitlis'i geri aldı.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Erzurum ve Erzincan</strong> Erzurum ve Erzincan Ruslar tarafından işgal edilmişti; ancak Mustafa Kemal'in kurtardığı şehirler bunlar değildir. ❌<br>• <strong>B) Kars ve Ardahan</strong> Kars ve Ardahan 93 Harbi sonrası Rusya'ya bırakılmış, 1921'de geri alınmıştır; bu olayla ilgisi yoktur. ❌<br>• <strong>C) Van ve Erzurum</strong> Van ve Erzurum birlikte kurtarılan şehirler değildir. ❌<br>• <strong>D) Muş ve Bitlis</strong> Muş ve Bitlis, 16. Kolordu ile kurtarılan şehirlerdir. (Doğru Cevap ✔️)<br>• <strong>E) Bitlis ve Van</strong> Bitlis kurtarılmıştır ancak Van bu süreçte kurtarılan şehirlerden değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mustafa Kemal: Muş ve Bitlis (1916) – 16. Kolordu, Kafkas Cephesi."
+  },
+  {
+    "id": "inkilap_b1_t4_q4",
+    "testId": "inkilap_bolum1_t4",
+    "testTitle": "İnkılap Tarihi Test 1.4: Atatürk'ün Hayatı, Eserleri ve Cepheler",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 4,
+    "questionText": "Mustafa Kemal'in \"Ben size taarruzu emretmiyorum, ölmeyi emrediyorum!\" sözünü söylediği sırada üstlendiği görev aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Anafartalar Grubu Komutanlığı"
+      },
+      {
+        "key": "B",
+        "text": "19. Tümen Komutanlığı"
+      },
+      {
+        "key": "C",
+        "text": "16. Kolordu Komutanlığı"
+      },
+      {
+        "key": "D",
+        "text": "Yıldırım Orduları Grubu Komutanlığı"
+      },
+      {
+        "key": "E",
+        "text": "7. Ordu Komutanlığı"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Söz, 19. Tümen Komutanı iken söylenmiştir)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>25 Nisan 1915 Çanakkale; Mustafa Kemal 19. Tümen Komutanı idi. Conkbayırı'nda 57. Alay'a 'Ben size taarruzu emretmiyorum, ölmeyi emrediyorum' dedi.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Anafartalar Grubu Komutanlığı</strong> Anafartalar Grubu Komutanlığı, Ağustos 1915'te üstlendiği görevdir. ❌<br>• <strong>B) 19. Tümen Komutanlığı</strong> 19. Tümen Komutanlığı, söz sırasındaki görevdir. (Doğru Cevap ✔️)<br>• <strong>C) 16. Kolordu Komutanlığı</strong> 16. Kolordu Komutanlığı, 1916'da Doğu Cephesi'ndeki görevidir. ❌<br>• <strong>D) Yıldırım Orduları Grubu Komutanlığı</strong> Yıldırım Orduları Grubu Komutanlığı, 1918'de Filistin Cephesi ile ilgilidir. ❌<br>• <strong>E) 7. Ordu Komutanlığı</strong> 7. Ordu Komutanlığı, 1917–1918'de Filistin Cephesi'nde üstlendiği görevdir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Çanakkale: Arıburnu/Conkbayırı = 19. Tümen; Anafartalar = Anafartalar Grubu Komutanı."
+  },
+  {
+    "id": "inkilap_b1_t4_q5",
+    "testId": "inkilap_bolum1_t4",
+    "testTitle": "İnkılap Tarihi Test 1.4: Atatürk'ün Hayatı, Eserleri ve Cepheler",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 5,
+    "questionText": "Cenge Giderken adlı şiirinde millî kimlik ve yurt sevgisini sade bir Türkçeyle dile getiren, bu yönüyle Mustafa Kemal'i etkileyen şair kimdir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Namık Kemal"
+      },
+      {
+        "key": "B",
+        "text": "Tevfik Fikret"
+      },
+      {
+        "key": "C",
+        "text": "Mehmet Emin Yurdakul"
+      },
+      {
+        "key": "D",
+        "text": "Ziya Gökalp"
+      },
+      {
+        "key": "E",
+        "text": "Ömer Naci"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Cenge Giderken, Mehmet Emin Yurdakul'un şiiridir)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>Mehmet Emin Yurdakul, sade Türkçe ve millî temalı şiirin öncüsüdür; 'Ben bir Türküm' dizesiyle tanınır, Cenge Giderken şiiri ona aittir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Namık Kemal</strong> Namık Kemal'in en bilinen eserleri Vatan Yahut Silistre ve İntibah'tır. ❌<br>• <strong>B) Tevfik Fikret</strong> Tevfik Fikret Servet-i Fünun şairidir; bu şiiri yazmamıştır. ❌<br>• <strong>C) Mehmet Emin Yurdakul</strong> Cenge Giderken'in şairi Mehmet Emin Yurdakul'dur; sade Türkçe ve millî temalar yönüyle Mustafa Kemal'i etkilemiştir. (Doğru Cevap ✔️)<br>• <strong>D) Ziya Gökalp</strong> Ziya Gökalp Türkçülüğün düşünürüdür; bu şiir ona ait değildir. ❌<br>• <strong>E) Ömer Naci</strong> Ömer Naci bu şiirin şairi değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mehmet Emin Yurdakul: 'Ben bir Türküm', sade dil, millî edebiyat."
+  },
+  {
+    "id": "inkilap_b1_t4_q6",
+    "testId": "inkilap_bolum1_t4",
+    "testTitle": "İnkılap Tarihi Test 1.4: Atatürk'ün Hayatı, Eserleri ve Cepheler",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 6,
+    "questionText": "Büyük bölümünü Atatürk'ün kaleme aldığı Vatandaş İçin Medenî Bilgiler adlı kitap 1930'da kimin adıyla yayımlanmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Halide Edip Adıvar"
+      },
+      {
+        "key": "B",
+        "text": "Makbule Atadan"
+      },
+      {
+        "key": "C",
+        "text": "Sabiha Gökçen"
+      },
+      {
+        "key": "D",
+        "text": "Afet İnan"
+      },
+      {
+        "key": "E",
+        "text": "Latife Hanım"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Kitap Afet İnan adıyla yayımlanmıştır)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>Vatandaş İçin Medenî Bilgiler 1930'da Afet İnan adıyla yayımlanmıştır; büyük bölümünü Atatürk yazmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Halide Edip Adıvar</strong> Halide Edip Adıvar bu kitabı yayımlamamıştır; roman ve anılarıyla bilinir. ❌<br>• <strong>B) Makbule Atadan</strong> Makbule Atadan, Atatürk'ün kız kardeşidir. ❌<br>• <strong>C) Sabiha Gökçen</strong> Sabiha Gökçen, Atatürk'ün manevi kızı ve ilk kadın savaş pilotudur; kitap onun adıyla çıkmamıştır. ❌<br>• <strong>D) Afet İnan</strong> Atatürk'ün manevi kızı Afet İnan'ın adıyla yayımlanmıştır. (Doğru Cevap ✔️)<br>• <strong>E) Latife Hanım</strong> Latife Hanım, Atatürk'ün eşidir; kitap onun adıyla çıkmamıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Medenî Bilgiler: yayımlayan Afet İnan; kaleme alan Atatürk."
+  },
+  {
+    "id": "inkilap_b1_t4_q7",
+    "testId": "inkilap_bolum1_t4",
+    "testTitle": "İnkılap Tarihi Test 1.4: Atatürk'ün Hayatı, Eserleri ve Cepheler",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 7,
+    "questionText": "I. Samsun'a çıkışla başlayan gelişmeleri anlatır.\nII. Gençliğe Hitabe ile sona erer.\nIII. Cumhuriyet'in onuncu yıl dönümünde ilk kez okunmuştur.\nNutuk ile ilgili yukarıdaki yargılardan hangileri doğrudur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I ve II"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (I ve II doğrudur; III yanlıştır)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>Nutuk, 15–20 Ekim 1927'de Cumhuriyet Halk Fırkası II. Büyük Kongresi'nde okunmuştur; Cumhuriyet'in onuncu yıl dönümüyle (1933) ilgisi yoktur, bu yüzden III yanlıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) I ve II</strong> I ve II doğrudur: Nutuk, 19 Mayıs 1919 Samsun'a çıkışla başlar ve Gençliğe Hitabe ile sona erer. (Doğru Cevap ✔️)<br>• <strong>B) Yalnız I</strong> Yalnız I demek eksiktir; II de doğrudur. ❌<br>• <strong>C) Yalnız III</strong> Yalnız III yanlıştır; Nutuk 1927'de okunmuştur. ❌<br>• <strong>D) II ve III</strong> III yanlış olduğu için bu seçenek elenir. ❌<br>• <strong>E) I, II ve III</strong> III yanlış olduğu için hepsi doğru değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Nutuk: Ekim 1927'de CHF Kongresi'nde okundu; 1919–1927 olaylarını anlatır, Gençliğe Hitabe ile biter."
+  },
+  {
+    "id": "inkilap_b1_t4_q8",
+    "testId": "inkilap_bolum1_t4",
+    "testTitle": "İnkılap Tarihi Test 1.4: Atatürk'ün Hayatı, Eserleri ve Cepheler",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 8,
+    "questionText": "Mustafa Kemal'in görev yaptığı yerlerle ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tobruk - Trablusgarp Savaşı"
+      },
+      {
+        "key": "B",
+        "text": "Gelibolu - Balkan Savaşları"
+      },
+      {
+        "key": "C",
+        "text": "Derne - Kafkas Cephesi"
+      },
+      {
+        "key": "D",
+        "text": "Arıburnu - Çanakkale Cephesi"
+      },
+      {
+        "key": "E",
+        "text": "Halep - Suriye ve Filistin Cephesi"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Derne, Kafkas Cephesi'nde değil Trablusgarp'tadır)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>Derne, Libya'da Trablusgarp Savaşı (1911–1912) bölgesindedir; Kafkas Cephesi ile eşleştirmek yanlıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Tobruk - Trablusgarp Savaşı</strong> Tobruk, Trablusgarp Savaşı'nda İtalyanlara karşı başarı kazanılan yerdir; eşleşme doğrudur. ❌<br>• <strong>B) Gelibolu - Balkan Savaşları</strong> Gelibolu'da Balkan Savaşları sırasında görev yapmıştır; eşleşme doğrudur. ❌<br>• <strong>C) Derne - Kafkas Cephesi</strong> Derne Trablusgarp'tadır; Kafkas Cephesi ile eşleştirilmesi yanlıştır. (Doğru Cevap ✔️)<br>• <strong>D) Arıburnu - Çanakkale Cephesi</strong> Arıburnu Çanakkale Cephesi'ndedir; eşleşme doğrudur. ❌<br>• <strong>E) Halep - Suriye ve Filistin Cephesi</strong> Halep, Suriye–Filistin cephesi görevleriyle ilişkilidir; eşleşme doğrudur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Derne–Tobruk: Trablusgarp; Muş–Bitlis: Kafkas; Arıburnu–Conkbayırı–Anafartalar: Çanakkale."
+  },
+  {
+    "id": "inkilap_b1_t4_q9",
+    "testId": "inkilap_bolum1_t4",
+    "testTitle": "İnkılap Tarihi Test 1.4: Atatürk'ün Hayatı, Eserleri ve Cepheler",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 9,
+    "questionText": "I. Derne\nII. Tobruk\nIII. Anafartalar\nYukarıdaki cephelerden hangilerinde Mustafa Kemal emperyalizme karşı mücadele vermiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Üçünde de emperyalizme karşı mücadele vermiştir)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>Tobruk ve Derne'de İtalya'ya, Anafartalar'da Çanakkale'ye saldıran İtilaf güçlerine karşı savaşmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Yalnız I</strong> Yalnız Derne demek eksiktir; Tobruk ve Anafartalar da vardır. ❌<br>• <strong>B) Yalnız III</strong> Yalnız Anafartalar demek eksiktir; Derne ve Tobruk da vardır. ❌<br>• <strong>C) I ve II</strong> Derne ve Tobruk doğrudur ama Anafartalar da eklenmelidir. ❌<br>• <strong>D) II ve III</strong> Tobruk ve Anafartalar doğrudur ama Derne de eklenmelidir. ❌<br>• <strong>E) I, II ve III</strong> Derne, Tobruk ve Anafartalar'ın hepsi emperyalizme karşı mücadele cepheleridir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Trablusgarp (İtalya) + Çanakkale (İtilaf) = emperyalizme karşı mücadele."
+  },
+  {
+    "id": "inkilap_b1_t4_q10",
+    "testId": "inkilap_bolum1_t4",
+    "testTitle": "İnkılap Tarihi Test 1.4: Atatürk'ün Hayatı, Eserleri ve Cepheler",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 10,
+    "questionText": "Mustafa Kemal, Manastır Askerî İdadisi yıllarında \"Gençlik hayatımın en heyecanlı günleriydi. Yaşımın küçük olmasına rağmen bu savaşa katılmayı çok istemiştim.\" demiştir.\nMustafa Kemal'i bu kadar etkileyen savaş aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Dömeke Meydan Savaşı"
+      },
+      {
+        "key": "B",
+        "text": "93 Harbi"
+      },
+      {
+        "key": "C",
+        "text": "Kırım Harbi"
+      },
+      {
+        "key": "D",
+        "text": "Balkan Savaşları"
+      },
+      {
+        "key": "E",
+        "text": "Trablusgarp Savaşı"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Dömeke Meydan Savaşı (1897) etkilemiştir)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>1897 Türk–Yunan Savaşı'nda Dömeke Meydan Muharebesi kazanıldı; Mustafa Kemal o sırada Manastır Askerî İdadisi'nde öğrenciydi.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Dömeke Meydan Savaşı</strong> Dömeke, 1897'de Türklerin Yunanlılara karşı kazandığı zaferdir; öğrencilik yıllarına uyar. (Doğru Cevap ✔️)<br>• <strong>B) 93 Harbi</strong> 93 Harbi 1877–78'dir; Mustafa Kemal doğmadan öncedir (doğumu 1881). ❌<br>• <strong>C) Kırım Harbi</strong> Kırım Harbi 1853–56'dır; çok eskidir. ❌<br>• <strong>D) Balkan Savaşları</strong> Balkan Savaşları 1912–13'tür; o zaman Mustafa Kemal subaydı. ❌<br>• <strong>E) Trablusgarp Savaşı</strong> Trablusgarp Savaşı 1911'dir; o zaman Mustafa Kemal subaydı. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Öğrencilik dönemi + Yunan savaşı = Dömeke (1897)."
+  },
+  {
+    "id": "inkilap_b1_t4_q11",
+    "testId": "inkilap_bolum1_t4",
+    "testTitle": "İnkılap Tarihi Test 1.4: Atatürk'ün Hayatı, Eserleri ve Cepheler",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 11,
+    "questionText": "Mustafa Kemal'in arkadaşlarıyla 1906'da Şam'da kurduğu Vatan ve Hürriyet Cemiyetinin siyasi amacı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meşrutiyet yönetimine dönülmesini sağlamak"
+      },
+      {
+        "key": "B",
+        "text": "Anadolu'daki direniş cemiyetlerini birleştirmek"
+      },
+      {
+        "key": "C",
+        "text": "Saltanatı kaldırarak cumhuriyeti ilan etmek"
+      },
+      {
+        "key": "D",
+        "text": "Kapitülasyonları uluslararası bir antlaşmayla kaldırmak"
+      },
+      {
+        "key": "E",
+        "text": "İşgallere karşı protesto mitingleri düzenlemek"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Amaç, Meşrutiyet yönetimine dönmektir)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>Vatan ve Hürriyet Cemiyeti 1906'da Şam'da kuruldu; II. Abdülhamit'in istibdat yönetimine karşı Meşrutiyet'in yeniden ilanını amaçladı.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Meşrutiyet yönetimine dönülmesini sağlamak</strong> Cemiyetin siyasi amacı Meşrutiyet'e dönüş ve istibdada son vermektir. (Doğru Cevap ✔️)<br>• <strong>B) Anadolu'daki direniş cemiyetlerini birleştirmek</strong> Anadolu'daki direniş cemiyetlerini birleştirmek Millî Mücadele dönemi amacıdır. ❌<br>• <strong>C) Saltanatı kaldırarak cumhuriyeti ilan etmek</strong> Saltanatın kaldırılması 1922'dedir; o dönemde amaç değildi. ❌<br>• <strong>D) Kapitülasyonları uluslararası bir antlaşmayla kaldırmak</strong> Kapitülasyonlar Lozan'da (1923) kaldırıldı; cemiyetin amacı değildi. ❌<br>• <strong>E) İşgallere karşı protesto mitingleri düzenlemek</strong> Protesto mitingleri işgal dönemine özgüdür; cemiyet gizli kurulmuştur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>1906 Şam: Vatan ve Hürriyet, amaç Meşrutiyet."
+  },
+  {
+    "id": "inkilap_b1_t4_q12",
+    "testId": "inkilap_bolum1_t4",
+    "testTitle": "İnkılap Tarihi Test 1.4: Atatürk'ün Hayatı, Eserleri ve Cepheler",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 12,
+    "questionText": "Aşağıdakilerden hangisi, II. Meşrutiyet'in ilânında etkili olan İttihat ve Terakki Cemiyeti'nin özelliklerinden biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1889'da askerî tıbbiye öğrencileri tarafından İstanbul'da kurulmuştur."
+      },
+      {
+        "key": "B",
+        "text": "1907'de Mustafa Kemal'in kurduğu Vatan ve Hürriyet Cemiyeti'ne katılmıştır."
+      },
+      {
+        "key": "C",
+        "text": "Turancılık fikrini savunmuştur."
+      },
+      {
+        "key": "D",
+        "text": "Mizan ve Meşveret gazeteleri başlıca yayın organlarıdır."
+      },
+      {
+        "key": "E",
+        "text": "1918'de kapatıldıktan sonra, Teceddüt Fırkası adı ile faaliyet göstermiştir."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (İfade, İTC'nin özellikleri arasında sayılmaz)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>İTC, 1889'da Askerî Tıbbiye öğrencileri tarafından İttihad-ı Osmanî adıyla kurulmuş; II. Meşrutiyet'in ilanında etkili olmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) 1889'da askerî tıbbiye öğrencileri tarafından İstanbul'da kurulmuştur.</strong> Kuruluş bilgisi doğrudur; İTC'nin özelliğidir. ❌<br>• <strong>B) 1907'de Mustafa Kemal'in kurduğu Vatan ve Hürriyet Cemiyeti'ne katılmıştır.</strong> Vatan ve Hürriyet Cemiyeti ile İTC'nin ilişkisini bu biçimde veren ifade, sınav mantığında İTC'nin özelliği olarak kabul edilmez; diğer seçenekler kesin doğru olduğundan cevap budur. (Doğru Cevap ✔️)<br>• <strong>C) Turancılık fikrini savunmuştur.</strong> Turancılık fikrini savunmuştur; İTC'nin özelliğidir. ❌<br>• <strong>D) Mizan ve Meşveret gazeteleri başlıca yayın organlarıdır.</strong> Mizan ve Meşveret gazeteleri İTC'nin yayın organlarıdır. ❌<br>• <strong>E) 1918'de kapatıldıktan sonra, Teceddüt Fırkası adı ile faaliyet göstermiştir.</strong> 1918'de kapatılıp Teceddüt Fırkası adıyla devam etmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İTC bilgileri: 1889 kuruluş, Mizan/Meşveret, 1918 Teceddüt."
+  },
+  {
+    "id": "inkilap_b1_t4_q13",
+    "testId": "inkilap_bolum1_t4",
+    "testTitle": "İnkılap Tarihi Test 1.4: Atatürk'ün Hayatı, Eserleri ve Cepheler",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 13,
+    "questionText": "Mustafa Kemal'in 1918'de tedavi amacıyla yurt dışında bulunduğu sırada eğitim ve kadınların toplumdaki yeri üzerine düşüncelerini kaydettiği eser hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Geometri"
+      },
+      {
+        "key": "B",
+        "text": "Cumalı Ordugâhı"
+      },
+      {
+        "key": "C",
+        "text": "Arıburnu Muharebeleri Raporu"
+      },
+      {
+        "key": "D",
+        "text": "Vatandaş İçin Medenî Bilgiler"
+      },
+      {
+        "key": "E",
+        "text": "Karlsbad Hatıraları"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Karlsbad Hatıraları'dır)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>1918'de tedavi için Karlsbad'a giden Mustafa Kemal, tuttuğu notları Karlsbad Hatıraları'nda toplamıştır; eğitim ve kadınların toplumdaki yeri üzerine düşüncelerini içerir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Geometri</strong> Geometri, Atatürk'ün 1936–37'de yazdığı eserdir. ❌<br>• <strong>B) Cumalı Ordugâhı</strong> Cumalı Ordugâhı, 1909–10 tarihli askerî eseridir. ❌<br>• <strong>C) Arıburnu Muharebeleri Raporu</strong> Arıburnu Muharebeleri Raporu, Çanakkale ile ilgilidir. ❌<br>• <strong>D) Vatandaş İçin Medenî Bilgiler</strong> Vatandaş İçin Medenî Bilgiler 1930 tarihlidir. ❌<br>• <strong>E) Karlsbad Hatıraları</strong> Karlsbad Hatıraları, 1918'deki notlarıdır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Karlsbad 1918 = tedavi + eğitim/kadın notları."
+  },
+  {
+    "id": "inkilap_b1_t4_q14",
+    "testId": "inkilap_bolum1_t4",
+    "testTitle": "İnkılap Tarihi Test 1.4: Atatürk'ün Hayatı, Eserleri ve Cepheler",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 14,
+    "questionText": "Mustafa Kemal'in \"Türk milletinin yıllardan beri beklettiği ses\" olarak bahsettiği ve Vatan Yahut Silistre ile İntibah gibi eserleri kaleme alan Tanzimat Dönemi aydını aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ziya Paşa"
+      },
+      {
+        "key": "B",
+        "text": "Namık Kemal"
+      },
+      {
+        "key": "C",
+        "text": "Ali Suavi"
+      },
+      {
+        "key": "D",
+        "text": "Şinasi"
+      },
+      {
+        "key": "E",
+        "text": "Ahmet Mithat"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Namık Kemal'dir)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>Vatan Yahut Silistre ve İntibah'ın yazarı Namık Kemal'dir; Mustafa Kemal ondan etkilenmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Ziya Paşa</strong> Ziya Paşa'nın eserleri Zafername ve Harabat'tır. ❌<br>• <strong>B) Namık Kemal</strong> Vatan Yahut Silistre ve İntibah, Namık Kemal'e aittir. (Doğru Cevap ✔️)<br>• <strong>C) Ali Suavi</strong> Ali Suavi, İslamcı yazardır. ❌<br>• <strong>D) Şinasi</strong> Şinasi, Şair Evlenmesi'ni yazmıştır. ❌<br>• <strong>E) Ahmet Mithat</strong> Ahmet Mithat Efendi romancıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Namık Kemal = Vatan Yahut Silistre, İntibah, Hürriyet Kasidesi."
+  },
+  {
+    "id": "inkilap_b1_t4_q15",
+    "testId": "inkilap_bolum1_t4",
+    "testTitle": "İnkılap Tarihi Test 1.4: Atatürk'ün Hayatı, Eserleri ve Cepheler",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 15,
+    "questionText": "I. İttihat ve Terakki Cemiyeti\nII. Hürriyet ve İtilaf Fırkası\nIII. Reval Görüşmesi\nYukarıdakilerden hangileri II. Meşrutiyet'in ilanında etkili olmuştur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (İTC ve Reval Görüşmesi etkili olmuştur)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>II. Meşrutiyet 23 Temmuz 1908'de, İTC'nin Makedonya'daki baskısı ve Haziran 1908 Reval Görüşmesi'nin ardından ilan edilmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Yalnız I</strong> Yalnız I demek eksiktir; Reval de etkilidir. ❌<br>• <strong>B) Yalnız II</strong> Hürriyet ve İtilaf Fırkası 1911'de kurulmuştur; ilanda etkili değildir. ❌<br>• <strong>C) Yalnız III</strong> Yalnız III demek eksiktir; İTC de etkilidir. ❌<br>• <strong>D) I ve III</strong> İTC ve Reval Görüşmesi ilanda etkili olmuştur. (Doğru Cevap ✔️)<br>• <strong>E) I, II ve III</strong> Hürriyet ve İtilaf ilandan sonra kurulduğu için dahil edilemez. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Hürriyet ve İtilaf 1911'de kuruldu, ilandan sonra."
+  },
+  {
+    "id": "inkilap_b1_t5_q1",
+    "testId": "inkilap_bolum1_t5",
+    "testTitle": "İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 1,
+    "questionText": "Aşağıdakilerden hangisi birtakım gizli yollarla Trablusgarp'a yardıma giden Osmanlı subaylarından biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Enver Paşa"
+      },
+      {
+        "key": "B",
+        "text": "Mustafa Kemal Paşa"
+      },
+      {
+        "key": "C",
+        "text": "İsmet Paşa"
+      },
+      {
+        "key": "D",
+        "text": "Ali Fuat Paşa"
+      },
+      {
+        "key": "E",
+        "text": "Nuri Paşa"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Mustafa Kemal Paşa, Enver, Ali Fethi, Nuri gibi subaylar gizlice gitti; İsmet Paşa gitmedi)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>1911-1912 Trablusgarp Savaşı<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Osmanlı donanması Akdeniz'de İtalya karşısında yetersizdi; Trablusgarp'a deniz yolu kapalıydı. Bu nedenle subaylar sivil kimlikle Mısır üzerinden bölgeye geçerek yerel direnişi örgütledi.<br><br>• <strong>A) Enver Paşa</strong> Enver Bey Trablusgarp'a gizlice giderek direnişi örgütleyen subaylardandır. ❌<br>• <strong>B) Mustafa Kemal Paşa</strong> Mustafa Kemal Tobruk ve Derne'de savaştı. ❌<br>• <strong>C) İsmet Paşa</strong> İsmet Bey bu subaylar arasında yer almaz; o dönemde Yemen/Balkan cephesi görevlerindeydi. (Doğru Cevap ✔️)<br>• <strong>D) Ali Fuat Paşa</strong> Ali Fuat (Cebesoy) bu bölgedeki gönüllü subaylar arasında anılır. ❌<br>• <strong>E) Nuri Paşa</strong> Nuri (Conker) Bey, Enver'in kardeşi olup bölgeye giden subaylardandır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Trablusgarp'a gidenler: Enver, Mustafa Kemal, Fethi, Nuri, Eşref Kuşçubaşı. İsmet yok."
+  },
+  {
+    "id": "inkilap_b1_t5_q2",
+    "testId": "inkilap_bolum1_t5",
+    "testTitle": "İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 2,
+    "questionText": "I. Balkan Savaşı sırasında Osmanlı Devleti'nin içinde bulunduğu durumdan yararlanarak bağımsızlığını ilan eden son Balkan devleti aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yunanistan"
+      },
+      {
+        "key": "B",
+        "text": "Bulgaristan"
+      },
+      {
+        "key": "C",
+        "text": "Sırbistan"
+      },
+      {
+        "key": "D",
+        "text": "Karadağ"
+      },
+      {
+        "key": "E",
+        "text": "Arnavutluk"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Arnavutluk (28 Kasım 1912))<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>I. Balkan Savaşı, 1912<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Savaş başladığında Osmanlı Devleti cephelerde zorlanırken Arnavutlar İsmail Kemal önderliğinde Vlora'da bağımsızlıklarını ilan etti; bu, Balkan devletleri arasında son bağımsızlık oldu.<br><br>• <strong>A) Yunanistan</strong> Yunanistan 1829-1830'da bağımsız oldu. ❌<br>• <strong>B) Bulgaristan</strong> Bulgaristan 1908'de fiilen bağımsızlığını ilan etti. ❌<br>• <strong>C) Sırbistan</strong> Sırbistan 1878 Berlin Antlaşması ile bağımsız oldu. ❌<br>• <strong>D) Karadağ</strong> Karadağ da 1878'de bağımsızlığı tanınan devletlerdendir. ❌<br>• <strong>E) Arnavutluk</strong> Arnavutluk 1912'de bağımsızlığını ilan eden son Balkan devletidir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Arnavutluk = İsmail Kemal, Vlora, 1912, en son bağımsız Balkan devleti."
+  },
+  {
+    "id": "inkilap_b1_t5_q3",
+    "testId": "inkilap_bolum1_t5",
+    "testTitle": "İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 3,
+    "questionText": "İtalya, Trablusgarp Savaşı sırasında Osmanlı Devleti'ni barışa zorlamak amacı ile aşağıdaki yerlerden hangisini işgal etmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "On İki Ada"
+      },
+      {
+        "key": "B",
+        "text": "Fas"
+      },
+      {
+        "key": "C",
+        "text": "Bozcaada"
+      },
+      {
+        "key": "D",
+        "text": "İmroz"
+      },
+      {
+        "key": "E",
+        "text": "Tunus"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (On İki Ada)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>Trablusgarp Savaşı, 1911-1912<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İtalya Osmanlı'yı barışa zorlamak için Ege'de On İki Ada'yı (Rodos dahil) işgal etti. Ouchy (Uşi) Antlaşması'nda adalar geçici olarak İtalya'da kaldı, fakat I. Dünya Savaşı sonrasında da geri verilmedi.<br><br>• <strong>A) On İki Ada</strong> On İki Ada 1912'de İtalya tarafından işgal edilmiştir. (Doğru Cevap ✔️)<br>• <strong>B) Fas</strong> Fas Osmanlı toprağı değildir; Fransa'nın nüfuz alanıdır. ❌<br>• <strong>C) Bozcaada</strong> Bozcaada'yı İtalya değil Yunanistan işgal etmiştir (Balkan Savaşı). ❌<br>• <strong>D) İmroz</strong> İmroz'u İtalya değil Yunanistan işgal etmiştir. ❌<br>• <strong>E) Tunus</strong> Tunus 1881'de Fransa tarafından işgal edilmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İtalya = On İki Ada (Ege), Yunanistan = Bozcaada, İmroz, Limni."
+  },
+  {
+    "id": "inkilap_b1_t5_q4",
+    "testId": "inkilap_bolum1_t5",
+    "testTitle": "İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 4,
+    "questionText": "II. Meşrutiyet Dönemi'nde yaşanan olaylar arasında aşağıdakilerden hangisi yer almaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bulgaristan'ın bağımsız olması"
+      },
+      {
+        "key": "B",
+        "text": "31 Mart Olayı'nın çıkması"
+      },
+      {
+        "key": "C",
+        "text": "Girit'in Yunanistan'a bağlanması"
+      },
+      {
+        "key": "D",
+        "text": "Bosna-Hersek'in Avusturya-Macaristan tarafından ilhakı"
+      },
+      {
+        "key": "E",
+        "text": "Duyun-u Umumiyenin kurulması"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Duyun-u Umumiye'nin kurulması (1881))<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>II. Meşrutiyet (1908-1918)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Duyun-u Umumiye 1881 Muharrem Kararnamesi ile II. Abdülhamid döneminde kuruldu; II. Meşrutiyet'ten öncedir.<br><br>• <strong>A) Bulgaristan'ın bağımsız olması</strong> Bulgaristan 1908'de bağımsızlığını ilan etti. ❌<br>• <strong>B) 31 Mart Olayı'nın çıkması</strong> 31 Mart Olayı 1909'da çıktı. ❌<br>• <strong>C) Girit'in Yunanistan'a bağlanması</strong> Girit 1908'de Yunanistan'a bağlandığını ilan etti. ❌<br>• <strong>D) Bosna-Hersek'in Avusturya-Macaristan tarafından ilhakı</strong> Bosna-Hersek 1908'de Avusturya-Macaristan tarafından ilhak edildi. ❌<br>• <strong>E) Duyun-u Umumiyenin kurulması</strong> Duyun-u Umumiye 1881'de kurulmuştur; II. Meşrutiyet olayı değildir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>1908 üçlüsü: Bulgar bağımsızlığı, Bosna ilhakı, Girit. Duyun-u Umumiye 1881."
+  },
+  {
+    "id": "inkilap_b1_t5_q5",
+    "testId": "inkilap_bolum1_t5",
+    "testTitle": "İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 5,
+    "questionText": "31 Mart İsyanı'nı bastırmak için Selanik'ten İstanbul'a gelen Hareket Ordusu'nun komutanı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mustafa Kemal Paşa"
+      },
+      {
+        "key": "B",
+        "text": "Mahmut Şevket Paşa"
+      },
+      {
+        "key": "C",
+        "text": "Hüseyin Avni Paşa"
+      },
+      {
+        "key": "D",
+        "text": "Mehmet Nuri Paşa"
+      },
+      {
+        "key": "E",
+        "text": "Selahattin Adil Paşa"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Mahmut Şevket Paşa)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>31 Mart Olayı, Nisan 1909<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Selanik'teki 3. Ordu'dan oluşturulan Hareket Ordusu'nun komutanı Mahmut Şevket Paşa, kurmay başkanı Mustafa Kemal'in de aralarında bulunduğu kadroyla İstanbul'a girip ayaklanmayı bastırdı.<br><br>• <strong>A) Mustafa Kemal Paşa</strong> Mustafa Kemal Hareket Ordusu'nun kurmaylarındandı, komutanı değildir. ❌<br>• <strong>B) Mahmut Şevket Paşa</strong> Hareket Ordusu komutanı Mahmut Şevket Paşa'dır. (Doğru Cevap ✔️)<br>• <strong>C) Hüseyin Avni Paşa</strong> Hüseyin Avni Paşa 1876'da Abdülaziz'in tahttan indirilmesinde rol almıştır. ❌<br>• <strong>D) Mehmet Nuri Paşa</strong> Mehmet Nuri Paşa bu orduya komuta etmemiştir. ❌<br>• <strong>E) Selahattin Adil Paşa</strong> Selahattin Adil Paşa bu ordunun komutanı değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Hareket Ordusu: komutan Mahmut Şevket, kurmay başkanı Mustafa Kemal."
+  },
+  {
+    "id": "inkilap_b1_t5_q6",
+    "testId": "inkilap_bolum1_t5",
+    "testTitle": "İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 6,
+    "questionText": "Türk tarihinde çok partili hayata ilk kez hangi dönemde geçilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tanzimat Dönemi"
+      },
+      {
+        "key": "B",
+        "text": "II. Meşrutiyet Dönemi"
+      },
+      {
+        "key": "C",
+        "text": "İstibdat Dönemi"
+      },
+      {
+        "key": "D",
+        "text": "I. Meşrutiyet Dönemi"
+      },
+      {
+        "key": "E",
+        "text": "Cumhuriyet Dönemi"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (II. Meşrutiyet Dönemi)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>1908-1918<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>1908'de ilan edilen II. Meşrutiyet'le siyasi faaliyet özgürlüğü doğdu; İttihat ve Terakki, Ahrar, Hürriyet ve İtilaf gibi partiler kuruldu.<br><br>• <strong>A) Tanzimat Dönemi</strong> Tanzimat'ta parti yoktu. ❌<br>• <strong>B) II. Meşrutiyet Dönemi</strong> II. Meşrutiyet'te çok partili hayata geçildi. (Doğru Cevap ✔️)<br>• <strong>C) İstibdat Dönemi</strong> İstibdat Dönemi'nde siyasi faaliyet yasaktı. ❌<br>• <strong>D) I. Meşrutiyet Dönemi</strong> I. Meşrutiyet kısa sürdü (1876-1878), parti yoktu. ❌<br>• <strong>E) Cumhuriyet Dönemi</strong> Cumhuriyet'te ilk parti denemeleri 1920'lerde olup Osmanlı'daki çok partili hayat bundan öncedir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Çok partili hayata ilk geçiş = II. Meşrutiyet."
+  },
+  {
+    "id": "inkilap_b1_t5_q7",
+    "testId": "inkilap_bolum1_t5",
+    "testTitle": "İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 7,
+    "questionText": "31 Mart Olayı sonrasında;\nI. padişahın tahttan indirilmesi,\nII. yenilik taraftarlarının yönetim üzerindeki gücünü artırması,\nIII. ordunun siyasete karışması\ngelişmelerinden hangilerinin ortaya çıktığı savunulabilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III de savunulabilir)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>31 Mart Olayı sonrası, 1909<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Olay sonrası II. Abdülhamid tahttan indirildi (27 Nisan 1909), yerine V. Mehmet Reşat geçti; İttihat ve Terakki ve yenilikçi çizgi güçlendi, Hareket Ordusu sayesinde ordu siyasetteki ağırlığını artırdı.<br><br>• <strong>A) Yalnız I</strong> Yalnız I eksiktir; II ve III de savunulabilir. ❌<br>• <strong>B) Yalnız II</strong> Yalnız II eksiktir. ❌<br>• <strong>C) I ve II</strong> I ve II eksiktir; III de savunulabilir. ❌<br>• <strong>D) II ve III</strong> II ve III eksiktir; I de gerçekleşmiştir. ❌<br>• <strong>E) I, II ve III</strong> Üç gelişme de olayın sonucu olarak savunulabilir (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Olay sonrası: padişah değişti, İttihatçı güç arttı, ordu siyasete girdi."
+  },
+  {
+    "id": "inkilap_b1_t5_q8",
+    "testId": "inkilap_bolum1_t5",
+    "testTitle": "İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 8,
+    "questionText": "İttihat ve Terakki Cemiyeti 1918'de kapatıldıktan sonra, aşağıdaki isimlerden hangisiyle faaliyetlerini sürdürmüştür?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Teceddüt"
+      },
+      {
+        "key": "B",
+        "text": "İçtihat"
+      },
+      {
+        "key": "C",
+        "text": "İstiklal"
+      },
+      {
+        "key": "D",
+        "text": "Tesanüt"
+      },
+      {
+        "key": "E",
+        "text": "Mutedil"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Teceddüt Fırkası)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>1918<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İttihat ve Terakki 1918'in sonunda kendini feshedince üyeleri Teceddüt Fırkası adıyla örgütlenmeyi sürdürdü.<br><br>• <strong>A) Teceddüt</strong> Teceddüt Fırkası İttihat ve Terakki'nin devamı olarak kurulmuştur. (Doğru Cevap ✔️)<br>• <strong>B) İçtihat</strong> İçtihat bir dergidir. ❌<br>• <strong>C) İstiklal</strong> İstiklal bu amaçla kullanılan isim değildir. ❌<br>• <strong>D) Tesanüt</strong> Tesanüt bu amaçla kullanılmamıştır. ❌<br>• <strong>E) Mutedil</strong> Mutedil, İttihatçı devamı olarak kurulmamıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İttihat ve Terakki → Teceddüt Fırkası (1918)."
+  },
+  {
+    "id": "inkilap_b1_t5_q9",
+    "testId": "inkilap_bolum1_t5",
+    "testTitle": "İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 9,
+    "questionText": "II. Meşrutiyet Dönemi'nde Prens Sabahattin önderliğinde kurulan Türk siyasî tarihinin ilk muhalefet partisi aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Osmanlı Ahrar Fırkası"
+      },
+      {
+        "key": "B",
+        "text": "İttihad-ı Muhammedî Fırkası"
+      },
+      {
+        "key": "C",
+        "text": "Fedakâran-ı Millet Fırkası"
+      },
+      {
+        "key": "D",
+        "text": "Mutedil Hürriyetperverân Fırkası"
+      },
+      {
+        "key": "E",
+        "text": "Hürriyet ve İtilaf Fırkası"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Osmanlı Ahrar Fırkası (1908))<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>II. Meşrutiyet, 1908<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Prens Sabahattin'in adem-i merkeziyet ve teşebbüs-i şahsi görüşünü savunan Ahrar Fırkası, İttihat ve Terakki'ye muhalefet eden ilk parti kabul edilir.<br><br>• <strong>A) Osmanlı Ahrar Fırkası</strong> Osmanlı Ahrar Fırkası Prens Sabahattin çizgisindedir. (Doğru Cevap ✔️)<br>• <strong>B) İttihad-ı Muhammedî Fırkası</strong> İttihad-ı Muhammedî 31 Mart'ın hazırlayıcısı bir dernektir, Prens Sabahattin'e ait değildir. ❌<br>• <strong>C) Fedakâran-ı Millet Fırkası</strong> Fedakâran-ı Millet Fırkası bu partiden bağımsızdır. ❌<br>• <strong>D) Mutedil Hürriyetperverân Fırkası</strong> Mutedil Hürriyetperverân bu partiden farklıdır. ❌<br>• <strong>E) Hürriyet ve İtilaf Fırkası</strong> Hürriyet ve İtilaf 1911'de kuruldu. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İlk muhalefet partisi: Ahrar Fırkası – Prens Sabahattin."
+  },
+  {
+    "id": "inkilap_b1_t5_q10",
+    "testId": "inkilap_bolum1_t5",
+    "testTitle": "İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 10,
+    "questionText": "I. Reval Görüşmeleri\nII. 31 Mart Olayı\nIII. Resneli Niyazi'nin Resne'de, Enver Bey'in Selanik'te ve Eyüb Sabri Bey'in Manastır'da ayaklanması\nYukarıdaki gelişmelerden hangileri II. Meşrutiyet'in ilanında etkilidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (I ve III)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>II. Meşrutiyet'in ilanı, 1908<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Reval Görüşmesi (Haziran 1908) Osmanlı'nın bölünebileceği endişesini artırdı; Niyazi, Enver ve Eyüb Sabri'nin dağa çıkması da padişahı Meşrutiyet'i ilana zorladı. 31 Mart 1909'da çıktı, yani sonradır.<br><br>• <strong>A) Yalnız I</strong> Yalnız I eksiktir. ❌<br>• <strong>B) Yalnız II</strong> 31 Mart Olayı 1909'dadır; ilanda etkili olamaz. ❌<br>• <strong>C) Yalnız III</strong> Yalnız III eksiktir. ❌<br>• <strong>D) I ve III</strong> Reval ve subay ayaklanmaları ilanda etkilidir (Doğru Cevap ✔️)<br>• <strong>E) I, II ve III</strong> II, ilandan sonra olduğu için seçenek yanlıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>1908 öncesi: Reval + Resne/Selanik/Manastır. 31 Mart sonrası."
+  },
+  {
+    "id": "inkilap_b1_t5_q11",
+    "testId": "inkilap_bolum1_t5",
+    "testTitle": "İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 11,
+    "questionText": "Aşağıdakilerden hangisi İttihat Terakki Dönemi'nde yapılan ıslahatlardan birisi değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İnas Darülfünun'un açılması"
+      },
+      {
+        "key": "B",
+        "text": "İnas Rüştiyesi'nin açılması"
+      },
+      {
+        "key": "C",
+        "text": "Takvim-i Garbi'nin kullanılması"
+      },
+      {
+        "key": "D",
+        "text": "İnas İdadisi'nin açılması"
+      },
+      {
+        "key": "E",
+        "text": "Türk Ocağı'nın açılması"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (İnas Rüştiyesi'nin açılması)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>İttihat Terakki dönemi ıslahatları, 1908-1918<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İnas Darülfünun (1914), İnas İdadisi, Takvim-i Garbi (1917) ve Türk Ocağı (1912) bu dönemdir; kız rüştiyeleri ise daha önceki Tanzimat dönemine (1858) uzanır.<br><br>• <strong>A) İnas Darülfünun'un açılması</strong> İnas Darülfünun 1914'te açıldı. ❌<br>• <strong>B) İnas Rüştiyesi'nin açılması</strong> İnas Rüştiyesi bu dönemin ıslahatı değildir; daha önce açılmıştır. (Doğru Cevap ✔️)<br>• <strong>C) Takvim-i Garbi'nin kullanılması</strong> Takvim-i Garbi 1917'de kabul edildi. ❌<br>• <strong>D) İnas İdadisi'nin açılması</strong> İnas İdadisi bu dönemde açıldı. ❌<br>• <strong>E) Türk Ocağı'nın açılması</strong> Türk Ocağı 1912'de açıldı. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Kız eğitimi: rüştiye Tanzimat, idadi ve darülfünun İttihat Terakki."
+  },
+  {
+    "id": "inkilap_b1_t5_q12",
+    "testId": "inkilap_bolum1_t5",
+    "testTitle": "İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 12,
+    "questionText": "İtalya'nın Trablusgarp'ı işgal etmesi üzerine bölgeye \"gazeteci\" kimliğiyle gizlice giden Mustafa Kemal aşağıdaki takma adlardan hangisini kullanmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Şerif"
+      },
+      {
+        "key": "B",
+        "text": "Asım"
+      },
+      {
+        "key": "C",
+        "text": "Şevki"
+      },
+      {
+        "key": "D",
+        "text": "Eşref"
+      },
+      {
+        "key": "E",
+        "text": "Vasıf"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Şerif)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>Trablusgarp Savaşı, 1911<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Mustafa Kemal, Trablusgarp'a Şerif adıyla gazeteci kimliğiyle gitti.<br><br>• <strong>A) Şerif</strong> Şerif Mustafa Kemal'in kullandığı isimdir (Doğru Cevap ✔️)<br>• <strong>B) Asım</strong> Asım bu amaçla kullanılmadı. ❌<br>• <strong>C) Şevki</strong> Şevki bu amaçla kullanılmadı. ❌<br>• <strong>D) Eşref</strong> Eşref, Eşref Kuşçubaşı'nın adıdır. ❌<br>• <strong>E) Vasıf</strong> Vasıf bu amaçla kullanılmadı. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Trablusgarp: Mustafa Kemal = Şerif."
+  },
+  {
+    "id": "inkilap_b1_t5_q13",
+    "testId": "inkilap_bolum1_t5",
+    "testTitle": "İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 13,
+    "questionText": "İkinci Meşrutiyet döneminde;\nI. Girit,\nII. Bosna-Hersek,\nIII. Yunanistan\nbölgelerinden hangileri kaybedilen topraklar arasındadır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (I ve II)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>II. Meşrutiyet, 1908<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Girit (1908) ve Bosna-Hersek (1908) bu dönemde kaybedildi. Yunanistan ise kayıp bir bölge değil devlettir.<br><br>• <strong>A) Yalnız I</strong> Yalnız I eksiktir. ❌<br>• <strong>B) Yalnız II</strong> Yalnız II eksiktir. ❌<br>• <strong>C) I ve II</strong> Girit ve Bosna-Hersek kaybedilmiştir (Doğru Cevap ✔️)<br>• <strong>D) I ve III</strong> Yunanistan bir toprak olarak kaybedilmemiştir. ❌<br>• <strong>E) I, II ve III</strong> III yanlıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>1908: Girit, Bosna, Bulgaristan."
+  },
+  {
+    "id": "inkilap_b1_t5_q14",
+    "testId": "inkilap_bolum1_t5",
+    "testTitle": "İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 14,
+    "questionText": "II. Balkan Savaşı sonrasında;\nI. Osmanlı Devleti ile Yunanistan arasında imzalanan,\nII. Balkan devletlerinin kendi aralarında imzaladıkları,\nIII. Osmanlı Devleti ile Bulgaristan arasında imzalanan\nantlaşmalar aşağıdakilerden hangisinde doğru olarak sıralanmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I: Bükreş – II: Atina – III: İstanbul"
+      },
+      {
+        "key": "B",
+        "text": "I: Atina – II: Bükreş – III: İstanbul"
+      },
+      {
+        "key": "C",
+        "text": "I: İstanbul – II: Atina – III: Bükreş"
+      },
+      {
+        "key": "D",
+        "text": "I: Bükreş – II: İstanbul – III: Atina"
+      },
+      {
+        "key": "E",
+        "text": "I: Atina – II: İstanbul – III: Bükreş"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (I: Atina – II: Bükreş – III: İstanbul)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>II. Balkan Savaşı, 1913<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Bükreş (Ağustos 1913) Balkan devletleri arasında, İstanbul (Eylül 1913) Osmanlı-Bulgar arasında, Atina (Kasım 1913) Osmanlı-Yunan arasında imzalandı.<br><br>• <strong>A) I: Bükreş – II: Atina – III: İstanbul</strong> Bükreş ve Atina yanlış yerleştirilmiş. ❌<br>• <strong>B) I: Atina – II: Bükreş – III: İstanbul</strong> Osmanlı-Yunan Atina'da, Balkan devletleri Bükreş'te, Osmanlı-Bulgar İstanbul'da (Doğru Cevap ✔️)<br>• <strong>C) I: İstanbul – II: Atina – III: Bükreş</strong> İstanbul Osmanlı-Yunan olamaz. ❌<br>• <strong>D) I: Bükreş – II: İstanbul – III: Atina</strong> Sıralama yanlış. ❌<br>• <strong>E) I: Atina – II: İstanbul – III: Bükreş</strong> Sıralama yanlış. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bükreş: Balkanlar, İstanbul: Bulgar, Atina: Yunan."
+  },
+  {
+    "id": "inkilap_b1_t5_q15",
+    "testId": "inkilap_bolum1_t5",
+    "testTitle": "İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar",
+    "topicId": "inkilap_tarihi",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "İnkılap Tarihi",
+    "questionNumber": 15,
+    "questionText": "I. Selanik,\nII. Makedonya,\nIII. Ege Adaları\nYukarıdakilerden hangileri I. Balkan Savaşı sonrasında kaybedilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "I ve II"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>I. Balkan Savaşı, 1912-1913<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Londra Antlaşması ile Edirne dışında Balkan toprakları kaybedildi; Selanik, Makedonya ve Ege adaları da elden çıktı.<br><br>• <strong>A) Yalnız I</strong> Yalnız I eksiktir. ❌<br>• <strong>B) Yalnız II</strong> Yalnız II eksiktir. ❌<br>• <strong>C) Yalnız III</strong> Yalnız III eksiktir. ❌<br>• <strong>D) I ve II</strong> I ve II eksiktir; III de kaybedildi. ❌<br>• <strong>E) I, II ve III</strong> Selanik, Makedonya ve Ege adaları kaybedilmiştir (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Balkan Savaşı: Edirne dışında Rumeli gitti."
   }
 ];

@@ -671,6 +671,22 @@ class EKYSApp {
             badge: '20 Soru • Gökhan Hoca'
           },
           {
+            id: 'inkilap_bolum1_t4_card',
+            name: '🇹🇷 İnkılap Tarihi Test 1.4: Atatürk\'ün Hayatı, Eserleri ve Cepheler',
+            icon: '🇹🇷',
+            desc: 'Tek Adam, Nutuk, Vatandaş İçin Medenî Bilgiler, 16. Kolordu, 19. Tümen, Hatay ve Mustafa Kemal\'in cephe görevleri (15 Soru).',
+            filterKey: 'inkilap_bolum1_t4',
+            badge: '🔥 YENİ • 15 Soru'
+          },
+          {
+            id: 'inkilap_bolum1_t5_card',
+            name: '🇹🇷 İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar',
+            icon: '🇹🇷',
+            desc: 'İttihat ve Terakki, Reval, 31 Mart, Ahrar Fırkası, Trablusgarp, Balkan Savaşları ve antlaşmalar (15 Soru).',
+            filterKey: 'inkilap_bolum1_t5',
+            badge: '🔥 YENİ • 15 Soru'
+          },
+          {
             id: 'inkilap_bolum1_t1_card',
             name: '🇹🇷 İnkılap Tarihi Test 1.1: Mustafa Kemal\'in Hayatı ve Fikir Dünyası',
             icon: '🇹🇷',
@@ -4267,6 +4283,8 @@ class EKYSApp {
       if (filterKey === 'tarih14') return (q.testId && q.testId.startsWith('tarih14_'));
       if (filterKey === 'tarih15') return (q.testId === 'tarih15');
       if (filterKey === 'tarih16') return (q.testId === 'tarih16');
+      if (filterKey === 'inkilap_bolum1_t4') return (q.testId === 'inkilap_bolum1_t4');
+      if (filterKey === 'inkilap_bolum1_t5') return (q.testId === 'inkilap_bolum1_t5');
       if (filterKey === 'inkilap_bolum1_t1') return (q.testId === 'inkilap_bolum1_t1');
       if (filterKey === 'inkilap_bolum1_t2') return (q.testId === 'inkilap_bolum1_t2');
       if (filterKey === 'inkilap_bolum1_t3') return (q.testId === 'inkilap_bolum1_t3');
