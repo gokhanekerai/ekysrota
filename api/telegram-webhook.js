@@ -161,15 +161,22 @@ module.exports = async function handler(req, res) {
           chat_id: msg.chat.id,
           text:
             `👋 Hoş geldiniz <b>${names}</b>!\n\n` +
-            `🏆 Puan tablolu ve ödüllü canlı <b>EKYS 2027</b> yarışmalarımızı burada yapıyoruz. Hangi branştan/ilden hazırlanıyorsunuz?\n` +
-            `🎁 Şifresiz 20 soruluk ücretsiz tanıtım denememiz ve 7/24 AI asistanımız aşağıda 👇`,
+            `<b>Bu grup ne işe yarar? (3 maddede)</b>\n` +
+            `• 📚 <b>Gündüz:</b> Hap bilgi kartları, infografikler ve Pzt/Çar/Cum 6 slaytlık özetler\n` +
+            `• 🏆 <b>Her Akşam 20:30–22:25:</b> 40 soruluk canlı EKYS 2027 denemesi ve sıralama\n` +
+            `• 🎁 <b>Her Pazar:</b> Ücretsiz tek sayfa A4 özet PDF hediyesi\n\n` +
+            `💬 Takıldığınız soruyu veya çalıştığınız konuyu çekinmeden yazabilirsiniz!\n` +
+            `👇 Hemen başlamak için <b>ücretsiz 657 DMK özet PDF</b> ve <b>20 soruluk deneme</b>:`,
           parse_mode: 'HTML',
           disable_web_page_preview: true,
           reply_markup: {
-            inline_keyboard: [[
-              { text: '🎁 20 Soru Ücretsiz Deneme', url: 'https://ekysrota.web.app' },
-              { text: '🤖 7/24 AI Asistan', url: 'https://t.me/ekysrota_yayin_bot' }
-            ]]
+            inline_keyboard: [
+              [{ text: '📘 Ücretsiz 657 DMK Özet PDF', url: 'https://ekysrota.web.app/pdfs/01_657_DMK_Ozet.pdf' }],
+              [
+                { text: '🎁 20 Soru Ücretsiz Deneme', url: 'https://ekysrota.web.app' },
+                { text: '🤖 7/24 AI Asistan', url: 'https://t.me/ekysrota_yayin_bot' }
+              ]
+            ]
           }
         });
       }
