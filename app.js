@@ -5283,11 +5283,16 @@ class EKYSApp {
         if (hasRomanI && hasRomanII) {
           let htmlParts = [];
           let seenPremise = false;
+          const eraRegex = /^(I|II|III|IV)\.\s+(Dünya|Balkan|Meşrutiyet|İnönü|Abdülhamit|Abdülhamid|Mahmut|Mahmud|Selim|Murat|Murad|Mehmet|Mehmed|Viyana)\b/i;
           for (let i = 0; i < lines.length; i++) {
             const line = lines[i].trim();
             if (!line) continue;
             const romanMatch = line.match(/^(?:•\s*)?(I|II|III|IV|V|VI)\.\s+(.*)$/);
-            if (romanMatch) {
+            const isIntroRoman = romanMatch && !seenPremise && (
+              romanMatch[1] !== 'I' ||
+              (eraRegex.test(line) && lines.slice(i + 1).some(nl => /^\s*(?:•\s*)?I\.\s+/.test(nl)))
+            );
+            if (romanMatch && !isIntroRoman) {
               seenPremise = true;
               htmlParts.push(`<div style="margin: 6px 0; padding: 7px 12px; background: rgba(99, 102, 241, 0.08); border-left: 3px solid #818cf8; border-radius: 0 8px 8px 0; line-height: 1.5; font-weight: 500;"><strong style="color: #a5b4fc; margin-right: 6px;">${romanMatch[1]}.</strong>${romanMatch[2]}</div>`);
             } else if (seenPremise) {
