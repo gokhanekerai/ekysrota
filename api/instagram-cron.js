@@ -19,7 +19,7 @@ function buildHapCards() {
     {
       key: 'egitim',
       caption: (n) =>
-        `📚 EKYS 2027 Eğitim Bilimleri & Maarif Modeli Hap Kartı #${n} — Günün 3 Altın Notu!\n\n2027 MEB EKYS müfredatında %45 ağırlığa sahip Türkiye Yüzyılı Maarif Modeli ve Eğitim Yönetimi notları.\n📩 Sınava hazırlanan 1 arkadaşına DM'den gönder + KAYDET!\n🎁 20 soruluk şifresiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #maarifmodeli #egitimbilimleri #mebekys #ekysrota`
+        `📚 EKYS 2027 Eğitim Bilimleri & Maarif Modeli Hap Kartı #${n} — Günün 3 Altın Notu!\n\n2027 MEB EKYS müfredatında %45 ağırlığa sahip Türkiye Yüzyılı Maarif Modeli ve Eğitim Yönetimi notları.\n📩 Sınava hazırlanan 1 arkadaşına DM'den gönder + KAYDET!\n🎁 20 soruluk ücretsiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #maarifmodeli #egitimbilimleri #mebekys #ekysrota`
     },
     {
       key: 'gk',
@@ -44,7 +44,7 @@ const HAP_CARDS = buildHapCards();
 
 const REEL_CAPTIONS = [
   '🎯 2027 MEB EKYS 14 Saniyelik Hızlı Soru!\n\n⏱️ 7 saniyede doğru cevabı bulabildin mi? Sınava hazırlanan 1 meslektaşına DM\'den gönder, bakalım o bilecek mi! 📩\n📚 3.423+ çözümlü EKYS 2027 sorusu, 2019–2026 çıkmış sınavlar ve her akşam 20:30 canlı deneme biyografide: ekysrota.web.app\n\n#ekys2027 #ekys #mebekys #muduryardimciligi #ekysrota',
-  '⚖️ MEB Müdür ve Müdür Yardımcılığı Sınavında Çıkabilecek Altın Soru!\n\n📩 Bu soruyu sınava hazırlanan arkadaşına DM\'den gönder + son tekrar için KAYDET!\n🎁 Şifresiz 20 soruluk ücretsiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #mebekys #egitimyonetimi #mevzuat #ekysrota',
+  '⚖️ MEB Müdür ve Müdür Yardımcılığı Sınavında Çıkabilecek Altın Soru!\n\n📩 Bu soruyu sınava hazırlanan arkadaşına DM\'den gönder + son tekrar için KAYDET!\n🎁 20 soruluk ücretsiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #mebekys #egitimyonetimi #mevzuat #ekysrota',
   '🔥 EKYS 2027 Hazırlıkta Bugünün 14 Saniyelik Video Sorusu!\n\n📩 Cevabı kaç saniyede buldun? Meslektaşına DM\'den at + her gün yeni soru için takip et!\n🌐 3.423+ çözümlü güncel soru bankası biyografide: ekysrota.web.app\n\n#ekys2027 #maarifmodeli #egitimbilimleri #mebekys #ekysrota'
 ];
 
@@ -59,7 +59,7 @@ const INFOGRAPHICS = [
   },
   {
     file: '03_4688_sendikalar_ozet.jpg',
-    caption: '🤝 4688 Sayılı Kamu Görevlileri Sendikaları Kanunu — EKYS 2027 Tek Bakışta Özet!\n\n📩 Meslektaşına DM\'den gönder + KAYDET! 🎁 20 soruluk şifresiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #4688 #mevzuat #mebekys #ekysrota'
+    caption: '🤝 4688 Sayılı Kamu Görevlileri Sendikaları Kanunu — EKYS 2027 Tek Bakışta Özet!\n\n📩 Meslektaşına DM\'den gönder + KAYDET! 🎁 20 soruluk ücretsiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #4688 #mevzuat #mebekys #ekysrota'
   },
   {
     file: '04_anayasa_yargi_ozet.jpg',
@@ -83,7 +83,7 @@ const INFOGRAPHICS = [
   },
   {
     file: '09_insan_kaynaklari_ozet.jpg',
-    caption: '👥 Eğitimde İnsan Kaynakları Yönetimi — İKY, Çatışma, İş Tasarımı & Bütçe Özeti!\n\n📩 Sınav öncesi altın özet kartı arkadaşına DM\'den gönder + KAYDET!\n🎁 20 soruluk şifresiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #egitimbilimleri #iky #mebekys #ekysrota'
+    caption: '👥 Eğitimde İnsan Kaynakları Yönetimi — İKY, Çatışma, İş Tasarımı & Bütçe Özeti!\n\n📩 Sınav öncesi altın özet kartı arkadaşına DM\'den gönder + KAYDET!\n🎁 20 soruluk ücretsiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #egitimbilimleri #iky #mebekys #ekysrota'
   },
   {
     file: '10_anayasa_temel_haklar_ozet.jpg',

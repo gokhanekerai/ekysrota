@@ -187,7 +187,7 @@ async function buildLeaderboardMessage(dateKey = todayTrtKey(), title = 'GÜNÜN
     lines.push(`${badge} <b>${escapeHtml(r.name)}</b> — <b>${r.correct}/${totalAsked}</b> doğru (%${r.pct})`);
   });
   lines.push('\n👏 Katılan tüm hocalarımızı tebrik ederiz! Yeni turlarda görüşmek üzere 🚀');
-  lines.push('🎁 Şifresiz 20 Soruluk Deneme: https://ekysrota.web.app');
+  lines.push('🎁 20 Soruluk Ücretsiz Deneme: https://ekysrota.web.app');
   return lines.join('\n');
 }
 
@@ -308,7 +308,7 @@ async function buildRoundAndOverallMessage(dateKey = todayTrtKey(), prevRoundNum
     lines.push(`🔥 <b>${nextRoundNum}. Tur şimdi başlıyor, başarılar hocalarım!</b> 🚀`);
   } else {
     lines.push('👏 Katılan tüm hocalarımızı tebrik ederiz! Yarın 20:30\'da yeni turlarda görüşmek üzere 🚀');
-    lines.push('🎁 Şifresiz 20 Soruluk Deneme: https://ekysrota.web.app');
+    lines.push('🎁 20 Soruluk Ücretsiz Deneme: https://ekysrota.web.app');
   }
   return lines.join('\n');
 }

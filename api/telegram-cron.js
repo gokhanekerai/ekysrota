@@ -194,8 +194,8 @@ const MOTIVATIONS = {
     '🔥 20:30\'da Akşam Canlı Test Maratonumuz Başlıyor! ({count}/50)\n\nEKYS 2027 günlük çıkmış sorular, hap bilgiler, infografikler ve 7/24 AI asistan kanalı — 50 kişide ücretsiz Tek Sayfalık 5018 Sayılı Kanun Özet PDF hediye! (Sadece {rem} kişi kaldı 🎁)\n\n👇 20:30 • 21:00 • 21:30 • 22:00 canlı turlarından önce 1 meslektaşınıza tek tıkla gönderip gruba katılabilirsiniz:\n🏆 https://t.me/ekysrota_sohbet | 📲 @ekysrota'
   ],
   night: [
-    '🌙 Bugün gerçekten güzel iş çıkardık!\n\nGün boyu çözdüğünüz her soru, okuduğunuz her madde 21 Şubat 2027 hedefinize atılmış sağlam bir adımdı. Şimdi zihni dinlendirme vakti. Yarın yeni turlarda görüşmek üzere herkese iyi geceler değerli hocalarım! ✨😴\n\n🎁 Şifresiz 20 Soruluk Deneme: https://ekysrota.web.app',
-    '✨ Günü Kapatırken:\n\nBugün elinizden gelenin en iyisini yaptınız. Öğrenme uyurken pekişir; telefonları bırakıp güzelce dinlenin. Yarın sabah yeni enerji ve yeni sorularla görüşmek üzere, iyi geceler! 🌙📘\n\n🎁 Şifresiz 20 Soruluk Deneme: https://ekysrota.web.app',
+    '🌙 Bugün gerçekten güzel iş çıkardık!\n\nGün boyu çözdüğünüz her soru, okuduğunuz her madde 21 Şubat 2027 hedefinize atılmış sağlam bir adımdı. Şimdi zihni dinlendirme vakti. Yarın yeni turlarda görüşmek üzere herkese iyi geceler değerli hocalarım! ✨😴\n\n🎁 20 Soruluk Ücretsiz Deneme: https://ekysrota.web.app',
+    '✨ Günü Kapatırken:\n\nBugün elinizden gelenin en iyisini yaptınız. Öğrenme uyurken pekişir; telefonları bırakıp güzelce dinlenin. Yarın sabah yeni enerji ve yeni sorularla görüşmek üzere, iyi geceler! 🌙📘\n\n🎁 20 Soruluk Ücretsiz Deneme: https://ekysrota.web.app',
     '📘 Harika bir akşam maratonunu geride bıraktık!\n\nBugün kaç doğru yaptığınızdan daha önemlisi, masaya oturup istikrarı korumanız. Yarın kaldığımız yerden devam! Huzurlu ve dinlendirici bir gece dilerim. 🌙⭐\n\n🌐 https://ekysrota.web.app',
     '🌿 Günün emeğine sağlık kıymetli hocalarım!\n\nKüçük ama düzenli tekrarlar sınav gününde büyük fark yaratır. Bugünkü yanlışlarınıza yarın kısa bir göz atıp dinlenmeye geçebilirsiniz. İyi geceler! 😴✨\n\n🌐 https://ekysrota.web.app',
     '🎯 Bir günü daha hedefe bir adım daha yaklaşarak tamamladık!\n\nOkul ve hayat koşturmacası içinde kendi kariyerinize ayırdığınız bu zaman çok kıymetli. Yarın yeni sorularla buradayız, iyi geceler! 🌙📚\n\n🌐 https://ekysrota.web.app',
@@ -318,10 +318,10 @@ module.exports = async function handler(req, res) {
             '• <b>İlk 30 Üye:</b> <s>599 TL</s> yerine sadece <b>299 TL</b> <i>(aylık değil, 21 Şubat 2027 sınavına kadar tek seferlik!)</i>\n' +
             '• <b>30. üyeden sonra:</b> Standart <b>599 TL</b> tarifesine geçilecektir.\n\n' +
             '✅ 3.373+ güncel EKYS sorusu + 2019–2026 çıkmış sınavlar + 4 parçalı detaylı çözümler\n' +
-            '🎁 Önce aşağıdan <b>şifresiz 20 soruluk ücretsiz denemeyi</b> çözün, beğenirseniz ilk 30 kontenjanından yerinizi ayırtın 👇',
+            '🎁 Önce aşağıdan <b>20 soruluk ücretsiz denemeyi</b> çözün, beğenirseniz ilk 30 kontenjanından yerinizi ayırtın 👇',
           kb: {
             inline_keyboard: [
-              [{ text: '🎁 Şifresiz 20 Soru Ücretsiz Deneme', url: 'https://ekysrota.web.app' }],
+              [{ text: '🎁 20 Soru Ücretsiz Deneme', url: 'https://ekysrota.web.app' }],
               [{ text: '👑 İlk 30 Kontenjan (299 TL) İçin Yaz', url: 'https://t.me/ekysrotadestek' }],
               [{ text: '🏆 Akşam Canlı Test Grubuna Katıl', url: 'https://t.me/ekysrota_sohbet' }]
             ]
