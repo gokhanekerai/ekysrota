@@ -500,7 +500,41 @@ class EKYSApp {
       },
       'inkilap': {
         title: '🇹🇷 Tarih, Atatürk İlkeleri ve İnkılap Tarihi',
-        desc: 'Genel Tarih Video Tarama Testleri, İnkılap Tarihi ve Çıkmış Tarih Soruları:',
+        desc: 'Çalışmak istediğiniz alt bölümü seçin:',
+        items: [
+          {
+            id: 'genel_tarih_folder',
+            name: '📜 Genel Tarih',
+            icon: '📜',
+            desc: 'İslamiyet Öncesi Türk Tarihi, Türk-İslam, Anadolu Selçuklu ve Osmanlı Kültür & Medeniyeti testleri (24 Test).',
+            filterKey: 'genel_tarih_all',
+            targetSubtopic: 'genel-tarih-subtopics',
+            badge: '24 Test'
+          },
+          {
+            id: 'inkilap_tarihi_folder',
+            name: '🇹🇷 İnkılap Tarihi ve Atatürkçülük',
+            icon: '🇹🇷',
+            desc: 'Mustafa Kemal\'in Hayatı, Fikir Dünyası, II. Meşrutiyet, Trablusgarp ve Balkan Savaşları mini testleri (Test 1.1–1.5).',
+            filterKey: 'inkilap_tarihi_all',
+            targetSubtopic: 'inkilap-subtopics',
+            badge: '🔥 5 Test • 75 Soru'
+          },
+          {
+            id: 'tarih_cikmis_folder',
+            name: '🏆 Çıkmış Tarih & İnkılap Soruları',
+            icon: '🏆',
+            desc: '2019–2026 yılları arasında MEB EKYS sınavlarında çıkmış resmî Genel Tarih ve İnkılap Tarihi soruları (8 Test).',
+            filterKey: 'tarih_cikmis_all',
+            targetSubtopic: 'tarih-cikmis-subtopics',
+            badge: '2019–2026 • 8 Test'
+          }
+        ]
+      },
+      'genel-tarih-subtopics': {
+        parentKey: 'inkilap',
+        title: '📜 Genel Tarih Testleri',
+        desc: 'İslamiyet Öncesi, Türk-İslam ve Osmanlı Kültür & Medeniyeti video tarama ve karma deneme testleri:',
         items: [
           {
             id: 'tarih1_direct',
@@ -671,46 +705,6 @@ class EKYSApp {
             badge: '20 Soru • Gökhan Hoca'
           },
           {
-            id: 'inkilap_bolum1_t4_card',
-            name: '🇹🇷 İnkılap Tarihi Test 1.4: Atatürk\'ün Hayatı, Eserleri ve Cepheler',
-            icon: '🇹🇷',
-            desc: 'Tek Adam, Nutuk, Vatandaş İçin Medenî Bilgiler, 16. Kolordu, 19. Tümen, Hatay ve Mustafa Kemal\'in cephe görevleri (15 Soru).',
-            filterKey: 'inkilap_bolum1_t4',
-            badge: '🔥 YENİ • 15 Soru'
-          },
-          {
-            id: 'inkilap_bolum1_t5_card',
-            name: '🇹🇷 İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar',
-            icon: '🇹🇷',
-            desc: 'İttihat ve Terakki, Reval, 31 Mart, Ahrar Fırkası, Trablusgarp, Balkan Savaşları ve antlaşmalar (15 Soru).',
-            filterKey: 'inkilap_bolum1_t5',
-            badge: '🔥 YENİ • 15 Soru'
-          },
-          {
-            id: 'inkilap_bolum1_t1_card',
-            name: '🇹🇷 İnkılap Tarihi Test 1.1: Mustafa Kemal\'in Hayatı ve Fikir Dünyası',
-            icon: '🇹🇷',
-            desc: 'Selanik\'ten Harp Akademisi\'ne eğitim süreci, etkilendiği düşünürler, Vatan ve Hürriyet, 31 Mart ve fikir akımları (15 Soru • Özgün 2027).',
-            filterKey: 'inkilap_bolum1_t1',
-            badge: '🔥 YENİ • 15 Soru • Özgün'
-          },
-          {
-            id: 'inkilap_bolum1_t2_card',
-            name: '🇹🇷 İnkılap Tarihi Test 1.2: Trablusgarp ve I. Balkan Savaşı',
-            icon: '🇹🇷',
-            desc: 'Derne-Tobruk, Uşi Antlaşması, I. Balkan Savaşı nedenleri, Bâb-ı Âli Baskını ve Londra Antlaşması (15 Soru • Özgün 2027).',
-            filterKey: 'inkilap_bolum1_t2',
-            badge: '🔥 YENİ • 15 Soru • Özgün'
-          },
-          {
-            id: 'inkilap_bolum1_t3_card',
-            name: '🇹🇷 İnkılap Tarihi Test 1.3: II. Balkan Savaşı ve Antlaşmalar',
-            icon: '🇹🇷',
-            desc: 'Edirne\'nin kurtuluşu, Bükreş, Atina, İstanbul (1913/1914) antlaşmaları, Sofya Ataşemiliterliği ve bloklaşma (15 Soru • Özgün 2027).',
-            filterKey: 'inkilap_bolum1_t3',
-            badge: '🔥 YENİ • 15 Soru • Özgün'
-          },
-          {
             id: 'tarih15_direct',
             name: '🚩 Genel Tarih Test 15 (Gökhan Hoca: Genel Tarih 2. Deneme)',
             icon: '🚩',
@@ -733,8 +727,63 @@ class EKYSApp {
             desc: 'İslamiyet Öncesi, Türk-İslam, Selçuklu ve Osmanlı Siyasi & Kültür Tarihi Karma Deneme (20 Soru • 2027 Özel).',
             filterKey: 'tarih17',
             badge: '🔥 YENİ • 20 Soru • 3. Deneme'
+          }
+        ]
+      },
+      'inkilap-subtopics': {
+        parentKey: 'inkilap',
+        title: '🇹🇷 İnkılap Tarihi ve Atatürkçülük',
+        desc: 'Atatürk İlkeleri ve İnkılap Tarihi mini konu testleri (Test 1.1–1.5):',
+        items: [
+          {
+            id: 'inkilap_bolum1_t1_card',
+            name: '🇹🇷 İnkılap Tarihi Test 1.1: Mustafa Kemal\'in Hayatı ve Fikir Dünyası',
+            icon: '🇹🇷',
+            desc: 'Selanik\'ten Harp Akademisi\'ne eğitim süreci, etkilendiği düşünürler, Vatan ve Hürriyet, 31 Mart ve fikir akımları (15 Soru • Özgün 2027).',
+            filterKey: 'inkilap_bolum1_t1',
+            badge: '15 Soru • Özgün'
           },
-          {            id: 'ekys_2026_tarih_card',
+          {
+            id: 'inkilap_bolum1_t2_card',
+            name: '🇹🇷 İnkılap Tarihi Test 1.2: Trablusgarp ve I. Balkan Savaşı',
+            icon: '🇹🇷',
+            desc: 'Derne-Tobruk, Uşi Antlaşması, I. Balkan Savaşı nedenleri, Bâb-ı Âli Baskını ve Londra Antlaşması (15 Soru • Özgün 2027).',
+            filterKey: 'inkilap_bolum1_t2',
+            badge: '15 Soru • Özgün'
+          },
+          {
+            id: 'inkilap_bolum1_t3_card',
+            name: '🇹🇷 İnkılap Tarihi Test 1.3: II. Balkan Savaşı ve Antlaşmalar',
+            icon: '🇹🇷',
+            desc: 'Edirne\'nin kurtuluşu, Bükreş, Atina, İstanbul (1913/1914) antlaşmaları, Sofya Ataşemiliterliği ve bloklaşma (15 Soru • Özgün 2027).',
+            filterKey: 'inkilap_bolum1_t3',
+            badge: '15 Soru • Özgün'
+          },
+          {
+            id: 'inkilap_bolum1_t4_card',
+            name: '🇹🇷 İnkılap Tarihi Test 1.4: Atatürk\'ün Hayatı, Eserleri ve Cepheler',
+            icon: '🇹🇷',
+            desc: 'Tek Adam, Nutuk, Vatandaş İçin Medenî Bilgiler, 16. Kolordu, 19. Tümen, Hatay ve Mustafa Kemal\'in cephe görevleri (15 Soru).',
+            filterKey: 'inkilap_bolum1_t4',
+            badge: '🔥 YENİ • 15 Soru'
+          },
+          {
+            id: 'inkilap_bolum1_t5_card',
+            name: '🇹🇷 İnkılap Tarihi Test 1.5: II. Meşrutiyet, Trablusgarp ve Balkanlar',
+            icon: '🇹🇷',
+            desc: 'İttihat ve Terakki, Reval, 31 Mart, Ahrar Fırkası, Trablusgarp, Balkan Savaşları ve antlaşmalar (15 Soru).',
+            filterKey: 'inkilap_bolum1_t5',
+            badge: '🔥 YENİ • 15 Soru'
+          }
+        ]
+      },
+      'tarih-cikmis-subtopics': {
+        parentKey: 'inkilap',
+        title: '🏆 Çıkmış Tarih & İnkılap Soruları (2019–2026)',
+        desc: 'MEB EKYS sınavlarında çıkmış resmî Genel Tarih ve İnkılap Tarihi soruları:',
+        items: [
+          {
+            id: 'ekys_2026_tarih_card',
             name: '📜 2026 EKYS Çıkmış Tarih & İnkılap Tarihi',
             icon: '📜',
             desc: '2026 Mart MEB EKYS sınavında çıkmış resmî Genel Tarih ve İnkılap Tarihi soruları (17 Soru).',
