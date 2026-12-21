@@ -4743,10 +4743,10 @@ class EKYSApp {
               </div>
             </div>
             <div style="display: flex; gap: 8px; margin-top: auto;">
-              <button class="btn btn-primary btn-sm" style="flex: 1;" onclick="app.startSubTopicQuiz('${item.filterKey}', '${item.name}', 'practice')">
+              <button class="btn btn-primary btn-sm" style="flex: 1;" data-key="${String(item.filterKey || '').replace(/"/g, '&quot;')}" data-title="${String(item.name || '').replace(/"/g, '&quot;')}" onclick="app.startSubTopicQuiz(this.dataset.key, this.dataset.title, 'practice')">
                 🎯 Pratik Çöz
               </button>
-              <button class="btn btn-secondary btn-sm" style="flex: 1;" onclick="app.startSubTopicQuiz('${item.filterKey}', '${item.name}', 'exam')">
+              <button class="btn btn-secondary btn-sm" style="flex: 1;" data-key="${String(item.filterKey || '').replace(/"/g, '&quot;')}" data-title="${String(item.name || '').replace(/"/g, '&quot;')}" onclick="app.startSubTopicQuiz(this.dataset.key, this.dataset.title, 'exam')">
                 ⏱️ Sınav Modu
               </button>
             </div>
