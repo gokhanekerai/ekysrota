@@ -127080,7 +127080,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       },
       {
         "key": "D",
-        "text": "Ali Fuat Paşa"
+        "text": "Ali Fethi Okyar"
       },
       {
         "key": "E",
@@ -127088,7 +127088,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
       }
     ],
     "correctAnswer": "C",
-    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Mustafa Kemal Paşa, Enver, Ali Fethi, Nuri gibi subaylar gizlice gitti; İsmet Paşa gitmedi)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>1911-1912 Trablusgarp Savaşı<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Osmanlı donanması Akdeniz'de İtalya karşısında yetersizdi; Trablusgarp'a deniz yolu kapalıydı. Bu nedenle subaylar sivil kimlikle Mısır üzerinden bölgeye geçerek yerel direnişi örgütledi.<br><br>• <strong>A) Enver Paşa</strong> Enver Bey Trablusgarp'a gizlice giderek direnişi örgütleyen subaylardandır. ❌<br>• <strong>B) Mustafa Kemal Paşa</strong> Mustafa Kemal Tobruk ve Derne'de savaştı. ❌<br>• <strong>C) İsmet Paşa</strong> İsmet Bey bu subaylar arasında yer almaz; o dönemde Yemen/Balkan cephesi görevlerindeydi. (Doğru Cevap ✔️)<br>• <strong>D) Ali Fuat Paşa</strong> Ali Fuat (Cebesoy) bu bölgedeki gönüllü subaylar arasında anılır. ❌<br>• <strong>E) Nuri Paşa</strong> Nuri (Conker) Bey, Enver'in kardeşi olup bölgeye giden subaylardandır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Trablusgarp'a gidenler: Enver, Mustafa Kemal, Fethi, Nuri, Eşref Kuşçubaşı. İsmet yok."
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (İsmet Paşa Trablusgarp'a gitmedi; Enver, Mustafa Kemal, Ali Fethi ve Nuri Paşa gizlice bölgeye geçti)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>1911–1912 Trablusgarp Savaşı<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Osmanlı donanması Akdeniz'de İtalya karşısında yetersizdi ve Mısır İngiliz işgalinde olduğu için karadan ordu gönderilemiyordu. Bu nedenle vatansever Osmanlı subayları sivil/gazeteci kimliğiyle Mısır üzerinden gizlice Trablusgarp'a geçerek yerel halkı örgütledi.<br><br>• <strong>A) Enver Paşa</strong> Bingazi cephesinde direnişi örgütleyen subaylardandır. ❌<br>• <strong>B) Mustafa Kemal Paşa</strong> \"Gazeteci Şerif\" takma adıyla gidip Derne ve Tobruk'ta mücadele etti. ❌<br>• <strong>C) İsmet Paşa</strong> Trablusgarp'a gitmedi; o dönemde Yemen görevindeydi. (Doğru Cevap ✔️)<br>• <strong>D) Ali Fethi Okyar</strong> Trablusgarp'a gizlice giden gönüllü kurmay subaylardandır (Ali Fuat Cebesoy ile karıştırılmamalıdır). ❌<br>• <strong>E) Nuri Paşa</strong> Enver Paşa'nın kardeşi Nuri (Killigil) Paşa da Trablusgarp direnişinde görev almıştır (ayrıca Nuri Conker de bölgede görev yapmıştır). ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Trablusgarp'a gidenler: Enver Bey, Mustafa Kemal (Şerif), Ali Fethi Okyar, Nuri Paşa / Nuri Conker, Kuşçubaşı Eşref. İsmet İnönü ve Ali Fuat Cebesoy gitmedi!"
   },
   {
     "id": "inkilap_b1_t5_q2",
