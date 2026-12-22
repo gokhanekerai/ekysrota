@@ -127597,7 +127597,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_1_q1",
     "testId": "egitim_po_kamp_1",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "testTitle": "Soru Kampı 1: Program Okuryazarlığı — Eğitim Türleri ve Felsefeler",
     "topicId": "egitim_po_kamp_1",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -127633,7 +127633,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_1_q2",
     "testId": "egitim_po_kamp_1",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "testTitle": "Soru Kampı 1: Program Okuryazarlığı — Eğitim Türleri ve Felsefeler",
     "topicId": "egitim_po_kamp_1",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -127669,7 +127669,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_1_q3",
     "testId": "egitim_po_kamp_1",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "testTitle": "Soru Kampı 1: Program Okuryazarlığı — Eğitim Türleri ve Felsefeler",
     "topicId": "egitim_po_kamp_1",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -127705,7 +127705,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_1_q4",
     "testId": "egitim_po_kamp_1",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "testTitle": "Soru Kampı 1: Program Okuryazarlığı — Eğitim Türleri ve Felsefeler",
     "topicId": "egitim_po_kamp_1",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -127741,7 +127741,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_1_q5",
     "testId": "egitim_po_kamp_1",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "testTitle": "Soru Kampı 1: Program Okuryazarlığı — Eğitim Türleri ve Felsefeler",
     "topicId": "egitim_po_kamp_1",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -127777,7 +127777,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_1_q6",
     "testId": "egitim_po_kamp_1",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "testTitle": "Soru Kampı 1: Program Okuryazarlığı — Eğitim Türleri ve Felsefeler",
     "topicId": "egitim_po_kamp_1",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -127813,7 +127813,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_1_q7",
     "testId": "egitim_po_kamp_1",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "testTitle": "Soru Kampı 1: Program Okuryazarlığı — Eğitim Türleri ve Felsefeler",
     "topicId": "egitim_po_kamp_1",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -127849,7 +127849,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_1_q8",
     "testId": "egitim_po_kamp_1",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "testTitle": "Soru Kampı 1: Program Okuryazarlığı — Eğitim Türleri ve Felsefeler",
     "topicId": "egitim_po_kamp_1",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -127885,7 +127885,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_1_q9",
     "testId": "egitim_po_kamp_1",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "testTitle": "Soru Kampı 1: Program Okuryazarlığı — Eğitim Türleri ve Felsefeler",
     "topicId": "egitim_po_kamp_1",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -127921,7 +127921,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_1_q10",
     "testId": "egitim_po_kamp_1",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "testTitle": "Soru Kampı 1: Program Okuryazarlığı — Eğitim Türleri ve Felsefeler",
     "topicId": "egitim_po_kamp_1",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -127957,7 +127957,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_1_q11",
     "testId": "egitim_po_kamp_1",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "testTitle": "Soru Kampı 1: Program Okuryazarlığı — Eğitim Türleri ve Felsefeler",
     "topicId": "egitim_po_kamp_1",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -127993,7 +127993,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_1_q12",
     "testId": "egitim_po_kamp_1",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "testTitle": "Soru Kampı 1: Program Okuryazarlığı — Eğitim Türleri ve Felsefeler",
     "topicId": "egitim_po_kamp_1",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -128029,7 +128029,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_1_q13",
     "testId": "egitim_po_kamp_1",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "testTitle": "Soru Kampı 1: Program Okuryazarlığı — Eğitim Türleri ve Felsefeler",
     "topicId": "egitim_po_kamp_1",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -128065,7 +128065,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_2_q1",
     "testId": "egitim_po_kamp_2",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "testTitle": "Soru Kampı 2: Program Okuryazarlığı — İhtiyaç Belirleme ve Yaklaşımlar",
     "topicId": "egitim_po_kamp_2",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -128101,7 +128101,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_2_q2",
     "testId": "egitim_po_kamp_2",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "testTitle": "Soru Kampı 2: Program Okuryazarlığı — İhtiyaç Belirleme ve Yaklaşımlar",
     "topicId": "egitim_po_kamp_2",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -128137,7 +128137,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_2_q3",
     "testId": "egitim_po_kamp_2",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "testTitle": "Soru Kampı 2: Program Okuryazarlığı — İhtiyaç Belirleme ve Yaklaşımlar",
     "topicId": "egitim_po_kamp_2",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -128173,7 +128173,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_2_q4",
     "testId": "egitim_po_kamp_2",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "testTitle": "Soru Kampı 2: Program Okuryazarlığı — İhtiyaç Belirleme ve Yaklaşımlar",
     "topicId": "egitim_po_kamp_2",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -128209,7 +128209,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_2_q5",
     "testId": "egitim_po_kamp_2",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "testTitle": "Soru Kampı 2: Program Okuryazarlığı — İhtiyaç Belirleme ve Yaklaşımlar",
     "topicId": "egitim_po_kamp_2",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -128245,7 +128245,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_2_q6",
     "testId": "egitim_po_kamp_2",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "testTitle": "Soru Kampı 2: Program Okuryazarlığı — İhtiyaç Belirleme ve Yaklaşımlar",
     "topicId": "egitim_po_kamp_2",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -128281,7 +128281,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_2_q7",
     "testId": "egitim_po_kamp_2",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "testTitle": "Soru Kampı 2: Program Okuryazarlığı — İhtiyaç Belirleme ve Yaklaşımlar",
     "topicId": "egitim_po_kamp_2",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -128317,7 +128317,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_2_q8",
     "testId": "egitim_po_kamp_2",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "testTitle": "Soru Kampı 2: Program Okuryazarlığı — İhtiyaç Belirleme ve Yaklaşımlar",
     "topicId": "egitim_po_kamp_2",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -128353,7 +128353,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_2_q9",
     "testId": "egitim_po_kamp_2",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "testTitle": "Soru Kampı 2: Program Okuryazarlığı — İhtiyaç Belirleme ve Yaklaşımlar",
     "topicId": "egitim_po_kamp_2",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -128389,7 +128389,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_2_q10",
     "testId": "egitim_po_kamp_2",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "testTitle": "Soru Kampı 2: Program Okuryazarlığı — İhtiyaç Belirleme ve Yaklaşımlar",
     "topicId": "egitim_po_kamp_2",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -128425,7 +128425,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_2_q11",
     "testId": "egitim_po_kamp_2",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "testTitle": "Soru Kampı 2: Program Okuryazarlığı — İhtiyaç Belirleme ve Yaklaşımlar",
     "topicId": "egitim_po_kamp_2",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -128461,7 +128461,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_po_kamp_2_q12",
     "testId": "egitim_po_kamp_2",
-    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "testTitle": "Soru Kampı 2: Program Okuryazarlığı — İhtiyaç Belirleme ve Yaklaşımlar",
     "topicId": "egitim_po_kamp_2",
     "topicName": "Program Okuryazarlığı",
     "category": "Eğitim Bilimleri",
@@ -128497,7 +128497,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_1_q1",
     "testId": "egitim_oyt_kamp_1",
-    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "testTitle": "Soru Kampı 3: ÖYT — Öğretim İlkeleri, Stratejiler ve Modeller",
     "topicId": "egitim_oyt_kamp_1",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -128533,7 +128533,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_1_q2",
     "testId": "egitim_oyt_kamp_1",
-    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "testTitle": "Soru Kampı 3: ÖYT — Öğretim İlkeleri, Stratejiler ve Modeller",
     "topicId": "egitim_oyt_kamp_1",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -128569,7 +128569,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_1_q3",
     "testId": "egitim_oyt_kamp_1",
-    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "testTitle": "Soru Kampı 3: ÖYT — Öğretim İlkeleri, Stratejiler ve Modeller",
     "topicId": "egitim_oyt_kamp_1",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -128605,7 +128605,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_1_q4",
     "testId": "egitim_oyt_kamp_1",
-    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "testTitle": "Soru Kampı 3: ÖYT — Öğretim İlkeleri, Stratejiler ve Modeller",
     "topicId": "egitim_oyt_kamp_1",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -128641,7 +128641,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_1_q5",
     "testId": "egitim_oyt_kamp_1",
-    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "testTitle": "Soru Kampı 3: ÖYT — Öğretim İlkeleri, Stratejiler ve Modeller",
     "topicId": "egitim_oyt_kamp_1",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -128677,7 +128677,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_1_q6",
     "testId": "egitim_oyt_kamp_1",
-    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "testTitle": "Soru Kampı 3: ÖYT — Öğretim İlkeleri, Stratejiler ve Modeller",
     "topicId": "egitim_oyt_kamp_1",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -128713,7 +128713,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_1_q7",
     "testId": "egitim_oyt_kamp_1",
-    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "testTitle": "Soru Kampı 3: ÖYT — Öğretim İlkeleri, Stratejiler ve Modeller",
     "topicId": "egitim_oyt_kamp_1",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -128749,7 +128749,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_1_q8",
     "testId": "egitim_oyt_kamp_1",
-    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "testTitle": "Soru Kampı 3: ÖYT — Öğretim İlkeleri, Stratejiler ve Modeller",
     "topicId": "egitim_oyt_kamp_1",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -128785,7 +128785,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_1_q9",
     "testId": "egitim_oyt_kamp_1",
-    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "testTitle": "Soru Kampı 3: ÖYT — Öğretim İlkeleri, Stratejiler ve Modeller",
     "topicId": "egitim_oyt_kamp_1",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -128821,7 +128821,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_1_q10",
     "testId": "egitim_oyt_kamp_1",
-    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "testTitle": "Soru Kampı 3: ÖYT — Öğretim İlkeleri, Stratejiler ve Modeller",
     "topicId": "egitim_oyt_kamp_1",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -128857,7 +128857,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_1_q11",
     "testId": "egitim_oyt_kamp_1",
-    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "testTitle": "Soru Kampı 3: ÖYT — Öğretim İlkeleri, Stratejiler ve Modeller",
     "topicId": "egitim_oyt_kamp_1",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -128893,7 +128893,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_1_q12",
     "testId": "egitim_oyt_kamp_1",
-    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "testTitle": "Soru Kampı 3: ÖYT — Öğretim İlkeleri, Stratejiler ve Modeller",
     "topicId": "egitim_oyt_kamp_1",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -128929,7 +128929,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_1_q13",
     "testId": "egitim_oyt_kamp_1",
-    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "testTitle": "Soru Kampı 3: ÖYT — Öğretim İlkeleri, Stratejiler ve Modeller",
     "topicId": "egitim_oyt_kamp_1",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -128965,7 +128965,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_2_q1",
     "testId": "egitim_oyt_kamp_2",
-    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "testTitle": "Soru Kampı 4: ÖYT — Öğretim Yöntem ve Teknikleri",
     "topicId": "egitim_oyt_kamp_2",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -129001,7 +129001,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_2_q2",
     "testId": "egitim_oyt_kamp_2",
-    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "testTitle": "Soru Kampı 4: ÖYT — Öğretim Yöntem ve Teknikleri",
     "topicId": "egitim_oyt_kamp_2",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -129037,7 +129037,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_2_q3",
     "testId": "egitim_oyt_kamp_2",
-    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "testTitle": "Soru Kampı 4: ÖYT — Öğretim Yöntem ve Teknikleri",
     "topicId": "egitim_oyt_kamp_2",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -129073,7 +129073,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_2_q4",
     "testId": "egitim_oyt_kamp_2",
-    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "testTitle": "Soru Kampı 4: ÖYT — Öğretim Yöntem ve Teknikleri",
     "topicId": "egitim_oyt_kamp_2",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -129109,7 +129109,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_2_q5",
     "testId": "egitim_oyt_kamp_2",
-    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "testTitle": "Soru Kampı 4: ÖYT — Öğretim Yöntem ve Teknikleri",
     "topicId": "egitim_oyt_kamp_2",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -129145,7 +129145,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_2_q6",
     "testId": "egitim_oyt_kamp_2",
-    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "testTitle": "Soru Kampı 4: ÖYT — Öğretim Yöntem ve Teknikleri",
     "topicId": "egitim_oyt_kamp_2",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -129181,7 +129181,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_2_q7",
     "testId": "egitim_oyt_kamp_2",
-    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "testTitle": "Soru Kampı 4: ÖYT — Öğretim Yöntem ve Teknikleri",
     "topicId": "egitim_oyt_kamp_2",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -129217,7 +129217,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_2_q8",
     "testId": "egitim_oyt_kamp_2",
-    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "testTitle": "Soru Kampı 4: ÖYT — Öğretim Yöntem ve Teknikleri",
     "topicId": "egitim_oyt_kamp_2",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -129253,7 +129253,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_2_q9",
     "testId": "egitim_oyt_kamp_2",
-    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "testTitle": "Soru Kampı 4: ÖYT — Öğretim Yöntem ve Teknikleri",
     "topicId": "egitim_oyt_kamp_2",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -129289,7 +129289,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_2_q10",
     "testId": "egitim_oyt_kamp_2",
-    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "testTitle": "Soru Kampı 4: ÖYT — Öğretim Yöntem ve Teknikleri",
     "topicId": "egitim_oyt_kamp_2",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -129325,7 +129325,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_2_q11",
     "testId": "egitim_oyt_kamp_2",
-    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "testTitle": "Soru Kampı 4: ÖYT — Öğretim Yöntem ve Teknikleri",
     "topicId": "egitim_oyt_kamp_2",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",
@@ -129361,7 +129361,7 @@ window.EKYS_EXTRACTED_QUESTIONS = [
   {
     "id": "egitim_oyt_kamp_2_q12",
     "testId": "egitim_oyt_kamp_2",
-    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "testTitle": "Soru Kampı 4: ÖYT — Öğretim Yöntem ve Teknikleri",
     "topicId": "egitim_oyt_kamp_2",
     "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
     "category": "Eğitim Bilimleri",

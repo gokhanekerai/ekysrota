@@ -1929,10 +1929,58 @@ class EKYSApp {
           }
         ]
       },
+      'egitim-soru-kampi': {
+        parentKey: 'egitim',
+        title: '🔥 Soru Kampı',
+        desc: 'Eğitim Bilimleri Soru Kampı mini testleri (Program Okuryazarlığı & ÖYT):',
+        items: [
+          {
+            id: 'egitim_po_kamp_1_sk',
+            name: '🔥 Soru Kampı 1: Program Okuryazarlığı — Eğitim Türleri ve Felsefeler',
+            icon: '🔥',
+            desc: 'Formal/İnformal Eğitim, Posner Program Türleri, Eğitim Felsefeleri (Daimicilik, Esasicilik, İlerlemecilik, Yeniden Kurmacılık) ve Delphi (13 Soru).',
+            filterKey: 'egitim_po_kamp_1',
+            badge: '13 Soru • Soru Kampı'
+          },
+          {
+            id: 'egitim_po_kamp_2_sk',
+            name: '🔥 Soru Kampı 2: Program Okuryazarlığı — İhtiyaç Belirleme ve Yaklaşımlar',
+            icon: '🔥',
+            desc: 'İhtiyaç Belirleme Yaklaşımları ve Teknikleri (Progel-DACUM, Delphi), Programın Ögeleri, Piramitsel/Çekirdek Tasarım ve Planlama (12 Soru).',
+            filterKey: 'egitim_po_kamp_2',
+            badge: '12 Soru • Soru Kampı'
+          },
+          {
+            id: 'egitim_oyt_kamp_1_sk',
+            name: '🔥 Soru Kampı 3: ÖYT — Öğretim İlkeleri, Stratejiler ve Modeller',
+            icon: '🔥',
+            desc: 'Öğretim İlkeleri, Bilimsel Süreç Şeması, Sunuş/Buluş/Araştırma Stratejileri, Çoklu Zekâ, Yapılandırmacılık ve Gagné Modeli (13 Soru).',
+            filterKey: 'egitim_oyt_kamp_1',
+            badge: '13 Soru • Soru Kampı'
+          },
+          {
+            id: 'egitim_oyt_kamp_2_sk',
+            name: '🔥 Soru Kampı 4: ÖYT — Öğretim Yöntem ve Teknikleri',
+            icon: '🔥',
+            desc: 'Mikro Öğretim, Altı Şapkalı Düşünme, Metafor, Kollegyum, İstasyon, Konuşma Halkası, Görüş Geliştirme ve Gösterip Yaptırma (12 Soru).',
+            filterKey: 'egitim_oyt_kamp_2',
+            badge: '12 Soru • Soru Kampı'
+          }
+        ]
+      },
       'egitim_bilimleri': {
         title: '📚 Eğitim Bilimleri & Pedagoji (Soru 33-40)',
         desc: 'Program Geliştirme, Öğretim İlke ve Yöntemleri, Ölçme ve Rehberlik testleri:',
         items: [
+          {
+            id: 'egitim_soru_kampi_card_eb',
+            name: '🔥 Soru Kampı',
+            icon: '🔥',
+            desc: 'Program Okuryazarlığı ve Öğretim Yöntem-Teknikleri (ÖYT) Soru Kampı testleri (4 Test • 50 Soru).',
+            filterKey: 'egitim_po_kamp_1',
+            targetSubtopic: 'egitim-soru-kampi',
+            badge: '🔥 4 Test • 50 Soru'
+          },
           {
             id: 'egitim_olcme_test_1_eb',
             name: '📊 Ölçme ve Değerlendirme Testi 1 (GÜNCELLENDİ)',
@@ -2054,22 +2102,6 @@ class EKYSApp {
             badge: '19 Soru • Konu Testi'
           },
           {
-            id: 'egitim_po_kamp_1_eb',
-            name: '📘 Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri ve Felsefeler',
-            icon: '📘',
-            desc: 'Formal/İnformal Eğitim, Posner Program Türleri, Eğitim Felsefeleri (Daimicilik, Esasicilik, İlerlemecilik, Yeniden Kurmacılık) ve Delphi (13 Soru).',
-            filterKey: 'egitim_po_kamp_1',
-            badge: '🔥 YENİ • 13 Soru'
-          },
-          {
-            id: 'egitim_po_kamp_2_eb',
-            name: '📘 Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme ve Yaklaşımlar',
-            icon: '📘',
-            desc: 'İhtiyaç Belirleme Yaklaşımları ve Teknikleri (Progel-DACUM, Delphi), Programın Ögeleri, Piramitsel/Çekirdek Tasarım ve Planlama (12 Soru).',
-            filterKey: 'egitim_po_kamp_2',
-            badge: '🔥 YENİ • 12 Soru'
-          },
-          {
             id: 'egitim_oyt_ders_3_eb',
             name: '🎓 Öğretim Teknikleri 3. Ders Soruları',
             icon: '🎓',
@@ -2108,22 +2140,6 @@ class EKYSApp {
             desc: 'Maarif Modeli Öğrenci Profili, Erdem-Değer-Eylem Çerçevesi, Bütünlük Alanları, Eğilimler, Üst Düşünme Becerileri (KAP) ile ÖYT Kapsamlı Karma Tekrarı (24 Soru • Karma Test 06).',
             filterKey: 'egitim_oyt_test_6',
             badge: '🌟 24 Soru • Karma Test'
-          },
-          {
-            id: 'egitim_oyt_kamp_1_eb',
-            name: '🎯 ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller',
-            icon: '🎯',
-            desc: 'Öğretim İlkeleri, Bilimsel Süreç Şeması, Sunuş/Buluş/Araştırma Stratejileri, Çoklu Zekâ, Yapılandırmacılık ve Gagné Modeli (13 Soru).',
-            filterKey: 'egitim_oyt_kamp_1',
-            badge: '🔥 YENİ • 13 Soru'
-          },
-          {
-            id: 'egitim_oyt_kamp_2_eb',
-            name: '🎯 ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri',
-            icon: '🎯',
-            desc: 'Mikro Öğretim, Altı Şapkalı Düşünme, Metafor, Kollegyum, İstasyon, Konuşma Halkası, Görüş Geliştirme ve Gösterip Yaptırma (12 Soru).',
-            filterKey: 'egitim_oyt_kamp_2',
-            badge: '🔥 YENİ • 12 Soru'
           },
           {
             id: 'egitim_olcme_ders_5_eb',
@@ -3628,6 +3644,15 @@ class EKYSApp {
         desc: 'ÖYT ve Program Okuryazarlığı Sunu Testleri, Video Tarama Testleri, Eğitim Yönetimi ve Çıkmış Sorular:',
         items: [
           {
+            id: 'egitim_soru_kampi_card_main',
+            name: '🔥 Soru Kampı',
+            icon: '🔥',
+            desc: 'Program Okuryazarlığı ve Öğretim Yöntem-Teknikleri (ÖYT) Soru Kampı testleri (4 Test • 50 Soru).',
+            filterKey: 'egitim_po_kamp_1',
+            targetSubtopic: 'egitim-soru-kampi',
+            badge: '🔥 4 Test • 50 Soru'
+          },
+          {
             id: 'egitim_iky_t1_main',
             name: '👥 Eğitimde İnsan Kaynakları Yönetimi Test 1 (11 Soru)',
             icon: '👥',
@@ -3724,22 +3749,6 @@ class EKYSApp {
             badge: '19 Soru • Konu Testi'
           },
           {
-            id: 'egitim_po_kamp_1',
-            name: '📘 Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri ve Felsefeler',
-            icon: '📘',
-            desc: 'Formal/İnformal Eğitim, Posner Program Türleri, Eğitim Felsefeleri (Daimicilik, Esasicilik, İlerlemecilik, Yeniden Kurmacılık) ve Delphi (13 Soru).',
-            filterKey: 'egitim_po_kamp_1',
-            badge: '🔥 YENİ • 13 Soru'
-          },
-          {
-            id: 'egitim_po_kamp_2',
-            name: '📘 Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme ve Yaklaşımlar',
-            icon: '📘',
-            desc: 'İhtiyaç Belirleme Yaklaşımları ve Teknikleri (Progel-DACUM, Delphi), Programın Ögeleri, Piramitsel/Çekirdek Tasarım ve Planlama (12 Soru).',
-            filterKey: 'egitim_po_kamp_2',
-            badge: '🔥 YENİ • 12 Soru'
-          },
-          {
             id: 'egitim_oyt_ders_3',
             name: '🎓 Öğretim Teknikleri 3. Ders Soruları',
             icon: '🎓',
@@ -3778,22 +3787,6 @@ class EKYSApp {
             desc: 'Maarif Modeli Öğrenci Profili, Erdem-Değer-Eylem Çerçevesi, Bütünlük Alanları, Eğilimler, Üst Düşünme Becerileri (KAP) ile ÖYT Kapsamlı Karma Tekrarı (24 Soru • Karma Test 06).',
             filterKey: 'egitim_oyt_test_6',
             badge: '🌟 24 Soru • Karma Test'
-          },
-          {
-            id: 'egitim_oyt_kamp_1',
-            name: '🎯 ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller',
-            icon: '🎯',
-            desc: 'Öğretim İlkeleri, Bilimsel Süreç Şeması, Sunuş/Buluş/Araştırma Stratejileri, Çoklu Zekâ, Yapılandırmacılık ve Gagné Modeli (13 Soru).',
-            filterKey: 'egitim_oyt_kamp_1',
-            badge: '🔥 YENİ • 13 Soru'
-          },
-          {
-            id: 'egitim_oyt_kamp_2',
-            name: '🎯 ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri',
-            icon: '🎯',
-            desc: 'Mikro Öğretim, Altı Şapkalı Düşünme, Metafor, Kollegyum, İstasyon, Konuşma Halkası, Görüş Geliştirme ve Gösterip Yaptırma (12 Soru).',
-            filterKey: 'egitim_oyt_kamp_2',
-            badge: '🔥 YENİ • 12 Soru'
           },
           {
             id: 'egitim_olcme_ders_5',
