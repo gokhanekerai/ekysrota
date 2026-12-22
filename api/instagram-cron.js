@@ -215,6 +215,18 @@ async function notifyOwnerTelegram(text) {
   }
 }
 
+function vercelWaitUntil(promise) {
+  try {
+    const store = globalThis[Symbol.for('@vercel/request-context')];
+    const ctx = store && typeof store.get === 'function' ? store.get() : null;
+    if (ctx && typeof ctx.waitUntil === 'function') {
+      ctx.waitUntil(promise);
+      return true;
+    }
+  } catch (_) {}
+  return false;
+}
+
 module.exports = async function handler(req, res) {
   const cronKey = process.env.CRON_SECRET || 'ekysrota_2027_cron';
   const providedKey = (req.query && req.query.key) || (req.headers && req.headers['x-cron-key']);
@@ -251,17 +263,35 @@ module.exports = async function handler(req, res) {
         video_url: videoUrl,
         access_token: igToken
       });
-      const statusCode = await waitForContainer(created.id, igToken, 22);
-      if (statusCode !== 'FINISHED') {
-        await notifyOwnerTelegram(`⚠️ EKYSrota IG (${type}) zaman aşımı / pending\nDosya: ${currentFile}\nDurum: ${statusCode}`);
-        return res.status(202).json({ ok: false, pending: true, type, file: currentFile, creationId: created.id, statusCode });
+      const finishStory = async () => {
+        try {
+          const statusCode = await waitForContainer(created.id, igToken, 24);
+          if (statusCode !== 'FINISHED') {
+            await notifyOwnerTelegram(`⚠️ EKYSrota IG (${type}) zaman aşımı / pending\nDosya: ${currentFile}\nDurum: ${statusCode}`);
+            return { ok: false, pending: true, statusCode };
+          }
+          const published = await graphPost(`/${igUserId}/media_publish`, {
+            creation_id: created.id,
+            access_token: igToken
+          });
+          publishedMediaId = published.id;
+          return { ok: true, mediaId: published.id };
+        } catch (bgErr) {
+          console.error('IG story background error:', bgErr);
+          await notifyOwnerTelegram(`⚠️ EKYSrota IG Story Hatası\nDosya: ${currentFile}\nHata: ${String(bgErr.message || bgErr).slice(0, 500)}`);
+          return { ok: false, error: bgErr.message };
+        }
+      };
+      // cron-job.org 30 sn sınırına takılmaması için Vercel waitUntil ile arka planda yayınla ve hemen 200 OK dön
+      const forceSync = String((req.query && req.query.sync) || '') === '1';
+      if (!forceSync && vercelWaitUntil(finishStory())) {
+        return res.status(200).json({ ok: true, background: true, type, file: currentFile, videoUrl, creationId: created.id });
       }
-      const published = await graphPost(`/${igUserId}/media_publish`, {
-        creation_id: created.id,
-        access_token: igToken
-      });
-      publishedMediaId = published.id;
-      return res.status(200).json({ ok: true, type, file: currentFile, videoUrl, mediaId: published.id });
+      const result = await finishStory();
+      if (!result.ok) {
+        return res.status(result.pending ? 202 : 500).json({ ...result, type, file: currentFile, creationId: created.id });
+      }
+      return res.status(200).json({ ok: true, type, file: currentFile, videoUrl, mediaId: result.mediaId });
     }
 
     // 2A. HAP BİLGİ KARTI MODU (1080×1350 — 30 Günlük Mevzuat/Eğitim/GK Hap Kartı)
@@ -389,7 +419,7 @@ module.exports = async function handler(req, res) {
     const videoUrl = `${PUBLIC_REEL_BASE}/${chosenFile}`;
     const caption = REEL_CAPTIONS[dayIdx % REEL_CAPTIONS.length];
 
-    // Instagram Reels işlenirken Facebook video yüklemesini paralel başlat (Reels bekleme: 22x2s = 44s, Vercel maxDuration 60s)
+    // Instagram Reels işlenirken Facebook video yüklemesini paralel başlat (Reels bekleme: 24x2s = 48s, Vercel maxDuration 60s)
     const fbPromise = skipFb
       ? Promise.resolve({ ok: true, skipped: 'skipFb' })
       : publishToFacebookPage(fbPageId, igToken, 'video', videoUrl, caption);
@@ -400,17 +430,35 @@ module.exports = async function handler(req, res) {
       share_to_feed: 'true',
       access_token: igToken
     });
-    const statusCode = await waitForContainer(created.id, igToken, 22);
-    if (statusCode !== 'FINISHED') {
-      const fb = await fbPromise;
-      await notifyOwnerTelegram(`⚠️ EKYSrota IG (${type}) pending (44s doldu)\nDosya: ${currentFile}\nDurum: ${statusCode}\nFB: ${fb && fb.ok ? 'OK' : (fb && fb.error) || 'ERR'}`);
-      return res.status(202).json({ ok: false, pending: true, type: 'reel', creationId: created.id, statusCode, videoUrl, facebook: fb });
+    const finishReel = async () => {
+      try {
+        const statusCode = await waitForContainer(created.id, igToken, 24);
+        if (statusCode !== 'FINISHED') {
+          const fb = await fbPromise;
+          await notifyOwnerTelegram(`⚠️ EKYSrota IG (${type}) pending (48s doldu)\nDosya: ${currentFile}\nDurum: ${statusCode}\nFB: ${fb && fb.ok ? 'OK' : (fb && fb.error) || 'ERR'}`);
+          return { ok: false, pending: true, statusCode, facebook: fb };
+        }
+        const [published, fb] = await Promise.all([
+          graphPost(`/${igUserId}/media_publish`, { creation_id: created.id, access_token: igToken }),
+          fbPromise
+        ]);
+        publishedMediaId = published.id;
+        return { ok: true, mediaId: published.id, facebook: fb };
+      } catch (bgErr) {
+        console.error('IG reel background error:', bgErr);
+        await notifyOwnerTelegram(`⚠️ EKYSrota IG Reels Hatası\nDosya: ${currentFile}\nHata: ${String(bgErr.message || bgErr).slice(0, 500)}`);
+        return { ok: false, error: bgErr.message };
+      }
+    };
+    // cron-job.org 30 sn sınırına takılmaması için Vercel waitUntil ile arka planda yayınla ve hemen 200 OK dön
+    const forceSync = String((req.query && req.query.sync) || '') === '1';
+    if (!forceSync && vercelWaitUntil(finishReel())) {
+      return res.status(200).json({ ok: true, background: true, type: 'reel', file: chosenFile, videoUrl, creationId: created.id });
     }
-    const [published, fb] = await Promise.all([
-      graphPost(`/${igUserId}/media_publish`, { creation_id: created.id, access_token: igToken }),
-      fbPromise
-    ]);
-    publishedMediaId = published.id;
+    const result = await finishReel();
+    if (!result.ok) {
+      return res.status(result.pending ? 202 : 500).json({ ...result, type: 'reel', file: chosenFile, creationId: created.id, videoUrl });
+    }
 
     return res.status(200).json({
       ok: true,
@@ -418,8 +466,8 @@ module.exports = async function handler(req, res) {
       file: chosenFile,
       videoUrl,
       creationId: created.id,
-      mediaId: published.id,
-      facebook: fb
+      mediaId: result.mediaId,
+      facebook: result.facebook
     });
   } catch (err) {
     console.error('instagram-cron error:', err);
