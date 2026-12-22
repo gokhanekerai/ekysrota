@@ -2054,6 +2054,22 @@ class EKYSApp {
             badge: '19 Soru • Konu Testi'
           },
           {
+            id: 'egitim_po_kamp_1_eb',
+            name: '📘 Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri ve Felsefeler',
+            icon: '📘',
+            desc: 'Formal/İnformal Eğitim, Posner Program Türleri, Eğitim Felsefeleri (Daimicilik, Esasicilik, İlerlemecilik, Yeniden Kurmacılık) ve Delphi (13 Soru).',
+            filterKey: 'egitim_po_kamp_1',
+            badge: '🔥 YENİ • 13 Soru'
+          },
+          {
+            id: 'egitim_po_kamp_2_eb',
+            name: '📘 Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme ve Yaklaşımlar',
+            icon: '📘',
+            desc: 'İhtiyaç Belirleme Yaklaşımları ve Teknikleri (Progel-DACUM, Delphi), Programın Ögeleri, Piramitsel/Çekirdek Tasarım ve Planlama (12 Soru).',
+            filterKey: 'egitim_po_kamp_2',
+            badge: '🔥 YENİ • 12 Soru'
+          },
+          {
             id: 'egitim_oyt_ders_3_eb',
             name: '🎓 Öğretim Teknikleri 3. Ders Soruları',
             icon: '🎓',
@@ -2092,6 +2108,22 @@ class EKYSApp {
             desc: 'Maarif Modeli Öğrenci Profili, Erdem-Değer-Eylem Çerçevesi, Bütünlük Alanları, Eğilimler, Üst Düşünme Becerileri (KAP) ile ÖYT Kapsamlı Karma Tekrarı (24 Soru • Karma Test 06).',
             filterKey: 'egitim_oyt_test_6',
             badge: '🌟 24 Soru • Karma Test'
+          },
+          {
+            id: 'egitim_oyt_kamp_1_eb',
+            name: '🎯 ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller',
+            icon: '🎯',
+            desc: 'Öğretim İlkeleri, Bilimsel Süreç Şeması, Sunuş/Buluş/Araştırma Stratejileri, Çoklu Zekâ, Yapılandırmacılık ve Gagné Modeli (13 Soru).',
+            filterKey: 'egitim_oyt_kamp_1',
+            badge: '🔥 YENİ • 13 Soru'
+          },
+          {
+            id: 'egitim_oyt_kamp_2_eb',
+            name: '🎯 ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri',
+            icon: '🎯',
+            desc: 'Mikro Öğretim, Altı Şapkalı Düşünme, Metafor, Kollegyum, İstasyon, Konuşma Halkası, Görüş Geliştirme ve Gösterip Yaptırma (12 Soru).',
+            filterKey: 'egitim_oyt_kamp_2',
+            badge: '🔥 YENİ • 12 Soru'
           },
           {
             id: 'egitim_olcme_ders_5_eb',
@@ -3692,6 +3724,22 @@ class EKYSApp {
             badge: '19 Soru • Konu Testi'
           },
           {
+            id: 'egitim_po_kamp_1',
+            name: '📘 Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri ve Felsefeler',
+            icon: '📘',
+            desc: 'Formal/İnformal Eğitim, Posner Program Türleri, Eğitim Felsefeleri (Daimicilik, Esasicilik, İlerlemecilik, Yeniden Kurmacılık) ve Delphi (13 Soru).',
+            filterKey: 'egitim_po_kamp_1',
+            badge: '🔥 YENİ • 13 Soru'
+          },
+          {
+            id: 'egitim_po_kamp_2',
+            name: '📘 Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme ve Yaklaşımlar',
+            icon: '📘',
+            desc: 'İhtiyaç Belirleme Yaklaşımları ve Teknikleri (Progel-DACUM, Delphi), Programın Ögeleri, Piramitsel/Çekirdek Tasarım ve Planlama (12 Soru).',
+            filterKey: 'egitim_po_kamp_2',
+            badge: '🔥 YENİ • 12 Soru'
+          },
+          {
             id: 'egitim_oyt_ders_3',
             name: '🎓 Öğretim Teknikleri 3. Ders Soruları',
             icon: '🎓',
@@ -3730,6 +3778,22 @@ class EKYSApp {
             desc: 'Maarif Modeli Öğrenci Profili, Erdem-Değer-Eylem Çerçevesi, Bütünlük Alanları, Eğilimler, Üst Düşünme Becerileri (KAP) ile ÖYT Kapsamlı Karma Tekrarı (24 Soru • Karma Test 06).',
             filterKey: 'egitim_oyt_test_6',
             badge: '🌟 24 Soru • Karma Test'
+          },
+          {
+            id: 'egitim_oyt_kamp_1',
+            name: '🎯 ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller',
+            icon: '🎯',
+            desc: 'Öğretim İlkeleri, Bilimsel Süreç Şeması, Sunuş/Buluş/Araştırma Stratejileri, Çoklu Zekâ, Yapılandırmacılık ve Gagné Modeli (13 Soru).',
+            filterKey: 'egitim_oyt_kamp_1',
+            badge: '🔥 YENİ • 13 Soru'
+          },
+          {
+            id: 'egitim_oyt_kamp_2',
+            name: '🎯 ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri',
+            icon: '🎯',
+            desc: 'Mikro Öğretim, Altı Şapkalı Düşünme, Metafor, Kollegyum, İstasyon, Konuşma Halkası, Görüş Geliştirme ve Gösterip Yaptırma (12 Soru).',
+            filterKey: 'egitim_oyt_kamp_2',
+            badge: '🔥 YENİ • 12 Soru'
           },
           {
             id: 'egitim_olcme_ders_5',
@@ -4242,13 +4306,19 @@ class EKYSApp {
       if (filterKey === 'egitim_video_tarama_tum' || filterKey === 'egitim_video_tarama') {
         return (q.testId && q.testId.startsWith('egitim_video_test_'));
       }
+      if (filterKey === 'egitim_po_kamp_1') return q.testId === 'egitim_po_kamp_1';
+      if (filterKey === 'egitim_po_kamp_2') return q.testId === 'egitim_po_kamp_2';
+      if (filterKey === 'egitim_oyt_kamp_1') return q.testId === 'egitim_oyt_kamp_1';
+      if (filterKey === 'egitim_oyt_kamp_2') return q.testId === 'egitim_oyt_kamp_2';
       if (filterKey === 'egitim_program_okuryazarligi' || filterKey === 'egitim_prog_gel_1' || filterKey === 'prog_gel_test_1') {
+        if (q.testId === 'egitim_po_kamp_1' || q.testId === 'egitim_po_kamp_2') return false;
         return (q.testId === 'egitim_program_okuryazarligi' || q.testId === 'egitim_prog_gel_1' || tId === 'egitim_program_okuryazarligi' || (tName.includes('program okuryazarlığı') || (tName.includes('program geliştirme') && tName.includes('1'))));
       }
       if (filterKey === 'egitim_oyt_ders_3' || filterKey === 'egitim_oyt_3' || filterKey === 'oyt_ders_3') {
         return (q.testId === 'egitim_oyt_konu_testi' || tId === 'egitim_oyt') && (qNum >= 1 && qNum <= 9);
       }
       if (filterKey === 'egitim_oyt_konu_testi' || filterKey === 'egitim_oyt_1' || filterKey === 'oyt_test_1') {
+        if (q.testId === 'egitim_oyt_kamp_1' || q.testId === 'egitim_oyt_kamp_2') return false;
         return (q.testId === 'egitim_oyt_konu_testi' || tId === 'egitim_oyt' || tName.includes('öğretim yöntem ve teknikleri'));
       }
       if (filterKey === 'egitim_oyt_test_4' || filterKey === 'oyt_test_4' || filterKey === 'oyt4') {

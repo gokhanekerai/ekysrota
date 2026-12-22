@@ -127593,5 +127593,1805 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     ],
     "correctAnswer": "E",
     "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Tarihsel Koordinat:</strong><br>I. Balkan Savaşı, 1912-1913<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Londra Antlaşması ile Edirne dışında Balkan toprakları kaybedildi; Selanik, Makedonya ve Ege adaları da elden çıktı.<br><br>• <strong>A) Yalnız I</strong> Yalnız I eksiktir. ❌<br>• <strong>B) Yalnız II</strong> Yalnız II eksiktir. ❌<br>• <strong>C) Yalnız III</strong> Yalnız III eksiktir. ❌<br>• <strong>D) I ve II</strong> I ve II eksiktir; III de kaybedildi. ❌<br>• <strong>E) I, II ve III</strong> Selanik, Makedonya ve Ege adaları kaybedilmiştir (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Balkan Savaşı: Edirne dışında Rumeli gitti."
+  },
+  {
+    "id": "egitim_po_kamp_1_q1",
+    "testId": "egitim_po_kamp_1",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "topicId": "egitim_po_kamp_1",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 1,
+    "questionText": "I. Belirli hedefleri gerçekleştirmeye dayalıdır.\nII. Başlıca öğrenme yolu gözlem ve taklittir.\nIII. Öğretmenler (profesyonel) tarafından verilir.\nIV. İstendik davranışlar kadar istenmedik davranışlar da öğretilir.\nV. Doğal bir süreçte ve ortamda kendiliğinden gerçekleşir.\nYukarıda yer alan ifadelerden hangileri informal eğitimin özelliklerindendir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I, II ve III"
+      },
+      {
+        "key": "B",
+        "text": "I, II ve IV"
+      },
+      {
+        "key": "C",
+        "text": "I, III ve V"
+      },
+      {
+        "key": "D",
+        "text": "II, IV ve V"
+      },
+      {
+        "key": "E",
+        "text": "III, IV ve V"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (II, IV ve V)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Okuryazarlığı — Eğitim Türleri (Formal ve İnformal Eğitim Ayrımı)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>İnformal eğitim; günlük yaşam içinde plansız, programsız, doğal bir süreçte ve kendiliğinden gerçekleşen öğrenmeleri kapsar. Başlıca öğrenme yolu gözlem ve taklittir; kontrollü bir ortam olmadığı için istendik davranışlar kadar istenmedik davranışlar da (örneğin argo konuşma, sigara alışkanlığı) edinilebilir. Buna karşılık belirli hedeflere dayalı olması (I) ve profesyonel öğretmenler tarafından verilmesi (III) planlı ve amaçlı olan <strong>formal eğitimin</strong> temel özellikleridir.<br><br>• <strong>A) I, II ve III</strong> — I ve III numaralı öncüller formal eğitime aittir; informal eğitim planlı hedef ve profesyonel öğretici içermez. ❌<br>• <strong>B) I, II ve IV</strong> — I numaralı öncül (belirli hedefleri gerçekleştirmeye dayalı olma) formal eğitimin özelliğidir. ❌<br>• <strong>C) I, III ve V</strong> — I ve III numaralı öncüller formal eğitime aittir. ❌<br>• <strong>D) II, IV ve V</strong> — Gözlem-taklit yoluyla öğrenme (II), istendik ve istenmedik davranışların birlikte öğrenilmesi (IV) ve doğal süreçte kendiliğinden gerçekleşme (V) informal eğitimin ayırt edici özellikleridir. (Doğru Cevap ✔️)<br>• <strong>E) III, IV ve V</strong> — III numaralı öncül (profesyonel öğretmenler tarafından verilme) formal eğitimin özelliğidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Sorularda <em>\"plansız, kendiliğinden, doğal ortam, gözlem-taklit, istenmedik davranışlar\"</em> ifadelerini gördüğünüzde doğrudan <strong>informal eğitim</strong>e; <em>\"amaçlı, planlı, kasıtlı, profesyonel öğretici, denetimli\"</em> ifadelerini gördüğünüzde ise <strong>formal eğitim</strong>e gidin."
+  },
+  {
+    "id": "egitim_po_kamp_1_q2",
+    "testId": "egitim_po_kamp_1",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "topicId": "egitim_po_kamp_1",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 2,
+    "questionText": "Lise son sınıf öğrencisi olan Aslı (I) bir meslek lisesinin “Çocuk Gelişimi ve Eğitimi” bölümünde okumaktadır. (II) Hafta sonlarında ise ehliyet almak amacıyla sürücü kursuna devam etmektedir. (III) Ailesinin her işi zamanında yapmasından edindiği alışkanlıkla okula ve kursa geç kalmamaktadır.\nBuna göre Aslı’nın almış olduğu eğitim türleri aşağıdakilerin hangisinde sırasıyla verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Formal yaygın - İnformal - Formal örgün"
+      },
+      {
+        "key": "B",
+        "text": "Formal örgün - İnformal - Formal yaygın"
+      },
+      {
+        "key": "C",
+        "text": "Formal örgün - Formal yaygın – İnformal"
+      },
+      {
+        "key": "D",
+        "text": "Formal yaygın - Formal yaygın - İnformal"
+      },
+      {
+        "key": "E",
+        "text": "Formal örgün - Formal örgün - Formal yaygın"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Formal örgün - Formal yaygın – İnformal)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Okuryazarlığı — Eğitim Türleri (Örgün, Yaygın ve İnformal Eğitim)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Formal eğitim, planlı ve amaçlı eğitim olup <strong>örgün</strong> ve <strong>yaygın</strong> olmak üzere ikiye ayrılır. (I) Aslı'nın bir meslek lisesinde okuması; okul çatısı altında, belirli yaş grubuna yönelik, aşamalı, sürekli ve diploma ile sonuçlanan <strong>formal örgün eğitim</strong>dir. (II) Ehliyet almak amacıyla sürücü kursuna gitmesi; farklı yaş gruplarına açık, gönüllülük esasına dayalı, sertifika/belge kazandıran planlı bir okul dışı kurs olduğundan <strong>formal yaygın eğitim</strong>dir. (III) Ailesinin davranışlarını gözlemleyerek zamanında gitme alışkanlığı kazanması ise günlük yaşam içinde plansız ve kendiliğinden gerçekleştiği için <strong>informal eğitim</strong>dir.<br><br>• <strong>A) Formal yaygın - İnformal - Formal örgün</strong> — Meslek lisesi örgün, sürücü kursu yaygın, ailedeki alışkanlık informal eğitimdir; sıralama tamamen yanlıştır. ❌<br>• <strong>B) Formal örgün - İnformal - Formal yaygın</strong> — II. ve III. durumların yeri karıştırılmıştır; sürücü kursu planlı olduğundan informal değil formal yaygın eğitimdir. ❌<br>• <strong>C) Formal örgün - Formal yaygın – İnformal</strong> — Meslek lisesi (formal örgün), sürücü kursu (formal yaygın) ve aileden gözlemle edinilen alışkanlık (informal) doğru sırayla verilmiştir. (Doğru Cevap ✔️)<br>• <strong>D) Formal yaygın - Formal yaygın - İnformal</strong> — Meslek lisesi okul sisteminin aşamalı bir basamağı olduğu için yaygın değil örgün eğitimdir. ❌<br>• <strong>E) Formal örgün - Formal örgün - Formal yaygın</strong> — Sürücü kursu örgün değil yaygın, aileden edinilen alışkanlık ise formal değil informal eğitimdir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><em>Okul + yaş sınırı + kademeli ilerleme + diploma</em> = <strong>Formal Örgün</strong>; <em>kurs (sürücü kursu, halk eğitim, dil kursu) + gönüllülük + sertifika</em> = <strong>Formal Yaygın</strong>; <em>aile/sokak/arkadaş ortamında kendiliğinden kazanılan alışkanlık</em> = <strong>İnformal Eğitim</strong>."
+  },
+  {
+    "id": "egitim_po_kamp_1_q3",
+    "testId": "egitim_po_kamp_1",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "topicId": "egitim_po_kamp_1",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 3,
+    "questionText": "Bir lisede görev alan öğretmenlerden 20 tanesi MEB tarafından düzenlenen bir etkinlik kapsamında 15 günlük bir eğitim için İngiltere’ye gideceklerdir. Öğretmenlerin İngiltere’de dil problemi yaşamamaları için ilçe milli eğitim müdürlüğü tarafından bu öğretmenlere yönelik bir İngilizce kursu açılmıştır.\nAçılan bu kurs aşağıdaki kavramlardan hangisi bağlamında değerlendirilebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Halk eğitimi"
+      },
+      {
+        "key": "B",
+        "text": "Örgün eğitim"
+      },
+      {
+        "key": "C",
+        "text": "İnformal eğitim"
+      },
+      {
+        "key": "D",
+        "text": "İşbasında eğitim"
+      },
+      {
+        "key": "E",
+        "text": "Hizmet içi eğitim"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Hizmet içi eğitim)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Okuryazarlığı — Yaygın Eğitim Türleri (Hizmet İçi Eğitim)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Yaygın eğitimin alt kollarından biri olan <strong>hizmet içi eğitim</strong>, bir kurumda hâlihazırda görev yapan çalışanların mesleki bilgi, beceri ve yeterliklerini geliştirmek, görevleri kapsamındaki eksikliklerini gidermek ve kurumsal verimliliği artırmak amacıyla kurum tarafından planlı olarak düzenlenen eğitimlerdir. Soruda görev başındaki 20 öğretmene, MEB etkinliği kapsamında dil sorunu yaşamamaları için ilçe millî eğitim müdürlüğü tarafından kurs açılması doğrudan hizmet içi eğitim kapsamındadır.<br><br>• <strong>A) Halk eğitimi</strong> — Okul çağı dışındaki veya farklı yaş gruplarındaki genel halka yönelik kursları (okuma-yazma, el sanatları vb.) ifade eder; burada sadece kurum çalışanı olan öğretmenlere özel bir eğitim söz konusudur. ❌<br>• <strong>B) Örgün eğitim</strong> — Okul sisteminde belirli yaş gruplarına kademeli olarak verilen ve diploma kazandıran eğitimdir. ❌<br>• <strong>C) İnformal eğitim</strong> — Planlı bir kurs değil, günlük yaşamda kendiliğinden oluşan plansız öğrenmelerdir. ❌<br>• <strong>D) İşbasında eğitim</strong> — Çalışanın fiilen işini yaparken, iş ortamında usta/yönetici gözetiminde uygulamalı olarak eğitilmesidir; burada yurt dışı görev öncesi açılan ayrı bir dil kursu vardır. ❌<br>• <strong>E) Hizmet içi eğitim</strong> — Görevdeki personelin kurumsal bir ihtiyaç doğrultusunda kurumu tarafından planlı kursla yetiştirilmesi hizmet içi eğitimdir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><em>\"Görevdeki öğretmenler / çalışanlar + kurum tarafından açılan kurs/seminer + mesleki/görev ihtiyacını giderme\"</em> kalıbı daima <strong>hizmet içi eğitim</strong>e işaret eder; genel vatandaşlara açık kurslar ise <strong>halk eğitimi</strong>dir."
+  },
+  {
+    "id": "egitim_po_kamp_1_q4",
+    "testId": "egitim_po_kamp_1",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "topicId": "egitim_po_kamp_1",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 4,
+    "questionText": "Okullarda öğrencilerin gerek akademik gerekse sportif gelişimlerine katkı sağlamak için düzenlenen egzersizler, DYK’lar, müze gezileri ve sportif turnuvalar Posner’ın sınıflandırmasında hangi program kategorisinde ele alınmaktadır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Örtük program"
+      },
+      {
+        "key": "B",
+        "text": "Resmi program"
+      },
+      {
+        "key": "C",
+        "text": "Ekstra program"
+      },
+      {
+        "key": "D",
+        "text": "İşlevsel program"
+      },
+      {
+        "key": "E",
+        "text": "İhmal edilen program"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Ekstra program)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Okuryazarlığı — Posner'ın Program Türleri Sınıflandırması<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>George Posner eğitim programlarını 5 kategoride sınıflandırır: <em>Resmî, İşlevsel (Uygulamadaki), Örtük, İhmal Edilen</em> ve <em>Ekstra Program</em>. <strong>Ekstra program</strong>; resmî ders programının dışında kalan ancak okul tarafından planlı biçimde yürütülen, gönüllülük ve öğrenci ilgisine dayanan sosyal, kültürel, sportif, sanatsal etkinlikler, egzersizler, destekleme ve yetiştirme kursları (DYK), müze gezileri, kulüp çalışmaları ve okul projelerini kapsar.<br><br>• <strong>A) Örtük program</strong> — Yazılı ve planlı olmayan; okul kültürü, öğretmen tutumları ve günlük ilişkiler yoluyla kendiliğinden edinilen değer ve davranışlardır. ❌<br>• <strong>B) Resmi program</strong> — Yetkili makamlarca (MEB) hazırlanan, yazılı, açık ve tüm okullarda uyulması gereken temel öğretim programıdır. ❌<br>• <strong>C) Ekstra program</strong> — Resmî ders programı dışında öğrencilerin akademik, sosyal ve sportif gelişimi için planlanan egzersiz, DYK, gezi ve turnuvaları kapsar. (Doğru Cevap ✔️)<br>• <strong>D) İşlevsel program</strong> — Resmî programın öğretmen ve mevcut okul koşulları doğrultusunda sınıf içinde fiilen uygulamaya geçirilen biçimidir. ❌<br>• <strong>E) İhmal edilen program</strong> — Resmî programda yer verilmesi mümkün olduğu hâlde öğretilmeyen, atlanan veya yüzeysel geçilen konulardır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><em>Ekstra program</em> ile <em>örtük program</em> sık karıştırılır: <strong>Ekstra program planlıdır</strong> (kulüp, turnuva, gezi, DYK, okul projesi); <strong>örtük program plansız ve yazılı değildir</strong> (okul iklimi, öğretmen tavrı, kurallar)."
+  },
+  {
+    "id": "egitim_po_kamp_1_q5",
+    "testId": "egitim_po_kamp_1",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "topicId": "egitim_po_kamp_1",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 5,
+    "questionText": "Bir öğretmen derslerinde; mevcut programı kendi bilgi, beceri ve tutumu doğrultusunda ele almakta, zaman zaman öğrenciler tarafından basit algılanan bazı konulara değinmemektedir.\nBuna göre öğretmenin uygulamalarını yansıttığı iki program türü aşağıdakilerin hangisinde birlikte verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Örtük – Resmi"
+      },
+      {
+        "key": "B",
+        "text": "Ekstra – Resmi"
+      },
+      {
+        "key": "C",
+        "text": "Ekstra – İşlevsel"
+      },
+      {
+        "key": "D",
+        "text": "Örtük – İhmal edilen"
+      },
+      {
+        "key": "E",
+        "text": "İşlevsel – İhmal edilen"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (İşlevsel – İhmal edilen)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Okuryazarlığı — Posner'ın Program Türleri (İşlevsel ve İhmal Edilen Program)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Soruda öğretmenin iki ayrı uygulaması tanımlanmaktadır:<br>1) <em>\"Mevcut programı kendi bilgi, beceri ve tutumu doğrultusunda ele alması\"</em> → Resmî programın öğretmenin yeterlikleri, yorumu ve sınıf koşulları doğrultusunda fiilen uygulamaya dönüştürülen hâli <strong>işlevsel (uygulamadaki) program</strong>dır.<br>2) <em>\"Zaman zaman öğrenciler tarafından basit algılanan bazı konulara değinmemesi\"</em> → Programda yer almasına/yer verilmesi mümkün olmasına rağmen öğretmenin atladığı, dışarıda bıraktığı konular <strong>ihmal edilen (geçersiz/null) program</strong>dır.<br><br>• <strong>A) Örtük – Resmi</strong> — Yazılı olmayan değer aktarımı (örtük) veya sadece kâğıt üzerindeki program (resmî) vurgulanmamıştır. ❌<br>• <strong>B) Ekstra – Resmi</strong> — Ders dışı sosyal/sportif etkinlikler (ekstra) söz konusu değildir. ❌<br>• <strong>C) Ekstra – İşlevsel</strong> — İkinci davranış ders dışı etkinlik değil, bazı konuların atlanmasıdır. ❌<br>• <strong>D) Örtük – İhmal edilen</strong> — Programı kendi bilgi ve becerisiyle derste hayata geçirmek örtük değil, işlevsel programdır. ❌<br>• <strong>E) İşlevsel – İhmal edilen</strong> — Programın öğretmen eliyle uygulanma biçimi işlevsel programı, bazı konulara hiç değinilmemesi ise ihmal edilen programı yansıtır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Posner sorularında <em>\"öğretmenin kendi bilgi/becerisiyle fiilen uyguladığı\"</em> = <strong>İşlevsel</strong>; <em>\"atlanan, zaman yetmediği veya basit/gereksiz görüldüğü için işlenmeyen konular\"</em> = <strong>İhmal edilen program</strong>dır."
+  },
+  {
+    "id": "egitim_po_kamp_1_q6",
+    "testId": "egitim_po_kamp_1",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "topicId": "egitim_po_kamp_1",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 6,
+    "questionText": "Bir okulda öğrenciler; öğretmenlerin hatalara yaklaşımını ve sınıf içindeki günlük uygulamaları gözlemleyerek okul yaşamına ilişkin bazı tutumlar geliştirmiştir. Buna göre öğrencilerin;\nI. Öğretmenlerin hatalara verdikleri tepkilerden hata yapmaya ilişkin tutum geliştirmeleri,\nII. Sınıfta söz hakkının dağılımını gözlemleyerek hangi davranışların kabul gördüğünü anlamaları,\nIII. Öğretmenin planlı bir etkinlikte açıkça öğrettiği kazanımları edinmeleri\nöğrenmelerinden hangisi ya da hangileri örtük program kapsamında değerlendirilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "I ve II"
+      },
+      {
+        "key": "C",
+        "text": "I ve III"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (I ve II)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Okuryazarlığı — Program Türleri (Örtük Program)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br><strong>Örtük program</strong>; resmî programda açıkça yazılmayan ancak okul kültürü, sınıf iklimi, öğretmen-öğrenci ilişkileri, jest-mimikler ve günlük sınıf içi uygulamalar aracılığıyla öğrencilerin dolaylı olarak edindiği değer, norm ve tutumlardır. Buna göre:<br>• <strong>I. öncül:</strong> Öğretmenlerin hatalara verdiği tepkilerden öğrencilerin hata yapmaya dair tutum geliştirmesi yazılı olmayan bir etkileşim ürünüdür (örtük program).<br>• <strong>II. öncül:</strong> Söz hakkının dağılımını gözlemleyerek kabul gören davranışları kavramaları sınıf içi örtük mesajlarla oluşan bir öğrenmedir (örtük program).<br>• <strong>III. öncül:</strong> Öğretmenin planlı bir etkinlikte açıkça öğrettiği kazanımlar, yazılı ve amaçlı <strong>resmî / işlevsel program</strong> kapsamındadır; örtük program değildir.<br><br>• <strong>A) Yalnız I</strong> — II numaralı öncül de sınıf içi etkileşimden dolaylı edinilen örtük program öğrenmesidir. ❌<br>• <strong>B) I ve II</strong> — Her iki öncül de açıkça yazılmadan okul kültürü ve sınıf içi ilişkilerle kazanılan örtük öğrenmelerdir. (Doğru Cevap ✔️)<br>• <strong>C) I ve III</strong> — III numaralı öncül planlı ve açık öğretim olduğu için örtük program değildir. ❌<br>• <strong>D) II ve III</strong> — III numaralı öncül resmî/işlevsel programdır. ❌<br>• <strong>E) I, II ve III</strong> — III numaralı öncül açıkça planlanan kazanım öğretimidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Örtük programda kilit kelimeler: <em>\"açıkça yazılmayan, dolaylı, gözlemleyerek, sınıf iklimi, öğretmen tepkisi, okul kültürü\"</em>. Öncülde <em>\"planlı etkinlikte açıkça öğretilen kazanım\"</em> ifadesini görürseniz hemen eleyin."
+  },
+  {
+    "id": "egitim_po_kamp_1_q7",
+    "testId": "egitim_po_kamp_1",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "topicId": "egitim_po_kamp_1",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 7,
+    "questionText": "Yeni geliştirilen bir programın pilot okullarda uygulanması sürecinde öğretmenler; program kazanımlarının öğrenci seviyesinin üzerinde olduğunu, bu nedenle öğrencilerin kazanımlara ulaşmada zorlandıklarını ifade etmişlerdir. Ayrıca programdaki kazanımların birbiriyle tutarlı olmadığını da belirtmişlerdir.\nBuna göre program geliştirmenin kuramsal temellerinden göz ardı edilenler aşağıdakilerin hangisinde birlikte verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sosyal – Felsefi"
+      },
+      {
+        "key": "B",
+        "text": "Psikolojik – Felsefi"
+      },
+      {
+        "key": "C",
+        "text": "Psikolojik – Sosyal"
+      },
+      {
+        "key": "D",
+        "text": "Felsefi – Ekonomik"
+      },
+      {
+        "key": "E",
+        "text": "Sosyal – Ekonomik"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Psikolojik – Felsefi)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Okuryazarlığı — Program Geliştirmenin Kuramsal Temelleri (Psikolojik ve Felsefi Temel)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Program geliştirme sürecinde iki kritik süzgeç (temel) burada ihmal edilmiştir:<br>1) <em>\"Kazanımların öğrenci seviyesinin üzerinde olması ve öğrencilerin ulaşmakta zorlanması\"</em> → Öğrencinin gelişim özellikleri, hazırbulunuşluk düzeyi ve hedeflerin ulaşılabilirliğini (yaşa uygunluğunu) denetleyen <strong>psikolojik temel</strong> göz ardı edilmiştir.<br>2) <em>\"Programdaki kazanımların birbiriyle tutarlı olmaması\"</em> → Hedeflerin belirlenmesi, öncelik sırasına konması ve hedefler arasındaki iç/dış tutarlılığın sağlanmasından sorumlu olan <strong>felsefi temel</strong> göz ardı edilmiştir.<br><br>• <strong>A) Sosyal – Felsefi</strong> — Toplumsal ihtiyaç veya kültürel yapıya değinilmemiş; öğrenci seviyesi vurgulanmıştır. ❌<br>• <strong>B) Psikolojik – Felsefi</strong> — Öğrenci seviyesine/ulaşılabilirliğe uygunluk psikolojik temelin, kazanımların birbiriyle tutarlılığı felsefi temelin görevidir. (Doğru Cevap ✔️)<br>• <strong>C) Psikolojik – Sosyal</strong> — Kazanımların tutarlılığı sosyal değil felsefi temelle ilgilidir. ❌<br>• <strong>D) Felsefi – Ekonomik</strong> — Maliyet, kaynak veya iş gücü ile ilgili bir sorun belirtilmemiştir. ❌<br>• <strong>E) Sosyal – Ekonomik</strong> — Hem öğrenci seviyesi (psikolojik) hem tutarlılık (felsefi) eksiktir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Hedef süzgeçlerini tek satırda ayırın: <strong>Psikolojik temel</strong> = <em>gelişim düzeyi, hazırbulunuşluk, ulaşılabilirlik</em>; <strong>Felsefi temel</strong> = <em>hedeflerin belirlenmesi, önemi ve birbiriyle tutarlılığı</em>."
+  },
+  {
+    "id": "egitim_po_kamp_1_q8",
+    "testId": "egitim_po_kamp_1",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "topicId": "egitim_po_kamp_1",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 8,
+    "questionText": "Taslak programa ilişkin bir değerlendirmede “Program taslağında yer alan kazanımların öğrencilerin gelişim özelliklerine uygun olarak hazırlandığı ancak fayda-maliyet analizlerinin yeterince yapılmadığı, önceden uygulanmış eğitim programlarının yeterli düzeyde incelenmediği ve sivil toplum örgütlerinin yayımladığı raporların tam olarak ele alınmadığı görülmektedir. Bu nedenle programın tekrar gözden geçirilmesi önerilmektedir.” ifadeleri yer almaktadır. Bu değerlendirmeye göre hazırlanan taslak için program geliştirmenin\nI. tarihi,\nII. psikolojik,\nIII. ekonomik,\nIV. sosyal\ntemellerinden hangileri açısından zayıf kaldığını söylemek mümkündür?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I ve II"
+      },
+      {
+        "key": "B",
+        "text": "I ve III"
+      },
+      {
+        "key": "C",
+        "text": "II ve IV"
+      },
+      {
+        "key": "D",
+        "text": "I, III ve IV"
+      },
+      {
+        "key": "E",
+        "text": "II, III ve IV"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (I, III ve IV)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Okuryazarlığı — Program Geliştirmenin Kuramsal Temelleri (Tarihî, Psikolojik, Ekonomik, Sosyal Temeller)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Değerlendirme metnindeki her ifadeyi ilgili temelle eşleştirelim:<br>• <em>\"Kazanımların öğrencilerin gelişim özelliklerine uygun olarak hazırlandığı\"</em> → <strong>Psikolojik temel (II)</strong> açısından program <strong>yeterlidir</strong> (zayıf değildir!).<br>• <em>\"Fayda-maliyet analizlerinin yeterince yapılmadığı\"</em> → Kaynak kullanımı ve maliyetle ilgilenen <strong>ekonomik temel (III)</strong> zayıftır.<br>• <em>\"Önceden uygulanmış eğitim programlarının yeterli düzeyde incelenmediği\"</em> → Geçmiş deneyimler ve eğitim birikiminden yararlanan <strong>tarihî temel (I)</strong> zayıftır.<br>• <em>\"Sivil toplum örgütlerinin yayımladığı raporların tam olarak ele alınmadığı\"</em> → Toplumun ihtiyaçları, paydaş beklentileri ve toplumsal yapıya odaklanan <strong>sosyal (toplumsal) temel (IV)</strong> zayıftır.<br><br>• <strong>A) I ve II</strong> — II (psikolojik temel) zayıf değil güçlüdür; ayrıca III ve IV eksiktir. ❌<br>• <strong>B) I ve III</strong> — Sivil toplum örgütü raporlarının ihmal edilmesi nedeniyle IV (sosyal temel) de dâhil edilmelidir. ❌<br>• <strong>C) II ve IV</strong> — II (psikolojik temel) uygundur; I ve III eksiktir. ❌<br>• <strong>D) I, III ve IV</strong> — Tarihî (önceki programlar), ekonomik (fayda-maliyet) ve sosyal (STK raporları) temeller açısından taslak zayıftır. (Doğru Cevap ✔️)<br>• <strong>E) II, III ve IV</strong> — Psikolojik temel (II) açısından taslağın uygun olduğu metinde açıkça belirtilmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru kökündeki olumlu/olumsuz ayrıma dikkat edin! Metnin başında <em>\"gelişim özelliklerine uygun\"</em> denilerek <strong>psikolojik temel</strong> elenmiştir; hemen II'nin bulunduğu şıkları (A, C, E) eleyerek soruyu saniyeler içinde çözebilirsiniz."
+  },
+  {
+    "id": "egitim_po_kamp_1_q9",
+    "testId": "egitim_po_kamp_1",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "topicId": "egitim_po_kamp_1",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 9,
+    "questionText": "Bizim zamanımızda öğretmenlerin öğrencileri dövmesi, azarlaması çok doğal karşılanırdı.\nÖğretmenin dövdüğünü eve gittiğimizde söyleyemezdik çünkü bir azar da evdekilerden işitirdik. Sayfalar dolusu ezberi kısa bir zamanda yapmamız beklenirdi, ağlayarak çalıştığımı hatırlarım ayrıca ezber yapamayan da sınıfta kalırdı. Yukarıdaki durumların hangi eğitim felsefesinde yaşanma ihtimali daha yüksektir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Esasicilik"
+      },
+      {
+        "key": "B",
+        "text": "Daimicilik"
+      },
+      {
+        "key": "C",
+        "text": "İlerlemecilik"
+      },
+      {
+        "key": "D",
+        "text": "Entüisyonizm"
+      },
+      {
+        "key": "E",
+        "text": "Yeniden kurmacılık"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Esasicilik)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Okuryazarlığı — Eğitim Felsefeleri (Esasicilik)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>İdealizm ve realizme dayanan <strong>esasicilik</strong> eğitim felsefesi; konu ve öğretmen merkezli, sıkı çalışma, katı disiplin, zorlama, ezbercilik ve gerektiğinde ceza kullanımını meşru gören geleneksel bir yaklaşımdır. Öğretmen mutlak otoritedir, temel bilgilerin aktarılması esastır ve öğrenme sürecinde öğrencinin ilgisi değil, zorlu çaba ve akademik standartlar ön plandadır. Metindeki dayak/azarlama, sayfalarca ezber ve sınıf tekrarı bu yaklaşımın tipik göstergeleridir.<br><br>• <strong>A) Esasicilik</strong> — Katı disiplin, öğretmen otoritesi, ceza, ezber ve sıkı çalışma esasiciliğin ayırt edici özellikleridir. (Doğru Cevap ✔️)<br>• <strong>B) Daimicilik</strong> — Geleneksel olmakla birlikte katı ceza ve ezberden ziyade evrensel-değişmez doğrulara, klasik eserlere, akıl yürütmeye ve Sokratik tartışmaya odaklanır. ❌<br>• <strong>C) İlerlemecilik</strong> — Pragmatizme dayanır; öğrenci merkezli, demokratik, ilgiye dayalı ve yaparak yaşayarak öğrenmeyi savunur. ❌<br>• <strong>D) Entüisyonizm</strong> — Sezgicilik anlamına gelen bir bilgi felsefesi akımıdır; burada betimlenen katı okul disipliniyle ilgisi yoktur. ❌<br>• <strong>E) Yeniden kurmacılık</strong> — Toplumsal reform, demokrasi, iş birliği ve fırsat eşitliği temelinde toplumu dönüştürmeyi amaçlar. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Geleneksel iki felsefeyi karıştırmayın: <strong>Daimicilik</strong> = <em>evrensel doğrular, klasikler, seçkin zihin, Sokratik yöntem</em>; <strong>Esasicilik</strong> = <em>öğretmen otoritesi, katı disiplin, ceza, ezber, sıkı çalışma</em>."
+  },
+  {
+    "id": "egitim_po_kamp_1_q10",
+    "testId": "egitim_po_kamp_1",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "topicId": "egitim_po_kamp_1",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 10,
+    "questionText": "Dersinde öğrencilerinin konuşmasına, tartışma yapmasına, sorular sormasına, eleştiriler yapmasına, ürünler ortaya koymasına imkân sağlayan bir öğretmen; öğrencilerinin bir örnek olayla ilgili sosyal bir problemi çözüme kavuştururken ne düşündüklerini, hangi çözüm yolunu kullandıklarını, hangi disiplinlerden ve ara disiplinlerden yararlandıklarını, problemin çözümüne katkı sağlayacak alternatif çözüm yollarını düşünmelerini ve ulaştıkları sonuçları bir kağıda yazmalarını ister. Daha sonra öğretmen anlatacağı dersin içeriğini düzenlerken öğrencilerinden gelen soruları da dikkate alır ve onların günlük yaşamlarıyla derste yapılanları ilişkilendirmelerini sağlar. Bu öğretmenin benimsediği eğitim felsefesi aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Esasicilik"
+      },
+      {
+        "key": "B",
+        "text": "Daimicilik"
+      },
+      {
+        "key": "C",
+        "text": "İlerlemecilik"
+      },
+      {
+        "key": "D",
+        "text": "Varoluşçuluk"
+      },
+      {
+        "key": "E",
+        "text": "Yeniden kurmacılık"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (İlerlemecilik)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Okuryazarlığı — Eğitim Felsefeleri (İlerlemecilik)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Pragmatizmin eğitime uyarlanması olan <strong>ilerlemecilik</strong>; öğrenci merkezliliği, demokratik sınıf ortamını, problem çözmeyi, yaparak yaşayarak ürün ortaya koymayı, öğrencinin ilgi ve sorularına göre içeriğin esnek biçimde düzenlenmesini ve okulun günlük yaşamın kendisi olmasını savunur. Sorudaki öğretmen; tartışma, eleştiri, alternatif çözüm yolları üretme, öğrenci sorularına göre içeriği şekillendirme ve günlük yaşamla ilişkilendirme uygulamalarıyla tam bir ilerlemeci rehber profili çizmektedir.<br><br>• <strong>A) Esasicilik</strong> — Öğretmen merkezli, konu ağırlıklı, katı disiplinli ve ezbere dayalı bir anlayıştır. ❌<br>• <strong>B) Daimicilik</strong> — Değişmez evrensel doğruları ve klasik eserleri temel alır; öğrenci ilgisine göre içerik esnetmez. ❌<br>• <strong>C) İlerlemecilik</strong> — Demokratik sınıf, problem çözme, aktif katılım, öğrenci sorularına göre içerik düzenleme ve günlük yaşamla bağ kurma ilerlemeciliğin temel ilkeleridir. (Doğru Cevap ✔️)<br>• <strong>D) Varoluşçuluk</strong> — Bireyin mutlak özgürlüğü, varoluşsal seçimleri ve kendi anlamını yaratması üzerine kurulu genel bir felsefi akımdır; burada problem çözme ve günlük yaşam odaklı pragmatist sınıf uygulaması anlatılmıştır. ❌<br>• <strong>E) Yeniden kurmacılık</strong> — Mevcut toplumu köklü biçimde değiştirmeyi, toplumsal reformu ve okulu toplumsal dönüşümün öncüsü yapmayı hedefler; soruda toplumsal devrim/reform değil sınıf içi demokratik problem çözme vurgulanmıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><em>İlerlemecilik</em> ile <em>Yeniden Kurmacılık</em> ayrımında: Eğer odak <strong>sınıf içi demokratik ortam, öğrenci ilgisi, problem çözme ve günlük yaşamla ilişkilendirme</strong> ise <strong>İlerlemecilik</strong>; odak <strong>toplumu kökten değiştirmek, toplumsal reform ve yeni bir toplumsal düzen kurmak</strong> ise <strong>Yeniden Kurmacılık</strong> seçilir."
+  },
+  {
+    "id": "egitim_po_kamp_1_q11",
+    "testId": "egitim_po_kamp_1",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "topicId": "egitim_po_kamp_1",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 11,
+    "questionText": "Değerler felsefesiyle ilgili konuşma yapmak üzere bir okula davet edilen konuşmacı, konuşmasında şunları söylemiştir: Eğitimde gerçek hayat problemlerinden kopuk standart hale gelmiş değer kalıpları üzerinden süreçleri inşa etmek, öğrencilerin yaratıcılığını sınırlandırmakta ve onların değer inşa süreçlerine mesafeli yaklaşmasına neden olmaktadır. Bu yüzden öğrencilere evrensel olduğuna inandığımız değerleri sunmak yerine onların kendilerini özgür hissettikleri bir sınıf ortamında demokratik olarak düşüncelerini savunabilecekleri ve kendi değerlerini kendilerinin inşa edebilecekleri bir değerler eğitim olanağı sağlamalıyız.\nBuna göre bu konuşmacı yaptığı konuşmada hangi değer felsefesini eleştirmektedir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İdealizm"
+      },
+      {
+        "key": "B",
+        "text": "İlerlemecilik"
+      },
+      {
+        "key": "C",
+        "text": "Entüisyonizm"
+      },
+      {
+        "key": "D",
+        "text": "Varoluşçuluk"
+      },
+      {
+        "key": "E",
+        "text": "Pragmatizm"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (İdealizm)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Okuryazarlığı — Felsefi Akımlar ve Değerler Felsefesi (Aksiyoloji)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Konuşmacının <strong>eleştirdiği</strong> anlayışa dikkat edilmelidir: <em>\"gerçek hayat problemlerinden kopuk standart hâle gelmiş değer kalıpları\"</em> ve <em>\"öğrencilere evrensel olduğuna inandığımız değerleri sunmak\"</em>. Evrensel, mutlak ve değişmez değerlerin varlığını savunan, eğitimin bu kalıcı değerleri aktarması gerektiğini ileri süren felsefi akım Platon'un öncülük ettiği <strong>idealizm</strong>dir. Konuşmacı ise demokratik ortam ve bireyin kendi değerini özgürce inşa etmesi vurgusuyla pragmatist/varoluşçu bir bakış açısıyla idealizmi eleştirmektedir.<br><br>• <strong>A) İdealizm</strong> — Evrensel, değişmez ve standart değerlerin aktarılmasını savunan akım idealizmdir; konuşmacı tam olarak bu anlayışı eleştirmektedir. (Doğru Cevap ✔️)<br>• <strong>B) İlerlemecilik</strong> — Konuşmacının eleştirdiği değil, aksine demokratik sınıf ve gerçek hayat problemleri vurgusuyla savunduğu eğitim felsefesidir. ❌<br>• <strong>C) Entüisyonizm</strong> — Bilgiye sezgi yoluyla ulaşıldığını savunan akımdır; standart/evrensel değer kalıpları aktarımıyla tanımlanmaz. ❌<br>• <strong>D) Varoluşçuluk</strong> — Bireyin özgürlüğünü ve kendi değerlerini kendisinin seçip inşa etmesini savunur; konuşmacının önerdiği yaklaşımla örtüşür, eleştirilen değildir. ❌<br>• <strong>E) Pragmatizm</strong> — Değerlerin değişmez değil, yaşam problemleri içinde deneyimle ve faydaya göre şekillendiğini savunur; konuşmacının eleştirdiği değil dayandığı çizgidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru kökünü dikkatli okuyun: <em>\"hangi felsefeyi <strong>savunmaktadır</strong>?\"</em> değil, <em>\"hangi felsefeyi <strong>eleştirmektedir</strong>?\"</em> diye soruluyor. <strong>Evrensel ve değişmez değerler</strong> ifadesi daima <strong>İdealizm</strong>in şifresidir."
+  },
+  {
+    "id": "egitim_po_kamp_1_q12",
+    "testId": "egitim_po_kamp_1",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "topicId": "egitim_po_kamp_1",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 12,
+    "questionText": "Bir okulda farklı disiplinlerden ortak konular içeren bir program uygulanmaktadır. Bu programa ilişkin;\nI. Tüm öğrencilere ortak bir temel sunulur.\nII. Farklı disiplinlere ait konular ortak temalar altında bütünleştirilir.\nIII. Ortak temel konuların ardından öğrenciler ilgi alanlarına yönelebilir.\nBu özelliklerden hangisi ya da hangileri çekirdek programlama yaklaşımıyla uyumludur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "I ve II"
+      },
+      {
+        "key": "C",
+        "text": "I ve III"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Okuryazarlığı — İçerik Düzenleme Yaklaşımları (Çekirdek Programlama Yaklaşımı)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br><strong>Çekirdek (Core) programlama yaklaşımı</strong>; merkeze tüm öğrencilerin alması gereken ortak bir temel (çekirdek) öğrenme alanı yerleştirir. Bu çekirdek alanda farklı disiplinlere ait konular, ortak temalar veya toplumsal sorunlar etrafında bütünleştirilerek sunulur (I ve II). Ortak temel eğitim tamamlandıktan sonra ise öğrenciler kendi ilgi, yetenek ve tercihlerine göre farklı uzmanlık/seçmeli alanlara yönlendirilir (III). Bu yönüyle uzmanlık alanının baştan belli ve esnek olmadığı piramitsel yaklaşımdan ayrılır.<br><br>• <strong>A) Yalnız I</strong> — II ve III numaralı öncüller de çekirdek yaklaşımın temel nitelikleridir. ❌<br>• <strong>B) I ve II</strong> — Ortak temel sonrasında ilgiye göre alana yönelme (III) çekirdek yaklaşımı piramitsel yaklaşımdan ayıran en kritik özelliktir. ❌<br>• <strong>C) I ve III</strong> — Çekirdek yaklaşım disiplinler arası bütünleştirme (II) içerir. ❌<br>• <strong>D) II ve III</strong> — Tüm öğrencilere ortak temel sunulması (I) çekirdek yaklaşımın çıkış noktasıdır. ❌<br>• <strong>E) I, II ve III</strong> — Ortak temel sunumu, disiplinlerin ortak temalarda bütünleştirilmesi ve sonrasında ilgi alanına yönelme özelliklerinin tamamı çekirdek programlama yaklaşımıyla uyumludur. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Piramitsel</strong> vs. <strong>Çekirdek</strong> farkı: İkisi de ortak temel ile başlar; ancak <strong>Piramitsel</strong>de uzmanlaşılacak alan <em>baştan bellidir ve esnek değildir</em>, <strong>Çekirdek</strong>te ise öğrenci ortak temel sonrasında <em>kendi ilgi ve yeteneğine göre</em> alan seçer."
+  },
+  {
+    "id": "egitim_po_kamp_1_q13",
+    "testId": "egitim_po_kamp_1",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 1: Eğitim Türleri, Program Çeşitleri ve Felsefeler",
+    "topicId": "egitim_po_kamp_1",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 13,
+    "questionText": "Delphi tekniği adını Antik Yunandaki Delphi kahinlerinden almaktadır. Delphi kahinleri insanların aklını okumakta ve geleceği tahmin etmektedir. Delphi tekniği de aynı mantıkla uzmanların aklını okuyarak geleceğe yönelik kestirimlere ulaşabilmektedir. Bu mantığa göre Delphi uygulamaları aşağıdaki ihtiyaç belirleme yaklaşımlarından hangisine daha uygundur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Farklar yaklaşımı"
+      },
+      {
+        "key": "B",
+        "text": "Betimsel yaklaşım"
+      },
+      {
+        "key": "C",
+        "text": "Demokratik yaklaşım"
+      },
+      {
+        "key": "D",
+        "text": "Analitik yaklaşım"
+      },
+      {
+        "key": "E",
+        "text": "Teorik yaklaşım"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Analitik yaklaşım)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Okuryazarlığı — İhtiyaç Belirleme Yaklaşımları ve Teknikleri (Analitik Yaklaşım &amp; Delphi Tekniği)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>İhtiyaç belirleme yaklaşımlarından <strong>analitik yaklaşım</strong>; mevcut bilgilerden ve uzman görüşlerinden hareketle <em>gelecekte ortaya çıkabilecek olası durumları, eğilimleri ve ihtiyaçları tahmin etmeye (kestirmeye)</em> odaklanır. Seçilmiş uzmanların birbirlerinden habersiz biçimde görüşlerinin alınarak geleceğe dönük ortak bir uzlaşıya/kestirime ulaşılmasını sağlayan <strong>Delphi (Anket Geliştirme) tekniği</strong> de doğrudan analitik yaklaşımın mantığıyla örtüşür.<br><br>• <strong>A) Farklar yaklaşımı</strong> — İstenen (ideal) düzey ile mevcut (gözlenen) düzey arasındaki farkı ölçmeye dayanır; geleceğe dönük kestirim odaklı değildir. ❌<br>• <strong>B) Betimsel yaklaşım</strong> — Bir eksikliğin varlığında ortaya çıkacak zarar ile o eksiklik giderildiğinde sağlanacak faydayı karşılaştırır. ❌<br>• <strong>C) Demokratik yaklaşım</strong> — Farklı toplum kesimlerinin, baskı gruplarının ve paydaşların ortak istek ve görüşlerini esas alır. ❌<br>• <strong>D) Analitik yaklaşım</strong> — Gelecekte ortaya çıkabilecek durumları ve olası ihtiyaçları önceden tahmin etmeye dayanır; Delphi tekniğinin gelecek kestirimi mantığına en uygun yaklaşımdır. (Doğru Cevap ✔️)<br>• <strong>E) Teorik yaklaşım</strong> — Program geliştirmede standart dört ihtiyaç belirleme yaklaşımı (Farklar, Demokratik, Analitik, Betimsel) arasında yer almayan bir çeldiricidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İhtiyaç belirlemede altın eşleşme: <strong>Gelecek tahmini / kestirim / ileriye dönük politika</strong> = <strong>Analitik Yaklaşım</strong> + <strong>Delphi Tekniği</strong>."
+  },
+  {
+    "id": "egitim_po_kamp_2_q1",
+    "testId": "egitim_po_kamp_2",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "topicId": "egitim_po_kamp_2",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 1,
+    "questionText": "• Bir dil kursu, kursiyerlerinin %85'inin ülke genelinde yapılan dil sınavlarından en az 65 puan almalarını beklerken yapılan sınavda sadece %35'inin bu başarıya ulaştığını belirler. Bu sonuca göre kurs yetkilileri; programlarında, eğitim gün ve saatleriyle kullandıkları materyallerde değişiklik yapmaya karar verirler.\n• Başka bir dil kursu ise kursiyerlerinin okuduğunu anlama ve akademik alanda yazma konusunda başarılı olduklarını ancak konuşma gerektirecek ortamlardan kaçındıklarını tespit eder. Kurs yetkilileri bu sorunun çözümü için uygun yöntemler ve materyaller kullanılması gerektiği sonucuna ulaşırlar. Bu iki durumda kullanılan ihtiyaç belirleme yaklaşımları, aşağıdakilerin hangisinde birlikte verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Analitik – Farklar"
+      },
+      {
+        "key": "B",
+        "text": "Analitik – Betimsel"
+      },
+      {
+        "key": "C",
+        "text": "Farklar – Betimsel"
+      },
+      {
+        "key": "D",
+        "text": "Farklar – Demokratik"
+      },
+      {
+        "key": "E",
+        "text": "Betimsel – Demokratik"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Farklar – Betimsel)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Geliştirme Süreci – İhtiyaç Belirleme Yaklaşımları (Farklar, Demokratik, Analitik ve Betimsel Yaklaşımlar).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>İhtiyaç belirleme sürecinde dört temel yaklaşım kullanılır. Birinci durumda dil kursunun beklentisi (%85 başarı) ile mevcut gerçekleşen durum (%35 başarı) arasındaki açık ölçülmüş ve bu boşluğu kapatmak için programda değişikliğe gidilmiştir. Beklenen (istenen) düzey ile mevcut (gözlenen) düzey arasındaki farktan hareket edilmesi <strong>Farklar Yaklaşımı</strong>dır. İkinci durumda ise kursiyerlerin mevcut bir eksikliği (konuşma ortamlarından kaçınma) ve bunun yol açtığı problem tespit edilerek, bu eksikliğin giderilmesiyle sağlanacak faydaya odaklanılmıştır. Mevcut durumdaki bir eksikliğin zararı ile giderildiğinde sağlanacak faydanın karşılaştırılması <strong>Betimsel Yaklaşım</strong>dır.<br><br>• <strong>A) Analitik – Farklar</strong> Analitik yaklaşım geleceğe yönelik olası durumları tahmin etmeye dayanır; ilk örnek ise mevcut ve beklenen başarı arasındaki sayısal farkı ele alır. ❌<br>• <strong>B) Analitik – Betimsel</strong> İkinci durum betimsel yaklaşıma uysa da birinci durum geleceğe dönük kestirim değil, mevcut ile beklenen arasındaki farktır. ❌<br>• <strong>C) Farklar – Betimsel</strong> Birinci durum istenen düzey (%85) ile mevcut düzey (%35) arasındaki farkı, ikinci durum ise konuşma eksikliğinin yol açtığı olumsuzluğu ve çözümün faydasını betimlediği için doğru eşleştirmedir. (Doğru Cevap ✔️)<br>• <strong>D) Farklar – Demokratik</strong> Demokratik yaklaşım farklı toplum kesimlerinin, baskı gruplarının veya paydaşların talep ve görüşlerine dayanır; ikinci örnekte paydaş talebi değil mevcut beceri eksikliğinin betimlenmesi vardır. ❌<br>• <strong>E) Betimsel – Demokratik</strong> İlk durum betimsel değil farklar yaklaşımı, ikinci durum ise demokratik değil betimsel yaklaşımdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru kökünde <strong>yüzde, puan, standart veya beklenen-gerçekleşen farkı</strong> görüyorsan <em>Farklar</em>; <strong>mevcut eksikliğin zararı ile çözümün sağlayacağı yarar</strong> vurgulanıyorsa <em>Betimsel</em>; <strong>gelecek tahmini</strong> varsa <em>Analitik</em>; <strong>paydaş/baskı grubu talebi</strong> varsa <em>Demokratik</em> yaklaşımı işaretle."
+  },
+  {
+    "id": "egitim_po_kamp_2_q2",
+    "testId": "egitim_po_kamp_2",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "topicId": "egitim_po_kamp_2",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 2,
+    "questionText": "Bir ülkenin milli eğitim bakanlığı ihtiyaçları belirlerken konu ile ilgili seçilmiş uzmanlar grubunun ortak görüşlerini almıştır. Bunu yaparken uzmanların birbirlerinin görüşlerinden etkilenmemeleri için birbirlerinden habersiz olmalarına dikkat etmiştir. Bu çalışmanın sonucu gelecekte ortaya çıkabilecek olası ihtiyaçları saptayarak politikalara yön vermişlerdir.\nYukarıdaki uygulamada kullanılan ihtiyaç belirleme tekniği ve yaklaşımı hangi seçenekte doğru olarak verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Delphi tekniği – analitik yaklaşım"
+      },
+      {
+        "key": "B",
+        "text": "Progel tekniği – betimsel yaklaşım"
+      },
+      {
+        "key": "C",
+        "text": "Delphi tekniği – betimsel yaklaşım"
+      },
+      {
+        "key": "D",
+        "text": "Progel tekniği – demokratik yaklaşım"
+      },
+      {
+        "key": "E",
+        "text": "Delphi tekniği – demokratik yaklaşım"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Delphi tekniği – analitik yaklaşım)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Geliştirme Süreci – İhtiyaç Belirleme Teknikleri (Delphi) ve İhtiyaç Belirleme Yaklaşımları (Analitik Yaklaşım).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Soruda iki temel ipucu birlikte verilmiştir: Birincisi, seçilmiş uzmanların birbirinden habersiz ve birbirlerinin görüşlerinden etkilenmeden yazılı anket turlarıyla ortak bir görüşe (uzlaşıya) ulaşmasıdır; bu doğrudan <strong>Delphi tekniği</strong>nin ayırt edici özelliğidir. İkincisi ise bu çalışmanın sonucunda <em>gelecekte ortaya çıkabilecek olası ihtiyaçların</em> saptanarak politikalara yön verilmesidir; geleceğe yönelik kestirim ve öngörülere dayalı ihtiyaç belirleme ise <strong>Analitik yaklaşım</strong>dır.<br><br>• <strong>A) Delphi tekniği – analitik yaklaşım</strong> Uzmanların birbirinden habersiz ortak görüş oluşturması Delphi tekniğini, gelecekteki olası ihtiyaçları öngörmek ise analitik yaklaşımı tam olarak karşılar. (Doğru Cevap ✔️)<br>• <strong>B) Progel tekniği – betimsel yaklaşım</strong> PROGEL (DACUM) uzmanların yüz yüze toplanarak mesleki beceri profili çıkarmasına dayanır; betimsel yaklaşım ise geleceği değil mevcut eksikliğin zarar-fayda analizini ele alır. ❌<br>• <strong>C) Delphi tekniği – betimsel yaklaşım</strong> Teknik doğru olmakla birlikte, gelecekteki olası ihtiyaçların saptanması betimsel değil analitik yaklaşımın konusudur. ❌<br>• <strong>D) Progel tekniği – demokratik yaklaşım</strong> Uzmanlar birbirinden habersiz çalıştığı için PROGEL değildir; çalışma paydaş/baskı grubu taleplerine değil gelecek öngörüsüne dayandığı için demokratik yaklaşım da değildir. ❌<br>• <strong>E) Delphi tekniği – demokratik yaklaşım</strong> Delphi tekniği doğrudur ancak gelecekteki olası ihtiyaçları öngörmek demokratik değil analitik yaklaşımdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Delphi = Birbirinden habersiz uzmanlar + uzlaşı + geleceği öngörme</strong> formülünü aklında tut. Bu nedenle Delphi tekniği sınavlarda en çok <strong>Analitik yaklaşım</strong> ile eşleştirilir."
+  },
+  {
+    "id": "egitim_po_kamp_2_q3",
+    "testId": "egitim_po_kamp_2",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "topicId": "egitim_po_kamp_2",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 3,
+    "questionText": "Pragmatist felsefenin eğitime uyarlanmasında en etkili düşünür olan John DEWEY, 1924 yılında Atatürk’ün davetlisi olarak Türkiye’ye gelmiş ve Türk eğitim sistemiyle ilgili bir çalışma yaparak raporunu sunmuştur. Onun görüşleri doğrultusunda eğitimin öncelikli ihtiyaçları belirlenerek Türk eğitim sistemiyle ilgili bir yol haritası çizilmiştir.\nYukarıda belirtilen uygulamada hangi ihtiyaç belirleme tekniğine göre hareket edilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Gözlem"
+      },
+      {
+        "key": "B",
+        "text": "Delphi"
+      },
+      {
+        "key": "C",
+        "text": "Görüşme"
+      },
+      {
+        "key": "D",
+        "text": "Kaynak tarama"
+      },
+      {
+        "key": "E",
+        "text": "Progel – Dacum"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Progel – Dacum)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Geliştirme Süreci – İhtiyaç Belirleme Teknikleri (PROGEL – DACUM).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br><strong>PROGEL (DACUM – Developing A Curriculum)</strong> tekniği, alanında deneyimli ve yetkin uzmanların bilgi ve tecrübelerinden doğrudan yararlanarak kısa sürede ve ekonomik biçimde öncelikli ihtiyaçları belirleme ve program geliştirme için yol haritası çıkarma sürecidir. Soruda alanında yetkin bir eğitim uzmanı olan John Dewey'in davet edilip görüşleri doğrultusunda Türk eğitim sisteminin öncelikli ihtiyaçlarının ve yol haritasının belirlenmesi, uzman görüşüyle doğrudan program ihtiyacı saptama mantığıyla <strong>PROGEL – DACUM</strong> tekniği kapsamında değerlendirilmektedir.<br><br>• <strong>A) Gözlem</strong> Bireylerin doğal ortamlarındaki davranışlarını gözlem formlarıyla sistematik biçimde izleyerek veri toplama tekniğidir; burada temel vurgu davetli uzmanın görüşüyle yol haritası çizilmesidir. ❌<br>• <strong>B) Delphi</strong> Birden fazla uzmanın birbirinden habersiz biçimde yazılı turlarla ortak görüşe ulaşmasıdır; burada tek bir uzmanın daveti ve raporu söz konusudur. ❌<br>• <strong>C) Görüşme</strong> İlgili kişilerle yüz yüze veya yapılandırılmış sorularla sözlü veri toplama tekniğidir; bir uzmanın sistemi inceleyip program yol haritası çizmesi bu tekniği karşılamaz. ❌<br>• <strong>D) Kaynak tarama</strong> Literatür, mevzuat, önceki raporlar ve yazılı belgelerin incelenmesine dayanır; soruda belgelerden değil doğrudan uzman görüşünden hareket edilmektedir. ❌<br>• <strong>E) Progel – Dacum</strong> Alanında deneyimli ve uzman kişinin görüşleri doğrultusunda öncelikli ihtiyaçların belirlenerek yol haritası çıkarılması PROGEL – DACUM yaklaşımına karşılık gelir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Seçeneklerde <strong>Delphi</strong> ile <strong>PROGEL – DACUM</strong> birlikte yer aldığında ayrımı şöyle yap: <em>Birbirinden habersiz çoklu uzman anketi</em> varsa <strong>Delphi</strong>; <em>alanında deneyimli uzman/ustaların doğrudan görüşüyle kısa sürede ihtiyaç ve yol haritası belirleme</em> vurgulanıyorsa <strong>PROGEL – DACUM</strong> seçilir."
+  },
+  {
+    "id": "egitim_po_kamp_2_q4",
+    "testId": "egitim_po_kamp_2",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "topicId": "egitim_po_kamp_2",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 4,
+    "questionText": "Bir öğretmenin;\nI. öğretilecek konuları kolaydan zora doğru sıralaması\nII. öğrenci ürünlerini ölçütlere göre değerlendirerek öğrenme eksiklerini saptaması,\nIII. ünite sonunda uyguladığı testle öğrencilerin hedeflere ulaşma düzeylerini belirlemesi,\nuygulamalarından hangisi ya da hangileri programın sınama durumları ögesi kapsamında yer alır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "I ve II"
+      },
+      {
+        "key": "C",
+        "text": "I ve III"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (II ve III)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Eğitim Programının Temel Ögeleri – Sınama Durumları (Ölçme ve Değerlendirme).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Eğitim programının dört temel ögesi vardır: <em>Hedefler (Niçin?)</em>, <em>İçerik (Ne?)</em>, <em>Eğitim Durumları (Nasıl?)</em> ve <em>Sınama Durumları (Ne kadar?)</em>. <strong>Sınama durumları</strong>, kazanımların gerçekleşme derecesini, öğrenme eksiklerini ve yanlışlıklarını ölçme ve değerlendirme araçlarıyla belirleyen ögedir.<br>• I. öncüldeki konuların kolaydan zora doğru sıralanması <strong>İçerik</strong> ögesinin düzenlenmesiyle ilgilidir.<br>• II. öncüldeki öğrenci ürünlerinin ölçütlere göre değerlendirilip öğrenme eksikliklerinin saptanması <strong>Sınama durumları</strong> kapsamındadır.<br>• III. öncüldeki ünite sonu testiyle hedeflere ulaşma düzeyinin belirlenmesi yine <strong>Sınama durumları</strong> kapsamındadır.<br><br>• <strong>A) Yalnız I</strong> I. öncül sınama durumları değil, içerik ögesinin düzenlenmesidir. ❌<br>• <strong>B) I ve II</strong> II. öncül doğrudur ancak I. öncül içerik ögesine aittir. ❌<br>• <strong>C) I ve III</strong> III. öncül doğrudur ancak I. öncül içerik ögesine aittir. ❌<br>• <strong>D) II ve III</strong> Hem öğrenme eksiklerini ölçütlerle saptamak hem de ünite sonu testiyle hedefe ulaşma düzeyini belirlemek doğrudan sınama durumları ögesidir. (Doğru Cevap ✔️)<br>• <strong>E) I, II ve III</strong> I. öncül ölçme-değerlendirme değil içerik düzenleme çalışması olduğu için kapsam dışındadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Program ögelerini dört soruyla saniyeler içinde ayır: <strong>Niçin?</strong> → Hedef, <strong>Ne?</strong> → İçerik, <strong>Nasıl?</strong> → Eğitim Durumları, <strong>Ne kadar?</strong> (test, ölçüt, öğrenme eksiği saptama) → <strong>Sınama Durumları</strong>."
+  },
+  {
+    "id": "egitim_po_kamp_2_q5",
+    "testId": "egitim_po_kamp_2",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "topicId": "egitim_po_kamp_2",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 5,
+    "questionText": "Piramitsel programlama yaklaşımına göre düzenlenecek bir eğitim programının;\nI. ilk yıllarda geniş tabanlı konulara yer verilmesi,\nII. öğrencinin uzmanlaşacağı alanın programa başlarken belirli olması,\nIII. öğrencinin uzmanlaşacağı alanı programın ilerleyen yıllarında seçmesi,\nIV. ilerleyen yıllarda içeriğin daralarak uzmanlaşmaya yönelmesi\nözelliklerinden hangilerini taşıması beklenir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I ve III"
+      },
+      {
+        "key": "B",
+        "text": "II ve III"
+      },
+      {
+        "key": "C",
+        "text": "I, II ve III"
+      },
+      {
+        "key": "D",
+        "text": "I, II ve IV"
+      },
+      {
+        "key": "E",
+        "text": "II, III ve IV"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (I, II ve IV)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>İçerik Düzenleme Yaklaşımları – Piramitsel Programlama Yaklaşımı (ve Çekirdek Yaklaşımla Farkı).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br><strong>Piramitsel yaklaşım</strong>, şekli bir piramidi andıran içerik düzenleme modelidir: Piramidin tabanı olan ilk yıllarda geniş tabanlı temel konulara yer verilir (I. öncül doğru); ilerleyen yıllarda içerik giderek daralır ve derinleşerek belirli bir uzmanlık alanına odaklanır (IV. öncül doğru). Piramitsel yaklaşımı çekirdek yaklaşımdan ayıran en kritik özellik, <strong>öğrencinin uzmanlaşacağı alanın programa başlarken önceden belli olması</strong> ve programın esnek olmamasıdır (II. öncül doğru). Öğrencinin uzmanlaşacağı alanı ilerleyen yıllarda ilgi ve yeteneğine göre seçmesi ise piramitsel değil <strong>Çekirdek yaklaşım</strong>ın özelliğidir (III. öncül yanlış).<br><br>• <strong>A) I ve III</strong> III. öncül çekirdek yaklaşıma aittir; ayrıca II ve IV eksiktir. ❌<br>• <strong>B) II ve III</strong> II ve III birbiriyle çelişir; uzmanlık alanı ya baştan bellidir (Piramitsel) ya da sonradan seçilir (Çekirdek). ❌<br>• <strong>C) I, II ve III</strong> III. öncül piramitsel yaklaşımda bulunmaz; IV. öncül eksiktir. ❌<br>• <strong>D) I, II ve IV</strong> İlk yıllarda geniş taban, uzmanlık alanının baştan belli olması ve ilerleyen yıllarda daralarak uzmanlaşma piramitsel yaklaşımın üç temel özelliğidir. (Doğru Cevap ✔️)<br>• <strong>E) II, III ve IV</strong> III. öncül çekirdek yaklaşıma ait olduğu için yanlıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Piramitsel vs. Çekirdek</strong> ayrımında tek soru sor: <em>“Uzmanlık alanı baştan belli mi?”</em> Cevap <strong>EVET</strong> (esnek değil, en baştan belli) ise <strong>Piramitsel</strong>; <strong>HAYIR</strong> (ortak temel sonrası öğrenci seçiyor) ise <strong>Çekirdek</strong> yaklaşımdır."
+  },
+  {
+    "id": "egitim_po_kamp_2_q6",
+    "testId": "egitim_po_kamp_2",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "topicId": "egitim_po_kamp_2",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 6,
+    "questionText": "Bir okul, uygulamaya koyduğu programın işlevselliğini değerlendirmek için aşağıdaki soruları belirlemiştir:\nI. Program bireyin ve toplumun ihtiyaçlarına cevap veriyor mu?\nII. Kazanımlar yazım kurallarına uygun biçimde ifade edilmiş mi?\nIII. İçerik, günlük yaşamda karşılaşılan sorunların çözümüne katkı sağlıyor mu?\nBu sorulardan hangisi ya da hangileri programın işlevselliğini sorgular?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "I ve II"
+      },
+      {
+        "key": "C",
+        "text": "I ve III"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (I ve III)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Eğitim Programının Nitelikleri – İşlevsellik (İşe Vurukluk / Yaşamla İlişkililik) İlkesi.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Bir eğitim programının <strong>işlevsel</strong> olması; kazandırdığı bilgi, beceri ve değerlerin gerçek yaşamda işe yaraması, bireyin ve toplumun ihtiyaçlarına cevap vermesi ve günlük yaşam problemlerinin çözümüne katkı sağlaması anlamına gelir.<br>• I. öncül programın birey ve toplum ihtiyaçlarını karşılama gücünü sorguladığı için doğrudan <strong>işlevsellik</strong> kapsamındadır.<br>• II. öncül kazanımların yazım kurallarına uygunluğunu sorgular; bu, programın işlevselliğiyle değil <em>biçimsel / dilsel anlatım ve açıklık</em> niteliğiyle ilgilidir.<br>• III. öncül içeriğin günlük yaşam sorunlarını çözmeye katkısını sorguladığı için doğrudan <strong>işlevsellik</strong> kapsamındadır.<br><br>• <strong>A) Yalnız I</strong> III. öncül de günlük yaşamda işe yararlığı sorguladığı için dahil edilmelidir. ❌<br>• <strong>B) I ve II</strong> II. öncül işlevselliği değil, kazanım yazımındaki teknik/dil bilgisi doğruluğunu sorgular. ❌<br>• <strong>C) I ve III</strong> İhtiyaca cevap verme (I) ve günlük yaşam sorunlarını çözmeye katkı sağlama (III) programın işlevselliğinin temel göstergeleridir. (Doğru Cevap ✔️)<br>• <strong>D) II ve III</strong> II. öncül biçimsel bir ölçüttür; I. öncül eksik bırakılmıştır. ❌<br>• <strong>E) I, II ve III</strong> II. öncül işlevsellik kapsamında değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Program okuryazarlığında <strong>İşlevsellik = İhtiyaca cevap verme + Hayatta işe yarama</strong> demektir. Yazım kuralları, dil açıklığı veya madde biçimi gibi teknik ifadeler işlevselliğin değil <em>açıklık/yalınlık</em> ölçütünün çeldiricisidir."
+  },
+  {
+    "id": "egitim_po_kamp_2_q7",
+    "testId": "egitim_po_kamp_2",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "topicId": "egitim_po_kamp_2",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 7,
+    "questionText": "Bir program geliştirme ekibi, hedeflere ulaşmak için öğrenme-öğretme sürecini planlamak amacıyla:\nI. Öğretim yöntemlerini, araçları, öğrenme ortamını ve süreyi belirlemiş,\nII. Öğrenen için öğrenme yaşantıları, öğretmen için öğretme düzeni oluşturmuş,\nIII. Öğrencilerin hedeflere ulaşıp ulaşmadığını belirlemiştir.\nBu uygulamalardan hangisi ya da hangileri eğitim durumlarının kapsamındadır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "I ve II"
+      },
+      {
+        "key": "C",
+        "text": "I ve III"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (I ve II)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Eğitim Programının Temel Ögeleri – Eğitim Durumları (Öğrenme-Öğretme Süreci).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br><strong>Eğitim durumları</strong>, programın <em>“Nasıl öğretelim?”</em> sorusuna yanıt veren süreç boyutudur. Hedeflere ulaşmak için kullanılacak öğretim strateji, yöntem ve tekniklerini, araç-gereçleri, öğrenme ortamını, zamanı (I. öncül) ile öğrencinin geçireceği öğrenme yaşantılarını ve öğretmenin uygulayacağı öğretme düzenini (II. öncül) kapsar. Buna karşılık III. öncülde yer alan <em>“öğrencilerin hedeflere ulaşıp ulaşmadığının belirlenmesi”</em> eğitim durumlarının değil, <strong>Sınama durumları (Değerlendirme)</strong> ögesinin kapsamındadır.<br><br>• <strong>A) Yalnız I</strong> II. öncüldeki öğrenme yaşantıları ve öğretme düzeni de doğrudan eğitim durumlarının tanımı içindedir. ❌<br>• <strong>B) I ve II</strong> Yöntem, araç, ortam, süre seçimi (I) ve öğrenme yaşantıları ile öğretme düzeninin oluşturulması (II) eğitim durumlarının temel unsurlarıdır. (Doğru Cevap ✔️)<br>• <strong>C) I ve III</strong> III. öncül değerlendirme (sınama durumları) ögesidir. ❌<br>• <strong>D) II ve III</strong> III. öncül sınama durumları ögesidir; I. öncül eksik bırakılmıştır. ❌<br>• <strong>E) I, II ve III</strong> III. öncül eğitim durumları değil, sınama durumları kapsamındadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Eğitim Durumları</strong> denince aklına sınıf içi <strong>süreç</strong> gelsin: <em>Yöntem + Teknik + Araç + Ortam + Süre + Yaşantı</em>. “Hedefe ulaşıldı mı?” sorusu ise her zaman <strong>Sınama Durumları</strong>na aittir."
+  },
+  {
+    "id": "egitim_po_kamp_2_q8",
+    "testId": "egitim_po_kamp_2",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "topicId": "egitim_po_kamp_2",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 8,
+    "questionText": "Aşağıda felsefenin, eğitim programına etkisiyle ilgili bazı sorular yer almaktadır.\nI. Bilginin kaynağı, alanı ve kapsamı ne olmalıdır?\nII. Nasıl öğretilmeli ve ne tür yaşantılar tasarlanmalıdır?\nIII. Bireyler ve toplum için ortak ölçütler var mıdır?\nBu sorulara verilen cevapların karşılığı olan eğitim programının ögeleri aşağıdakilerin hangisinde sırasıyla verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İçerik çerçevesi – Öğrenme öğretme yaşantıları – Öğrenme çıktıları"
+      },
+      {
+        "key": "B",
+        "text": "Öğrenme öğretme yaşantıları – Öğrenme çıktıları – İçerik çerçevesi"
+      },
+      {
+        "key": "C",
+        "text": "Öğrenme öğretme yaşantıları – İçerik çerçevesi – Öğrenme çıktıları"
+      },
+      {
+        "key": "D",
+        "text": "Öğrenme çıktıları – İçerik çerçevesi – Öğrenme öğretme yaşantıları"
+      },
+      {
+        "key": "E",
+        "text": "İçerik çerçevesi – Öğrenme çıktıları – Öğrenme öğretme yaşantıları"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (İçerik çerçevesi – Öğrenme öğretme yaşantıları – Öğrenme çıktıları)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Program Geliştirmenin Felsefi Temeli ve Eğitim Programının Ögeleri (İçerik Çerçevesi, Öğrenme-Öğretme Yaşantıları, Öğrenme Çıktıları).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Felsefi temel; bilgi (epistemoloji), değer (aksiyoloji) ve varlık (ontoloji) sorularıyla programın tüm ögelerine yön verir:<br>• <strong>I. “Bilginin kaynağı, alanı ve kapsamı ne olmalıdır?”</strong> sorusu <em>“Ne öğretelim?”</em> boyutunu belirlediği için <strong>İçerik çerçevesi</strong>ne karşılık gelir.<br>• <strong>II. “Nasıl öğretilmeli ve ne tür yaşantılar tasarlanmalıdır?”</strong> sorusu süreç boyutunu belirlediği için <strong>Öğrenme öğretme yaşantıları</strong>na (eğitim durumları) karşılık gelir.<br>• <strong>III. “Bireyler ve toplum için ortak ölçütler var mıdır?”</strong> sorusu ulaşılması istenen ortak amaçları, değerleri ve kazanım standartlarını belirlediği için <strong>Öğrenme çıktıları</strong>na (hedefler) karşılık gelir.<br><br>• <strong>A) İçerik çerçevesi – Öğrenme öğretme yaşantıları – Öğrenme çıktıları</strong> I. bilgi kapsamı (İçerik çerçevesi), II. nasıl öğretileceği (Öğrenme-öğretme yaşantıları) ve III. ortak ölçütler (Öğrenme çıktıları) sırasını eksiksiz verir. (Doğru Cevap ✔️)<br>• <strong>B) Öğrenme öğretme yaşantıları – Öğrenme çıktıları – İçerik çerçevesi</strong> Üç ögenin de sırası yanlıştır. ❌<br>• <strong>C) Öğrenme öğretme yaşantıları – İçerik çerçevesi – Öğrenme çıktıları</strong> I ve II. ögeler yer değiştirmiştir. ❌<br>• <strong>D) Öğrenme çıktıları – İçerik çerçevesi – Öğrenme öğretme yaşantıları</strong> Bilginin kapsamı öğrenme çıktısı değil içerik çerçevesidir. ❌<br>• <strong>E) İçerik çerçevesi – Öğrenme çıktıları – Öğrenme öğretme yaşantıları</strong> II ve III. ögeler yer değiştirmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Güncel program terminolojisindeki eşleştirmeyi unutma: <strong>Hedef/Kazanım = Öğrenme Çıktıları</strong>, <strong>İçerik = İçerik Çerçevesi</strong>, <strong>Eğitim Durumları = Öğrenme-Öğretme Yaşantıları</strong>. “Nasıl öğretilmeli?” ifadesini gördüğün anda ikinci sıraya mutlaka <em>Öğrenme öğretme yaşantıları</em>nı koy!"
+  },
+  {
+    "id": "egitim_po_kamp_2_q9",
+    "testId": "egitim_po_kamp_2",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "topicId": "egitim_po_kamp_2",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 9,
+    "questionText": "Yeni açılan özel bir üniversitenin mühendislik fakültesinde ilk yıl ortak konuların yer aldığı program izlenmiş, ikinci ve üçüncü yıllarda öğrencilerin seçtikleri mühendislik alanları da dikkate alınarak içerik, yeri geldikçe tekrar etmeyi ön plana alan ve giderek genişleyen bir yapıda sunulmuştur. Dördüncü yıl ise öğrenciler içeriği kolaydan zora, birbiriyle ilişkili ve sıralı biçimde oluşturulmuş dersleri almaya başlamışlardır.\nBuna göre, mühendislik fakültesinde uygulanan İçerik düzenleme yaklaşımları aşağıdakilerin hangisinde sırasıyla verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Çekirdek – Modüler – Sarmal"
+      },
+      {
+        "key": "B",
+        "text": "Çekirdek – Sarmal – Doğrusal"
+      },
+      {
+        "key": "C",
+        "text": "Sorgulama merkezli – Sarmal – Doğrusal"
+      },
+      {
+        "key": "D",
+        "text": "Piramitsel – Doğrusal – Sorgulama merkezli"
+      },
+      {
+        "key": "E",
+        "text": "Modüler – Konu ağı proje merkezli – Piramitsel"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Çekirdek – Sarmal – Doğrusal)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>İçerik Düzenleme Yaklaşımları – Çekirdek, Sarmal ve Doğrusal Programlama.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Paragraftaki üç aşamayı anahtar ifadelerle eşleştirelim:<br>1. <strong>İlk yıl ortak konuların yer aldığı program, ardından öğrencilerin seçtikleri alanlar:</strong> Herkes için ortak bir temel (çekirdek) sunulup ardından ilgi/seçime göre alanlara yönelinmesi <strong>Çekirdek yaklaşım</strong>dır.<br>2. <strong>İkinci ve üçüncü yıllarda yeri geldikçe tekrar etmeyi ön plana alan ve giderek genişleyen yapı:</strong> Konuların farklı zamanlarda tekrar edilerek derinleştirilmesi ve genişletilmesi <strong>Sarmal yaklaşım</strong>dır.<br>3. <strong>Dördüncü yıl kolaydan zora, birbiriyle ilişkili ve sıralı (ön koşul) dersler:</strong> İçeriğin aşamalı, ardışık ve ön koşul ilişkisine göre sıralanması <strong>Doğrusal yaklaşım</strong>dır.<br><br>• <strong>A) Çekirdek – Modüler – Sarmal</strong> Modüler yaklaşımda bağımsız öbekler vardır; yeri geldikçe tekrar ve genişleme sarmal yaklaşımdır. ❌<br>• <strong>B) Çekirdek – Sarmal – Doğrusal</strong> Ortak temel sonrası seçim (Çekirdek), tekrar ederek genişleme (Sarmal) ve kolaydan zora sıralı ilişki (Doğrusal) sırasını tam olarak verir. (Doğru Cevap ✔️)<br>• <strong>C) Sorgulama merkezli – Sarmal – Doğrusal</strong> Sorgulama merkezli yaklaşımda içerik önceden ortak temel olarak değil, süreç içinde öğrencilerin sorularına göre belirlenir. ❌<br>• <strong>D) Piramitsel – Doğrusal – Sorgulama merkezli</strong> Piramitsel yaklaşımda uzmanlık alanı sonradan seçilmez, baştan bellidir; diğer iki eşleştirme de yanlıştır. ❌<br>• <strong>E) Modüler – Konu ağı proje merkezli – Piramitsel</strong> Paragraftaki üç düzenleme biçimiyle de uyuşmaz. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Anahtar kelime kodlaması: <strong>Ortak temel + sonradan seçim</strong> → <em>Çekirdek</em>; <strong>Tekrar + genişleyip derinleşme</strong> → <em>Sarmal</em>; <strong>Ön koşul + kolaydan zora + ardışık/sıralı</strong> → <em>Doğrusal</em>."
+  },
+  {
+    "id": "egitim_po_kamp_2_q10",
+    "testId": "egitim_po_kamp_2",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "topicId": "egitim_po_kamp_2",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 10,
+    "questionText": "Bir sosyoloji öğretmeni, öğrencilerinden toplumsal şiddetin nedenlerini ortaya koyacak bir çalışma ödevi vermiştir. Öğrenciler çalışmalarını tamamladıktan sonra elde ettikleri bulguları standart kabul edilen ölçütlerle karşılaştırarak bir yargıda bulunmalarını istemiştir. Bloom’un taksonomisine göre, öğretmen vermiş olduğu bu çalışmalarla öğrencilerin sırasıyla hangi düzeyde bilişsel gelişimini hedeflemektedir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Analiz – sentez"
+      },
+      {
+        "key": "B",
+        "text": "Kavrama – analiz"
+      },
+      {
+        "key": "C",
+        "text": "Uygulama – sentez"
+      },
+      {
+        "key": "D",
+        "text": "Analiz – değerlendirme"
+      },
+      {
+        "key": "E",
+        "text": "Kavrama – değerlendirme"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Analiz – değerlendirme)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Hedeflerin Sınıflandırılması – Bloom Bilişsel Alan Taksonomisi (Analiz ve Değerlendirme Basamakları).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Bloom'un bilişsel alan taksonomisinde (eski sıralama: <em>Bilgi → Kavrama → Uygulama → Analiz → Sentez → Değerlendirme</em>; yenilenmiş sıralama: <em>Hatırlama → Anlama → Uygulama → Analiz → Değerlendirme → Yaratma</em>):<br>1. <strong>Toplumsal şiddetin nedenlerini ortaya koymak:</strong> Karmaşık bir olguyu alt ögelerine ayırmak, neden-sonuç ilişkilerini ve bileşenlerini çözümlemek <strong>Analiz</strong> düzeyidir.<br>2. <strong>Elde edilen bulguları standart ölçütlerle karşılaştırarak bir yargıda bulunmak:</strong> Belirli iç veya dış ölçütlere dayalı olarak eleştirmek, karara varmak ve yargı bildirmek <strong>Değerlendirme</strong> düzeyidir.<br><br>• <strong>A) Analiz – sentez</strong> İlk basamak analizdir ancak ölçütlerle karşılaştırıp yargıda bulunmak yeni bir ürün üretme (sentez) değil, değerlendirmedir. ❌<br>• <strong>B) Kavrama – analiz</strong> Nedenleri ortaya koyma (çözümleme) kavramanın üstünde analiz düzeyidir; ölçütlerle yargıda bulunma ise değerlendirmedir. ❌<br>• <strong>C) Uygulama – sentez</strong> Uygulama, öğrenilen kuralı yeni bir durumda kullanmadır; sorudaki iki beceriyle örtüşmez. ❌<br>• <strong>D) Analiz – değerlendirme</strong> Olayın nedenlerini ayrıştırma <em>Analiz</em>, bulguları standart ölçütlerle karşılaştırıp yargıya varma <em>Değerlendirme</em> düzeyidir. (Doğru Cevap ✔️)<br>• <strong>E) Kavrama – değerlendirme</strong> Değerlendirme doğrudur ancak toplumsal bir olgunun nedenlerini ortaya koyma kavrama değil analiz basamağıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bloom sorularında iki altın kuralı unutma: <strong>Ögelere ayırma / nedenlerini ortaya koyma / ilişki çözümleme = Analiz</strong>; <strong>Ölçütle karşılaştırma / eleştirme / yargıda bulunma = Değerlendirme</strong>; <strong>Özgün yeni ürün/tez oluşturma = Sentez (Yaratma)</strong>."
+  },
+  {
+    "id": "egitim_po_kamp_2_q11",
+    "testId": "egitim_po_kamp_2",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "topicId": "egitim_po_kamp_2",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 11,
+    "questionText": "Aşağıda iki farklı program içeriği örneği verilmiştir.\nI. Mesleki ortaöğretim programlarının, bazı durumlarda meslek alanlarına göre program içeriğinin esnek olmadığı, içeriğin genellikle ayrıntılı ve kesin bir biçimde belirlenmiş olduğu görülmektedir.\nII. Belirli meslek alanlarında pek çok ortak beceri yer almaktadır. Öğrencilerin ilk bir-iki yılda ortak bir program çerçevesinde eğitim alması, daha sonraki yıllarda ise ilgi, yetenek ve başarı gibi faktörler dikkate alınarak farklı uzmanlıklara yönlendirilmeleri sağlanmaktadır.\nBuna göre program içeriklerinin düzenlenmesinde kullanılabilecek yaklaşımlar aşağıdakilerin hangisinde sırasıyla verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Modüler – Sarmal"
+      },
+      {
+        "key": "B",
+        "text": "Sarmal – Doğrusal"
+      },
+      {
+        "key": "C",
+        "text": "Piramitsel – Çekirdek"
+      },
+      {
+        "key": "D",
+        "text": "Modüler – Piramitsel"
+      },
+      {
+        "key": "E",
+        "text": "Piramitsel – Sarmal"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Piramitsel – Çekirdek)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>İçerik Düzenleme Yaklaşımları – Piramitsel ve Çekirdek Yaklaşımların Karşılaştırılması.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>İki öncül doğrudan birbirinin tamamlayıcı karşıtı olan iki yaklaşımı betimlemektedir:<br>• <strong>I. Öncül:</strong> Program içeriğinin <em>esnek olmaması</em>, uzmanlık alanına göre baştan <em>ayrıntılı ve kesin</em> biçimde belirlenmiş olması <strong>Piramitsel yaklaşım</strong>ın temel özelliğidir. Bu yaklaşımda öğrenci daha programa başlarken hangi alanda uzmanlaşacağını bilir ve kesin çizgilerle belirlenmiş bir içeriği izler.<br>• <strong>II. Öncül:</strong> İlk bir-iki yılda herkes için <em>ortak bir program (ortak beceriler)</em> uygulanması, daha sonraki yıllarda ise öğrencilerin <em>ilgi, yetenek ve başarılarına göre farklı uzmanlıklara</em> yönlendirilmesi <strong>Çekirdek yaklaşım</strong>dır.<br><br>• <strong>A) Modüler – Sarmal</strong> Modüler yaklaşım esnek ve bağımsız öbeklerden oluşur, esnek olmayan kesin yapıya uymaz; ikinci öncül ise tekrar/derinleşmeyi değil ortak temel sonrası seçimi anlatır. ❌<br>• <strong>B) Sarmal – Doğrusal</strong> Her iki öncül de konu tekrarı veya ön koşul zincirinden değil, uzmanlaşma biçiminden söz etmektedir. ❌<br>• <strong>C) Piramitsel – Çekirdek</strong> Esnek olmayan ve baştan kesin belirlenmiş uzmanlık yapısı <em>Piramitsel</em>, ortak temel sonrası ilgi ve yeteneğe göre uzmanlığa yönelme ise <em>Çekirdek</em> yaklaşımdır. (Doğru Cevap ✔️)<br>• <strong>D) Modüler – Piramitsel</strong> Modüler yaklaşım esnektir; ikinci öncülde ise uzmanlık baştan belli değil sonradan seçildiği için piramitsel değildir. ❌<br>• <strong>E) Piramitsel – Sarmal</strong> Birinci eşleştirme doğru olsa da ikinci öncül sarmal değil çekirdek yaklaşımdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İçerik düzenleme sorularında <strong>“esnek değil + ayrıntılı ve kesin belirlenmiş”</strong> ifadesini gördüğünde <strong>Piramitsel</strong>, <strong>“ilk yıllarda ortak program + sonraki yıllarda ilgi/yeteneğe göre uzmanlaşma”</strong> ifadesini gördüğünde <strong>Çekirdek</strong> yaklaşımı işaretle."
+  },
+  {
+    "id": "egitim_po_kamp_2_q12",
+    "testId": "egitim_po_kamp_2",
+    "testTitle": "Program Okuryazarlığı Pekiştirme Testi 2: İhtiyaç Belirleme, Program Ögeleri ve Yaklaşımlar",
+    "topicId": "egitim_po_kamp_2",
+    "topicName": "Program Okuryazarlığı",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 12,
+    "questionText": "Eğitim-öğretim sürecinde plan yapmak;\nI. Öğrencilerin ilgi, ihtiyaç ve yeteneklerine göre yetiştirilmesini sağlar.\nII. Öğretmen ve öğrencileri dağınıklıktan kurtarır, onlara güven kazandırır.\nIII. Öğrencilerin ve programın daha sağlıklı bir şekilde değerlendirilmesini sağlar.\nBu ifadelerden hangisi ya da hangileri doğrudur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "I ve II"
+      },
+      {
+        "key": "C",
+        "text": "I ve III"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Eğitim-Öğretimde Planlama – Plan Yapmanın Yararları ve İşlevleri.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Eğitim-öğretimde plan; <em>ne, nasıl, ne zaman, hangi sırayla, hangi araç ve yöntemlerle yapılacak ve nasıl değerlendirilecek</em> sorularının önceden belirlenmesidir. Planlı çalışmanın başlıca yararları şunlardır:<br>• <strong>I. Öncül (Doğru):</strong> Öğrenme-öğretme etkinliklerini öğrenci özelliklerine göre önceden kurgulayarak öğrencilerin ilgi, ihtiyaç ve yeteneklerine uygun yetişmesini sağlar.<br>• <strong>II. Öncül (Doğru):</strong> Rastgeleliği ve plansızlığı ortadan kaldırarak öğretmen ve öğrencileri dağınıklıktan kurtarır; neyi ne zaman yapacağını bilmek her iki tarafa da güven kazandırır.<br>• <strong>III. Öncül (Doğru):</strong> Hedefler, süreç ve ölçütler önceden netleştiği için hem öğrenci başarısının hem de programın etkililiğinin daha sağlıklı değerlendirilmesine olanak tanır.<br><br>• <strong>A) Yalnız I</strong> II ve III. öncüller de planlamanın temel yararları arasındadır. ❌<br>• <strong>B) I ve II</strong> III. öncül de doğrudur; planlama sağlıklı değerlendirmeyi destekler. ❌<br>• <strong>C) I ve III</strong> II. öncül de doğrudur; planlama düzenli çalışma ve güven sağlar. ❌<br>• <strong>D) II ve III</strong> I. öncül de doğrudur; planlama öğrenciye göreliği destekler. ❌<br>• <strong>E) I, II ve III</strong> Üç ifade de eğitim-öğretimde plan yapmanın temel yararlarını eksiksiz biçimde yansıtmaktadır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Planlama sorularında olumlu işlevleri tek çatıda topla: <strong>Zamanı verimli kullanma + dağınıklıktan kurtulma/güven + öğrenciye uygun yöntem seçimi + sağlıklı değerlendirme</strong>. Ayrıca <em>“Planın açık, anlaşılır ve gereksiz ayrıntılardan arınmış olması”</em> kavramının <strong>Yalınlık</strong> olduğunu unutma."
+  },
+  {
+    "id": "egitim_oyt_kamp_1_q1",
+    "testId": "egitim_oyt_kamp_1",
+    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "topicId": "egitim_oyt_kamp_1",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 1,
+    "questionText": "Bir okul müdürü öğretmenlere yönelik olarak yaptığı bir konuşmada öğretmenlerin bir lider olarak öğrencilerini çok iyi tanımaları gerektiğini ve ders etkinliklerini düzenlerken öğrencilerin ilgi, yetenek ve beklentilerini göz önünde bulundurmaları gerektiğini belirtmiştir. Derslerin ortalama öğrenci düzeyine göre işlenmesi yerine her öğrenciye hitap edebilmek için farklı yöntem ve tekniklerin bir arada kullanılmasının ve öğrencilerin kendi ilgi alanlarına uygun etkinliklere yönlendirilmesinin de öneminden bahsetmiştir. Okul müdürü yaptığı bu konuşmada öğretmenlerin aşağıdaki öğretim ilkelerinden hangisine uygun davranması gerektiğini vurgulamıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Öğrenciye görelik"
+      },
+      {
+        "key": "B",
+        "text": "Yaşama yakınlık"
+      },
+      {
+        "key": "C",
+        "text": "Açıklık / ayanilik"
+      },
+      {
+        "key": "D",
+        "text": "Yakından uzağa"
+      },
+      {
+        "key": "E",
+        "text": "Bilinenden bilinmeyene"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Öğrenciye görelik)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim İlkeleri — Öğrenciye Görelik (Düzeye Uygunluk ve Farklılaştırma) İlkesi.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Öğretim sürecinin öğrencilerin gelişim düzeyi, ilgi, ihtiyaç, yetenek, beklenti ve hazırbulunuşluk özelliklerine göre düzenlenmesini ve bireysel farklılıkları gözeterek farklı yöntem-tekniklerle her öğrenciye ulaşılmasını esas alan ilke <strong>öğrenciye görelik</strong> ilkesidir. Okul müdürünün derslerin yalnızca ortalama öğrenci düzeyine göre işlenmemesi ve öğrencilerin ilgi alanlarına uygun etkinliklere yönlendirilmesi vurgusu doğrudan bu ilkeyi işaret eder.<br><br>• <strong>A) Öğrenciye görelik:</strong> Öğrencilerin bireysel farklılıklarını, ilgi, yetenek ve beklentilerini merkeze alarak öğretimi farklılaştırmayı ve çeşitlendirmeyi ifade eder. (Doğru Cevap ✔️)<br>• <strong>B) Yaşama yakınlık:</strong> Hayatilik ilkesidir; okulda öğrenilen bilgilerin gerçek yaşamda işe yaramasını ve günlük hayat sorunlarına uygulanabilmesini vurgular. ❌<br>• <strong>C) Açıklık / ayanilik:</strong> Anlatımda açık, sade ve anlaşılır bir dil kullanılmasını ve mümkün olduğunca çok duyu organına hitap eden araç-gereçlerle konunun somutlaştırılmasını ifade eder. ❌<br>• <strong>D) Yakından uzağa:</strong> Öğretime öğrencinin içinde bulunduğu yakın çevre, zaman ve yaşantılardan başlayıp giderek uzak çevre ve zamanlara doğru ilerlemeyi öngörür. ❌<br>• <strong>E) Bilinenden bilinmeyene:</strong> Yeni bilgilerin öğrencinin önceden bildiği ön öğrenmeler üzerine inşa edilmesini temel alır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru kökünde <em>\"bireysel farklılıklar, ilgi-yetenek-beklenti, ortalama düzey yerine farklı yöntem ve teknikler\"</em> ifadelerini gördüğünüzde cevap doğrudan <strong>Öğrenciye Görelik</strong> ilkesidir."
+  },
+  {
+    "id": "egitim_oyt_kamp_1_q2",
+    "testId": "egitim_oyt_kamp_1",
+    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "topicId": "egitim_oyt_kamp_1",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 2,
+    "questionText": "Dersinde aydınlanma felsefesini işleyecek olan bir felsefe öğretmeni, öğrencilerinden ilk olarak daha önce tarih dersinde bu döneme dair neler öğrendiklerini sormuştur. Öğrencilerin bu dönemin önemli olayları olarak Fransız İhtilali ve Sanayi Devrimi konularını işlediklerini öğrendikten sonra aydınlanma felsefesinin Fransız İhtilali ve Sanayi Devrimi ile bağını kurarak dersini işlemeye devam etmiştir. Bu felsefe öğretmeninin dersini işlerken dikkate aldığı öğretim ilkesi aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kolaydan zora"
+      },
+      {
+        "key": "B",
+        "text": "Yakından uzağa"
+      },
+      {
+        "key": "C",
+        "text": "Yaşama yakınlık"
+      },
+      {
+        "key": "D",
+        "text": "Öğrenciye görelik"
+      },
+      {
+        "key": "E",
+        "text": "Bilinenden bilinmeyene"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Bilinenden bilinmeyene)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim İlkeleri — Bilinenden Bilinmeyene (Ön Öğrenmelerle İlişkilendirme) İlkesi.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Felsefe öğretmeni, öğrenciler için yeni bir konu olan <em>aydınlanma felsefesini</em> anlatmaya başlamadan önce tarih dersinden getirdikleri <em>Fransız İhtilali ve Sanayi Devrimi</em> ön bilgilerini yoklamış ve yeni konuyu bu bilinen bilgilerle ilişkilendirerek işlemiştir. Yeni öğrenmelerin mevcut ön öğrenmeler üzerine kurulması <strong>bilinenden bilinmeyene</strong> ilkesinin temel gereğidir.<br><br>• <strong>A) Kolaydan zora:</strong> İçeriğin basitten karmaşığa, kolay öğrenilebilen becerilerden zor olanlara doğru aşamalı sıralanmasını ifade eder; burada güçlük derecesinden ziyade önceki dersin bilgileriyle bağ kurulmaktadır. ❌<br>• <strong>B) Yakından uzağa:</strong> Mekânsal, zamansal veya yaşantısal olarak çocuğa yakın olan çevreden uzak olana doğru gidilmesini öngörür (ör. önce kendi ili, sonra bölgesi ve ülkesi). ❌<br>• <strong>C) Yaşama yakınlık:</strong> Konuların günlük yaşamda işe yarar nitelikte olmasını ve hayata transfer edilmesini vurgular. ❌<br>• <strong>D) Öğrenciye görelik:</strong> Öğretimin öğrencinin gelişim düzeyine, ilgisine ve bireysel farklılıklarına göre uyarlanmasıdır. ❌<br>• <strong>E) Bilinenden bilinmeyene:</strong> Öğrencinin önceki derslerden veya yaşantılardan edindiği bilinen bilgileri harekete geçirip yeni (bilinmeyen) konuyla bağlantı kurmasını sağlar. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bir öğretmen derse başlamadan önce <em>\"daha önce ne öğrendiniz?\"</em> diye sorup yeni konuyu eski öğrenmelerin üzerine inşa ediyorsa, bu durum daima <strong>Bilinenden Bilinmeyene</strong> ilkesidir."
+  },
+  {
+    "id": "egitim_oyt_kamp_1_q3",
+    "testId": "egitim_oyt_kamp_1",
+    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "topicId": "egitim_oyt_kamp_1",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 3,
+    "questionText": "\"İletişim\" konusunu işleyen bir öğretmen dersin başında öğrencilerine çeşitli fotoğraflar gösterir ve \"Sizce bu fotoğraflarda nasıl bir iletişim söz konusudur?\" diye sorar. \"Sosyal ilişkilerimizin sağlıklı olması, iletişim biçimimizle doğrudan ilişkilidir.\" diyerek öğrencileri güdüler. Konuyla ilgili önceki öğrenilenleri hatırlatmak amacıyla öğrencilerinden bir kavram haritası hazırlamalarını ister. Sonra konuyla ilgili açıklamalar yaparak örnekler verir. Öğrencileri gruplara ayırır. \"Tatlı dil yılanı deliğinden çıkarır.\" atasözünü bildiklerini dikkate alarak gruplardan atasözünü yorumlamalarını ister. Açıklamaları ve etkinlikleri tamamladıktan sonra zıt panel uygular. Kalıcılığı sağlamak amacıyla ay sonuna kadar öğrencilerden bu konuyla ilgili bir drama çalışması hazırlamalarını ister.\nBuna göre öğretmen aşağıdakilerden hangisine yer vermemiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Düz anlatıma"
+      },
+      {
+        "key": "B",
+        "text": "Proje çalışmasına"
+      },
+      {
+        "key": "C",
+        "text": "Öz değerlendirmeye"
+      },
+      {
+        "key": "D",
+        "text": "Ön organize edicilere"
+      },
+      {
+        "key": "E",
+        "text": "Tartışma yapılmasına"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Öz değerlendirmeye)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Strateji, Yöntem ve Tekniklerinin Ders İçi Uygulamaları — Sunuş (Ön Organize Edici), Anlatım, Tartışma (Zıt Panel), Proje ve Değerlendirme.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Paragraftaki her etkinlik tek tek incelendiğinde öğretmenin dersin farklı aşamalarında birden çok yöntem ve tekniği bir arada kullandığı, ancak öğrencilerin kendi öğrenme süreçlerini veya ürünlerini ölçütlere göre kendilerinin değerlendirdiği <strong>öz değerlendirme</strong> uygulamasına hiç yer vermediği görülür.<br><br>• <strong>A) Düz anlatıma:</strong> <em>\"Sonra konuyla ilgili açıklamalar yaparak örnekler verir.\"</em> ifadesi öğretmenin düz anlatım yöntemini kullandığını gösterir. ❌<br>• <strong>B) Proje çalışmasına:</strong> <em>\"Ay sonuna kadar öğrencilerden bu konuyla ilgili bir drama çalışması hazırlamalarını ister.\"</em> ifadesi uzun süreli, ürün odaklı bir proje çalışmasına yer verildiğini gösterir. ❌<br>• <strong>C) Öz değerlendirmeye:</strong> Metinde öğrencilerin kendi performanslarını, güçlü/zayıf yönlerini veya hazırladıkları ürünleri kendilerinin değerlendirdiğine dair hiçbir uygulama bulunmamaktadır. (Doğru Cevap ✔️)<br>• <strong>D) Ön organize edicilere:</strong> <em>\"Önceki öğrenilenleri hatırlatmak amacıyla öğrencilerinden bir kavram haritası hazırlamalarını ister.\"</em> ifadesi eski ve yeni bilgiler arasında köprü kuran ön organize edici (örgütleyici) kullanımını gösterir. ❌<br>• <strong>E) Tartışma yapılmasına:</strong> <em>\"Açıklamaları ve etkinlikleri tamamladıktan sonra zıt panel uygular.\"</em> ifadesi bir tartışma tekniği olan zıt panelin uygulandığını gösterir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Paragrafta geçen uygulamaları seçeneklerle birebir eşleştirerek ilerleyin: <em>kavram haritası (ön bilgi) → ön organize edici</em>, <em>açıklama yapma → düz anlatım</em>, <em>zıt panel → tartışma</em>, <em>ay sonuna kadar çalışma hazırlama → proje</em>. Açıkta kalan seçenek doğru cevaptır."
+  },
+  {
+    "id": "egitim_oyt_kamp_1_q4",
+    "testId": "egitim_oyt_kamp_1",
+    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "topicId": "egitim_oyt_kamp_1",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 4,
+    "questionText": "• Hareketli cisimlerin günlük yaşamda sebep olabileceği tehlikeleri ortadan kaldırmak için bir proje tasarlar.\n• İtme ve çekmenin birer kuvvet olduğunu deneylerle ortaya koyar.\n• Kuvvetin tanımına ulaşabilmek için itme ve çekme kuvvetlerinin hareket eden ve duran cisimler üzerindeki etkisini inceler.\nBu kazanımlara öğrencilerin ulaşabilmeleri için kullanılması gereken en uygun stratejiler aşağıdakilerin hangisinde sırasıyla verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Araştırma ve inceleme – Buluş – Buluş"
+      },
+      {
+        "key": "B",
+        "text": "Araştırma ve inceleme – Buluş – Sunuş"
+      },
+      {
+        "key": "C",
+        "text": "Buluş – Buluş – Araştırma ve inceleme"
+      },
+      {
+        "key": "D",
+        "text": "Araştırma ve inceleme – Sunuş – Buluş"
+      },
+      {
+        "key": "E",
+        "text": "Buluş – Araştırma ve inceleme – Sunuş"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Araştırma ve inceleme – Buluş – Buluş)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Stratejileri — Sunuş (Ausubel), Buluş (Bruner) ve Araştırma-İnceleme (Dewey) Stratejilerinin Kazanımlarla Eşleştirilmesi.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Üç kazanım stratejilerin temel ayırt edici özelliklerine göre incelendiğinde:<br>1. <em>\"Günlük yaşamda sebep olabileceği tehlikeleri ortadan kaldırmak için bir proje tasarlar.\"</em> → Gerçek yaşam problemine yönelik bilimsel çözüm üretme ve proje tasarlama <strong>Araştırma ve inceleme</strong> stratejisine aittir.<br>2. <em>\"İtme ve çekmenin birer kuvvet olduğunu deneylerle ortaya koyar.\"</em> → Öğrencinin deney ve örnekler üzerinden ilke ve sonuca kendisinin ulaşması <strong>Buluş</strong> stratejisine aittir.<br>3. <em>\"Kuvvetin tanımına ulaşabilmek için itme ve çekme kuvvetlerinin etkisini inceler.\"</em> → Tanım öğretmen tarafından hazır verilmemekte, öğrenci örnekleri inceleyip tümevarımla tanıma ulaşmaktadır; bu da yine <strong>Buluş</strong> stratejisidir.<br><br>• <strong>A) Araştırma ve inceleme – Buluş – Buluş:</strong> İlk kazanım gerçek yaşam problemi ve proje tasarımını; ikinci ve üçüncü kazanımlar ise örnek/deney inceleyerek ilke ve tanıma ulaşmayı (tümevarım) gerektirdiği için sıralama tamamen doğrudur. (Doğru Cevap ✔️)<br>• <strong>B) Araştırma ve inceleme – Buluş – Sunuş:</strong> Üçüncü kazanımda kuvvetin tanımı öğretmen tarafından hazır aktarılmıyor, öğrencinin inceleme yaparak tanıma ulaşması bekleniyor; bu nedenle sunuş değildir. ❌<br>• <strong>C) Buluş – Buluş – Araştırma ve inceleme:</strong> Proje tasarlayarak günlük yaşam tehlikelerini çözme kazanımı buluş değil, araştırma-inceleme stratejisinin alanıdır. ❌<br>• <strong>D) Araştırma ve inceleme – Sunuş – Buluş:</strong> İkinci kazanımda öğrencinin deneylerle bizzat ortaya koyması söz konusu olduğundan sunuş stratejisi uygun değildir. ❌<br>• <strong>E) Buluş – Araştırma ve inceleme – Sunuş:</strong> Hem ilk hem son kazanımın strateji eşleştirmesi hatalıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Kazanım ifadelerinde: <em>\"proje tasarlar / günlük yaşam problemine çözüm üretir\"</em> → <strong>Araştırma-İnceleme</strong>; <em>\"deneylerle ortaya koyar / inceleyerek tanıma-ilkeye ulaşır\"</em> → <strong>Buluş</strong>; <em>\"açıklar / tanımlar / sınıflandırır (öğretmen aktarımlı)\"</em> → <strong>Sunuş</strong> stratejisini işaret eder."
+  },
+  {
+    "id": "egitim_oyt_kamp_1_q5",
+    "testId": "egitim_oyt_kamp_1",
+    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "topicId": "egitim_oyt_kamp_1",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 5,
+    "questionText": "Yukarıdaki akış şemasında bir bilimsel süreç modellenmiştir.\nBuna göre soru işaretli yere aşağıdakilerden hangisi gelmesi gerekmektedir?",
+    "hasImage": true,
+    "image": "assets/images/oyt_kamp_q30_sema.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "Yansıtma"
+      },
+      {
+        "key": "B",
+        "text": "Hipotez kurulması"
+      },
+      {
+        "key": "C",
+        "text": "Çıkarım yapılması"
+      },
+      {
+        "key": "D",
+        "text": "Sunma ve paylaşma"
+      },
+      {
+        "key": "E",
+        "text": "Ölçme ve veri kaydetme"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Hipotez kurulması)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Araştırma-İnceleme Stratejisi (John Dewey) ve Bilimsel Problem Çözme Sürecinin Basamakları.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Görseldeki bilimsel süreç akış şeması sırasıyla şu adımları izlemektedir: <em>(1) Bilimsel problemin tespit edilmesi → (2) Problemle ilgili veri toplanması → (3) ? → (4) Varsayımla ilgili gözlem veya deney yapılması → (5) Sonuçların modellenmesi → (6) Gözlem ve deneyler tahminleri doğrularsa hipotezin kabul edilmesi / reddedilirse yeni bir araştırmaya girişilmesi.</em><br>Veri toplama aşamasından hemen sonra ve <em>\"varsayımla ilgili gözlem/deney yapılması\"</em> aşamasından hemen önce gelen basamak, probleme yönelik geçici çözüm önerisi olan <strong>hipotez kurulması</strong>dır.<br><br>• <strong>A) Yansıtma:</strong> Sürecin sonunda yapılan öz değerlendirme ve deneyimleri gözden geçirme aşamasıdır; deney öncesi basamak değildir. ❌<br>• <strong>B) Hipotez kurulması:</strong> Problemle ilgili ilk veriler toplandıktan sonra test edilecek geçici çözüm önerisinin (hipotez/varsayım) oluşturulması aşamasıdır; bir sonraki kutudaki \"varsayımla ilgili deney\" ifadesiyle doğrudan bütünleşir. (Doğru Cevap ✔️)<br>• <strong>C) Çıkarım yapılması:</strong> Gözlem ve deney sonuçları elde edildikten sonra yapılan yorumlama ve genelleme işlemidir. ❌<br>• <strong>D) Sunma ve paylaşma:</strong> Bilimsel araştırmanın sonuçlandırılıp raporlanması ve diğer kişilerle paylaşılması aşamasıdır. ❌<br>• <strong>E) Ölçme ve veri kaydetme:</strong> Gözlem ve deney yapılırken gerçekleştirilen nicel/nitel kayıt sürecidir; veri toplama kutusu zaten bir önceki basamakta yer almaktadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>John Dewey'in bilimsel araştırma sırasını kodlayın: <strong>Problem fark et → Tanımla → Bilgi topla → Hipotez kur → Gözlem/Deney yap (test et) → Sonuca ulaş</strong>. Şemada bir sonraki kutuda <em>\"varsayım\"</em> veya <em>\"hipotezin kabulü\"</em> geçiyorsa eksik halka kesinlikle <strong>hipotez kurulması</strong>dır."
+  },
+  {
+    "id": "egitim_oyt_kamp_1_q6",
+    "testId": "egitim_oyt_kamp_1",
+    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "topicId": "egitim_oyt_kamp_1",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 6,
+    "questionText": "Bir felsefe öğretmeni ahlak felsefesi konusuna geçtiğinde ilk olarak ülke gündemini meşgul eden ve içinde ahlaki bir ikilem içeren örnek bir durumu öğrencilerine aktarmış ve sorduğu sorular vasıtasıyla öğrencilerin konu hakkındaki görüşlerini almıştır. Daha sonra öğrencilerine bu gibi durumları daha anlamlı yorumlayabilmelerine yardımcı olmak amacıyla ahlak felsefesi konusunu işleyeceklerini belirtmiştir. Ardından da ahlak felsefesi konusunun önceki dersleri ile ilişkisini ortaya koymuştur. Gagne'nin Öğretim Etkinlikleri Modeli'ne göre, öğretmenin bu aşamada dersine aşağıdakilerden hangisini yaparak devam etmesi gerekmektedir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Öğrencilerine geribildirim vermelidir."
+      },
+      {
+        "key": "B",
+        "text": "Öğrenciyi dersin hedeflerinden haberdar etmelidir."
+      },
+      {
+        "key": "C",
+        "text": "Uyarıcı materyaller sunarak içeriği öğrencilerine aktarmalıdır."
+      },
+      {
+        "key": "D",
+        "text": "Bilgileri kalıcı hale getirmek için öğrencilere rehberlik etmelidir."
+      },
+      {
+        "key": "E",
+        "text": "Öğrencilerin performanslarını ortaya koyabilecekleri sorular sormalıdır."
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Uyarıcı materyaller sunarak içeriği öğrencilerine aktarmalıdır.)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Modelleri — Robert Gagne'nin 9 Aşamalı Öğretim Etkinlikleri Modeli.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Gagne'nin Öğretim Etkinlikleri Modeli'nin sırasıyla ilk dört basamağı şöyledir: <strong>(1) Dikkat çekme → (2) Hedeften haberdar etme → (3) Önceki öğrenmeleri hatırlatma → (4) Uyarıcı materyallerle içeriği sunma</strong>.<br>Paragrafta öğretmen:<br>1. Gündemdeki ahlaki ikilem örneği ve sorularla <strong>dikkat çekmiştir</strong>.<br>2. Bu durumları anlamlı yorumlamak için ahlak felsefesini işleyeceklerini söyleyerek <strong>hedeften haberdar etmiştir</strong>.<br>3. Konunun önceki derslerle ilişkisini ortaya koyarak <strong>önceki öğrenmeleri hatırlatmıştır</strong>.<br>Dolayısıyla 4. basamakta <strong>uyarıcı materyaller sunarak içeriği aktarması</strong> gerekir.<br><br>• <strong>A) Öğrencilerine geribildirim vermelidir:</strong> Gagne'nin modelinde 7. basamak olan \"dönüt-düzeltme\" aşamasıdır; içerik henüz sunulmadığı için erkendir. ❌<br>• <strong>B) Öğrenciyi dersin hedeflerinden haberdar etmelidir:</strong> 2. basamaktır ve öğretmen bunu metinde zaten gerçekleştirmiştir. ❌<br>• <strong>C) Uyarıcı materyaller sunarak içeriği öğrencilerine aktarmalıdır:</strong> 3. basamak olan ön öğrenmeleri hatırlatmanın hemen ardından gelen 4. basamaktır. (Doğru Cevap ✔️)<br>• <strong>D) Bilgileri kalıcı hale getirmek için öğrencilere rehberlik etmelidir:</strong> 5. basamak olan \"öğrenmeye rehberlik etme\" (ve 9. basamak kalıcılık) aşamasıdır; içerik sunulduktan sonra gelir. ❌<br>• <strong>E) Öğrencilerin performanslarını ortaya koyabilecekleri sorular sormalıdır:</strong> 6. basamak olan \"performansı ortaya çıkarma\" aşamasıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Gagne'nin 9 aşamasını sırasıyla mutlaka bilin: <strong>1. Dikkat çek → 2. Hedef bildir → 3. Ön bilgileri hatırlat → 4. İçeriği sun → 5. Rehberlik et → 6. Performansı ortaya çıkar → 7. Dönüt ver → 8. Değerlendir → 9. Kalıcılık ve transferi sağla</strong>."
+  },
+  {
+    "id": "egitim_oyt_kamp_1_q7",
+    "testId": "egitim_oyt_kamp_1",
+    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "topicId": "egitim_oyt_kamp_1",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 7,
+    "questionText": "Sosyal bilgiler dersinde \"Çevre Kirliliği\" konusunu işleyecek bir öğretmen sınıfa çeşitli posterler, resimler ile gazete kupürleri getirmiş ve konuyla ilgili ilginç sorular sorarak öğrencilerin konu hakkında neler bildiklerini tespit etmeye çalışmıştır. Ardından, konuyla ilgili bilgi toplamaları ve ortak deneyimlerde bulunup yeni fikirler keşfetmeleri için öğrencilere okulun bulunduğu çevrede inceleme yapmalarını söylemiştir. Bu uygulama bittikten sonra öğrencilerden deneyimlerini sınıfta paylaşmalarını, açıklamalarda genellemelere ulaşmalarını istemiştir. Öğrencilerin paylaşımlarını bilimsel açıklamalarla desteklemiştir. Sonra öğrencilerden çevre kirliliğine ilişkin bilgilerini günlük yaşamda başka problem durumlarına uyarlayarak konuyla ilgili daha kapsamlı bir araştırma planlamalarını istemiştir. Bütün bu aşamalardan sonra öğrencilerin sürecin başından sonuna kadar yaptığı çalışmaları değerlendirmiştir.\nBuna göre öğretmenin kullandığı öğrenme-öğretme model veya yaklaşımı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "5E modeli"
+      },
+      {
+        "key": "B",
+        "text": "Tam öğrenme"
+      },
+      {
+        "key": "C",
+        "text": "Basamaklı öğretim"
+      },
+      {
+        "key": "D",
+        "text": "Beyin temelli öğrenme"
+      },
+      {
+        "key": "E",
+        "text": "Proje tabanlı öğrenme"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (5E modeli)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Yapılandırmacı Öğrenme Yaklaşımı — 5E Öğretim Modeli (Giriş, Keşfetme, Açıklama, Derinleştirme, Değerlendirme).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Öğretmenin ders akışı yapılandırmacı <strong>5E modeli</strong>nin beş aşamasıyla birebir örtüşmektedir:<br>1. <strong>Giriş (Engage):</strong> Poster, resim, gazete kupürleri ve ilginç sorularla merak uyandırıp ön bilgileri tespit etme.<br>2. <strong>Keşfetme (Explore):</strong> Okul çevresinde inceleme yapıp ortak deneyimlerle yeni fikirler keşfetme.<br>3. <strong>Açıklama (Explain):</strong> Deneyimleri sınıfta paylaşma, genellemelere ulaşma ve öğretmenin bilimsel açıklamalarla desteklemesi.<br>4. <strong>Derinleştirme (Elaborate):</strong> Edinilen bilgileri günlük yaşamda başka problem durumlarına uyarlama ve daha kapsamlı araştırma planlama.<br>5. <strong>Değerlendirme (Evaluate):</strong> Sürecin başından sonuna kadar yapılan tüm çalışmaları değerlendirme.<br><br>• <strong>A) 5E modeli:</strong> Metindeki beş adım 5E modelinin Giriş → Keşfetme → Açıklama → Derinleştirme → Değerlendirme basamaklarını eksiksiz ve sırasıyla yansıtmaktadır. (Doğru Cevap ✔️)<br>• <strong>B) Tam öğrenme:</strong> Bloom'un modelinde giriş davranışlarını tamamlama, izleme testi, %70+ ölçüt ve ek öğretim/düzeltme döngüsü esastır. ❌<br>• <strong>C) Basamaklı öğretim:</strong> Nunley'nin C (bilgi-kavrama) → B (uygulama) → A (üst düzey düşünme) basamaklarında öğrencinin görev seçerek puan topladığı modeldir. ❌<br>• <strong>D) Beyin temelli öğrenme:</strong> Öğretimi beynin fizyolojik işleyişi, rahatlatılmış uyanıklık ve zenginleştirilmiş çevre ilkeleriyle ilişkilendiren yaklaşımdır. ❌<br>• <strong>E) Proje tabanlı öğrenme:</strong> Disiplinler arası bir soruna yönelik uzun soluklu ve somut bir ürün ortaya koymayı merkeze alır; burada ise 5 aşamalı tipik ders işleniş döngüsü anlatılmaktadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bir paragrafta sırasıyla <em>\"ön bilgileri yoklama → keşfetme/inceleme → bilimsel açıklama → yeni duruma uyarlama (transfer) → süreç değerlendirme\"</em> adımları görülüyorsa cevap kesinlikle <strong>5E Modeli</strong>dir."
+  },
+  {
+    "id": "egitim_oyt_kamp_1_q8",
+    "testId": "egitim_oyt_kamp_1",
+    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "topicId": "egitim_oyt_kamp_1",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 8,
+    "questionText": "Bir öğretmen işleyeceği konuya geçmeden önce öğrencilerin önceki konularla ilgili eksik bilgilerini kontrol etmekte ve bu eksikleri gidermektedir. Daha sonra konusunu en ince ayrıntısına kadar anlattıktan sonra öğrencilere bir ünite sonu testi uygulamaktadır. Testten başarılı olan öğrencileri pekiştirmekte başarısız olan öğrencilere de anında geribildirim vermektedir. Buna rağmen eksik kalan öğrencilere ek öğretim fırsatları sunarak konu eksiklerini kapatmalarına olanak sağlamaktadır. Bu çalışmaların ardından tüm öğrenciler istenilen seviyeye geldikten sonra yeni konuya geçmektedir. Bu öğretmenin dersini işlerken tercih ettiği strateji ya da model aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yapılandırmacı yaklaşım"
+      },
+      {
+        "key": "B",
+        "text": "Tam öğrenme modeli"
+      },
+      {
+        "key": "C",
+        "text": "Çoklu zeka kuramı"
+      },
+      {
+        "key": "D",
+        "text": "Kuantum öğrenme"
+      },
+      {
+        "key": "E",
+        "text": "Programlı öğretim"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Tam öğrenme modeli)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Modelleri — Benjamin Bloom'un Tam Öğrenme Modeli (Giriş Davranışları, Öğretim Hizmetinin Niteliği ve Ek Öğretim).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Bloom'un <strong>Tam Öğrenme Modeli</strong>, uygun öğretim koşulları, yeterli zaman ve ek öğrenme fırsatları sağlandığında sınıftaki öğrencilerin büyük çoğunluğunun (%90–95 düzeyinde) hedeflenen kazanımlara ulaşabileceğini savunur. Öğretmenin:<br>• Yeni konuya geçmeden ön öğrenme eksiklerini gidermesi (bilişsel giriş davranışları),<br>• Ünite sonu izleme testi uygulaması,<br>• Başarılıları pekiştirip başarısızlara anında dönüt ve ek öğretim sunması,<br>• <strong>Tüm öğrenciler istenilen düzeye gelmeden yeni konuya geçmemesi</strong><br>Tam Öğrenme Modeli'nin temel uygulama döngüsüdür.<br><br>• <strong>A) Yapılandırmacı yaklaşım:</strong> Öğrencinin bilgiyi kendi deneyimleriyle aktif olarak inşa etmesine odaklanır; standart izleme testi ve ek öğretimle tüm sınıfı aynı düzeye getirme vurgusu yoktur. ❌<br>• <strong>B) Tam öğrenme modeli:</strong> Ön eksikleri tamamlama, izleme testi, pekiştirme, dönüt-düzeltme, ek öğretim ve tüm sınıf öğrenmeden yeni üniteye geçmeme ilkelerini birebir karşılar. (Doğru Cevap ✔️)<br>• <strong>C) Çoklu zeka kuramı:</strong> Gardner'ın sekiz farklı zekâ alanına hitap edecek şekilde etkinliklerin çeşitlendirilmesini savunur. ❌<br>• <strong>D) Kuantum öğrenme:</strong> Öğrenmeyi öğrenme, hızlı okuma, hafıza teknikleri ve kişisel gelişim odaklı bütüncül bir yaklaşımdır. ❌<br>• <strong>E) Programlı öğretim:</strong> Skinner'ın bireysel hızda, küçük adımlar ve anında dönüt ilkeleriyle (genellikle yazılı/dijital materyal üzerinden) bireysel ilerlemeyi esas alan tekniğidir; sınıfça aynı seviyeye gelip yeni konuya geçme özelliği Tam Öğrenme'ye aittir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><em>\"Ön eksikleri giderme + izleme testi + ek öğretim + tüm öğrenciler öğrenmeden yeni konuya geçmeme\"</em> dörtlüsü her zaman <strong>Bloom'un Tam Öğrenme Modeli</strong>ni verir. <strong>Programlı öğretim</strong> ile karıştırmayın: Programlı öğretimde her öğrenci <em>kendi bireysel hızında</em> ilerler, sınıf birbirini beklemez."
+  },
+  {
+    "id": "egitim_oyt_kamp_1_q9",
+    "testId": "egitim_oyt_kamp_1",
+    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "topicId": "egitim_oyt_kamp_1",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 9,
+    "questionText": "Bir öğretmen, \"Bahar\" konusunu istasyon tekniğiyle İşlemektedir. Bu amaçla üç masa oluşturur: Farkındalık, şiir ve kavram haritası. Farkındalık istasyonunda bahçeden toplanmış kır çiçekleri, güller ve yapraklar bulunmaktadır. Bu istasyonda öğrencilerin, baharı duyu organlarıyla fark etmeleri ve bahar konulu pano hazırlamaları gerekmektedir. Diğer istasyonlarda ise öğrencilerden bahar konulu şiir yazmaları ve kavram haritası oluşturmaları beklenmektedir. Öğrenciler her beş dakikada bir hareket edip diğer bir istasyona geçmekte ve arkadaşlarının yarım bıraktıkları işi tamamlamaya çalışmaktadırlar. Buna göre öğrenciler;\nI. sözel,\nII. doğacı,\nIII. uzamsal\nzekâ alanlarından hangilerine yönelik etkinlikler yapmışlardır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Modelleri — Howard Gardner'ın Çoklu Zekâ Kuramı (Sözel-Dilsel, Doğacı ve Görsel-Uzamsal Zekâ).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Öğretmenin oluşturduğu üç istasyondaki etkinlikler Gardner'ın çoklu zekâ alanlarıyla eşleştirildiğinde:<br>• <strong>I. Sözel (Sözel-Dilsel) Zekâ:</strong> Öğrencilerin <em>bahar konulu şiir yazmaları</em> dili etkili kullanma ve yazılı anlatım becerisine yöneliktir. ✔️<br>• <strong>II. Doğacı Zekâ:</strong> Farkındalık istasyonunda <em>bahçeden toplanmış kır çiçekleri, güller ve yaprakları duyu organlarıyla inceleyip fark etmeleri</em> canlıları ve doğayı tanıma becerisine yöneliktir. ✔️<br>• <strong>III. Uzamsal (Görsel-Uzamsal) Zekâ:</strong> Öğrencilerin <em>bahar konulu pano hazırlamaları ve kavram haritası oluşturmaları</em> görsel düzenleme, şekil-şema ve mekân tasarımına yöneliktir. ✔️<br>Dolayısıyla öğrencilerin üç zekâ alanına da yönelik etkinlikler yaptığı görülür.<br><br>• <strong>A) Yalnız I:</strong> Doğacı ve uzamsal zekâ etkinliklerini dışarıda bıraktığı için eksiktir. ❌<br>• <strong>B) Yalnız III:</strong> Sözel ve doğacı zekâ etkinliklerini kapsamadığı için eksiktir. ❌<br>• <strong>C) I ve II:</strong> Pano hazırlama ve kavram haritası oluşturma doğrudan görsel-uzamsal zekâyı içerdiğinden eksiktir. ❌<br>• <strong>D) I ve III:</strong> Kır çiçekleri, güller ve yapraklarla yapılan doğa temelli farkındalık etkinliği doğacı zekâyı desteklediğinden eksiktir. ❌<br>• <strong>E) I, II ve III:</strong> Şiir yazma (sözel), bitki/çiçekleri duyu organlarıyla fark etme (doğacı), pano ve kavram haritası hazırlama (uzamsal) üç alanı da eksiksiz kapsar. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Çoklu Zekâ sorularında anahtar etkinlikleri eşleştirin: <em>şiir/öykü/tartışma → Sözel</em>; <em>bitki/hayvan/doğa inceleme → Doğacı</em>; <em>pano/afiş/kavram haritası/çizim → Görsel-Uzamsal</em>."
+  },
+  {
+    "id": "egitim_oyt_kamp_1_q10",
+    "testId": "egitim_oyt_kamp_1",
+    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "topicId": "egitim_oyt_kamp_1",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 10,
+    "questionText": "Bir öğretmen sınıfında öğrencilerin yeteneklerini, ilgilerini ve öğrenme düzeylerini dikkate almaktadır. Öğrenciler arasında seviye grupları oluşturmadan aynı sınıf ortamında bireysel özelliklere hitap edilmesi gerektiğini düşünmektedir. Öğrencilerin hazırbulunuşluk düzeyi ve öğrenme stilleri gibi özelliklerine göre kavram haritası oluşturma, bulmaca çözme, öykü oluşturma, tartışma, deney, rol oynama gibi yöntem ve tekniklerle öğretim sürecini zenginleştirmektedir. Bu öğretmen aşağıdaki model veya yaklaşımlardan hangisini temel almaktadır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tam öğrenme"
+      },
+      {
+        "key": "B",
+        "text": "Harmanlanmış öğrenme"
+      },
+      {
+        "key": "C",
+        "text": "Probleme dayalı öğrenme"
+      },
+      {
+        "key": "D",
+        "text": "Farklılaştırılmış öğretim"
+      },
+      {
+        "key": "E",
+        "text": "Programlı öğretim"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Farklılaştırılmış öğretim)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Çağdaş Öğretim Yaklaşımları — Farklılaştırılmış Öğretim (Hazırbulunuşluk, İlgi ve Öğrenme Profiline Göre Süreç Çeşitlendirmesi).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br><strong>Farklılaştırılmış öğretim</strong>, öğrencileri homojen seviye gruplarına ayırmadan, aynı heterojen sınıf ortamında her öğrencinin <em>hazırbulunuşluk düzeyine, ilgilerine ve öğrenme profiline/stillerine</em> uygun biçimde <strong>içerik, süreç, ürün ve öğrenme ortamının</strong> çeşitlendirilmesini esas alır. Öğretmenin seviye grubu kurmadan kavram haritası, bulmaca, öykü, tartışma, deney ve rol oynama gibi farklı yöntemlerle süreci zenginleştirmesi doğrudan bu yaklaşımın uygulamasıdır.<br><br>• <strong>A) Tam öğrenme:</strong> Herkese aynı temel öğretimi verip izleme testi sonrasında öğrenemeyenlere ek öğretim sunma esasına dayanır. ❌<br>• <strong>B) Harmanlanmış öğrenme:</strong> Yüz yüze sınıf içi öğretim ile çevrim içi (dijital) öğretimin birleştirilmesidir. ❌<br>• <strong>C) Probleme dayalı öğrenme:</strong> Öğrencilerin gerçek yaşamdan alınmış yapılandırılmamış bir problem senaryosu etrafında araştırma yaparak çözüm üretmelerine dayanır. ❌<br>• <strong>D) Farklılaştırılmış öğretim:</strong> Seviye grupları oluşturmadan aynı sınıfta öğrencilerin ilgi, hazırbulunuşluk ve öğrenme stillerine göre yöntem-teknik ve etkinlikleri çeşitlendirmeyi temel alır. (Doğru Cevap ✔️)<br>• <strong>E) Programlı öğretim:</strong> İçeriğin küçük adımlara bölünerek öğrencinin kendi hızında ve anında dönütle bireysel ilerlemesine dayalı davranışçı tekniktir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru metninde <em>\"seviye grupları oluşturmadan aynı sınıfta\"</em> ve <em>\"hazırbulunuşluk, ilgi, öğrenme stilleri\"</em> ifadeleri bir arada geçiyorsa cevap kesinlikle <strong>Farklılaştırılmış Öğretim</strong>dir."
+  },
+  {
+    "id": "egitim_oyt_kamp_1_q11",
+    "testId": "egitim_oyt_kamp_1",
+    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "topicId": "egitim_oyt_kamp_1",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 11,
+    "questionText": "I. Öğretme değil, öğrenme söz konusudur.\nII. Öğretim sürecinin tüm sorumluluğu öğretmendedir.\nIII. Öğrenciler birincil ve ikincil kaynaklardan eğitim görürler.\nIV. Öğrencinin zihni, boş bir levha (tabula rasa) olarak görülür.\nV. Öğrenci, bilgiyi anlamlandıran ve öğrenmelerinden sorumlu olan kişidir.\nYapılandırmacı eğitimin uygulandığı bir sınıfla ilgili olarak yukarıdaki ifadelerden hangileri doğrudur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I, II ve III"
+      },
+      {
+        "key": "B",
+        "text": "I, II ve IV"
+      },
+      {
+        "key": "C",
+        "text": "I, III ve V"
+      },
+      {
+        "key": "D",
+        "text": "II, IV ve V"
+      },
+      {
+        "key": "E",
+        "text": "III, IV ve V"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (I, III ve V)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Yaklaşımları — Yapılandırmacılık (Piaget, Vygotsky, Dewey) ve Yapılandırmacı Sınıfın Özellikleri.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Yapılandırmacı yaklaşımda bilgi dışarıdan doğrudan aktarılmaz; öğrenci kendi deneyimleri ve ön bilgileriyle bilgiyi zihninde aktif olarak yapılandırır. Öncüller tek tek incelendiğinde:<br>• <strong>I. Öğretme değil, öğrenme söz konusudur:</strong> Öğretmen merkezli aktarım yerine öğrenci merkezli öğrenme esastır. (Doğru ✔️)<br>• <strong>II. Öğretim sürecinin tüm sorumluluğu öğretmendedir:</strong> Geleneksel/davranışçı anlayışa aittir; yapılandırmacılıkta öğretmen rehberdir, sorumluluk paylaşılır. (Yanlış ❌)<br>• <strong>III. Öğrenciler birincil ve ikincil kaynaklardan eğitim görürler:</strong> Yapılandırmacı sınıflarda özellikle birincil veri kaynakları (gözlem, deney, ilk elden kaynaklar) ön planda olmakla birlikte ikincil kaynaklardan da yararlanılır. (Doğru ✔️)<br>• <strong>IV. Öğrencinin zihni, boş bir levha (tabula rasa) olarak görülür:</strong> Davranışçı/geleneksel görüşe aittir; yapılandırmacılık öğrencinin ön bilgi ve şemalarla sınıfa geldiğini kabul eder. (Yanlış ❌)<br>• <strong>V. Öğrenci, bilgiyi anlamlandıran ve öğrenmelerinden sorumlu olan kişidir:</strong> Öğrencinin aktif rolünü ve öğrenme sorumluluğunu yansıtır. (Doğru ✔️)<br><br>• <strong>A) I, II ve III:</strong> II. öncül geleneksel anlayışı yansıttığı için yanlıştır. ❌<br>• <strong>B) I, II ve IV:</strong> II. ve IV. öncüller yapılandırmacılıkla çelişmektedir. ❌<br>• <strong>C) I, III ve V:</strong> Yapılandırmacı sınıfın temel ilkelerini doğru biçimde bir araya getirmektedir. (Doğru Cevap ✔️)<br>• <strong>D) II, IV ve V:</strong> II. ve IV. öncüller davranışçı/geleneksel anlayışa aittir. ❌<br>• <strong>E) III, IV ve V:</strong> IV. öncüldeki \"boş levha (tabula rasa)\" görüşü yapılandırmacılıkta reddedilir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Yapılandırmacılık sorularında <em>\"boş levha (tabula rasa)\"</em>, <em>\"tüm sorumluluk öğretmendedir\"</em> ve <em>\"bilgi doğrudan aktarılır\"</em> ifadelerini görür görmez eleyin; bunlar geleneksel/davranışçı yaklaşımın özellikleridir."
+  },
+  {
+    "id": "egitim_oyt_kamp_1_q12",
+    "testId": "egitim_oyt_kamp_1",
+    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "topicId": "egitim_oyt_kamp_1",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 12,
+    "questionText": "Gagne, geliştirmiş olduğu “Öğretimsel Etkinlik” modelinde öğrenme ürünlerini; sözel bilgiler, tutumlar, psikomotor beceriler, bilişsel stratejiler ve entelektüel beceriler olmak üzere beş kategoride ele almıştır.\nBuna göre aşağıdaki öğrenci davranışlarından hangisi bilişsel stratejilere bir örnek olarak kabul edilebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mehmet, katılacağı halkoyunları yarışmasında yapacağı yeni bir hareketi öğrenmiştir."
+      },
+      {
+        "key": "B",
+        "text": "Hatice, anlamakta zorlandığı yabancı dil dersi için kendine uygun bir çalışma yöntemi geliştirmiştir."
+      },
+      {
+        "key": "C",
+        "text": "Mehtap okulun şiir dinletisinde okumak için Yahya Kemal Beyatlı’nın “Sessiz Gemi” şiirini ezberlemiştir."
+      },
+      {
+        "key": "D",
+        "text": "Mesut, Newton’un kütle çekim kanunu ile ilgili temel ilkelerini kullanarak karşılaştığı bir fizik problemini çözmüştür."
+      },
+      {
+        "key": "E",
+        "text": "Ahmet, başarılı olamayacağını düşündüğü matematik dersinde öğretmen tarafından takdir edilince başarılı olabileceğini düşünmeye başlamıştır."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Hatice, anlamakta zorlandığı yabancı dil dersi için kendine uygun bir çalışma yöntemi geliştirmiştir.)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Gagne'nin Öğretim Etkinlikleri Modeli — Öğrenme Ürünlerinin Sınıflandırılması (Bilişsel Stratejiler).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Gagne'ye göre <strong>bilişsel stratejiler</strong>, bireyin kendi dikkat, öğrenme, hatırlama ve düşünme süreçlerini yönetmek ve düzenlemek için geliştirdiği özgün içsel yollardır (<em>öğrenmeyi öğrenme</em>). Hatice'nin zorlandığı yabancı dil dersi için kendine özgü bir çalışma yöntemi geliştirmesi, kendi öğrenme sürecini planlayıp yönettiğini gösterdiğinden doğrudan <strong>bilişsel strateji</strong> örneğidir.<br><br>• <strong>A) Halkoyunları yarışmasında yeni bir hareket öğrenme:</strong> Kas koordinasyonu ve bedensel performans gerektirdiği için <em>psikomotor beceri</em> örneğidir. ❌<br>• <strong>B) Yabancı dil dersi için kendine uygun çalışma yöntemi geliştirme:</strong> Öğrencinin kendi öğrenme ve zihinsel süreçlerini kontrol etmek üzere özgün strateji oluşturması <em>bilişsel strateji</em> örneğidir. (Doğru Cevap ✔️)<br>• <strong>C) “Sessiz Gemi” şiirini ezberleme:</strong> Olguların, isimlerin ve metinlerin hatırlanıp ifade edilmesi <em>sözel bilgi</em> örneğidir. ❌<br>• <strong>D) Newton'un ilkelerini kullanarak fizik problemi çözme:</strong> Kavram, ilke ve kuralları uygulayarak problem çözme <em>entelektüel (zihinsel) beceri</em> örneğidir. ❌<br>• <strong>E) Takdir edilince matematikte başarılı olabileceğini düşünmeye başlama:</strong> Bir derse veya duruma yönelik duyuşsal eğilim değişimi <em>tutum</em> örneğidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Gagne'nin en çok karıştırılan iki ürününü şöyle ayırın: <strong>Entelektüel beceri</strong> dış dünyayla ilgili <em>kural/ilke uygulayıp problem çözmedir</em> (ör. fizik problemi çözme); <strong>Bilişsel strateji</strong> ise <em>kendi öğrenme yolunu/çalışma tekniğini geliştirmektir</em>."
+  },
+  {
+    "id": "egitim_oyt_kamp_1_q13",
+    "testId": "egitim_oyt_kamp_1",
+    "testTitle": "ÖYT Pekiştirme Testi 1: Öğretim İlkeleri, Stratejiler ve Modeller",
+    "topicId": "egitim_oyt_kamp_1",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 13,
+    "questionText": "I. Öğrenciler öğrenirken yargılanmadan, yapabildikleri üzerinden dönütlerle desteklenmelidir\nII. Değerlendirme güçlü ve zayıf yönleri tespit ederken rencide edici değil destekleyici bir yaklaşımla yapılmalıdır.\nIII. Değerlendirmede bireyler arasında karşılaştırmalardan kaçınılmalıdır.\nIV. Değerlendirmede alternatif ölçme ve değerlendirmelerden yararlanılmalıdır.\nYukarıdaki ifadelerden hangileri kapsayıcı sınıflarda değerlendirme yaparken dikkat edilmesi gereken özelliklerdendir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I, II ve III"
+      },
+      {
+        "key": "B",
+        "text": "I, II ve IV"
+      },
+      {
+        "key": "C",
+        "text": "I, III ve IV"
+      },
+      {
+        "key": "D",
+        "text": "II, III ve IV"
+      },
+      {
+        "key": "E",
+        "text": "I, II, III ve IV"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II, III ve IV)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Kapsayıcı Eğitim ve Farklılaştırılmış Öğretim — Kapsayıcı Sınıflarda Ölçme ve Değerlendirme İlkeleri.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Kapsayıcı eğitim, tüm öğrencilerin bireysel farklılıklarına saygı duyarak öğrenme süreçlerine eşit ve etkin katılımını hedefler. Bu anlayışa uygun bir değerlendirme sürecinde:<br>• <strong>I. Öncül:</strong> Öğrenciler yargılanmadan, yapabildikleri üzerinden yapıcı dönütlerle desteklenmelidir. (Doğru ✔️)<br>• <strong>II. Öncül:</strong> Güçlü ve gelişime açık yönler rencide edici değil, gelişimi destekleyici bir dille belirlenmelidir. (Doğru ✔️)<br>• <strong>III. Öncül:</strong> Bireysel gelişim esas alındığından öğrencileri birbirleriyle kıyaslayıp etiketlemekten kaçınılmalıdır. (Doğru ✔️)<br>• <strong>IV. Öncül:</strong> Tek tip sınavlar yerine portfolyo, gözlem, performans görevi, rubrik gibi alternatif ölçme-değerlendirme araçlarından yararlanılmalıdır. (Doğru ✔️)<br><br>• <strong>A) I, II ve III:</strong> Alternatif ölçme-değerlendirme araçlarının kullanımını (IV) dışarıda bıraktığı için eksiktir. ❌<br>• <strong>B) I, II ve IV:</strong> Bireyler arası karşılaştırmadan kaçınma ilkesini (III) dışarıda bıraktığı için eksiktir. ❌<br>• <strong>C) I, III ve IV:</strong> Destekleyici ve rencide edici olmayan yaklaşımı (II) dışarıda bıraktığı için eksiktir. ❌<br>• <strong>D) II, III ve IV:</strong> Yargılamadan yapabildikleri üzerinden dönüt verme ilkesini (I) dışarıda bıraktığı için eksiktir. ❌<br>• <strong>E) I, II, III ve IV:</strong> Kapsayıcı değerlendirmenin temel ilkelerinin tamamını eksiksiz olarak kapsamaktadır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Kapsayıcı sınıflarda değerlendirme <em>rekabetçi ve kıyaslayıcı değil</em>; <strong>bireysel gelişim odaklı, yargılamayan, destekleyici ve çoklu/alternatif araçlarla çeşitlendirilmiş</strong> olmalıdır."
+  },
+  {
+    "id": "egitim_oyt_kamp_2_q1",
+    "testId": "egitim_oyt_kamp_2",
+    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "topicId": "egitim_oyt_kamp_2",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 1,
+    "questionText": "Bilişim teknolojilerinin bu kadar yoğun kullanıldığı günümüzde en önemli problemlerden biri dijital platformlarda karşımıza çıkan bilgileri hiç sorgulamadan doğru kabul etmemizdir. Bu durum insanların geçerliliği ve güvenilirliği olmayan bilgilere yönelmelerine yol açtığı gibi bu sistemler aracılığıyla kolaylıkla dolandırılmalarına da sebep olabilmektedir.\nYukarıda belirtilen problemin yaşanmaması için öğrencilerin öncelikli olarak hangi düşünme becerisinin geliştirilmesi gerekmektedir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Eleştirel düşünme"
+      },
+      {
+        "key": "B",
+        "text": "Yaratıcı düşünme"
+      },
+      {
+        "key": "C",
+        "text": "Analitik düşünme"
+      },
+      {
+        "key": "D",
+        "text": "Yansıtıcı düşünme"
+      },
+      {
+        "key": "E",
+        "text": "Metabilişsel düşünme"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Eleştirel düşünme)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Yöntem ve Teknikleri (ÖYT) → Üst Düzey Düşünme Becerileri → <strong>Eleştirel Düşünme</strong>. Eleştirel düşünme; karşılaşılan bilgilerin doğruluğunu, güvenilirliğini, geçerliliğini ve kaynağını nesnel ölçütlerle sorgulama, kanıt arama ve karşılaştırma becerisidir.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Soruda dijital platformlardaki bilgilerin hiç sorgulanmadan doğru kabul edilmesi ve geçerliliği/güvenilirliği olmayan içeriklere yönelinmesi temel problem olarak verilmiştir. Bilginin kaynağını, tutarlılığını ve güvenilirliğini test etmek doğrudan <strong>eleştirel düşünme</strong> becerisinin kapsamındadır.<br><br>• <strong>A) Eleştirel düşünme:</strong> Bilgiyi körü körüne kabul etmeyip kaynağını, geçerliliğini, güvenilirliğini ve kanıtlarını sorgulama sürecidir; soru kökündeki problemin doğrudan çözümüdür. (Doğru Cevap ✔️)<br>• <strong>B) Yaratıcı düşünme:</strong> Özgün, yeni ve alışılmadık fikirler veya farklı çözüm yolları üretme becerisidir; bilginin doğruluğunu sorgulamakla ilgili değildir. ❌<br>• <strong>C) Analitik düşünme:</strong> Bir bütünü parçalara ayırarak parçalar arasındaki neden-sonuç ve yapısal ilişkileri inceleme becerisidir; kaynak güvenilirliği ve sorgulama vurgusu eleştirel düşünmeye aittir. ❌<br>• <strong>D) Yansıtıcı düşünme:</strong> Bireyin kendi öğrenme sürecini, deneyimlerini ve yaptığı uygulamaları değerlendirerek hatalarından ders çıkarmasıdır. ❌<br>• <strong>E) Metabilişsel düşünme:</strong> Bireyin kendi düşünme ve öğrenme süreçlerinin farkında olması, “nasıl daha iyi öğrendiğini” bilmesi ve yönetmesidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru kökünde <em>“sorgulama, bilginin doğruluğu/güvenilirliği, kaynak kontrolü, ölçütlere göre yargılama, ön yargıdan kaçınma”</em> ifadelerini gördüğünüzde doğrudan <strong>Eleştirel Düşünme</strong> seçeneğine gidin."
+  },
+  {
+    "id": "egitim_oyt_kamp_2_q2",
+    "testId": "egitim_oyt_kamp_2",
+    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "topicId": "egitim_oyt_kamp_2",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 2,
+    "questionText": "Bir öğretmen, öğrencilerinin bir anlaşmazlık durumunda farklı kişilerin duygularını anlamalarını amaçlamıştır. Öğrencilerden olayda yer alan kişilerin rollerini üstlenmelerini ve bu kişilerin nasıl hissedip davranabileceklerini sınıfta canlandırmalarını istemiştir. Bu uygulamaya ilişkin;\nI. Öğrencilerin bir kişinin rolünü üstlenmesi beklenir.\nII. Empati kurma becerisinin geliştirilmesi amaçlanır.\nIII. Öğretmen beceriyi gösterir, öğrenciler aynı basamakları tekrarlar.\nifadelerinden hangisi ya da hangileri rol oynama tekniğiyle ilişkilidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "I ve II"
+      },
+      {
+        "key": "C",
+        "text": "I ve III"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (I ve II)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Yöntem ve Teknikleri (ÖYT) → Öğretim Teknikleri → <strong>Rol Oynama Tekniği</strong>. Rol oynama; öğrencinin kendisini başka bir kişinin yerine koyarak onun duygu, düşünce ve davranışlarını canlandırmasına dayanan, duyuşsal ve empatik becerileri geliştiren bir tekniktir.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Öncülleri incelediğimizde:<br>• <strong>I. öncül:</strong> Rol oynama tekniğinde öğrencilerin belirli bir olay veya çatışma içindeki bir kişinin kimliğine bürünmesi ve rolünü üstlenmesi temel koşuldur (Doğru).<br>• <strong>II. öncül:</strong> Tekniğin en temel pedagojik amacı öğrencilerin başkalarının bakış açısını ve duygularını anlamasını, yani <strong>empati kurma</strong> becerisini geliştirmektir (Doğru).<br>• <strong>III. öncül:</strong> Öğretmenin bir beceriyi aşamalı olarak göstermesi ve öğrencilerin aynı basamakları tekrarlayarak uygulaması rol oynama değil, psikomotor beceriler için kullanılan <strong>gösterip yaptırma</strong> yönteminin özelliğidir (Yanlış).<br><br>• <strong>A) Yalnız I:</strong> II. öncüldeki empati amacı rol oynamanın temel hedefi olduğundan eksiktir. ❌<br>• <strong>B) I ve II:</strong> Hem rol üstlenme hem de empati geliştirme rol oynama tekniğinin temel özellikleridir; III. öncül gösterip yaptırmaya aittir. (Doğru Cevap ✔️)<br>• <strong>C) I ve III:</strong> III. öncül gösterip yaptırma yöntemini tanımladığı için yanlıştır. ❌<br>• <strong>D) II ve III:</strong> I. öncülü dışarıda bırakıp III. öncülü dahil ettiği için yanlıştır. ❌<br>• <strong>E) I, II ve III:</strong> III. öncül rol oynama ile ilişkili değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><em>“Başkasının yerine kendini koyma, duygularını anlama, empati geliştirme, rol üstlenip canlandırma”</em> anahtar kelimeleri <strong>Rol Oynama</strong>; <em>“öğretmenin beceriyi basamak basamak göstermesi ve öğrencinin tekrarlaması”</em> ise <strong>Gösterip Yaptırma</strong> yönteminin ayırt edicisidir."
+  },
+  {
+    "id": "egitim_oyt_kamp_2_q3",
+    "testId": "egitim_oyt_kamp_2",
+    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "topicId": "egitim_oyt_kamp_2",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 3,
+    "questionText": "Bir öğretmen adayı, hazırladığı plana göre kısa süreli bir ders işlemiş ve ders video kaydına alınmıştır. Kayıt öğretmen adayı, diğer adaylar ve öğretim elemanıyla birlikte izlenip değerlendirilmiş; verilen dönütler doğrultusunda aday dersi yeniden işlemiştir. Bu uygulamaya ilişkin;\nI. dersin kısa süreli işlenip kaydedilmesi,\nII. dönütlerden sonra dersin yeniden işlenmesi,\nIII. kaydın öğretim elemanı ve diğer adaylarla birlikte değerlendirilmesi\nözelliklerinden hangisi ya da hangileri mikroöğretim tekniğiyle uyumludur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "I ve II"
+      },
+      {
+        "key": "C",
+        "text": "I ve III"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Yöntem ve Teknikleri (ÖYT) → Öğretim Teknikleri → <strong>Mikroöğretim Tekniği</strong>. Özellikle hizmet öncesi öğretmen yetiştirmede kullanılan mikroöğretim, <em>“planla → öğret (5–20 dk) ve kaydet → izle ve eleştir (dönüt al) → yeniden planla → yeniden öğret → yeniden değerlendir”</em> döngüsüne dayanır.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Mikroöğretimin ayırt edici temel bileşenleri verilen üç öncülün tamamında eksiksiz yer almaktadır:<br>• <strong>I. öncül:</strong> Öğretmen adayı küçültülmüş bir sınıf ortamında 5–20 dakikalık kısa bir ders işler ve bu sunum video kaydına alınır (Doğru).<br>• <strong>II. öncül:</strong> Alınan yapıcı dönüt ve düzeltmelerin ardından ders planı gözden geçirilerek ders yeniden işlenir; “öğret – yeniden öğret” döngüsü tekniğin özüdür (Doğru).<br>• <strong>III. öncül:</strong> Video kaydı öğretmen adayı, akranları (diğer adaylar) ve danışman öğretim elemanı tarafından birlikte izlenerek objektif biçimde değerlendirilir (Doğru).<br><br>• <strong>A) Yalnız I:</strong> Dönüt sonrası yeniden öğretim ve ortak değerlendirme boyutlarını eksik bırakır. ❌<br>• <strong>B) I ve II:</strong> III. öncüldeki ortak değerlendirme basamağını dışarıda bıraktığı için eksiktir. ❌<br>• <strong>C) I ve III:</strong> II. öncüldeki “yeniden öğretim” aşamasını hariç tuttuğu için eksiktir. ❌<br>• <strong>D) II ve III:</strong> I. öncüldeki kısa süreli ders ve video kaydı şartını eksik bırakır. ❌<br>• <strong>E) I, II ve III:</strong> Mikroöğretim döngüsünün üç temel aşaması da eksiksiz ve uyumludur. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Mikroöğretim</strong> sorularının üç altın anahtarı vardır: <em>1) 5–20 dakikalık kısa ders + video kaydı, 2) Öğretim elemanı ve akranlarla birlikte izleme/dönüt, 3) Dönüt sonrası dersi yeniden işleme (“öğret – yeniden öğret”).</em>"
+  },
+  {
+    "id": "egitim_oyt_kamp_2_q4",
+    "testId": "egitim_oyt_kamp_2",
+    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "topicId": "egitim_oyt_kamp_2",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 4,
+    "questionText": "Bir öğretmen, işlenen ünitenin genel tekrarını yapmak ve anlaşılmayan noktaları belirlemek amacıyla sınıfı iki eşit gruba ayırmıştır. Birinci grup konuyla ilgili sorular hazırlamış, ikinci grup ise bu soruları yanıtlamak üzere hazırlık yapmıştır. Belirlenen süre sonunda soru soran grup ile yanıt veren grup yer değiştirerek süreci tamamlamıştır. Sınıfın soru soran ve yanıtlayan olarak ikiye ayrıldığı bu öğretim tekniği aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Zıt panel"
+      },
+      {
+        "key": "B",
+        "text": "Konferans"
+      },
+      {
+        "key": "C",
+        "text": "Kollegyum"
+      },
+      {
+        "key": "D",
+        "text": "Sempozyum"
+      },
+      {
+        "key": "E",
+        "text": "Açık oturum"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Zıt panel)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Yöntem ve Teknikleri (ÖYT) → Tartışma Yöntemi Teknikleri → <strong>Zıt Panel</strong>. Zıt panel; işlenen bir konunun genel tekrarını yapmak ve eksikleri belirlemek amacıyla sınıfın soru soran ve cevaplayan iki gruba ayrıldığı, ardından rollerin değiştirildiği tartışma tekniğidir.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Soru kökünde “işlenen ünitenin genel tekrarını yapmak”, “sınıfı iki eşit gruba ayırmak”, “birinci grubun soru hazırlaması, ikinci grubun yanıtlaması” ve “süre sonunda grupların yer değiştirmesi” ifadeleri doğrudan <strong>zıt panel</strong> tekniğini tanımlamaktadır.<br><br>• <strong>A) Zıt panel:</strong> Tekrar ve pekiştirme amaçlıdır; sınıf soru soran ve yanıtlayan iki gruba ayrılır ve süreçte roller değişir. (Doğru Cevap ✔️)<br>• <strong>B) Konferans:</strong> Bir uzmanın belirli bir konuda dinleyicilere tek yönlü ve planlı bir konuşma yapmasıdır; anlatım yöntemine girer. ❌<br>• <strong>C) Kollegyum:</strong> Sınıftan seçilen küçük bir öğrenci temsilci grubunun, davet edilen bir uzman grubuna sorular yönelttiği iki panelli tekniktir; tüm sınıf ikiye bölünüp yer değiştirmez. ❌<br>• <strong>D) Sempozyum:</strong> Bilimsel, akademik veya sanatsal bir konuda uzmanların önceden hazırladıkları bildirileri oturumlar hâlinde sunmalarıdır. ❌<br>• <strong>E) Açık oturum:</strong> Bir başkan yönetiminde, uzmanların güncel bir konuyu farklı yönleriyle ve sırayla söz alarak dinleyici önünde tartışmasıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soruda <em>“ünite tekrarı + sınıfın ikiye ayrılması + soru soran ve yanıtlayan grup + grupların yer değiştirmesi”</em> kalıbını gördüğünüz anda cevap kesinlikle <strong>Zıt Panel</strong>dir."
+  },
+  {
+    "id": "egitim_oyt_kamp_2_q5",
+    "testId": "egitim_oyt_kamp_2",
+    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "topicId": "egitim_oyt_kamp_2",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 5,
+    "questionText": "Bir öğretmen, “Okul dergisinde yayımlanacak yazıları öğrenciler seçmelidir.” görüşünü sınıfın tartışmasına açmıştır. Öğrencilerden sınıfta oluşturduğu katılma düzeylerinden kendilerine uygun olanın yanında yer almalarını ve görüşlerini gerekçelendirmelerini istemiştir. Öğrenciler, arkadaşlarının gerekçelerini dinledikten sonra görüşlerini değiştirebilmiş ve yeni konumlarını açıklamıştır.\nÖğretmenin kullandığı öğretim tekniği aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İstasyon"
+      },
+      {
+        "key": "B",
+        "text": "Münazara"
+      },
+      {
+        "key": "C",
+        "text": "Beyin fırtınası"
+      },
+      {
+        "key": "D",
+        "text": "Görüş geliştirme"
+      },
+      {
+        "key": "E",
+        "text": "Konuşma halkası"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Görüş geliştirme)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Yöntem ve Teknikleri (ÖYT) → Öğretim Teknikleri → <strong>Görüş Geliştirme</strong>. Görüş geliştirme; çelişkili veya tartışmalı bir önermeye ilişkin öğrencilerin <em>“Kesinlikle katılıyorum – Katılıyorum – Kararsızım – Katılmıyorum – Kesinlikle katılmıyorum”</em> gibi katılma düzeylerinden birini seçerek görüşlerini gerekçelendirdikleri ve ikna olduklarında konumlarını değiştirebildikleri tekniktir.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Soruda öğrencilerin belirgin zıtlık içeren bir önerme karşısında sınıftaki katılma düzeylerinin yanında durması, görüşlerini gerekçelendirmesi ve arkadaşlarını dinledikten sonra <strong>görüş ve konum değiştirebilmesi</strong> görüş geliştirme tekniğinin birebir tanımıdır.<br><br>• <strong>A) İstasyon:</strong> Grupların farklı görev masalarını sırayla dolaşarak önceki grubun yarım bıraktığı çalışmayı geliştirip ortak ürün oluşturduğu tekniktir. ❌<br>• <strong>B) Münazara:</strong> İki karşıt tezin jüri önünde savunulduğu, kazanan-kaybeden tarafın belirlendiği ve öğrencilerin savundukları fikri süreç içinde değiştirmediği tartışma tekniğidir. ❌<br>• <strong>C) Beyin fırtınası:</strong> Kısa sürede eleştiri olmaksızın çok sayıda özgün fikir üretmeye dayalı yaratıcı düşünme tekniğidir. ❌<br>• <strong>D) Görüş geliştirme:</strong> Çelişkili önerme, katılma düzeyi kartonları/köşeleri, gerekçelendirme ve esnek biçimde görüş/konum değiştirme unsurlarını kapsar. (Doğru Cevap ✔️)<br>• <strong>E) Konuşma halkası:</strong> Öğrencilerin çember şeklinde oturup bir nesneyi elden ele dolaştırarak sırayla duygu ve empati temelli görüşlerini paylaştığı tekniktir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Görüş Geliştirme</strong> ile <strong>Köşelenme</strong> veya <strong>Münazara</strong> arasındaki en keskin fark şudur: Görüş geliştirmede <em>katılma düzeyleri (katılıyorum–kararsızım–katılmıyorum)</em> vardır ve öğrenci süreç içinde ikna olup <strong>yerini/görüşünü değiştirebilir</strong>."
+  },
+  {
+    "id": "egitim_oyt_kamp_2_q6",
+    "testId": "egitim_oyt_kamp_2",
+    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "topicId": "egitim_oyt_kamp_2",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 6,
+    "questionText": "Beden eğitimi dersinde öğrencilerine basketbolla ilgili bilgi ve beceri kazandırmak isteyen bir öğretmen dersinin birinci aşamasında öğrencilerine basketbola ait oyun kurallarını açıklamış, ikinci aşamada ise açıkladığı bu kurallarla ilgili hareketleri öğrencilerinin önünde sırasıyla yapmış ve tekrarlamalarını istemiştir.\nBuna göre öğretmenin kullandığı yöntem veya aşağıdakilerin hangisinde sırasıyla teknikler verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Anlatım - Rol oynama"
+      },
+      {
+        "key": "B",
+        "text": "Anlatım - Eğitsel oyun"
+      },
+      {
+        "key": "C",
+        "text": "Eğitsel oyun - Rol oynama"
+      },
+      {
+        "key": "D",
+        "text": "Anlatım - Gösterip yaptırma"
+      },
+      {
+        "key": "E",
+        "text": "Eğitsel oyun - Gösterip yaptırma"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Anlatım - Gösterip yaptırma)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Yöntem ve Teknikleri (ÖYT) → Öğretim Yöntemleri → <strong>Anlatım Yöntemi</strong> ve <strong>Gösterip Yaptırma Yöntemi</strong>. Anlatım, kuramsal bilgilerin ve kuralların öğretmen tarafından aktarılmasında; gösterip yaptırma ise psikomotor becerilerin öğretmen tarafından aşamalı gösterilip öğrencilere uygulatılmasında kullanılır.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Öğretmenin izlediği iki aşama açıkça ayrışmaktadır:<br>1. <strong>Birinci aşama:</strong> Basketbola ait oyun kurallarını sözlü olarak açıklaması → <strong>Anlatım</strong> yöntemi.<br>2. <strong>İkinci aşama:</strong> Kurallarla ilgili psikomotor hareketleri öğrencilerin önünde sırasıyla yapması ve öğrencilerden de tekrarlamalarını istemesi → <strong>Gösterip yaptırma</strong> yöntemi.<br><br>• <strong>A) Anlatım - Rol oynama:</strong> İkinci aşama empati veya canlandırma değil, fiziksel/psikomotor bir becerinin model olunarak yaptırılmasıdır. ❌<br>• <strong>B) Anlatım - Eğitsel oyun:</strong> İkinci aşamada oyunlaştırma/yarışma kurgusu değil, doğrudan beceri basamaklarının tekrarlanması vardır. ❌<br>• <strong>C) Eğitsel oyun - Rol oynama:</strong> Her iki aşama da soru kökündeki uygulamalarla örtüşmez. ❌<br>• <strong>D) Anlatım - Gösterip yaptırma:</strong> Kuralların açıklanması anlatıma, hareketlerin öğretmen tarafından yapılıp öğrencilere tekrarlatılması ise gösterip yaptırmaya tam olarak karşılık gelir. (Doğru Cevap ✔️)<br>• <strong>E) Eğitsel oyun - Gösterip yaptırma:</strong> Birinci aşama eğitsel oyun değil, kuralların açıklandığı anlatım yöntemidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Gösteri (Demonstrasyon)</strong> ile <strong>Gösterip Yaptırma</strong>yı karıştırmayın: Sadece öğretmen yapıp öğrenci izliyorsa <em>Gösteri</em>; öğretmen gösterdikten sonra <strong>öğrenci de uygulayıp tekrarlıyorsa</strong> <em>Gösterip Yaptırma</em>dır (psikomotor becerilerin vazgeçilmez yöntemidir)."
+  },
+  {
+    "id": "egitim_oyt_kamp_2_q7",
+    "testId": "egitim_oyt_kamp_2",
+    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "topicId": "egitim_oyt_kamp_2",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 7,
+    "questionText": "Bir okulun öğretmen ve öğrencileri okullarında geniş katılımlı bir “Felsefe Günleri” etkinliği düzenlemeye karar vermişlerdir. Etkinlik için gerekli izinler alındıktan sonra alanında önemli çalışmalar yapmış olan akademisyenler okula davet edilmişlerdir. Katılım gösteren akademisyenler öncesinde bir bildiri ile konuşmalarının özetini organizasyon ekibine iletmişlerdir. Üç gün boyunca gerçekleşen bu etkinlikte eş zamanlı birçok oturumda konuşmacılar hazırladıkları bilimsel ve düşünsel içerikleri dinleyicilere sunmuşlardır. Etkinlik boyunca dinleyicilerden soru alınmamış ve etkinlik sonunda konuşmaların metinleri düzenlenerek kitap haline getirilmiştir. Bu okulda uygulanmış olan öğretim yöntemi ya da tekniği aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sempozyum"
+      },
+      {
+        "key": "B",
+        "text": "Kollegyum"
+      },
+      {
+        "key": "C",
+        "text": "Konferans"
+      },
+      {
+        "key": "D",
+        "text": "Münazara"
+      },
+      {
+        "key": "E",
+        "text": "Çalıştay"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Sempozyum)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Yöntem ve Teknikleri (ÖYT) → Tartışma Yöntemi Teknikleri → <strong>Sempozyum (Bilgi Şöleni)</strong>. Sempozyum; bilimsel, felsefi veya sanatsal bir konuda uzmanların önceden hazırladıkları bildirileri bir veya birkaç gün süren oturumlarda sundukları ve bildirilerin genellikle kitapçık hâline getirildiği akademik tekniktir.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Metinde geçen <em>“akademisyenlerin davet edilmesi”, “öncesinde bildiri özeti iletilmesi”, “üç gün boyunca eş zamanlı oturumlarda bilimsel/düşünsel içeriklerin sunulması”</em> ve <em>“konuşma metinlerinin kitap hâline getirilmesi”</em> ifadelerinin tamamı <strong>sempozyum</strong>un tipik ve ayırt edici özellikleridir.<br><br>• <strong>A) Sempozyum:</strong> Akademik bildiriler, çok günlü/eş zamanlı oturumlar ve sunumların bildiri kitabı olarak yayımlanması sempozyuma özgüdür. (Doğru Cevap ✔️)<br>• <strong>B) Kollegyum:</strong> Öğrenci temsilcilerinden oluşan bir grubun, uzman gruba sorular sorarak bilgi aldığı tekniktir. ❌<br>• <strong>C) Konferans:</strong> Genellikle tek bir uzmanın belirli bir konuda tek oturumda dinleyicilere hitap ettiği anlatım türüdür; çoklu bildiri ve eş zamanlı oturumlar içermez. ❌<br>• <strong>D) Münazara:</strong> İki karşıt grubun bir tezi ve antitezi jüri önünde savunduğu tartışma tekniğidir. ❌<br>• <strong>E) Çalıştay (Workshop):</strong> Uzmanların veya katılımcıların küçük gruplar hâlinde bir araya gelerek belirli bir soruna yönelik uygulamalı ve ortak çözüm/ürün geliştirdikleri tekniktir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soruda <em>“bildiri / tebliğ, akademik-bilimsel-sanatsal konu, birkaç gün süren eş zamanlı oturumlar, bildiri kitabı basılması”</em> ipuçlarını gördüğünüzde hiç tereddüt etmeden <strong>Sempozyum (Bilgi Şöleni)</strong> seçeneğini işaretleyin."
+  },
+  {
+    "id": "egitim_oyt_kamp_2_q8",
+    "testId": "egitim_oyt_kamp_2",
+    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "topicId": "egitim_oyt_kamp_2",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 8,
+    "questionText": "Sosyal Bilgiler öğretmeni, akıllı telefonların sosyal değişim ve etkileşimdeki rolü konusunun işlendiği bir derste altı düşünce şapkası tekniğini uygulamak ister. Bu amaçla sınıfı gruplara ayırır. Grupların üçüne aşağıdaki soruları sorar ve görüşlerini açıklarken uygun renkteki şapkayı takmalarını ister:\nI. grup: Elinizde ne gibi bilgiler var, örneğin akıllı telefonların kullanım sıklığı nedir?\nII. grup: Akıllı telefon kullanmanın riskleri nelerdir?\nIII. grup: Akıllı telefonların daha bilinçli kullanılması için orijinal bir öneri geliştirirsiniz, bu ne olurdu?\nBuna göre grupların takmaları gereken en uygun şapkalar aşağıdakilerden hangisinde sırasıyla verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Siyah – mavi – yeşil"
+      },
+      {
+        "key": "B",
+        "text": "Kırmızı – yeşil – sarı"
+      },
+      {
+        "key": "C",
+        "text": "Beyaz – siyah – yeşil"
+      },
+      {
+        "key": "D",
+        "text": "Beyaz – siyah – sarı"
+      },
+      {
+        "key": "E",
+        "text": "Kırmızı – mavi – yeşil"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Beyaz – siyah – yeşil)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Yöntem ve Teknikleri (ÖYT) → Öğretim Teknikleri → <strong>Altı Şapkalı Düşünme Tekniği</strong> (Edward de Bono). Her şapka farklı bir düşünme biçimini simgeler: <strong>Beyaz</strong> (nesnel bilgi/veri), <strong>Kırmızı</strong> (duygu/sezgi), <strong>Siyah</strong> (risk/olumsuzluk/eleştiri), <strong>Sarı</strong> (yarar/iyimserlik), <strong>Yeşil</strong> (yaratıcılık/alternatif/orijinal fikir), <strong>Mavi</strong> (süreç yönetimi/özet/karar).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Gruplara yöneltilen soruları şapka renkleriyle eşleştirelim:<br>• <strong>I. grup:</strong> “Elinizde ne gibi bilgiler var, kullanım sıklığı nedir?” → Nesnel veri, istatistik ve tarafsız bilgi istendiği için <strong>Beyaz şapka</strong>.<br>• <strong>II. grup:</strong> “Akıllı telefon kullanmanın riskleri nelerdir?” → Olumsuzluk, tehlike ve eleştirel bakış istendiği için <strong>Siyah şapka</strong>.<br>• <strong>III. grup:</strong> “Orijinal bir öneri geliştirirsiniz, bu ne olurdu?” → Yaratıcılık, yeni ve özgün çözüm üretme istendiği için <strong>Yeşil şapka</strong>.<br><br>• <strong>A) Siyah – mavi – yeşil:</strong> I. grup veri/bilgi (beyaz), II. grup risk (siyah) olduğu için sıralama yanlıştır. ❌<br>• <strong>B) Kırmızı – yeşil – sarı:</strong> Duygu (kırmızı) ve yarar (sarı) şapkaları sorudaki maddelerle eşleşmez. ❌<br>• <strong>C) Beyaz – siyah – yeşil:</strong> Sırasıyla nesnel veri (beyaz), riskler (siyah) ve orijinal/yaratıcı öneri (yeşil) ile birebir eşleşir. (Doğru Cevap ✔️)<br>• <strong>D) Beyaz – siyah – sarı:</strong> III. grup iyimserlik/yarar (sarı) değil, orijinal öneri (yeşil) üretmektedir. ❌<br>• <strong>E) Kırmızı – mavi – yeşil:</strong> I. grup duygu (kırmızı), II. grup süreç/özet (mavi) değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Altı şapkayı hafızada kolay kodlamak için: <strong>Beyaz = Boş sayfa/Veri</strong>, <strong>Kırmızı = Kalp/Duygu</strong>, <strong>Siyah = Sakınca/Risk</strong>, <strong>Sarı = Sıcak güneş/Yarar</strong>, <strong>Yeşil = Yeni filiz/Yaratıcılık</strong>, <strong>Mavi = Moderatör/Karar</strong>."
+  },
+  {
+    "id": "egitim_oyt_kamp_2_q9",
+    "testId": "egitim_oyt_kamp_2",
+    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "topicId": "egitim_oyt_kamp_2",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 9,
+    "questionText": "Öğrencilerine değerlere uygun davranmanın önemini vurgulamak isteyen bir öğretmen; “değerler tıpkı bir pusula gibidir, nasıl ki pusula bizim doğru yönü bulmamızı sağlıyorsa değerler de toplumsal hayatta biz yol göstererek kararsızlık ve belirsizliklerden kurtulmamıza yardımcı olmaktadır” ifadelerini kullanmıştır.\nBuna göre öğretmenin, öğrencilerine değerlere uygun davranmanın önemini vurgulamak amacıyla kullandığı öğretim yöntem ya da tekniği aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Gösteri"
+      },
+      {
+        "key": "B",
+        "text": "Metafor"
+      },
+      {
+        "key": "C",
+        "text": "Örnek olay"
+      },
+      {
+        "key": "D",
+        "text": "Düz anlatım"
+      },
+      {
+        "key": "E",
+        "text": "Argümantasyon"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Metafor)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Yöntem ve Teknikleri (ÖYT) → Öğretim Teknikleri → <strong>Analoji / Metafor (Mecaz/Benzetim)</strong>. Bilinmeyen veya soyut bir kavramı (<em>değerler</em>), öğrencilerin yakından bildiği somut bir kavramla (<em>pusula</em>) benzerlik ilişkisi kurarak anlamlı ve kalıcı biçimde açıklama tekniğidir.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Öğretmen, soyut bir kavram olan “değerler”in toplumsal hayattaki yönlendirici işlevini, öğrencilerin bildiği somut bir araç olan “pusula”ya benzeterek (<em>“değerler tıpkı bir pusula gibidir...”</em>) açıklamıştır. Bu doğrudan <strong>metafor (analoji/benzetme)</strong> kullanımıdır.<br><br>• <strong>A) Gösteri:</strong> Bir işlemin, deneyin veya becerinin öğretmen tarafından öğrencilerin gözü önünde görsel-işitsel olarak yapılıp gösterilmesidir. ❌<br>• <strong>B) Metafor:</strong> Soyut “değerler” kavramını somut “pusula” kavramıyla ilişkilendirip benzeterek anlamlandırma sağladığı için doğru cevaptır. (Doğru Cevap ✔️)<br>• <strong>C) Örnek olay:</strong> Gerçek yaşamda yaşanmış veya yaşanması olası bir problem durumunun sınıfta incelenerek çözüm önerileri üretilmesidir. ❌<br>• <strong>D) Düz anlatım:</strong> Öğretmenin konuyu doğrudan sözlü olarak aktarmasıdır; soruda özellikle benzetme/mecaz yoluyla somutlaştırma tekniği sorulmaktadır. ❌<br>• <strong>E) Argümantasyon:</strong> Öğrencilerin bir iddia ortaya koyup verilerle, gerekçelerle ve çürütmelerle bilimsel tartışma yürüttüğü yaklaşımdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru kökünde <em>“... tıpkı ... gibidir; nasıl ki ... ise ... de öyledir”</em> biçiminde soyut/bilinmeyen bir kavramın somut/bilinen bir kavramla eşleştirildiği açıklamalar doğrudan <strong>Metafor / Analoji</strong> tekniğini işaret eder."
+  },
+  {
+    "id": "egitim_oyt_kamp_2_q10",
+    "testId": "egitim_oyt_kamp_2",
+    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "topicId": "egitim_oyt_kamp_2",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 10,
+    "questionText": "Bir proje okulunun 12. sınıf öğrencilerine meslek tanıtımı amacıyla alanında ön plana çıkan bir konuşmacı davet edilmiştir. Konuşmacı gelmeden önce dört tane öğrenci konuşmacıya soru hazırlayıp sormaları konusunda görevlendirilmişlerdir. Konuşmacı geldiğinde bu öğrenciler önceden hazırladıkları bu soruları ve konuşmanın seyrine göre yeni oluşturdukları soruları konuşmacıya sormuşlardır. Bu süreç boyunca diğer öğrenciler dinleyici olarak bu etkinliği takip etmişlerdir. Etkinliğin sonunda diğer öğrencilerin de konuşmacıya sorular sormalarına izin verilmiştir.\nBu uygulamada kullanılan öğretim yöntem ya da tekniği aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Panel"
+      },
+      {
+        "key": "B",
+        "text": "Forum"
+      },
+      {
+        "key": "C",
+        "text": "Münazara"
+      },
+      {
+        "key": "D",
+        "text": "Konferans"
+      },
+      {
+        "key": "E",
+        "text": "Kollegyum"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Kollegyum)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Yöntem ve Teknikleri (ÖYT) → Tartışma Yöntemi Teknikleri → <strong>Kollegyum</strong>. Kollegyum; sınıftan seçilen bir öğrenci temsilci grubunun (panelinin), konunun uzmanı olan kişi veya uzman grubuna önceden hazırladığı ve süreçte oluşan soruları yönelttiği, sonunda dinleyicilerin de soru sorabildiği iki kanatlı tartışma tekniğidir.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Metinde; (1) alanında uzman bir konuşmacının davet edilmesi, (2) sınıftan seçilen 4 öğrenci temsilcisinin önceden soru hazırlayıp konuşmacıya yöneltmesi, (3) diğer öğrencilerin dinleyici olup etkinlik sonunda soru sorabilmesi <strong>kollegyum</strong> tekniğinin ayırt edici yapısını eksiksiz yansıtmaktadır.<br><br>• <strong>A) Panel:</strong> 3–5 kişilik bir grubun bir başkan yönetiminde konuyu farklı yönleriyle samimi bir sohbet havasında dinleyici önünde tartışmasıdır; uzman–öğrenci temsilcisi ayrımı yoktur. ❌<br>• <strong>B) Forum:</strong> Tüm dinleyicilerin aktif biçimde söz alıp görüş bildirdiği ve soru sorduğu geniş katılımlı tartışmadır; önceden görevlendirilmiş soru soran öğrenci paneli yer almaz. ❌<br>• <strong>C) Münazara:</strong> İki karşıt tezin jüri önünde savunularak kazananın belirlendiği tekniktir. ❌<br>• <strong>D) Konferans:</strong> Bir uzmanın konuyu tek yönlü olarak anlattığı konuşmadır; öğrenci temsilcilerinin soru-cevap paneli kurgusu bulunmaz. ❌<br>• <strong>E) Kollegyum:</strong> Öğrenci temsilcileri + uzman kaynak kişi/grup + sonunda dinleyici soruları kurgusu kollegyumun tam karşılığıdır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Kollegyum</strong>u diğer tüm tartışma tekniklerinden ayıran tek cümle: <em>“Sınıftan seçilen birkaç öğrenci temsilcisi, dışarıdan gelen uzmana (veya uzman grubuna) sorular yöneltir.”</em>"
+  },
+  {
+    "id": "egitim_oyt_kamp_2_q11",
+    "testId": "egitim_oyt_kamp_2",
+    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "topicId": "egitim_oyt_kamp_2",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 11,
+    "questionText": "Bir öğretmen, “mahallede birlikte yaşam” konusu için sınıfta öykü, afiş ve kısa konuşma hazırlama masaları oluşturmuştur. Öğrenci grupları belirlenen sürelerde masaları değiştirerek önceki grubun bıraktığı çalışmayı incelemiş ve çalışmaya yeni katkılar eklemiştir. Bütün gruplar her masada çalıştıktan sonra ortaya çıkan ürünler paylaşılmıştır.\nÖğretmenin kullandığı öğretim tekniği aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İstasyon"
+      },
+      {
+        "key": "B",
+        "text": "Benzetim"
+      },
+      {
+        "key": "C",
+        "text": "Beyin fırtınası"
+      },
+      {
+        "key": "D",
+        "text": "Görüş geliştirme"
+      },
+      {
+        "key": "E",
+        "text": "Konuşma halkası"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (İstasyon)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Yöntem ve Teknikleri (ÖYT) → Öğretim Teknikleri → <strong>İstasyon Tekniği</strong>. İstasyon; tüm sınıfın farklı görev masalarında (öykü, afiş, slogan, şiir vb.) belirli sürelerle dönüşümlü çalışarak önceki grubun yarım bıraktığı işi geliştirdiği ve ortak bir ürün ortaya koyduğu iş birlikli tekniktir.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Soru kökünde “öykü, afiş ve kısa konuşma masaları oluşturulması”, “grupların belirlenen sürelerde masaları değiştirmesi”, “önceki grubun bıraktığı çalışmaya yeni katkılar eklenmesi” ve “bütün grupların her masada çalışması” ifadeleri doğrudan <strong>istasyon</strong> tekniğinin temel ilkeleridir.<br><br>• <strong>A) İstasyon:</strong> Masalar arasında dönüşümlü hareket, önceki grubun yarım bıraktığı çalışmayı geliştirme ve ortak ürün üretme özellikleriyle tam örtüşür. (Doğru Cevap ✔️)<br>• <strong>B) Benzetim (Simülasyon):</strong> Gerçek uygulamanın tehlikeli, pahalı veya zor olduğu durumlarda gerçeğe yakın yapay bir ortamda uygulama yapılmasıdır. ❌<br>• <strong>C) Beyin fırtınası:</strong> Eleştirisiz ortamda kısa sürede çok sayıda özgün fikir üretmeye dayalı tekniktir; masa değişimi ve yarım işi tamamlama yoktur. ❌<br>• <strong>D) Görüş geliştirme:</strong> Çelişkili bir konuda öğrencilerin katılma düzeylerine göre yer alıp görüşlerini gerekçelendirdiği ve konum değiştirebildiği tekniktir. ❌<br>• <strong>E) Konuşma halkası:</strong> Çember düzeninde bir nesneyi sırayla alarak empati temelli duygu ve görüş paylaşımı yapılan tekniktir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soruda <em>“farklı etkinlik masaları (şiir/afiş/öykü) + belirli sürede masa değişimi + önceki grubun yarım bıraktığı işi devam ettirme”</em> üçlüsünü gördüğünüzde cevap her zaman <strong>İstasyon</strong>dur."
+  },
+  {
+    "id": "egitim_oyt_kamp_2_q12",
+    "testId": "egitim_oyt_kamp_2",
+    "testTitle": "ÖYT Pekiştirme Testi 2: Öğretim Yöntem ve Teknikleri",
+    "topicId": "egitim_oyt_kamp_2",
+    "topicName": "Öğretim Yöntem ve Teknikleri (ÖYT)",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 12,
+    "questionText": "Bir öğretmen, mahalledeki yaşlı bir komşunun yalnızlık duygusunu konu alan kısa bir öykü okuduktan sonra öğrencilerini çember biçiminde oturtmuştur. Elindeki nesneyi sırayla alan her öğrenci, kendisini öyküdeki kişinin yerine koyarak neler hissedebileceğini açıklamış; konuşmak istemeyen öğrenciler ise sıra kendilerine geldiğinde nesneyi yanındaki arkadaşına devretmiştir.\nÖğretmenin kullandığı öğretim tekniği aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İstasyon"
+      },
+      {
+        "key": "B",
+        "text": "Akvaryum"
+      },
+      {
+        "key": "C",
+        "text": "Görüş geliştirme"
+      },
+      {
+        "key": "D",
+        "text": "Konuşma halkası"
+      },
+      {
+        "key": "E",
+        "text": "Rulman (top taşıma)"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Konuşma halkası)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Yöntem ve Teknikleri (ÖYT) → Öğretim Teknikleri → <strong>Konuşma Halkası</strong>. Konuşma halkası; bir öykü, olay veya fotoğraf üzerinden öğrencilerin çember düzeninde oturarak, bir konuşma nesnesini sırayla ellerine alıp empati kurarak duygu ve düşüncelerini paylaştıkları, saygı ve gönüllülüğe dayalı tekniktir.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Soruda “kısa bir öykü okunması”, “çember biçiminde oturma”, “elindeki nesneyi sırayla alma”, “kendisini öyküdeki kişinin yerine koyarak hissettiklerini açıklama (empati)” ve “konuşmak istemeyen öğrencinin pas geçip nesneyi devretmesi” unsurlarının tamamı <strong>konuşma halkası</strong>nın klasik uygulama kurallarıdır.<br><br>• <strong>A) İstasyon:</strong> Grupların farklı masaları dolaşarak yarım bırakılmış ürünleri geliştirdiği tekniktir. ❌<br>• <strong>B) Akvaryum (İç Çember):</strong> Tartışmacıların iç çemberde, gözlemci/dinleyicilerin dış çemberde yer aldığı ve isteyerek yer değiştirilebilen tartışma tekniğidir. ❌<br>• <strong>C) Görüş geliştirme:</strong> Tartışmalı bir önermeye katılma düzeylerine göre gerekçe sunulan ve fikir değiştirilebilen tekniktir. ❌<br>• <strong>D) Konuşma halkası:</strong> Çember düzeni, konuşma nesnesi (kart/top/kalem), empati sorusu ve “pas geçme” hakkı bu tekniğin ayırt edici özellikleridir. (Doğru Cevap ✔️)<br>• <strong>E) Rulman (top taşıma):</strong> Öğrencilerin iç içe iki çemberde yüz yüze eşleşip fikir paylaştığı ve çemberlerden birinin dönerek eşlerin değiştiği tekniktir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Çember düzenindeki teknikleri hızla ayırın: <em>Tek çember + konuşma nesnesi + pas geçme hakkı + “Onun yerinde olsaydın ne hissederdin?” (empati)</em> → <strong>Konuşma Halkası</strong>; <em>İç çember tartışır, dış çember izler</em> → <strong>Akvaryum</strong>; <em>İç ve dış çember yüz yüze eşleşir ve döner</em> → <strong>Rulman</strong>."
   }
 ];
