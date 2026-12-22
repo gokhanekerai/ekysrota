@@ -164,7 +164,7 @@ module.exports = async function handler(req, res) {
             `👋 Hoş geldiniz <b>${names}</b>!\n\n` +
             `<b>Bu grup ne işe yarar? (3 maddede)</b>\n` +
             `• 📚 <b>Gündüz:</b> Hap bilgi kartları, infografikler ve Pzt/Çar/Cum 6 slaytlık özetler\n` +
-            `• 🏆 <b>Her Akşam 20:30–22:25:</b> 40 soruluk canlı EKYS 2027 denemesi ve sıralama\n` +
+            `• 🏆 <b>Her Akşam 20:00–21:20:</b> 40 soruluk canlı EKYS 2027 denemesi ve sıralama\n` +
             `• 🎁 <b>Her Pazar:</b> Ücretsiz tek sayfa A4 özet PDF hediyesi\n\n` +
             `💬 Takıldığınız soruyu veya çalıştığınız konuyu çekinmeden yazabilirsiniz!\n` +
             `👇 Hemen başlamak için <b>ücretsiz 657 DMK özet PDF</b> ve <b>20 soruluk deneme</b>:`,
@@ -245,7 +245,7 @@ module.exports = async function handler(req, res) {
         const lbMsg = await buildLeaderboardMessage(todayTrtKey(), 'ANLIK CANLI TEST SIRALAMASI');
         await tgCall(token, 'sendMessage', {
           chat_id: chatId,
-          text: lbMsg || '📊 Bugün henüz canlı test puanı kaydedilmedi. 20:30 / 21:00 / 21:30 / 22:00 turlarında sorular cevaplandıkça sıralama burada güncellenir!',
+          text: lbMsg || '📊 Bugün henüz canlı test puanı kaydedilmedi. 20:00 / 20:20 / 20:40 / 21:00 turlarında sorular cevaplandıkça sıralama burada güncellenir!',
           parse_mode: 'HTML',
           disable_web_page_preview: true
         });

@@ -43,7 +43,7 @@ function buildHapCards() {
 const HAP_CARDS = buildHapCards();
 
 const REEL_CAPTIONS = [
-  '🎯 2027 MEB EKYS 14 Saniyelik Hızlı Soru!\n\n⏱️ 7 saniyede doğru cevabı bulabildin mi? Sınava hazırlanan 1 meslektaşına DM\'den gönder, bakalım o bilecek mi! 📩\n📚 3.423+ çözümlü EKYS 2027 sorusu, 2019–2026 çıkmış sınavlar ve her akşam 20:30 canlı deneme biyografide: ekysrota.web.app\n\n#ekys2027 #ekys #mebekys #muduryardimciligi #ekysrota',
+  '🎯 2027 MEB EKYS 14 Saniyelik Hızlı Soru!\n\n⏱️ 7 saniyede doğru cevabı bulabildin mi? Sınava hazırlanan 1 meslektaşına DM\'den gönder, bakalım o bilecek mi! 📩\n📚 3.498+ çözümlü EKYS 2027 sorusu, 2019–2026 çıkmış sınavlar ve her akşam 20:00 canlı deneme biyografide: ekysrota.web.app\n\n#ekys2027 #ekys #mebekys #muduryardimciligi #ekysrota',
   '⚖️ MEB Müdür ve Müdür Yardımcılığı Sınavında Çıkabilecek Altın Soru!\n\n📩 Bu soruyu sınava hazırlanan arkadaşına DM\'den gönder + son tekrar için KAYDET!\n🎁 20 soruluk ücretsiz deneme biyografide: ekysrota.web.app\n\n#ekys2027 #mebekys #egitimyonetimi #mevzuat #ekysrota',
   '🔥 EKYS 2027 Hazırlıkta Bugünün 14 Saniyelik Video Sorusu!\n\n📩 Cevabı kaç saniyede buldun? Meslektaşına DM\'den at + her gün yeni soru için takip et!\n🌐 3.423+ çözümlü güncel soru bankası biyografide: ekysrota.web.app\n\n#ekys2027 #maarifmodeli #egitimbilimleri #mebekys #ekysrota'
 ];
@@ -55,7 +55,7 @@ const INFOGRAPHICS = [
   },
   {
     file: '02_657_derece_kademe.jpg',
-    caption: '📊 657 DMK Derece & Kademe Giriş Tablosu — EKYS 2027 Tek Bakışta Özet!\n\n📩 Sınava hazırlanan 1 arkadaşına DM\'den gönder + KAYDET! Her akşam 20:30 canlı 40 soruluk deneme biyografide: ekysrota.web.app\n\n#ekys2027 #657dmk #mevzuat #mebekys #ekysrota'
+    caption: '📊 657 DMK Derece & Kademe Giriş Tablosu — EKYS 2027 Tek Bakışta Özet!\n\n📩 Sınava hazırlanan 1 arkadaşına DM\'den gönder + KAYDET! Her akşam 20:00 canlı 40 soruluk deneme biyografide: ekysrota.web.app\n\n#ekys2027 #657dmk #mevzuat #mebekys #ekysrota'
   },
   {
     file: '03_4688_sendikalar_ozet.jpg',

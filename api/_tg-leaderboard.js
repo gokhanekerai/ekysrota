@@ -307,7 +307,7 @@ async function buildRoundAndOverallMessage(dateKey = todayTrtKey(), prevRoundNum
   if (nextRoundNum) {
     lines.push(`🔥 <b>${nextRoundNum}. Tur şimdi başlıyor, başarılar hocalarım!</b> 🚀`);
   } else {
-    lines.push('👏 Katılan tüm hocalarımızı tebrik ederiz! Yarın 20:30\'da yeni turlarda görüşmek üzere 🚀');
+    lines.push('👏 Katılan tüm hocalarımızı tebrik ederiz! Yarın 20:00\'de yeni turlarda görüşmek üzere 🚀');
     lines.push('🎁 20 Soruluk Ücretsiz Deneme: https://ekysrota.web.app');
   }
   return lines.join('\n');

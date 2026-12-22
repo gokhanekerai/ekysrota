@@ -191,7 +191,7 @@ const MOTIVATIONS = {
     '⏱️ Çalışma Motivasyonu:\n\n"Bugün 15 dakika çalışsam ne olur ki?" demeyin; haftada 7 gün 15 dakika, ayda yüzlerce soru demektir. Haydi masaya, akşam turlarımız da burada! 🔥📖\n\n🌐 https://ekysrota.web.app'
   ],
   support: [
-    '🔥 20:30\'da Akşam Canlı Test Maratonumuz Başlıyor! ({count}/50)\n\nEKYS 2027 günlük çıkmış sorular, hap bilgiler, infografikler ve 7/24 AI asistan kanalı — 50 kişide ücretsiz Tek Sayfalık 5018 Sayılı Kanun Özet PDF hediye! (Sadece {rem} kişi kaldı 🎁)\n\n👇 20:30 • 21:00 • 21:30 • 22:00 canlı turlarından önce 1 meslektaşınıza tek tıkla gönderip gruba katılabilirsiniz:\n🏆 https://t.me/ekysrota_sohbet | 📲 @ekysrota'
+    '🔥 20:00\'de Akşam Canlı Test Maratonumuz Başlıyor! ({count}/50)\n\nEKYS 2027 günlük çıkmış sorular, hap bilgiler, infografikler ve 7/24 AI asistan kanalı — 50 kişide ücretsiz Tek Sayfalık 5018 Sayılı Kanun Özet PDF hediye! (Sadece {rem} kişi kaldı 🎁)\n\n👇 20:00 • 20:20 • 20:40 • 21:00 canlı turlarından önce 1 meslektaşınıza tek tıkla gönderip gruba katılabilirsiniz:\n🏆 https://t.me/ekysrota_sohbet | 📲 @ekysrota'
   ],
   night: [
     '🌙 Bugün gerçekten güzel iş çıkardık!\n\nGün boyu çözdüğünüz her soru, okuduğunuz her madde 21 Şubat 2027 hedefinize atılmış sağlam bir adımdı. Şimdi zihni dinlendirme vakti. Yarın yeni turlarda görüşmek üzere herkese iyi geceler değerli hocalarım! ✨😴\n\n🎁 20 Soruluk Ücretsiz Deneme: https://ekysrota.web.app',
@@ -279,13 +279,13 @@ module.exports = async function handler(req, res) {
           file: 'promo_gunluk_takvim.png',
           caption:
             '📅 <b>EKYSrota 2027 — GÜNLÜK YAYIN &amp; CANLI TEST TAKVİMİMİZ</b> 🚀\n\n' +
-            'Her gün <b>10:00 – 22:25</b> arası tam otomatik işleyen programımız:\n' +
+            'Her gün <b>10:00 – 21:20</b> arası tam otomatik işleyen programımız:\n' +
             '• ☀️ <b>Gündüz:</b> Hap bilgiler, tek bakışta infografikler, 14 sn video sorular ve 10:30 / 15:00 mini testleri\n' +
-            '• 🔥 <b>Akşam (20:30 – 22:00):</b> %100 2027 MEB EKYS müfredat oranlı <b>4 Tur × 10 Soru = 40 Soruluk Gerçek Deneme</b>\n' +
-            '• 🏆 <b>22:25:</b> Otomatik Liderlik Tablosu &amp; Günün Şampiyonları!',
+            '• 🔥 <b>Akşam (20:00 – 21:00):</b> %100 2027 MEB EKYS müfredat oranlı <b>4 Tur × 10 Soru = 40 Soruluk Gerçek Deneme</b>\n' +
+            '• 🏆 <b>21:20:</b> Otomatik Liderlik Tablosu &amp; Günün Şampiyonları!',
           kb: {
             inline_keyboard: [
-              [{ text: '🏆 Canlı Test Grubuna Katıl (20:30 Başlıyor)', url: 'https://t.me/ekysrota_sohbet' }],
+              [{ text: '🏆 Canlı Test Grubuna Katıl (20:00 Başlıyor)', url: 'https://t.me/ekysrota_sohbet' }],
               [
                 { text: '🎁 20 Soru Ücretsiz Deneme', url: 'https://ekysrota.web.app' },
                 { text: '📢 Soru & PDF Kanalı', url: 'https://t.me/ekysrota' }
@@ -305,7 +305,7 @@ module.exports = async function handler(req, res) {
             '• 🏆 <b>13 – 20 Şub:</b> 2019–2026 Çıkmış Sınavlar &amp; 80 Soruluk Tam Deneme Kampı',
           kb: {
             inline_keyboard: [
-              [{ text: '🏆 Canlı Test Grubuna Katıl (Her Akşam 20:30)', url: 'https://t.me/ekysrota_sohbet' }],
+              [{ text: '🏆 Canlı Test Grubuna Katıl (Her Akşam 20:00)', url: 'https://t.me/ekysrota_sohbet' }],
               [{ text: '🎁 3.413+ Soruluk EKYSrota Web', url: 'https://ekysrota.web.app' }]
             ]
           }
@@ -467,23 +467,23 @@ module.exports = async function handler(req, res) {
           ? `\n🎁 <b>50 Abone Hedefi ({count}/50 — {rem} kişi kaldı):</b> 5018 Sayılı Kanun Özet PDF hediye!`
           : '';
         const caption = (
-          '🎯 <b>HER AKŞAM 20:30\'DA GERÇEK EKYS 2027 ORANLI 40 SORULUK CANLI DENEME!</b> 🔥\n\n' +
+          '🎯 <b>HER AKŞAM 20:00\'DE GERÇEK EKYS 2027 ORANLI 40 SORULUK CANLI DENEME!</b> 🔥\n\n' +
           'Rastgele veya tek kanuna sıkışmış testler değil; <b>2027 MEB EKYS müfredat oranlarına %100 birebir sadık</b> 4 tur × 10 soru = <b>40 soruluk tam deneme temposu</b>:\n' +
           '• 🌍 Genel Kültür: <b>8 soru (%20)</b> (Tarih, Coğrafya, Yurttaşlık)\n' +
           '• 🇹🇷 İnkılap Tarihi: <b>6 soru (%15)</b>\n' +
           '• 🌟 Maarif Modeli: <b>12 soru (%30)</b>\n' +
           '• 📚 Eğitim Bilimleri: <b>6 soru (%15)</b>\n' +
           '• ⚖️ Mevzuat: <b>8 soru (%20)</b> (Anayasa, 657, 5018, 4688, ÖMK...)\n\n' +
-          '⏱️ <b>Turlar:</b> 20:30 • 21:00 • 21:30 • 22:00 | 🏆 <b>22:25:</b> 40 soru liderlik tablosu!' +
+          '⏱️ <b>Turlar:</b> 20:00 • 20:20 • 20:40 • 21:00 | 🏆 <b>21:20:</b> 40 soru liderlik tablosu!' +
           targetLine.replace(/\{count\}/g, String(subs)).replace(/\{rem\}/g, String(rem))
         );
         const shareUrl = 'https://t.me/share/url?url=' +
           encodeURIComponent('https://t.me/ekysrota_sohbet') +
           '&text=' +
-          encodeURIComponent('Her akşam 20:30\'da %100 2027 EKYS müfredat oranlı 40 soruluk canlı deneme ve otomatik liderlik tablosu! Katıl:');
+          encodeURIComponent('Her akşam 20:00\'de %100 2027 EKYS müfredat oranlı 40 soruluk canlı deneme ve otomatik liderlik tablosu! Katıl:');
         const kb = {
           inline_keyboard: [
-            [{ text: '🏆 Canlı Test Grubuna Katıl (20:30 Başlıyor!)', url: 'https://t.me/ekysrota_sohbet' }],
+            [{ text: '🏆 Canlı Test Grubuna Katıl (20:00 Başlıyor!)', url: 'https://t.me/ekysrota_sohbet' }],
             [{ text: '📤 Meslektaşına Gönder (Tek Tık)', url: shareUrl }],
             [{ text: '🎁 20 Soru Ücretsiz Deneme', url: 'https://ekysrota.web.app' }]
           ]
@@ -538,7 +538,7 @@ module.exports = async function handler(req, res) {
               headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify({
                 chat_id: ownerId,
-                text: `⚠️ EKYSrota 22:25 Final Liderlik Tablosu Hatası:\n${String(lbErr.message || lbErr).slice(0, 350)}`
+                text: `⚠️ EKYSrota 21:20 Final Liderlik Tablosu Hatası:\n${String(lbErr.message || lbErr).slice(0, 350)}`
               })
             });
           } catch (_) {}
@@ -670,7 +670,7 @@ module.exports = async function handler(req, res) {
 
     await tgCall(token, 'sendMessage', {
       chat_id: group,
-      text: `🎯 ${qTitle}\n💡 Cevabı seçince kısa açıklamayı anında görebilirsiniz. (40 soruluk liderlik tablosu 22:25'te!)`
+      text: `🎯 ${qTitle}\n💡 Cevabı seçince kısa açıklamayı anında görebilirsiniz. (40 soruluk liderlik tablosu 21:20'de!)`
     });
     const dateKey = todayTrtKey();
     const delayMs = chosen.length >= 8 ? 350 : 250;
