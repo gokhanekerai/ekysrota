@@ -20,7 +20,9 @@
 - **Mini Test Tercihi:** 100 soruluk uzun karma test kartları oluşturma. Testleri **10–20 soruluk (tercihen 15 soruluk)** konu odaklı alt testlere böl ve mevcut serilerle tutarlı isimlendir (ör. `Test 8.1`–`8.7`, `Pekiştirme Testi 4 & 5`).
 - **Veri Şeması:** `window.EKYS_EXTRACTED_QUESTIONS = [ ... ];`
   - Zorunlu alanlar: `id`, `testId`, `testTitle`, `topicId`, `topicName`, `category`, `questionNumber`, `questionText`, `hasImage`, `image`, `options` (5 elemanlı dizi: `[{"key":"A","text":"..."}, ...]`), `correctAnswer` (`"A"`..`"E"`), `explanation`.
-- **Öncüllü (`I. / II. / III.`) Sorular:** Son öncül ile soru kökü arasında mutlaka `\n` bulunmalı; aksi hâlde `app.js` soru kökünü son öncül kutusunun içine yapıştırır.
+- **Öncüllü (`I. / II. / III.`) Sorular:**
+  - Paragraf içi `(I) / (II) / (III)` ifadeleri dahil tüm öncüller ayrı satırlarda `I. / II. / III.` biçiminde yazılır; son öncül ile soru kökü arasında mutlaka `\n` bulunur (aksi hâlde `app.js` soru kökünü son öncül kutusunun içine yapıştırır).
+  - **Açıklama Kuralı (Zorunlu):** Öncüllü sorularda `🔍` bölümünde `A) Yalnız I, B) I ve II...` şeklinde 5 şık tekrarı **yapılmaz**; yalnızca her bir öncül (`• I. Öncül: ... ✔️ / ❌`, `• II. Öncül: ...`) tek tek ve net biçimde açıklanır.
 - **4 Parçalı Pedagojik Açıklama Şablonu (Zorunlu):**
   1. `✅ <strong>Doğru Cevap: X</strong> (...)<br><br>`
   2. `📐 <strong>... & Mevzuat Koordinatı:</strong><br>...<br><br>`
