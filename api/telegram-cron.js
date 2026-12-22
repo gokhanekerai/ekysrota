@@ -638,16 +638,44 @@ module.exports = async function handler(req, res) {
         picked.forEach((p) => { usedSet.add(p.q); chosen.push(p); });
       }
     } else {
-      const filtered = topic === 'all' ? pool.quizzes : pool.quizzes.filter((q) => q.t && q.t.includes(topic));
-      chosen = pickWithoutRepeat(filtered.length ? filtered : pool.quizzes, count, new Set());
-      const qTitles = {
-        mevzuat: 'Mevzuat: Tüm Kanunlar',
-        egitim: 'Eğitim Bilimleri & Maarif Modeli',
-        gk: 'Genel Kültür: Tarih & Coğrafya',
-        cikmis: 'Çıkmış EKYS Soruları (2019-2026)',
-        all: 'Günün Karma EKYS 2027 Quiz Turu'
+      // 67 Günlük EKYS 2027 Kamp Takvimi (16 Aralık 2026 – 21 Şubat 2027): Gündüz 10:30 ve 15:00 turları 10'ar soru (2×10=20)
+      const campDate = todayTrtKey();
+      const getCampPhase = (d) => {
+        if (d >= '2026-12-16' && d <= '2027-01-02') {
+          return { tags: ['mevzuat'], title: '🗓️ 67 Günlük Kamp — Mevzuat Kanunları (10 Soru)' };
+        }
+        if (d >= '2027-01-03' && d <= '2027-01-19') {
+          return { tags: ['egitim_only'], title: '🗓️ 67 Günlük Kamp — Eğitim Bilimleri (10 Soru)' };
+        }
+        if (d >= '2027-01-20' && d <= '2027-01-27') {
+          return { tags: ['maarif'], title: '🗓️ 67 Günlük Kamp — Türkiye Yüzyılı Maarif Modeli (10 Soru)' };
+        }
+        if (d >= '2027-01-28' && d <= '2027-02-12') {
+          return { tags: ['gk', 'inkilap'], title: '🗓️ 67 Günlük Kamp — Genel Kültür & İnkılap Tarihi (10 Soru)' };
+        }
+        if (d >= '2027-02-13' && d <= '2027-02-21') {
+          return { tags: ['cikmis'], title: '🗓️ 67 Günlük Kamp — 2019–2026 Çıkmış Sınavlar (10 Soru)' };
+        }
+        return null;
       };
-      qTitle = qTitles[topic] || qTitles.all;
+      const campPhase = getCampPhase(campDate);
+      const dayCount = Math.min(maxCount, Math.max(count, 10));
+      if (campPhase) {
+        const filtered = pool.quizzes.filter((q) => q.t && campPhase.tags.some((t) => q.t.includes(t)));
+        chosen = pickWithoutRepeat(filtered.length ? filtered : pool.quizzes, dayCount, new Set());
+        qTitle = campPhase.title;
+      } else {
+        const filtered = topic === 'all' ? pool.quizzes : pool.quizzes.filter((q) => q.t && q.t.includes(topic));
+        chosen = pickWithoutRepeat(filtered.length ? filtered : pool.quizzes, dayCount, new Set());
+        const qTitles = {
+          mevzuat: 'Mevzuat: Tüm Kanunlar',
+          egitim: 'Eğitim Bilimleri & Maarif Modeli',
+          gk: 'Genel Kültür: Tarih & Coğrafya',
+          cikmis: 'Çıkmış EKYS Soruları (2019-2026)',
+          all: 'Günün Karma EKYS 2027 Quiz Turu'
+        };
+        qTitle = qTitles[topic] || qTitles.all;
+      }
     }
 
     // 2., 3. ve 4. tur başlamadan hemen önce önceki turun sonucu + genel toplamı otomatik yayınla
