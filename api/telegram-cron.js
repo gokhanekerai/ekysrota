@@ -218,6 +218,7 @@ const INFOGRAPHIC_CAPTIONS = {
   '08_yeterlilik_alanlari_ozet.png': '🎯 <b>Eğitim Yöneticilerinin Yeterlilik Alanları — Johari, Liderlik &amp; Güç Kaynakları Özeti</b>',
   '09_insan_kaynaklari_ozet.png': '👥 <b>Eğitimde İnsan Kaynakları Yönetimi — İKY, Çatışma, İş Tasarımı, Bütçe &amp; OAB Özeti</b>',
   '10_anayasa_temel_haklar_ozet.png': '⚖️ <b>1982 Anayasası — Temel Hak ve Ödevler (Çekirdek Haklar &amp; ÇEVO) Özeti</b>',
+  '11_ataturk_okudugu_okullar.png': '🇹🇷 <b>Mustafa Kemal Atatürk\'ün Okuduğu Okullar — Sırasıyla 7 Okul &amp; Sınav Tuzakları</b>',
 };
 
 const TG_CAROUSELS = [

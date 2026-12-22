@@ -90,6 +90,10 @@ const INFOGRAPHICS = [
     caption: '⚖️ 1982 Anayasası Temel Hak ve Ödevler — EKYS 2027 Tek Bakışta Özet!\n\n📩 Çekirdek haklar, ÇEVO kodlaması ve temel ayrımlar tek kartta — meslektaşına DM\'den gönder + KAYDET!\n🌐 3.423+ çözümlü soru biyografide: ekysrota.web.app\n\n#ekys2027 #anayasa #mevzuat #mebekys #ekysrota'
   },
   {
+    file: '11_ataturk_okudugu_okullar.jpg',
+    caption: '🇹🇷 Mustafa Kemal Atatürk\'ün Okuduğu Okullar — Kronolojik 7 Okul & EKYS 2027 Sınav Tuzakları!\n\n💡 "Kemal" adı = Selanik Askerî Rüştiyesi • 1897 Dömeke = Manastır Askerî İdadisi • İlk görev = Şam 5. Ordu!\n📩 Sınava hazırlanan 1 meslektaşına DM\'den gönder + son tekrar için KAYDET!\n🌐 3.548+ çözümlü soru biyografide: ekysrota.web.app\n\n#ekys2027 #inkilaptarihi #ataturk #mebekys #ekysrota'
+  },
+  {
     file: 'promo_67_gun_kamp.jpg',
     caption: '🗓️ 67 Günde Sıfırdan EKYS 2027 Çalışma Kampı Programı!\n\n2027 MEB EKYS müfredat ağırlıklarına (%30 Maarif, %20 Mevzuat, %20 GK, %15 Eğitim, %15 İnkılap) göre gün gün plan.\n📩 Birlikte hazırlandığın arkadaşına DM\'den gönder + KAYDET!\n🌐 3.423+ çözümlü soru biyografide: ekysrota.web.app\n\n#ekys2027 #ekys #mebekys #muduryardimciligi #ekysrota'
   }
