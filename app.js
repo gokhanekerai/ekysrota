@@ -2531,10 +2531,50 @@ class EKYSApp {
           }
         ]
       },
+      'mevzuat-soru-kampi': {
+        parentKey: 'mevzuat',
+        title: '🔥 Soru Kampı',
+        desc: 'Mevzuat Soru Kampı mini testleri (1 Sayılı CBK — 3 Test • 51 Soru):',
+        items: [
+          {
+            id: 'mevzuat_sk_1cbk_t1',
+            name: '🔥 Soru Kampı 1: 1 Sayılı CBK — MEB Görevleri & Temel Eğitim',
+            icon: '🔥',
+            desc: 'MEB Görev ve Yetkileri, Merkez-Taşra Teşkilatı, Temel Eğitim, Ortaöğretim ve Din Öğretimi (17 Soru).',
+            filterKey: 'mevzuat_1cbk_t1',
+            badge: '17 Soru • Soru Kampı'
+          },
+          {
+            id: 'mevzuat_sk_1cbk_t2',
+            name: '🔥 Soru Kampı 2: 1 Sayılı CBK — Hizmet Birimleri & Öğretim Müdürlükleri',
+            icon: '🔥',
+            desc: 'Özel Eğitim, Hayat Boyu Öğrenme, Özel Öğretim, YEĞİTEK, ÖDSGM, Yükseköğretim ve AB Dış İlişkiler (17 Soru).',
+            filterKey: 'mevzuat_1cbk_t2',
+            badge: '17 Soru • Soru Kampı'
+          },
+          {
+            id: 'mevzuat_sk_1cbk_t3',
+            name: '🔥 Soru Kampı 3: 1 Sayılı CBK — TTKB, Teftiş Kurulu & Destek Birimleri',
+            icon: '🔥',
+            desc: 'Personel, Destek Hizmetleri, Bilgi İşlem, İnşaat-Emlak, TTKB, Teftiş Kurulu, SGB ve Emeklilik Hükümleri (17 Soru).',
+            filterKey: 'mevzuat_1cbk_t3',
+            badge: '17 Soru • Soru Kampı'
+          }
+        ]
+      },
       'mevzuat': {
         title: '⚖️ Mevzuat Alt Konu Testleri (Soru 65-80)',
         desc: '1982 Anayasası, MEB Temel Kanunları ve İlgili Mevzuattan dilediğiniz kanunun çıkmış sorularına ulaşın:',
         items: [
+          {
+            id: 'mevzuat_soru_kampi_card',
+            name: '🔥 Soru Kampı',
+            icon: '🔥',
+            desc: 'Mevzuat Soru Kampı mini testleri — 1 Sayılı CBK 51 Soru (3 Test • 51 Soru).',
+            filterKey: 'mevzuat_1cbk_t1',
+            targetSubtopic: 'mevzuat-soru-kampi',
+            badge: '🔥 3 Test • 51 Soru'
+          },
           {
             id: 'mevzuat_anayasa',
             name: '1982 T.C. Anayasası',
