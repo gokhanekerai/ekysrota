@@ -1178,7 +1178,7 @@ class EKYSApp {
             icon: '🔥',
             desc: 'Kıyı Şekilleri, Buzullar, Volkanizma, Tektonik Yapılar ve Haritalı Yer Şekilleri Soruları (15 Soru • 3 Haritalı).',
             filterKey: 'cogr_test_sk_13',
-            badge: '🔥 YENİ • 15 Soru'
+            badge: '15 Soru • Soru Kampı'
           },
           {
             id: 'cogr_test_sk_14_card',
@@ -1186,7 +1186,7 @@ class EKYSApp {
             icon: '🔥',
             desc: 'İklim Tipleri, Nem-Yağış, Erozyon, Heyelan, Çığ, Deprem ve Doğal Afet Haritalı Sorular (15 Soru • 3 Haritalı).',
             filterKey: 'cogr_test_sk_14',
-            badge: '🔥 YENİ • 15 Soru'
+            badge: '15 Soru • Soru Kampı'
           },
           {
             id: 'cogr_test_sk_15_card',
@@ -1194,7 +1194,7 @@ class EKYSApp {
             icon: '🔥',
             desc: 'Nüfus Dağılışı, Göç Nedenleri, Yerleşme Dokuları ve Haritalı Demografi Soruları (15 Soru • 5 Haritalı).',
             filterKey: 'cogr_test_sk_15',
-            badge: '🔥 YENİ • 15 Soru'
+            badge: '15 Soru • Soru Kampı'
           },
           {
             id: 'cogr_test_sk_16_card',
@@ -1202,6 +1202,38 @@ class EKYSApp {
             icon: '🔥',
             desc: 'Tarım-Hayvancılık, Maden-Enerji, Ticaret, Turizm ve Haritalı Ekonomik Coğrafya Soruları (15 Soru • 5 Haritalı).',
             filterKey: 'cogr_test_sk_16',
+            badge: '15 Soru • Soru Kampı'
+          },
+          {
+            id: 'cogr_test_sk_17_card',
+            name: '🔥 Soru Kampı 17: Coğrafi Konum ve Yer Şekilleri (5)',
+            icon: '🔥',
+            desc: 'Türkiye\'nin Haritalı Yer Şekilleri, Dağ-Ova-Plato, Kıyı ve Jeomorfoloji Final Testi (15 Soru • 10 Haritalı).',
+            filterKey: 'cogr_test_sk_17',
+            badge: '🔥 YENİ • 15 Soru'
+          },
+          {
+            id: 'cogr_test_sk_18_card',
+            name: '🔥 Soru Kampı 18: Türkiye İklimi ve Doğal Afetler (5)',
+            icon: '🔥',
+            desc: 'Nem, Yerel Rüzgârlar, Rüzgâr Frekans Gülü, İklim Grafikleri ve Yağış Dağılışı Final Testi (15 Soru • 6 Görselli).',
+            filterKey: 'cogr_test_sk_18',
+            badge: '🔥 YENİ • 15 Soru'
+          },
+          {
+            id: 'cogr_test_sk_19_card',
+            name: '🔥 Soru Kampı 19: Nüfus, Göç ve Yerleşme (5)',
+            icon: '🔥',
+            desc: 'Göç Doğrultuları, Seyrek Nüfuslu Alanlar, Yerleşme Tipleri ve Demografi Final Testi (15 Soru • 2 Haritalı).',
+            filterKey: 'cogr_test_sk_19',
+            badge: '🔥 YENİ • 15 Soru'
+          },
+          {
+            id: 'cogr_test_sk_20_card',
+            name: '🔥 Soru Kampı 20: Türkiye Ekonomik Coğrafyası (5)',
+            icon: '🔥',
+            desc: 'Enerji Santralleri, Madenler, Sanayi, Ulaşım ve Bölgesel Projeler Final Testi (15 Soru • 4 Haritalı).',
+            filterKey: 'cogr_test_sk_20',
             badge: '🔥 YENİ • 15 Soru'
           }
         ]
@@ -1215,10 +1247,10 @@ class EKYSApp {
             id: 'cogr_soru_kampi_cat',
             name: '🔥 Soru Kampı',
             icon: '🔥',
-            desc: 'KPSS / AGS / EKYS Türkiye Coğrafyası Soru Kampı mini testleri (16 Test • 240 Soru).',
+            desc: 'KPSS / AGS / EKYS Türkiye Coğrafyası Soru Kampı mini testleri (20 Test • 300 Soru • TAMAMLANDI).',
             filterKey: 'cogr_test_sk_1',
             targetSubtopic: 'cografya-soru-kampi',
-            badge: '🔥 16 Test • 240 Soru'
+            badge: '🔥 20 Test • 300 Soru'
           },
           {
             id: 'cogr_ekonomi_cat',
