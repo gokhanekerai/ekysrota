@@ -135873,5 +135873,2165 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     ],
     "correctAnswer": "C",
     "explanation": "✅ <strong>Doğru Cevap: C</strong> (Marmara Bölgesi)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'de Turizm — Bölgelere Göre Turist Sayısı ve Turizm Geliri Dağılımı<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Turizmin yalnızca yaz mevsimine bağlı kalmayıp yılın 12 ayına yayılması, hem ziyaretçi sayısını hem de kişi başı turizm gelirini en üst düzeye çıkarır.<br><br>• <strong>A) Ege Bölgesi:</strong> Kıyı ve kültür turizmiyle Türkiye'de turizm gelirlerinde 3. sırada yer alır. ❌<br>• <strong>B) Akdeniz Bölgesi:</strong> Antalya merkezli deniz turizmiyle çok yüksek turist çeker ancak mevsimsel yoğunluk nedeniyle toplam turizm geliri ve çeşitliliğinde Marmara'nın ardından 2. sıradadır. ❌<br>• <strong>C) Marmara Bölgesi:</strong> Başta <strong>İstanbul</strong> olmak üzere yıl boyu süren kültür, tarih, kongre, fuar, sağlık, alışveriş, inanç ve kış (Uludağ) turizmi sayesinde Türkiye'de en fazla turist gelen ve en fazla turizm geliri elde edilen bölgedir. (Doğru Cevap ✔️)<br>• <strong>D) İç Anadolu Bölgesi:</strong> Kapadokya ve Mevlana gibi önemli kültür odaklarına sahip olsa da toplam gelirde kıyı bölgelerinin gerisindedir. ❌<br>• <strong>E) Karadeniz Bölgesi:</strong> Yayla ve doğa turizmi gelişmekte olup toplam turist payı diğer bölgelere göre daha düşüktür. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Sınavlarda çeldirici her zaman <strong>Akdeniz Bölgesi</strong>dir! Ancak Akdeniz'de turizm ağırlıklı olarak yaz mevsimindedir; <strong>Marmara Bölgesi</strong> ise İstanbul'un 12 ay süren turizm çeşitliliğiyle hem turist sayısında hem de turizm gelirinde 1. sıradadır."
+  },
+  {
+    "id": "cogr_sk_13_q1",
+    "testId": "cogr_test_sk_13",
+    "testTitle": "🔥 Soru Kampı 13: Coğrafi Konum ve Yer Şekilleri (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 1,
+    "questionText": "Ülkemiz sıcak su kaynakları bakımından dünyada ilk on ülkenin içindedir. Genç oluşumlu bir araziye sahip olması, ülkemize bu özelliği kazandırmıştır.\nBuna göre, haritadaki işaretli yerlerin hangisinde sıcak su kaynakları daha az yer tutar?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk13_q01.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "I"
+      },
+      {
+        "key": "B",
+        "text": "II"
+      },
+      {
+        "key": "C",
+        "text": "III"
+      },
+      {
+        "key": "D",
+        "text": "IV"
+      },
+      {
+        "key": "E",
+        "text": "V"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (V)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de İç Kuvvetler, Fay Hatları ve Sıcak Su (Fay) Kaynaklarının Dağılışı<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Türkiye'de sıcak su (jeotermal/fay) kaynaklarının dağılışı ile aktif fay hatlarının ve genç kırıklı arazilerin dağılışı birebir örtüşmektedir. Haritada işaretli merkezler incelendiğinde:<br><br>• <strong>A) I:</strong> Batı Anadolu Fay Kuşağı (BAF) üzerindeki Ege Bölgesi (Aydın–Denizli–İzmir çevresi) kırıklı yapısı nedeniyle sıcak su kaynakları bakımından Türkiye'nin en zengin alanıdır. ❌<br>• <strong>B) II:</strong> Güney Marmara (Balıkesir–Bursa çevresi) aktif fay hatları üzerinde yer alır; Gönen, Oylat ve Bursa kaplıcaları gibi çok sayıda sıcak su kaynağı bulunur. ❌<br>• <strong>C) III:</strong> Batı Karadeniz'in iç kesimi (Bolu–Düzce–Kastamonu hattı) Kuzey Anadolu Fay Hattı (KAF) üzerinde yer aldığı için sıcak su kaynakları bakımından zengindir. ❌<br>• <strong>D) IV:</strong> Orta Karadeniz–İç Anadolu geçiş kuşağı (Tokat–Sivas–Erzincan hattı) Kuzey Anadolu Fay Hattı boyunca uzandığından sıcak su kaynakları yaygındır. ❌<br>• <strong>E) V:</strong> Güneydoğu Anadolu'nun güneyi (Şanlıurfa–Mardin çevresi) ana aktif fay kuşaklarından uzak ve tektonik açıdan daha durağan bir saha olduğundan sıcak su kaynakları diğer yerlere göre çok daha azdır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Sıcak su kaynakları, kaplıcalar, jeotermal enerji ve deprem riski haritaları Türkiye'de birebir çakışır. Tuz Gölü çevresi, Konya–Karaman, Taşeli Platosu, Yıldız Dağları ve Güneydoğu Anadolu'nun güneyi (Mardin–Şanlıurfa) bu kaynakların en az olduğu başlıca alanlardır."
+  },
+  {
+    "id": "cogr_sk_13_q2",
+    "testId": "cogr_test_sk_13",
+    "testTitle": "🔥 Soru Kampı 13: Coğrafi Konum ve Yer Şekilleri (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 2,
+    "questionText": "Ülkemizde Göller Yöresi yer altı suları bakımından oldukça zengindir.\nBu durumun temel nedeni aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Akdeniz'e yakın olması"
+      },
+      {
+        "key": "B",
+        "text": "Yıllık yağış miktarının fazla olması"
+      },
+      {
+        "key": "C",
+        "text": "Karstik arazinin geniş yer kaplaması"
+      },
+      {
+        "key": "D",
+        "text": "Bitki örtüsünün gür olması"
+      },
+      {
+        "key": "E",
+        "text": "Kış sıcaklıklarının 0°C'nin altına düşmemesi"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Karstik arazinin geniş yer kaplaması)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Yer Altı Suları, Karstik (Voklüz) Kaynaklar ve Kayaç Geçirimliliği<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Yer altı sularının zenginleşmesinde en belirleyici jeolojik faktör, yüzeydeki kayaçların geçirimliliğidir. Göller Yöresi (Isparta, Burdur ve Antalya'nın iç kesimleri), suda kolay çözünebilen ve çatlaklı/geçirimli yapıya sahip kalker (kireç taşı) tabakalarından oluşur. Bu nedenle yağış ve yüzey suları hızla yer altına sızarak zengin yer altı su rezervleri ve karstik (voklüz) kaynaklar oluşturur.<br><br>• <strong>A) Akdeniz'e yakın olması:</strong> Denize yakınlık tek başına yer altı suyu birikimini açıklamaz; geçirimsiz kayaçların bulunduğu kıyı alanlarında sular yer altına sızmadan yüzey akışına geçer. ❌<br>• <strong>B) Yıllık yağış miktarının fazla olması:</strong> Doğu Karadeniz çok daha fazla yağış almasına karşın arazisi killi ve geçirimsiz olduğu için yer altı suyundan ziyade yüzey akarsuları fazladır; temel belirleyici yağış değil kayaç yapısıdır. ❌<br>• <strong>C) Karstik arazinin geniş yer kaplaması:</strong> Kalkerli ve geçirimli karstik arazi, yüzey sularının yer altına sızmasını ve mağara/boşluklarda birikmesini sağlayarak Göller Yöresi'ni yer altı suları bakımından zengin kılar. (Doğru Cevap ✔️)<br>• <strong>D) Bitki örtüsünün gür olması:</strong> Bitki örtüsü yüzey akışını yavaşlatıp sızmaya yardımcı olsa da bölgedeki olağanüstü yer altı suyu zenginliğinin temel nedeni değildir. ❌<br>• <strong>E) Kış sıcaklıklarının 0°C'nin altına düşmemesi:</strong> Göller Yöresi karasallık ve yükselti etkisiyle kışın 0°C'nin altına düşebilir; ayrıca sıcaklık bu durumun temel nedeni değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Sorularda \"Göller Yöresi / Akdeniz / Teke–Taşeli\" ile \"yer altı suyu zenginliği\" veya \"kireçli/karstik (voklüz) kaynak\" eşleşmesi gördüğünüzde anahtar kavram her zaman geçirimli <strong>karstik (kalkerli) arazi</strong> yapısıdır."
+  },
+  {
+    "id": "cogr_sk_13_q3",
+    "testId": "cogr_test_sk_13",
+    "testTitle": "🔥 Soru Kampı 13: Coğrafi Konum ve Yer Şekilleri (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 3,
+    "questionText": "Ülkemiz yer altı suları ve kaynakları bakımından oldukça zengindir. Özellikle sıcak su kaynakları bakımından dünyanın önde gelen ülkeleri arasındadır.\nAşağıdaki verilen yerlerden hangisi sıcak su kaynakları bakımından daha fakirdir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Denizli – Sarayköy"
+      },
+      {
+        "key": "B",
+        "text": "Ankara – Kızılcahamam"
+      },
+      {
+        "key": "C",
+        "text": "Mardin – Kızıltepe"
+      },
+      {
+        "key": "D",
+        "text": "İzmir – Balçova"
+      },
+      {
+        "key": "E",
+        "text": "Balıkesir – Gönen"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Mardin – Kızıltepe)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Jeotermal Alanlar, Fay Kaynakları ve Önemli Kaplıca Merkezleri<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Türkiye'deki sıcak su kaynakları fay kırıkları boyunca magmaya yakın sıcak katmanlarla temas eden yer altı sularının yüzeye çıkmasıyla oluşur. Şıklarda verilen merkezler incelendiğinde:<br><br>• <strong>A) Denizli – Sarayköy:</strong> Batı Anadolu Fay Kuşağı üzerinde yer alır; Türkiye'nin ilk jeotermal elektrik santrali burada kurulmuştur, sıcak su kaynakları son derece zengindir. ❌<br>• <strong>B) Ankara – Kızılcahamam:</strong> Kuzey Anadolu Fay Hattı'na yakın kırıklı ve volkanik arazide yer alan, Türkiye'nin en bilinen kaplıca ve termal turizm merkezlerinden biridir. ❌<br>• <strong>C) Mardin – Kızıltepe:</strong> Güneydoğu Anadolu'da ana aktif fay hatlarının uzağında, yaşlı ve tektonik açıdan sakin bir sahada yer aldığı için sıcak su kaynakları bakımından diğer merkezlere göre oldukça fakirdir. (Doğru Cevap ✔️)<br>• <strong>D) İzmir – Balçova:</strong> Batı Anadolu'daki aktif kırık hatları üzerinde bulunan, hem kaplıca turizmi hem de jeotermal konut ısıtmacılığıyla öne çıkan zengin bir sıcak su sahasıdır. ❌<br>• <strong>E) Balıkesir – Gönen:</strong> Güney Marmara'daki fay zonunda yer alan, sıcak su kaynakları ve jeotermal ısıtma uygulamalarıyla ünlü bir merkezdir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Denizli (Sarayköy), Aydın (Germencik), İzmir (Balçova), Balıkesir (Gönen), Afyonkarahisar (Sandıklı) ve Ankara (Kızılcahamam) EKYS sorularında en sık geçen jeotermal/kaplıca merkezleridir; buna karşılık Mardin, Şanlıurfa, Konya ve Karaman çevreleri sıcak su kaynaklarının en fakir olduğu sahalardır."
+  },
+  {
+    "id": "cogr_sk_13_q4",
+    "testId": "cogr_test_sk_13",
+    "testTitle": "🔥 Soru Kampı 13: Coğrafi Konum ve Yer Şekilleri (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 4,
+    "questionText": "Sıcak su kaynaklarının yaygın olduğu bölgelerde kaplıca ve ılıca turizmi de gelişme imkânı bulmuştur.\nBuna göre, haritada işaretli yerlerin hangisinde kaplıca ve ılıca turizminin daha çok gelişmesi beklenir?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk13_q04.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "I"
+      },
+      {
+        "key": "B",
+        "text": "II"
+      },
+      {
+        "key": "C",
+        "text": "III"
+      },
+      {
+        "key": "D",
+        "text": "IV"
+      },
+      {
+        "key": "E",
+        "text": "V"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (I)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Sıcak Su Kaynakları, Fay Hatları ve Termal Turizm Potansiyeli<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Kaplıca ve ılıca (termal) turizmi, kırıklı arazi yapısının ve aktif fay hatlarının yoğunlaştığı jeotermal kuşaklarda gelişir. Haritadaki beş bölge değerlendirildiğinde:<br><br>• <strong>A) I:</strong> İç Batı Anadolu (Afyonkarahisar, Kütahya, Eskişehir çevresi) Batı Anadolu kırık sisteminin etkisiyle Türkiye'de termal kaynakların ve kaplıca turizminin en yoğun geliştiği bölgedir (Afyonkarahisar \"termal başkent\" olarak anılır; Sandıklı, Gazlıgöl, Yoncalı, Simav gibi önemli merkezler buradadır). (Doğru Cevap ✔️)<br>• <strong>B) II:</strong> Taşeli Platosu ve Mersin kıyısı (Anamur–Silifke çevresi) aktif fay kuşakları dışında kaldığından sıcak su kaynakları ve termal turizm bakımından zayıftır. ❌<br>• <strong>C) III:</strong> Tuz Gölü'nün güneyi ve Konya Ovası çevresi tektonik açıdan sakin bir saha olduğu için sıcak su kaynakları sınırlıdır. ❌<br>• <strong>D) IV:</strong> Güneydoğu Anadolu'nun güneydoğusu (Mardin–Şırnak çevresi) ana jeotermal kuşakların dışında kalır; kaplıca turizmi gelişmemiştir. ❌<br>• <strong>E) V:</strong> Doğu Karadeniz'in doğu kıyısı (Rize–Artvin çevresi) ana fay hatlarına uzak olduğu için kaplıca ve ılıca turizmi bakımından İç Batı Anadolu ile kıyaslanamayacak kadar sınırlıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye'de jeotermal potansiyel ve kaplıca/ılıca turizminin en yoğun olduğu bölge <strong>Ege Bölgesi (özellikle İç Batı Anadolu – Afyonkarahisar, Kütahya, Denizli, İzmir)</strong> ile <strong>Güney Marmara</strong>'dır."
+  },
+  {
+    "id": "cogr_sk_13_q5",
+    "testId": "cogr_test_sk_13",
+    "testTitle": "🔥 Soru Kampı 13: Coğrafi Konum ve Yer Şekilleri (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 5,
+    "questionText": "Türkiye'de büyükşehirlerin çevresinde içme suyunu sağlamak amacıyla barajlar inşa edilmiştir. Bu barajların su seviyesi yıldan yıla değişiklik gösterir. Bazı yıllar barajlarda su seviyesi iyice azalmaktadır.\nBu durum, aşağıdakilerden hangisiyle daha çok ilgilidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Nüfusun artması"
+      },
+      {
+        "key": "B",
+        "text": "Suyun kirlenmesi"
+      },
+      {
+        "key": "C",
+        "text": "İklim şartları"
+      },
+      {
+        "key": "D",
+        "text": "Tarımda sulama"
+      },
+      {
+        "key": "E",
+        "text": "Enerji üretimi"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (İklim şartları)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Su Kaynakları, Yağış Rejimi Değişkenliği ve Baraj Doluluk Oranları<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Soruda özellikle baraj su seviyesinin <em>\"yıldan yıla değişiklik göstermesi\"</em> ve <em>\"bazı yıllar iyice azalması\"</em> vurgulanmaktadır. Sürekli tek yönlü artan bir tüketimden ziyade yıllar arasında dalgalanma (bazı yıllar dolup bazı yıllar kurumaya yaklaşma) yaşanmasının temel nedeni, yağış miktarının ve buharlaşmanın yıldan yıla değişmesine yol açan iklim şartlarıdır.<br><br>• <strong>A) Nüfusun artması:</strong> Nüfus artışı su talebini sürekli artırır ancak su seviyesinin yıldan yıla dalgalanmasını (bir yıl yüksek, ertesi yıl çok düşük olmasını) tek başına açıklamaz. ❌<br>• <strong>B) Suyun kirlenmesi:</strong> Suyun kalitesini ve kullanılabilirliğini düşürür ancak barajdaki su hacminin/seviyesinin yıldan yıla düşmesinin temel nedeni değildir. ❌<br>• <strong>C) İklim şartları:</strong> Türkiye'de yağış rejiminin düzensiz olması, kurak geçen yıllarda yağışların azalması ve yüksek sıcaklıkların buharlaşmayı artırması baraj seviyelerinin yıldan yıla belirgin biçimde değişmesinin temel sebebidir. (Doğru Cevap ✔️)<br>• <strong>D) Tarımda sulama:</strong> Soruda özellikle büyükşehir çevresinde \"içme suyu sağlamak amacıyla\" kurulan barajlar belirtilmiştir; tarımsal sulama bu barajlardaki yıllık dalgalanmanın temel sebebi değildir. ❌<br>• <strong>E) Enerji üretimi:</strong> İçme suyu barajlarının temel kullanım amacı hidroelektrik üretimi değildir; ayrıca yıllık büyük seviye düşüşlerinin ana kaynağı iklim/yağış dalgalanmasıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru kökünde \"yıldan yıla değişiklik\", \"bazı yıllar iyice azalma\" veya \"dalgalanma\" ifadeleri geçiyorsa bu durum doğrudan <strong>iklim şartlarına (yağış değişkenliği ve kuraklık)</strong> bağlanır."
+  },
+  {
+    "id": "cogr_sk_13_q6",
+    "testId": "cogr_test_sk_13",
+    "testTitle": "🔥 Soru Kampı 13: Coğrafi Konum ve Yer Şekilleri (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 6,
+    "questionText": "Deniz seviyesinden çok yüksekte bulunan göllerin kış aylarında donması sıkça rastlanılan olaylardandır.\nBuna göre, aşağıda verilen göllerden hangisinde donma olayı görülebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Büyük Çekmece Gölü"
+      },
+      {
+        "key": "B",
+        "text": "Sapanca Gölü"
+      },
+      {
+        "key": "C",
+        "text": "Tuz Gölü"
+      },
+      {
+        "key": "D",
+        "text": "Köyceğiz Gölü"
+      },
+      {
+        "key": "E",
+        "text": "Çıldır Gölü"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Çıldır Gölü)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'nin Gölleri — Yükselti, Karasallık ve Kışın Donan Göller<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Bir gölün kış aylarında donabilmesi için sularının tatlı olması, yüksek rakımda yer alması ve sert karasal kış sıcaklıklarının (0°C'nin çok altında) uzun süre etkili olması gerekir.<br><br>• <strong>A) Büyük Çekmece Gölü:</strong> İstanbul'da deniz seviyesinde bulunan bir kıyı set (lagün) gölüdür; denizel ılıman iklim nedeniyle donma olayı görülmez. ❌<br>• <strong>B) Sapanca Gölü:</strong> Marmara Bölgesi'nde (Sakarya–Kocaeli) yaklaşık 30 m rakımda yer alır; yükseltisi az ve iklimi ılıman olduğu için kışın donmaz. ❌<br>• <strong>C) Tuz Gölü:</strong> İç Anadolu'da kışlar soğuk geçse de gölün aşırı tuzlu (yüksek tuzluluk oranlı) olması suyun donma noktasını çok düşürdüğünden kışın donma olayı görülmez. ❌<br>• <strong>D) Köyceğiz Gölü:</strong> Muğla'da Akdeniz ikliminin etkili olduğu alçak ve sıcak kıyı kuşağında yer aldığı için kışın donmaz. ❌<br>• <strong>E) Çıldır Gölü:</strong> Ardahan ve Kars sınırları içinde yaklaşık 1959 m yükseltide yer alan tatlı sulu bir lav set (volkanik set) gölüdür. Yüksek rakım ve sert karasal iklim nedeniyle kış aylarında yüzeyi kalın bir buz tabakasıyla tamamen donar. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Çıldır Gölü</strong>, Türkiye'de kışın yüzeyi tamamen donan ve üzerinde atlı kızak ile buz altı balıkçılığı yapılan en meşhur göldür. Tuz Gölü ve Van Gölü ise soğuk bölgelerde olmalarına karşın yüksek tuz/soda oranları nedeniyle kışın donmazlar."
+  },
+  {
+    "id": "cogr_sk_13_q7",
+    "testId": "cogr_test_sk_13",
+    "testTitle": "🔥 Soru Kampı 13: Coğrafi Konum ve Yer Şekilleri (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 7,
+    "questionText": "Oluşumlarına göre göller çeşitlilik gösterir.\nAşağıdaki göllerden hangisinin oluşumunda karstik olaylar etkili olmamıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tortum Gölü"
+      },
+      {
+        "key": "B",
+        "text": "Salda Gölü"
+      },
+      {
+        "key": "C",
+        "text": "Eğirdir Gölü"
+      },
+      {
+        "key": "D",
+        "text": "Kestel Gölü"
+      },
+      {
+        "key": "E",
+        "text": "Suğla Gölü"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Tortum Gölü)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'nin Gölleri — Oluşumlarına Göre Göller (Karstik Göller ve Heyelan Set Gölleri)<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Karstik göller; kalker, jips gibi suda kolay çözünen kayaçların erimesiyle oluşan dolin, uvala, polye veya obruk çukurlarına suların dolmasıyla meydana gelir. Türkiye'de özellikle Göller Yöresi ve Batı Toroslar'da yaygındır.<br><br>• <strong>A) Tortum Gölü:</strong> Erzurum'da yer alan bir <strong>heyelan set gölüdür</strong>; bir dağ yamacından kopan kütlenin Tortum Çayı vadisinin önünü kapatmasıyla oluşmuştur, oluşumunda karstik olaylar etkili değildir. (Doğru Cevap ✔️)<br>• <strong>B) Salda Gölü:</strong> Burdur'da yer alan, oluşumunda karstik ve tektonik süreçlerin etkili olduğu bir göldür. ❌<br>• <strong>C) Eğirdir Gölü:</strong> Isparta'da (Göller Yöresi) yer alan, tektonik çöküntü ile karstik erimenin birlikte etkili olduğu karma oluşumlu bir göldür. ❌<br>• <strong>D) Kestel Gölü:</strong> Burdur'da bulunan, karstik polye çanağı içinde gelişmiş tipik bir karstik göldür. ❌<br>• <strong>E) Suğla Gölü:</strong> Konya'nın güneybatısında (Seydişehir çevresi) yer alan, karstik ve tektonik süreçlerle oluşmuş bir göldür. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye'nin başlıca <strong>heyelan set göllerini</strong> \"<strong>T-S-A-Y-B</strong>\" (Tortum, Sera, Abant, Yedigöller, Borabay, Zinav) şeklinde kodlayın; karstik gölleri ise Salda, Kestel, Söğüt, Avlan, Elmalı, Suğla ve karstik-tektonik Eğirdir/Beyşehir olarak aklınızda tutun."
+  },
+  {
+    "id": "cogr_sk_13_q8",
+    "testId": "cogr_test_sk_13",
+    "testTitle": "🔥 Soru Kampı 13: Coğrafi Konum ve Yer Şekilleri (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 8,
+    "questionText": "Göl sularının gideğenle dışa akışı varsa suları tatlıdır.\nBuna göre, aşağıdaki göllerden hangisinin suları tatlı değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Keban Baraj Gölü"
+      },
+      {
+        "key": "B",
+        "text": "İznik Gölü"
+      },
+      {
+        "key": "C",
+        "text": "Eğirdir Gölü"
+      },
+      {
+        "key": "D",
+        "text": "Van Gölü"
+      },
+      {
+        "key": "E",
+        "text": "Abant Gölü"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Van Gölü)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'nin Gölleri — Gideğen (Göl Ayağı), Açık/Kapalı Havza ve Göl Sularının Kimyasal Özellikleri<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Bir gölün fazla suyunu bir akarsu (gideğen/göl ayağı) aracılığıyla dışarı boşaltması, göl suyunun sürekli yenilenmesini ve tatlı kalmasını sağlar. Gideğeni olmayan kapalı havza göllerinde ise su yalnızca buharlaşmayla kaybolduğu için tuz, soda veya acı mineraller birikir.<br><br>• <strong>A) Keban Baraj Gölü:</strong> Fırat Nehri üzerinde kurulmuş yapay bir baraj gölüdür; sürekli dışa akışı olduğundan suları tatlıdır. ❌<br>• <strong>B) İznik Gölü:</strong> Fazla sularını Karsak Deresi (gideğen) aracılığıyla Marmara Denizi'ne boşaltır; bu nedenle suları tatlıdır. ❌<br>• <strong>C) Eğirdir Gölü:</strong> Kovada Gölü üzerinden Akdeniz'e ulaşan dışa akışı (gideğeni) bulunduğu için suları tatlıdır. ❌<br>• <strong>D) Van Gölü:</strong> Nemrut Volkanı'ndan çıkan lavların çanağın önünü kapatmasıyla oluşmuş, gideğeni olmayan kapalı bir havza gölüdür; suları tatlı değil, <strong>tuzlu ve sodalıdır</strong>. (Doğru Cevap ✔️)<br>• <strong>E) Abant Gölü:</strong> Bolu'da yer alan, gideğenle dışa akışı bulunan tatlı sulu bir heyelan set gölüdür. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye'de tatlı <strong>olmayan</strong> başlıca göller: <strong>Van Gölü</strong> (sodalı–tuzlu), <strong>Tuz Gölü</strong> (tuzlu), <strong>Burdur ve Acıgöl</strong> (acı–tuzlu). Beyşehir, Eğirdir, İznik, Sapanca, Manyas, Ulubat, Çıldır, Hazar ve Abant ise gideğeni olan tatlı su gölleridir."
+  },
+  {
+    "id": "cogr_sk_13_q9",
+    "testId": "cogr_test_sk_13",
+    "testTitle": "🔥 Soru Kampı 13: Coğrafi Konum ve Yer Şekilleri (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 9,
+    "questionText": "Van Gölü yaklaşık 100 m derinlikte ve 3713 km² genişliğinde Türkiye'nin en büyük gölüdür. Eski bir çukurlaşma alanını Nemrut'tan çıkan lavlar kapattığı için kapalı havza özelliği gösterir.\nAşağıdakilerden hangisi Van Gölü ile ilgili yanlış bir bilgidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Suları tatlı değildir."
+      },
+      {
+        "key": "B",
+        "text": "Ulaşım yapılamaz."
+      },
+      {
+        "key": "C",
+        "text": "Balık çeşidi bakımından fakirdir."
+      },
+      {
+        "key": "D",
+        "text": "Çevresinin iklimini ılımanlaştırır."
+      },
+      {
+        "key": "E",
+        "text": "Dünya'nın en büyük sodalı gölüdür."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Ulaşım yapılamaz.)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'nin Gölleri — Van Gölü'nün Fiziki, Ekolojik ve Ekonomik Özellikleri<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Van Gölü, tektonik bir çanağın önünün Nemrut Volkanı'ndan çıkan lavlarla kapanması sonucu oluşmuş karma yapılı (tektonik–volkanik set) en büyük gölümüzdür. Seçenekler tek tek incelendiğinde:<br><br>• <strong>A) Suları tatlı değildir:</strong> Gideğeni bulunmadığı için kapalı havza özelliği gösterir; suları tuzlu ve sodalıdır. Bu bilgi doğrudur. ❌<br>• <strong>B) Ulaşım yapılamaz:</strong> Yanlış bilgidir. Van Gölü, Türkiye'de düzenli olarak <strong>yük, yolcu ve demiryolu (tren feribotu) ulaşımının yapıldığı tek göldür</strong> (Tatvan–Van arasında TCDD feribotları çalışır). (Doğru Cevap ✔️)<br>• <strong>C) Balık çeşidi bakımından fakirdir:</strong> Yüksek soda ve tuzluluk oranı nedeniyle gölde yalnızca bu ortama uyum sağlamış endemik <strong>İnci Kefali</strong> yaşayabilir; tür çeşitliliği oldukça fakirdir. Bu bilgi doğrudur. ❌<br>• <strong>D) Çevresinin iklimini ılımanlaştırır:</strong> Çok büyük bir su kütlesine sahip olması, Doğu Anadolu'nun sert karasal ikliminin Van Gölü kıyılarında kısmen yumuşamasını sağlar. Bu bilgi doğrudur. ❌<br>• <strong>E) Dünya'nın en büyük sodalı gölüdür:</strong> Van Gölü, hacim ve yüzey alanı bakımından dünyanın en büyük sodalı gölüdür. Bu bilgi doğrudur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye'de üzerinde <strong>feribotla demiryolu/yük/yolcu taşımacılığı</strong> yapılan göl <strong>Van Gölü</strong>'dür (Tatvan–Van hattı). Ayrıca gölde elektrik üretimi yapılmaz, sulama ve içme suyu olarak kullanılmaz."
+  },
+  {
+    "id": "cogr_sk_13_q10",
+    "testId": "cogr_test_sk_13",
+    "testTitle": "🔥 Soru Kampı 13: Coğrafi Konum ve Yer Şekilleri (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 10,
+    "questionText": "Gideğeni olmayan göller kapalı havza özelliği gösterir. Bu tür göllerde mineral madde oranı artar.\nAşağıdaki göllerden hangisi bu duruma örnek gösterilebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tuz Gölü"
+      },
+      {
+        "key": "B",
+        "text": "Çıldır Gölü"
+      },
+      {
+        "key": "C",
+        "text": "Hazar Gölü"
+      },
+      {
+        "key": "D",
+        "text": "Beyşehir Gölü"
+      },
+      {
+        "key": "E",
+        "text": "Eğirdir Gölü"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Tuz Gölü)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'nin Gölleri — Kapalı Havza Gölleri ve Mineral/Tuzluluk Oranı<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Gideğeni (dışa akışı) olmayan göllerde besleyici akarsuların getirdiği erimiş mineraller göl çanağında birikir; şiddetli buharlaşma sonucunda su azaldıkça gölün tuz ve mineral oranı yükselir.<br><br>• <strong>A) Tuz Gölü:</strong> İç Anadolu Kapalı Havzası'nda yer alan, gideğeni olmayan tektonik bir göldür. Yaz aylarındaki şiddetli buharlaşma ve dışa akışın olmaması nedeniyle tuz/mineral oranı son derece yüksektir. (Doğru Cevap ✔️)<br>• <strong>B) Çıldır Gölü:</strong> Gideğeni bulunan (Arpaçay/Kura sistemine bağlanan) tatlı sulu bir göldür; kapalı havza gölü değildir. ❌<br>• <strong>C) Hazar Gölü:</strong> Elazığ'da yer alan tektonik bir göldür; Dicle Nehri'nin koluna dışa akışı (gideğeni) olduğu için suları tatlıdır. ❌<br>• <strong>D) Beyşehir Gölü:</strong> Türkiye'nin en büyük tatlı su gölüdür; Çarşamba Suyu gideğeniyle fazla sularını dışarı aktarır. ❌<br>• <strong>E) Eğirdir Gölü:</strong> Kovada kanalı (gideğen) üzerinden dışa akışa sahip tatlı sulu bir göldür. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Kapalı havza + gideğeni yok + yüksek mineral/tuz oranı denildiğinde akla ilk gelecek iki örnek <strong>Tuz Gölü</strong> ve <strong>Van Gölü</strong>'dür (ayrıca Burdur ve Acıgöl)."
+  },
+  {
+    "id": "cogr_sk_13_q11",
+    "testId": "cogr_test_sk_13",
+    "testTitle": "🔥 Soru Kampı 13: Coğrafi Konum ve Yer Şekilleri (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 11,
+    "questionText": "• Karadeniz kıyılarında boyuna kıyı tipi,\n• Ege kıyılarında enine kıyı tipi görülür.\nTürkiye kıyı tiplerindeki bu çeşitliliği belirleyen temel faktör aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Enlem"
+      },
+      {
+        "key": "B",
+        "text": "İklim çeşitliliği"
+      },
+      {
+        "key": "C",
+        "text": "Yerşekillerinin uzanışı"
+      },
+      {
+        "key": "D",
+        "text": "Dağların oluşumu"
+      },
+      {
+        "key": "E",
+        "text": "Yükselti"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Yerşekillerinin uzanışı)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Kıyı Tipleri — Boyuna ve Enine Kıyıların Oluşumu<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Kıyı tiplerinin şekillenmesinde dağ sıralarının kıyı çizgisine göre uzanış doğrultusu belirleyici rol oynar. Karadeniz ve Akdeniz'de dağlar kıyıya paralel uzandığı için <strong>boyuna kıyı tipi</strong>; Ege'de ise dağlar (horstlar ve grabenler) kıyıya dik uzandığı için girintili çıkıntılı <strong>enine kıyı tipi</strong> görülür.<br><br>• <strong>A) Enlem:</strong> Enlem, fiyort ve skyer gibi buzul kıyılarının Türkiye'de görülmemesini açıklar; ancak Karadeniz ile Ege arasındaki boyuna–enine kıyı farkını belirleyen faktör değildir. ❌<br>• <strong>B) İklim çeşitliliği:</strong> İklim, kıyı tipini değil; kıyıdaki bitki örtüsü ve aşındırma hızını etkiler. ❌<br>• <strong>C) Yerşekillerinin uzanışı:</strong> Dağların kıyıya paralel (Karadeniz) ya da dik (Ege) uzanması boyuna ve enine kıyı tiplerini doğrudan belirleyen temel faktördür. (Doğru Cevap ✔️)<br>• <strong>D) Dağların oluşumu:</strong> Dağların kıvrım ya da kırık kökenli olmasından ziyade kıyı çizgisine göre uzanış açısı (paralel/dik) kıyı tipini belirler; nitekim kırıklı Menteşe Dağları kıyıya paralel uzandığı yerde boyuna/ria kıyı özelliği gösterir. ❌<br>• <strong>E) Yükselti:</strong> Yükselti falez oluşumunu ve kıta sahanlığını etkileyebilir ancak boyuna–enine kıyı ayrımının temel belirleyicisi değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Boyuna kıyı (Karadeniz, Akdeniz) ↔ Enine kıyı (Ege) karşılaştırması sorulduğunda cevabınız daima <strong>dağların / yerşekillerinin kıyıya uzanış doğrultusu</strong> olmalıdır."
+  },
+  {
+    "id": "cogr_sk_13_q12",
+    "testId": "cogr_test_sk_13",
+    "testTitle": "🔥 Soru Kampı 13: Coğrafi Konum ve Yer Şekilleri (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 12,
+    "questionText": "Türkiye'de yeryüzü şekillerinin oluşumunda etkisi en az olan dış kuvvet aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Akarsular"
+      },
+      {
+        "key": "B",
+        "text": "Dalgalar"
+      },
+      {
+        "key": "C",
+        "text": "Rüzgârlar"
+      },
+      {
+        "key": "D",
+        "text": "Buzullar"
+      },
+      {
+        "key": "E",
+        "text": "Akıntılar"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Buzullar)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Dış Kuvvetler — Matematik Konum ve Buzulların Etki Alanı<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Türkiye 36°–42° Kuzey paralelleri arasında (orta kuşakta) yer aldığı için kalıcı kar sınırı oldukça yüksektir (~2200–3000 m üzeri). Bu nedenle buzullar kıyı ve alçak alanlara inememiş, yalnızca çok yüksek dağların (Ağrı, Cilo/Sat, Kaçkar, Erciyes, Aladağlar vb.) zirvelerinde dar alanlarda şekillendirici etki yapabilmiştir.<br><br>• <strong>A) Akarsular:</strong> Türkiye'nin her bölgesinde etkili olan ve yeryüzü şekillerinin oluşumunda payı <strong>en fazla</strong> olan dış kuvvettir. ❌<br>• <strong>B) Dalgalar:</strong> Türkiye üç tarafı denizlerle çevrili bir yarımada olduğu için 8333 km'yi aşan kıyı şeridinde falez, kumsal, lagün ve tombolo oluşumunda yaygın biçimde etkilidir. ❌<br>• <strong>C) Rüzgârlar:</strong> Özellikle İç Anadolu (Konya–Karapınar) ve Güneydoğu Anadolu'nun kurak ve bitki örtüsü cılız kesimlerinde belirgin aşındırma ve biriktirme yapar. ❌<br>• <strong>D) Buzullar:</strong> Orta kuşak (enlem) etkisi nedeniyle deniz seviyesine inememiş, yalnızca yüksek dağ zirveleriyle sınırlı kalmıştır; bu yüzden Türkiye'de etkisi <strong>en az</strong> olan dış kuvvettir. (Doğru Cevap ✔️)<br>• <strong>E) Akıntılar:</strong> Boğazlarda ve deniz kıyılarında dalgalarla birlikte kıyı okları, kıyı kordonları ve setlerin oluşumunda etkilidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye'de etkisi <strong>en fazla</strong> olan dış kuvvet <strong>akarsular</strong>, etkisi <strong>en az</strong> olan dış kuvvet ise orta kuşakta bulunmamız (mutlak konum) nedeniyle <strong>buzullardır</strong>. Buzulların var olabilmesi ise yükselti (göreceli konum) sayesindedir."
+  },
+  {
+    "id": "cogr_sk_13_q13",
+    "testId": "cogr_test_sk_13",
+    "testTitle": "🔥 Soru Kampı 13: Coğrafi Konum ve Yer Şekilleri (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 13,
+    "questionText": "Rüzgârlar; kurak ve yarı kurak bölgelerde etkili olan bir dış kuvvettir. Özellikle bitki örtüsünün cılız olduğu yerlerde şiddetleri artar.\nBuna göre, haritada işaretli yerlerin hangisinde rüzgârların şekillendirici etkisi daha fazladır?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk13_q13.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "I"
+      },
+      {
+        "key": "B",
+        "text": "II"
+      },
+      {
+        "key": "C",
+        "text": "III"
+      },
+      {
+        "key": "D",
+        "text": "IV"
+      },
+      {
+        "key": "E",
+        "text": "V"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (II)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Dış Kuvvetler — Rüzgâr Aşındırma ve Biriktirme Alanları<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Rüzgârların doğrudan yer şekli oluşturabilmesi için yağışın az (kurak/yarı kurak), bitki örtüsünün cılız (bozkır) ve zeminin gevşek/taneli olması gerekir. Haritadaki beş alan karşılaştırıldığında:<br><br>• <strong>A) I:</strong> Güney Ege (Aydın–Muğla çevresi) Akdeniz ikliminin etkisiyle nemli kıyı kuşağındadır; maki ve kızılçam ormanları rüzgâr erozyonunu sınırlar. ❌<br>• <strong>B) II:</strong> İç Anadolu'nun güneyi (Tuz Gölü güneyi – Konya / Karapınar çevresi) Türkiye'nin en az yağış alan, en kurak ve bitki örtüsü en cılız sahasıdır. Rüzgârın şekillendirici etkisi (kumullar, rüzgâr erozyonu, mantarkaya vb.) burada en fazladır. (Doğru Cevap ✔️)<br>• <strong>C) III:</strong> Güney Marmara (Çanakkale–Balıkesir çevresi) kıyı nemliliği ve gür bitki örtüsü nedeniyle rüzgârın jeomorfolojik şekillendirme etkisinin sınırlı olduğu bir alandır. ❌<br>• <strong>D) IV:</strong> Batı Karadeniz kıyısı (Zonguldak–Bartın çevresi) her mevsim yağışlı ve gür orman örtüsüyle kaplı olduğundan rüzgâr aşındırması/biriktirmesi çok zayıftır. ❌<br>• <strong>E) V:</strong> Doğu Karadeniz kıyısı (Ordu–Giresun–Trabzon çevresi) Türkiye'nin en fazla yağış alan ve en gür ormanlarına sahip kesimidir; rüzgârın şekillendirici etkisi yok denecek kadar azdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Harita sorularında \"rüzgârların şekillendirici etkisi / rüzgâr erozyonu / kumul\" sorulduğunda gözünüz hemen <strong>Tuz Gölü güneyi (Konya–Karapınar)</strong> veya <strong>Güneydoğu Anadolu'nun güneyine</strong> gitmelidir."
+  },
+  {
+    "id": "cogr_sk_13_q14",
+    "testId": "cogr_test_sk_13",
+    "testTitle": "🔥 Soru Kampı 13: Coğrafi Konum ve Yer Şekilleri (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 14,
+    "questionText": "Kalker, suda kolaylıkla çözünebilen tortul bir kayaçtır. Kalkerli araziler üzerinde suyun etkisiyle çeşitli yerşekilleri oluşmuştur.\nAşağıda verilenlerden hangisinin oluşumunda kalkerli arazilerin etkisi yoktur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Cennet ve Cehennem Obruğu"
+      },
+      {
+        "key": "B",
+        "text": "Pamukkale Travertenleri"
+      },
+      {
+        "key": "C",
+        "text": "İnsuyu Mağarası"
+      },
+      {
+        "key": "D",
+        "text": "Silifke Deltası"
+      },
+      {
+        "key": "E",
+        "text": "Göksu Kanyonu"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Silifke Deltası)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Karstik Aşındırma/Biriktirme Şekilleri ile Akarsu Biriktirme Şekillerinin Ayrımı<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Kalker (kireç taşı) gibi suda çözünebilen kayaçlar üzerinde lapya, dolin, uvala, polye, obruk, mağara, kanyon vadi (aşındırma) ile traverten, sarkıt, dikit ve sütun (biriktirme) gibi karstik şekiller oluşur. Delta ovaları ise karstik değil, akarsu biriktirme şeklidir.<br><br>• <strong>A) Cennet ve Cehennem Obruğu:</strong> Mersin (Silifke) çevresinde kalkerli arazideki yer altı mağara tavanlarının çökmesiyle oluşmuş karstik aşındırma şekilleridir. ❌<br>• <strong>B) Pamukkale Travertenleri:</strong> Denizli'de kalsiyum bikarbonatça zengin sıcak karstik suların yüzeye çıkıp buharlaşmasıyla oluşan karstik biriktirme şeklidir. ❌<br>• <strong>C) İnsuyu Mağarası:</strong> Burdur'da kalker tabakalarının yer altı suları tarafından kimyasal olarak eritilmesiyle oluşmuş karstik aşındırma şeklidir. ❌<br>• <strong>D) Silifke Deltası:</strong> Göksu Nehri'nin taşıdığı alüvyonları Akdeniz kıyısında biriktirmesiyle oluşan bir <strong>akarsu biriktirme şeklidir</strong>; oluşumunda kalkerli arazilerin çözünmesi etkili değildir. (Doğru Cevap ✔️)<br>• <strong>E) Göksu Kanyonu:</strong> Akarsuyun kalkerli/karstik tabakaları derine doğru aşındırmasıyla oluşan karstik kökenli kanyon vadidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bir yerin Akdeniz Bölgesi'nde (ör. Silifke, Çukurova) bulunması her zaman karstik olduğu anlamına gelmez; <strong>delta ovaları</strong> (Silifke, Çukurova, Bafra, Çarşamba) nerede olursa olsun <strong>akarsu biriktirme</strong> şeklidir."
+  },
+  {
+    "id": "cogr_sk_13_q15",
+    "testId": "cogr_test_sk_13",
+    "testTitle": "🔥 Soru Kampı 13: Coğrafi Konum ve Yer Şekilleri (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 15,
+    "questionText": "Karstik arazilerde uvalaların genişleyip birleşmesiyle karstik ovalar olan polyeler oluşur.\nAşağıdaki ovalardan hangisi polyeye örnek gösterilemez?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Elmalı"
+      },
+      {
+        "key": "B",
+        "text": "Tefenni"
+      },
+      {
+        "key": "C",
+        "text": "Kestel"
+      },
+      {
+        "key": "D",
+        "text": "Korkuteli"
+      },
+      {
+        "key": "E",
+        "text": "Gediz"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Gediz)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'nin Ovaları — Karstik Ovalar (Polyeler) ve Tektonik Graben Ovaları<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Polye, kalkerli arazilerde uvalaların birleşip genişlemesiyle oluşan en büyük karstik aşındırma çukurluklarıdır (gölova). Türkiye'de Batı Akdeniz (Teke ve Göller Yöresi) çevresinde yoğunlaşır ve meşhur <strong>T-A-K-K-E</strong> kodlamasıyla hatırlanır.<br><br>• <strong>A) Elmalı:</strong> Antalya'da yer alan, Türkiye'nin en bilinen karstik ovalarından (polye) biridir. ❌<br>• <strong>B) Tefenni:</strong> Burdur'da yer alan tipik bir karstik polye ovasıdır. ❌<br>• <strong>C) Kestel:</strong> Burdur'da bulunan karstik oluşumlu bir polye ovasıdır. ❌<br>• <strong>D) Korkuteli:</strong> Antalya'da yer alan karstik bir polye ovasıdır. ❌<br>• <strong>E) Gediz:</strong> Ege Bölgesi'nde kırılma (faylanma) sonucu çöken graben oluğu içinde yer alan <strong>tektonik kökenli bir graben (kıyıya doğru delta) ovasıdır</strong>; polye değildir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye'nin başlıca karstik ovalarını (polyelerini) <strong>TAKKE</strong> (<strong>T</strong>efenni, <strong>A</strong>cıpayam, <strong>K</strong>orkuteli, <strong>K</strong>estel, <strong>E</strong>lmalı + Muğla, Çivril, Tavas) şeklinde kodlayın; Ege'deki Bakırçay, Gediz, Küçük ve Büyük Menderes ise <strong>tektonik graben</strong> ovalarıdır."
+  },
+  {
+    "id": "cogr_sk_14_q1",
+    "testId": "cogr_test_sk_14",
+    "testTitle": "🔥 Soru Kampı 14: Türkiye İklimi ve Doğal Afetler (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 1,
+    "questionText": "Türkiye üç tarafı denizlerle çevrili ve çok sayıda irili ufaklı akarsuya sahip olmasına rağmen dünyadaki su zengini ülkeler arasında yer almaz.\nBu durum, aşağıdakilerden hangisiyle daha çok ilgilidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Akarsuların debisinin azlığı"
+      },
+      {
+        "key": "B",
+        "text": "Yerşekillerinin eğimli engebeli olması"
+      },
+      {
+        "key": "C",
+        "text": "İklim koşullarının etkisi"
+      },
+      {
+        "key": "D",
+        "text": "Su tüketiminin fazlalığı"
+      },
+      {
+        "key": "E",
+        "text": "Tarımda su ihtiyacının fazlalığı"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (İklim koşullarının etkisi)<br><br>📐 <strong>Konu &amp; Kavram Koordinatı:</strong><br>Türkiye'nin İklim Özellikleri — Yağış Miktarı, Buharlaşma ve Su Potansiyeli İlişkisi<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Bir ülkenin tatlı su zengini sayılabilmesi, çevresindeki tuzlu denizlerden çok, düşen yağış miktarı, yağışın yıl içindeki dağılışı ve buharlaşma şiddeti gibi iklim koşullarına bağlıdır. Türkiye yarı kurak ve kurak yaz dönemlerinin etkili olduğu bir iklim kuşağında yer aldığı için ortalama yağış miktarı dünya ortalamasının altındadır; bu nedenle su zengini değil, su stresi yaşayan ülkeler grubundadır.<br><br>• <strong>A) Akarsuların debisinin azlığı:</strong> Akarsuların debisinin düşük olması kendi başına bir neden değil, doğrudan yağış azlığı ve yüksek buharlaşma gibi iklim koşullarının bir sonucudur. ❌<br>• <strong>B) Yerşekillerinin eğimli engebeli olması:</strong> Eğim ve engebe akarsuların akış hızını ve hidroelektrik potansiyelini artırır; ancak toplam tatlı su varlığının az olmasının temel sebebi değildir. ❌<br>• <strong>C) İklim koşullarının etkisi:</strong> Türkiye'nin geniş iç kesimlerinde yarı kurak karasal iklimin, güney ve batısında ise yazları kurak ve sıcak Akdeniz ikliminin görülmesi yağış miktarını sınırlar, buharlaşmayı artırır ve ülkenin su potansiyelini düşürür. (Doğru Cevap ✔️)<br>• <strong>D) Su tüketiminin fazlalığı:</strong> Nüfus artışı ve tüketim kişi başına düşen suyu azaltsa da, Türkiye'nin doğal su kaynakları bakımından zengin olmamasının temel nedeni iklimdir. ❌<br>• <strong>E) Tarımda su ihtiyacının fazlalığı:</strong> Tarımda sulama ihtiyacının yüksek olması da yine yaz kuraklığı ve yağış yetersizliği gibi iklim koşullarının sonucudur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>\"Üç tarafı denizlerle çevrili\" ifadesi çeldiricidir; denizler tuzlu sudur ve tatlı su zenginliği sağlamaz. Su varlığının temel belirleyicisi her zaman <strong>iklim koşullarıdır (yağış–buharlaşma dengesi)</strong>."
+  },
+  {
+    "id": "cogr_sk_14_q2",
+    "testId": "cogr_test_sk_14",
+    "testTitle": "🔥 Soru Kampı 14: Türkiye İklimi ve Doğal Afetler (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 2,
+    "questionText": "I. A merkezinde sıcaklığın düştüğü dönemde yağış miktarı artar.\nII. B merkezinde en fazla yağış ilkbaharda düşer.\nBuna göre, yukarıda özellikleri verilen merkezler aşağıdaki seçeneklerden hangisinde doğru verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I: Eskişehir — II: Rize"
+      },
+      {
+        "key": "B",
+        "text": "I: Antalya — II: Ankara"
+      },
+      {
+        "key": "C",
+        "text": "I: İzmir — II: Kars"
+      },
+      {
+        "key": "D",
+        "text": "I: Erzurum — II: Sivas"
+      },
+      {
+        "key": "E",
+        "text": "I: Ankara — II: Zonguldak"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (I: Antalya — II: Ankara)<br><br>📐 <strong>Konu &amp; Kavram Koordinatı:</strong><br>Türkiye'de İklim Tipleri — Mevsimlere Göre Yağış Dağılışı (Kış ve İlkbahar Yağış Rejimleri)<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>I. öncülde sıcaklığın düştüğü dönem (kış mevsimi) yağışın arttığı dönemdir; bu özellik tipik <strong>Akdeniz iklimine</strong> aittir. II. öncülde en fazla yağışın ilkbaharda düşmesi ise <strong>ılıman karasal (step) iklimin</strong> (İç Anadolu) en belirgin özelliğidir.<br><br>• <strong>A) I: Eskişehir — II: Rize:</strong> Eskişehir ilkbaharda (step), Rize ise sonbaharda (Karadeniz iklimi) en fazla yağış alır; her iki eşleştirme de yanlıştır. ❌<br>• <strong>B) I: Antalya — II: Ankara:</strong> Antalya Akdeniz iklimi etkisiyle en fazla yağışı kışın (sıcaklığın düştüğü dönemde), Ankara ise ılıman karasal iklim etkisiyle en fazla yağışı konveksiyonel olarak ilkbaharda alır. (Doğru Cevap ✔️)<br>• <strong>C) I: İzmir — II: Kars:</strong> İzmir Akdeniz iklimiyle I. öncüle uyar; ancak Kars sert karasal iklimde olduğu için en fazla yağışı ilkbaharda değil, <strong>yaz mevsiminde</strong> alır. ❌<br>• <strong>D) I: Erzurum — II: Sivas:</strong> Sivas ilkbahar yağışlarıyla II. öncüle uyar; fakat Erzurum en fazla yağışı yazın alır, kışın değil. ❌<br>• <strong>E) I: Ankara — II: Zonguldak:</strong> Ankara ilkbahar yağışlıdır, Zonguldak ise Karadeniz iklimiyle en fazla yağışı sonbaharda alır; her ikisi de yanlıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye'de en fazla yağış mevsimi kodlaması (<strong>e-harfi kuralı</strong>): İç Anadolu <strong>İlkbahar</strong> → Erzurum-Kars <strong>Yaz</strong> → Karadeniz <strong>Sonbahar</strong> → Akdeniz, Ege, Marmara ve Güneydoğu <strong>Kış</strong>!"
+  },
+  {
+    "id": "cogr_sk_14_q3",
+    "testId": "cogr_test_sk_14",
+    "testTitle": "🔥 Soru Kampı 14: Türkiye İklimi ve Doğal Afetler (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 3,
+    "questionText": "Temmuz ayı başında İzmir'den Kars'a giden bir kişi, İzmir'de tamamlanmış olan buğday hasadının Kars'ta yeni başlamakta olduğunu görmüştür.\nBu gözleme dayanarak, Türkiye'nin doğusu ve batısı ile ilgili aşağıdaki yorumlardan hangisi yapılabilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sıcaklık doğuda daha düşüktür."
+      },
+      {
+        "key": "B",
+        "text": "Ekim alanları doğuda daha geniştir."
+      },
+      {
+        "key": "C",
+        "text": "Makineli tarım doğuda daha azdır."
+      },
+      {
+        "key": "D",
+        "text": "Kurak mevsim doğuda daha kısadır."
+      },
+      {
+        "key": "E",
+        "text": "Sulu tarım doğuda daha azdır."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Sıcaklık doğuda daha düşüktür.)<br><br>📐 <strong>Konu &amp; Kavram Koordinatı:</strong><br>Türkiye'de Sıcaklığın Dağılışı — Yükseltiye Bağlı Batı–Doğu Sıcaklık Farkı ve Tarım Ürünlerinin Olgunlaşma Süresi<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Tarım ürünlerinin çimlenme, büyüme ve olgunlaşma (hasat) zamanı doğrudan sıcaklık koşullarına bağlıdır. Türkiye'de batıdan doğuya gidildikçe yükselti ve karasallık arttığı için sıcaklık düşer; buna bağlı olarak aynı tarım ürünü batıdaki alçak ve sıcak merkezlerde (İzmir) erken, doğudaki yüksek ve serin merkezlerde (Kars) daha geç olgunlaşır.<br><br>• <strong>A) Sıcaklık doğuda daha düşüktür:</strong> Buğdayın İzmir'de Temmuz başında hasat edilip bitmesine karşın Kars'ta yeni başlaması, doğuda sıcaklık ortalamasının daha düşük olduğunun doğrudan kanıtıdır. (Doğru Cevap ✔️)<br>• <strong>B) Ekim alanları doğuda daha geniştir:</strong> Hasat zamanının gecikmesinden ekim alanlarının genişliği hakkında bir çıkarım yapılamaz. ❌<br>• <strong>C) Makineli tarım doğuda daha azdır:</strong> Makineli tarım yerşekillerinin engebeliliğiyle ilgilidir; metindeki hasat tarihinin gecikmesi olgunlaşma süresiyle ilgilidir. ❌<br>• <strong>D) Kurak mevsim doğuda daha kısadır:</strong> Yalnızca hasadın geç başlamasına bakılarak kurak mevsimin süresi doğrudan kanıtlanamaz; temel gösterge sıcaklıktır. ❌<br>• <strong>E) Sulu tarım doğuda daha azdır:</strong> Buğday genellikle kuru tarım ürünüdür ve metindeki gözlem sulama olanaklarıyla değil, sıcaklıkla ilgilidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru kökünde aynı ürünün farklı bölgelerdeki <strong>olgunlaşma / hasat zamanı farkı</strong> veriliyorsa cevap istisnasız <strong>sıcaklık</strong> (güney–kuzey yönünde enlem, batı–doğu yönünde yükselti) ile ilgilidir."
+  },
+  {
+    "id": "cogr_sk_14_q4",
+    "testId": "cogr_test_sk_14",
+    "testTitle": "🔥 Soru Kampı 14: Türkiye İklimi ve Doğal Afetler (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 4,
+    "questionText": "Don olayı çok az görülen ve yaz kuraklığı olmayan yerlerde yetişebilen bir bitki, yukarıdaki haritada numaralarla gösterilen alanların hangilerinde yetiştirilebilir?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk14_q04.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "I ve II"
+      },
+      {
+        "key": "B",
+        "text": "I ve V"
+      },
+      {
+        "key": "C",
+        "text": "II ve III"
+      },
+      {
+        "key": "D",
+        "text": "III ve IV"
+      },
+      {
+        "key": "E",
+        "text": "IV ve V"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (II ve III)<br><br>📐 <strong>Konu &amp; Kavram Koordinatı:</strong><br>Türkiye İklim Tipleri Haritası — Karadeniz İkliminin Kış Ilıklığı ve Yaz Yağışı Özellikleri<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Soruda tanımlanan bitki (örneğin fındık veya çay gibi nemcil bitkiler) iki koşulu aynı anda istemektedir: <strong>1) Don olayının çok az olması (kış ılıklığı)</strong> ve <strong>2) Yaz kuraklığının olmaması (her mevsim yağış)</strong>. Haritadaki merkezler incelendiğinde: I (Güney Ege kıyısı) kışın ılık ama yazın kuraktır; II (Sakarya–Düzce/Batı Karadeniz geçişi) ve III (Orta–Doğu Karadeniz kıyı şeridi) Karadeniz iklimi etkisiyle hem kışın ılık (don az) hem de yaz kuraklığı olmayan alanlardır; IV (Erzurum–Kars) yazın yağışlı ama kışın şiddetli don görülür; V (Güneydoğu Anadolu) ise şiddetli yaz kuraklığı yaşar.<br><br>• <strong>A) I ve II:</strong> II uygundur ancak I numaralı Güney Ege kıyısında Akdeniz iklimi nedeniyle belirgin yaz kuraklığı vardır. ❌<br>• <strong>B) I ve V:</strong> Hem I (Güney Ege) hem de V (Güneydoğu Anadolu) şiddetli yaz kuraklığı yaşanan alanlardır. ❌<br>• <strong>C) II ve III:</strong> Her iki alan da Karadeniz ikliminin denizel etkisi altında olduğundan kışlar ılık geçer (don olayı çok azdır) ve yağış tüm yıla dağıldığı için yaz kuraklığı yaşanmaz. (Doğru Cevap ✔️)<br>• <strong>D) III ve IV:</strong> III uygundur ancak IV numaralı Kuzeydoğu Anadolu'da sert karasal iklim nedeniyle kışlar çok soğuk ve donlu gün sayısı çok fazladır. ❌<br>• <strong>E) IV ve V:</strong> IV'te don olayı çok fazladır, V'te ise şiddetli yaz kuraklığı vardır; ikisi de koşulları sağlamaz. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>\"Yaz kuraklığı yok\" dendiğinde haritada <strong>Karadeniz kıyısı</strong> ve <strong>Erzurum–Kars</strong> kalır. Buna \"don olayı çok az\" şartı eklenince Erzurum–Kars elenir, geriye yalnızca <strong>Karadeniz kıyı kuşağı</strong> kalır."
+  },
+  {
+    "id": "cogr_sk_14_q5",
+    "testId": "cogr_test_sk_14",
+    "testTitle": "🔥 Soru Kampı 14: Türkiye İklimi ve Doğal Afetler (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 5,
+    "questionText": "Yükseltinin sıcaklık üzerindeki etkisinin göz önüne alınmadığı, deniz düzeyine indirgenmiş bir izoterm haritasında aşağıdakilerin hangisinde enleme bağlı bölge içi sıcaklık farkının diğerlerinden daha fazla olması beklenir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Karadeniz Bölgesi"
+      },
+      {
+        "key": "B",
+        "text": "Marmara Bölgesi"
+      },
+      {
+        "key": "C",
+        "text": "Doğu Anadolu Bölgesi"
+      },
+      {
+        "key": "D",
+        "text": "Akdeniz Bölgesi"
+      },
+      {
+        "key": "E",
+        "text": "Güneydoğu Anadolu Bölgesi"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Doğu Anadolu Bölgesi)<br><br>📐 <strong>Konu &amp; Kavram Koordinatı:</strong><br>İndirgenmiş İzoterm Haritaları — Enlem Etkisi ve Bölgelerin Kuzey–Güney Genişliği<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>İndirgenmiş izoterm haritalarında yükselti faktörü tamamen sıfırlanır (her yer 0 m kabul edilir). Bu durumda bir bölge içinde <strong>enleme bağlı sıcaklık farkının</strong> fazla olabilmesi için o bölgenin <strong>kuzey–güney doğrultusunda daha fazla enlem (paralel)</strong> geçmesi gerekir.<br><br>• <strong>A) Karadeniz Bölgesi:</strong> Doğu–batı yönünde uzun, kuzey–güney yönünde oldukça dar (yaklaşık 2° enlem farkı) bir bölgedir. ❌<br>• <strong>B) Marmara Bölgesi:</strong> Kuzey–güney genişliği yaklaşık 2°–2,5° enlem civarındadır; Doğu Anadolu kadar geniş değildir. ❌<br>• <strong>C) Doğu Anadolu Bölgesi:</strong> Güneyde Hakkâri (~37° K) ile kuzeyde Ardahan (~41,5° K) arasında yaklaşık 4,5° enlem farkına sahiptir; verilen bölgeler içinde kuzey–güney uzanışı en fazla olan bölge olduğundan enleme bağlı sıcaklık farkı en yüksektir. (Doğru Cevap ✔️)<br>• <strong>D) Akdeniz Bölgesi:</strong> Doğu–batı yönünde uzanan, kuzey–güney genişliği görece dar (~2,5° enlem) bir bölgedir. ❌<br>• <strong>E) Güneydoğu Anadolu Bölgesi:</strong> Yüzölçümü küçük ve kuzey–güney enlem aralığı oldukça dar (~2° enlem) bir bölgedir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>\"Enleme bağlı bölge içi sıcaklık farkı\" = <strong>\"Kuzey–güney yönlü enlem farkı en fazla olan bölge\"</strong> demektir. Türkiye'de kuzey–güney enlem farkı en fazla olan bölge <strong>Doğu Anadolu Bölgesi</strong>dir."
+  },
+  {
+    "id": "cogr_sk_14_q6",
+    "testId": "cogr_test_sk_14",
+    "testTitle": "🔥 Soru Kampı 14: Türkiye İklimi ve Doğal Afetler (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 6,
+    "questionText": "Türkiye'deki doğal bitki örtüsü dağılışını gösteren bir haritadan, aşağıdakilerden hangisiyle ilgili bilgi edinilebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Nüfus yoğunluğuyla"
+      },
+      {
+        "key": "B",
+        "text": "Hayvancılıkta uygulanan yöntemlerle"
+      },
+      {
+        "key": "C",
+        "text": "Akarsu havzalarının genişliğiyle"
+      },
+      {
+        "key": "D",
+        "text": "İklim tipleriyle"
+      },
+      {
+        "key": "E",
+        "text": "Ulaşım olanaklarıyla"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (İklim tipleriyle)<br><br>📐 <strong>Konu &amp; Kavram Koordinatı:</strong><br>Türkiye'nin Doğal Bitki Örtüsü — İklim ve Bitki Örtüsü İlişkisi<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Doğal bitki örtüsü, bir bölgenin uzun yıllar boyunca oluşan sıcaklık ve yağış koşullarının aynasıdır. Haritada gür ormanların bulunduğu yerlerde nemli Karadeniz iklimi, makilerin bulunduğu yerlerde Akdeniz iklimi, bozkırların bulunduğu yerlerde ılıman karasal iklim, dağ çayırlarının bulunduğu yerlerde ise sert karasal iklimin etkili olduğu doğrudan anlaşılabilir.<br><br>• <strong>A) Nüfus yoğunluğuyla:</strong> Nüfus yoğunluğu sanayi, ticaret ve göç gibi beşerî etkenlere bağlıdır; bitki örtüsü haritasından doğrudan okunamaz. ❌<br>• <strong>B) Hayvancılıkta uygulanan yöntemlerle:</strong> Besi/ahır hayvancılığı ile mera hayvancılığı ayrımı ekonomik gelişmişlik ve sermaye ile ilgilidir; sadece doğal bitki haritasından belirlenemez. ❌<br>• <strong>C) Akarsu havzalarının genişliğiyle:</strong> Akarsu havzaları yerşekilleri ve su bölümü çizgileriyle belirlenir; fiziki/hidrografya haritası gerektirir. ❌<br>• <strong>D) İklim tipleriyle:</strong> Her iklim tipinin kendine özgü karakteristik doğal bitki topluluğu (orman, maki, bozkır, çayır) bulunduğundan bitki örtüsü haritasından iklim tipleri hakkında doğrudan bilgi edinilebilir. (Doğru Cevap ✔️)<br>• <strong>E) Ulaşım olanaklarıyla:</strong> Ulaşım ağları yerşekilleri, ekonomik faaliyetler ve yatırımlarla ilgilidir; bitki haritasından çıkarılamaz. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Coğrafyada <strong>\"doğal bitki örtüsü = iklimin aynası\"</strong> ilkesini unutma. Maki → Akdeniz, Gür Orman → Karadeniz, Bozkır → Ilıman Karasal, Çayır → Sert Karasal eşleştirmesi her sınavda sorulur."
+  },
+  {
+    "id": "cogr_sk_14_q7",
+    "testId": "cogr_test_sk_14",
+    "testTitle": "🔥 Soru Kampı 14: Türkiye İklimi ve Doğal Afetler (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 7,
+    "questionText": "Bir bölgedeki yağış düzeninde meydana gelecek uzun süreli değişiklik, o bölgede aşağıdakilerin hangisini etkilemez?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tarım ürünleri çeşitliliği"
+      },
+      {
+        "key": "B",
+        "text": "Jeolojik yapı"
+      },
+      {
+        "key": "C",
+        "text": "Doğal bitki örtüsü"
+      },
+      {
+        "key": "D",
+        "text": "Mera hayvancılığı"
+      },
+      {
+        "key": "E",
+        "text": "Erozyon şiddeti"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Jeolojik yapı)<br><br>📐 <strong>Konu &amp; Kavram Koordinatı:</strong><br>İklimin Doğal ve Beşerî Çevreye Etkileri — İklimden Bağımsız Olan Jeolojik Yapı<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Yağış düzenindeki uzun süreli değişimler (örneğin kuraklaşma veya yağış artışı) yüzeydeki biyolojik, tarımsal ve aşınım süreçlerini doğrudan değiştirir; ancak yer kabuğunun derinliklerindeki iç kuvvetlerin oluşturduğu jeolojik yapıya (fay hatları, kayaç türleri, tektonik özellikler) etki edemez.<br><br>• <strong>A) Tarım ürünleri çeşitliliği:</strong> Yağışın artması veya azalması bölgede yetişebilecek tarım ürünlerinin türünü doğrudan değiştirir. ❌<br>• <strong>B) Jeolojik yapı:</strong> Yer kabuğunun kayaç yapısı, kırık/fay sistemleri ve maden oluşumu iç kuvvetler (tektonizma, volkanizma) ile ilgilidir; yağış düzenindeki değişiklikten etkilenmez. (Doğru Cevap ✔️)<br>• <strong>C) Doğal bitki örtüsü:</strong> Yağış miktarı ve rejimi değiştiğinde orman, maki veya bozkır formasyonları zamanla farklılaşır. ❌<br>• <strong>D) Mera hayvancılığı:</strong> Mera hayvancılığı doğal otlakların gürlüğüne, dolayısıyla doğrudan yağış düzenine bağlıdır. ❌<br>• <strong>E) Erozyon şiddeti:</strong> Yağışın sağanak karakteri kazanması veya kuraklaşma sonucu bitki örtüsünün cılızlaşması erozyon şiddetini doğrudan artırır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>\"İklim aşağıdakilerden hangisini etkilemez?\" sorularının klasik doğru cevap üçlüsü: <strong>Jeolojik yapı</strong>, <strong>maden çeşitliliği</strong> ve <strong>deprem/tektonik hareketler</strong>!"
+  },
+  {
+    "id": "cogr_sk_14_q8",
+    "testId": "cogr_test_sk_14",
+    "testTitle": "🔥 Soru Kampı 14: Türkiye İklimi ve Doğal Afetler (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 8,
+    "questionText": "Ekvatordan kutuplara gidildikçe iklim farklılıkları ortaya çıkar.\nBu farklılığın ülkemizde batıdan doğuya gidildikçe daha belirgin görülmesi aşağıdakilerden hangisiyle açıklanabilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Enlemle"
+      },
+      {
+        "key": "B",
+        "text": "Yükseltiyle"
+      },
+      {
+        "key": "C",
+        "text": "Bakı durumuyla"
+      },
+      {
+        "key": "D",
+        "text": "Toprak türüyle"
+      },
+      {
+        "key": "E",
+        "text": "Dağların uzanış doğrultusuyla"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Yükseltiyle)<br><br>📐 <strong>Konu &amp; Kavram Koordinatı:</strong><br>Türkiye'de İklimi Etkileyen Özel Konum Faktörleri — Batıdan Doğuya Artan Yükselti<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Küresel ölçekte Ekvator'dan kutuplara gidildikçe sıcaklığın azalması enlemle ilgilidir. Türkiye'de ise yaklaşık aynı enlemlerde bulunmasına rağmen batıdan doğuya doğru gidildikçe sıcaklıkların belirgin biçimde düşmesi ve iklimin sertleşmesi, yerşekillerinin batıdan doğuya doğru yükselmesiyle (ortalama yükselti artışı) açıklanır.<br><br>• <strong>A) Enlemle:</strong> Enlem güney–kuzey yönlü değişimleri açıklar; aynı enlem kuşağındaki batı–doğu iklim farkını açıklamaz. ❌<br>• <strong>B) Yükseltiyle:</strong> Türkiye'de batıda deniz seviyesine yakın olan yükselti, doğuya gidildikçe 1500–2000 metrenin üzerine çıkar; yükselti arttıkça her 200 m'de sıcaklık 1 °C azaldığından batıdan doğuya iklim belirgin biçimde soğur ve karasallaşır. (Doğru Cevap ✔️)<br>• <strong>C) Bakı durumuyla:</strong> Bakı, bir dağın güney ve kuzey yamaçları arasındaki güneşlenme farkını açıklar; batı–doğu yönlü genel iklim değişimini açıklamaz. ❌<br>• <strong>D) Toprak türüyle:</strong> Toprak türü iklimi belirleyen bir neden değil, iklim ve ana kayanın oluşturduğu bir sonuçtur. ❌<br>• <strong>E) Dağların uzanış doğrultusuyla:</strong> Dağların doğu–batı uzanışı kıyı ile iç kesim (kuzey–güney) arasındaki iklim farkını belirler; batıdan doğuya doğru sıcaklığın sürekli düşmesinin ana nedeni değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye haritasında yön–etken eşleştirmesi: <strong>Güney → Kuzey</strong> değişim = <strong>Enlem</strong>; <strong>Batı → Doğu</strong> soğuma/farklılaşma = <strong>Yükselti</strong>; <strong>Kıyı → İç kesim</strong> farkı = <strong>Denizellik–Karasallık &amp; Dağların uzanışı</strong>."
+  },
+  {
+    "id": "cogr_sk_14_q9",
+    "testId": "cogr_test_sk_14",
+    "testTitle": "🔥 Soru Kampı 14: Türkiye İklimi ve Doğal Afetler (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 9,
+    "questionText": "Toprak oluşumunu geciktiren etkenlerden biri de kimyasal çözülmenin yetersizliğidir.\nBuna göre, haritada işaretli yörelerin hangisinde bu sebebe bağlı olarak toprak oluşumunun geciktiği söylenemez?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk14_q09.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "I"
+      },
+      {
+        "key": "B",
+        "text": "II"
+      },
+      {
+        "key": "C",
+        "text": "III"
+      },
+      {
+        "key": "D",
+        "text": "IV"
+      },
+      {
+        "key": "E",
+        "text": "V"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (IV)<br><br>📐 <strong>Konu &amp; Kavram Koordinatı:</strong><br>Toprak Oluşumu — Kimyasal Çözülme, Yağış ve Nem İlişkisi<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Kimyasal çözülme, kayaçların su ve nemin etkisiyle eriyerek ayrışmasıdır; bu nedenle <strong>yağışın ve nemin fazla olduğu ılıman iklim bölgelerinde</strong> kimyasal çözülme çok hızlı, toprak oluşumu ise daha kısadır. Kurak ve yarı kurak iç bölgelerde ise nem yetersiz olduğundan fiziksel (mekanik) çözülme baskındır ve toprak oluşumu gecikir.<br><br>• <strong>A) I:</strong> Tuz Gölü güneyi / Konya Ovası çevresidir; Türkiye'nin en az yağış alan yarı kurak alanı olduğundan kimyasal çözülme yetersizdir ve toprak oluşumu gecikir. ❌<br>• <strong>B) II:</strong> Güneydoğu Anadolu (Şanlıurfa–Mardin çevresi) yüksek buharlaşma ve kuraklık nedeniyle kimyasal çözülmenin yetersiz olduğu bir yöredir. ❌<br>• <strong>C) III:</strong> İç Batı Anadolu / Eskişehir–Afyonkarahisar çevresidir; karasal iklim ve düşük nem nedeniyle kimyasal çözülme zayıftır. ❌<br>• <strong>D) IV:</strong> Doğu Karadeniz kıyı kuşağıdır (Trabzon–Rize–Artvin kıyıları); Türkiye'nin en fazla yağış alan ve yıl boyu nemli yöresi olduğundan kimyasal çözülme çok şiddetlidir. Dolayısıyla kimyasal çözülme yetersizliğine bağlı bir gecikmeden söz edilemez. (Doğru Cevap ✔️)<br>• <strong>E) V:</strong> Ergene Havzası (Trakya'nın iç kesimi) karasal iklim etkisiyle yağışın az olduğu bir alandır; kimyasal çözülme kıyı Karadeniz'e göre yetersizdir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Kimyasal çözülme = Nem + Yağış</strong> (Türkiye'de en fazla <strong>Doğu Karadeniz</strong> ve Akdeniz kıyıları). <strong>Fiziksel/Mekanik çözülme = Kuraklık + Günlük Sıcaklık Farkı</strong> (İç Anadolu, Güneydoğu Anadolu, Doğu Anadolu)."
+  },
+  {
+    "id": "cogr_sk_14_q10",
+    "testId": "cogr_test_sk_14",
+    "testTitle": "🔥 Soru Kampı 14: Türkiye İklimi ve Doğal Afetler (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 10,
+    "questionText": "Akdeniz bölgesinde 1000 m'den itibaren başlayan karaçam ormanları Ege bölgesinde 800 m, Marmara bölgesinde ise 400 m'den sonra görülmektedir.\nBu durumun temel nedeni aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Toprak türlerinin değişmesi"
+      },
+      {
+        "key": "B",
+        "text": "Karasallığın artması"
+      },
+      {
+        "key": "C",
+        "text": "Sıcaklığın azalması"
+      },
+      {
+        "key": "D",
+        "text": "Yerşekillerinin farklılık göstermesi"
+      },
+      {
+        "key": "E",
+        "text": "Nemliliğin azalması"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Sıcaklığın azalması)<br><br>📐 <strong>Konu &amp; Kavram Koordinatı:</strong><br>Enlem–Sıcaklık İlişkisi — Bitki Kuşaklarının Yükselti Sınırının Güneyden Kuzeye Değişimi<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Her bitki türünün yetişebildiği belirli bir sıcaklık aralığı vardır. Türkiye'de güneyden kuzeye (Akdeniz → Ege → Marmara) gidildikçe enlem etkisiyle güneş ışınlarının geliş açısı küçülür ve <strong>sıcaklık azalır</strong>. Bu nedenle karaçam ormanlarının ihtiyaç duyduğu serin sıcaklık koşulları, kuzeye gidildikçe daha alçak yükseltilerde (1000 m → 800 m → 400 m) ortaya çıkar.<br><br>• <strong>A) Toprak türlerinin değişmesi:</strong> Üç kıyı bölgesinde de benzer orman/Akdeniz toprakları görülür; yükselti sınırındaki düzenli düşüşü toprak türü açıklamaz. ❌<br>• <strong>B) Karasallığın artması:</strong> Akdeniz, Ege ve Marmara'nın üçü de deniz kıyısındadır; güneyden kuzeye karasallık değil enleme bağlı soğuma artar. ❌<br>• <strong>C) Sıcaklığın azalması:</strong> Güneyden kuzeye gidildikçe enleme bağlı olarak sıcaklığın azalması, bitki kuşaklarının ve orman alt/üst sınırlarının daha alçak seviyelere inmesinin temel nedenidir. (Doğru Cevap ✔️)<br>• <strong>D) Yerşekillerinin farklılık göstermesi:</strong> Yerşekilleri yerel değişiklikler oluştursa da güneyden kuzeye düzenli bir yükselti sınırı düşüşünü açıklamaz. ❌<br>• <strong>E) Nemliliğin azalması:</strong> Marmara ve Kuzey Ege'de nemlilik Akdeniz'e göre azalmaz; hatta buharlaşma daha azdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Güneyden kuzeye gidildikçe (Akdeniz → Ege → Marmara) <strong>maki üst sınırı</strong>, <strong>orman üst sınırı</strong>, <strong>tarım üst sınırı</strong> ve <strong>kalıcı kar alt sınırı</strong> düşer; hepsinin ortak temel nedeni <strong>enleme bağlı sıcaklığın azalmasıdır</strong>."
+  },
+  {
+    "id": "cogr_sk_14_q11",
+    "testId": "cogr_test_sk_14",
+    "testTitle": "🔥 Soru Kampı 14: Türkiye İklimi ve Doğal Afetler (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 11,
+    "questionText": "Haritada taralı olarak gösterilen yörelerden hangisinin doğal bitki örtüsü bozkır olamaz?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk14_q11.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "V"
+      },
+      {
+        "key": "B",
+        "text": "IV"
+      },
+      {
+        "key": "C",
+        "text": "III"
+      },
+      {
+        "key": "D",
+        "text": "II"
+      },
+      {
+        "key": "E",
+        "text": "I"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (V)<br><br>📐 <strong>Konu &amp; Kavram Koordinatı:</strong><br>Türkiye'de Doğal Bitki Örtüsünün Dağılışı — Bozkır (Step) ve Karadeniz Ormanları<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Bozkır (step), yıllık yağışın az (300–500 mm) ve yazların kurak geçtiği karasal iklim bölgelerinin doğal bitki örtüsüdür. Her mevsim bol yağış alan nemli kıyılarda ise doğal bitki örtüsü bozkır değil, gür ormanlardır.<br><br>• <strong>A) V:</strong> Doğu Karadeniz kıyı şeridini (Ordu–Giresun–Trabzon–Rize çevresi) göstermektedir. Her mevsim bol yağış alan bu alanda doğal bitki örtüsü geniş ve iğne yapraklı gür <strong>Karadeniz ormanlarıdır</strong>; bozkır olamaz. (Doğru Cevap ✔️)<br>• <strong>B) IV:</strong> Güneydoğu Anadolu'da (Şanlıurfa–Diyarbakır–Mardin çevresi) yarı kurak karasal iklim hâkimdir; doğal bitki örtüsü bozkırdır. ❌<br>• <strong>C) III:</strong> İç Anadolu'nun kuzeybatı kesiminde (Ankara–Eskişehir çevresi) karasal iklim etkilidir; doğal bitki örtüsü bozkırdır. ❌<br>• <strong>D) II:</strong> İç Batı Anadolu (Afyonkarahisar–Uşak çevresi) karasal iklim etkisindedir; doğal bitki örtüsü bozkırdır. ❌<br>• <strong>E) I:</strong> Trakya'nın iç kesimindeki Ergene Havzası'nda karasal iklim görülür; doğal bitki örtüsü (antropojen) bozkırdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Şık sıralamasına dikkat! Harita sorularında seçenekler bazen <strong>V'ten I'e doğru tersten</strong> verilir (A şıkkı V, E şıkkı I). İşaretleme yaparken harita numarası ile şık harfini mutlaka çapraz kontrol et."
+  },
+  {
+    "id": "cogr_sk_14_q12",
+    "testId": "cogr_test_sk_14",
+    "testTitle": "🔥 Soru Kampı 14: Türkiye İklimi ve Doğal Afetler (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 12,
+    "questionText": "Marmara Bölgesi'nde maki, step ve karışık orman gibi farklı bitki türlerinin bulunması bölgenin hangi özelliğiyle açıklanabilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yüzölçümünün küçük olmasıyla"
+      },
+      {
+        "key": "B",
+        "text": "İkliminin çeşitli olmasıyla"
+      },
+      {
+        "key": "C",
+        "text": "Yerşekillerinin sadeliğiyle"
+      },
+      {
+        "key": "D",
+        "text": "Yükseltinin az olmasıyla"
+      },
+      {
+        "key": "E",
+        "text": "Jeolojik yapısıyla"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (İkliminin çeşitli olmasıyla)<br><br>📐 <strong>Konu &amp; Kavram Koordinatı:</strong><br>Marmara Geçiş İklimi — İklim Çeşitliliği ve Bitki Örtüsü Çeşitliliği İlişkisi<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Marmara Bölgesi; kuzeyinde Karadeniz iklimi (karışık ormanlar), güneyinde ve Marmara Denizi kıyılarında Akdeniz iklimi (maki), iç kesimlerinde yani Ergene Havzası'nda ise karasal iklimin (step/bozkır) etkili olduğu bir <strong>geçiş iklimi</strong> alanıdır. Bu iklim çeşitliliği doğrudan bitki örtüsü çeşitliliğine yansımıştır.<br><br>• <strong>A) Yüzölçümünün küçük olmasıyla:</strong> Yüzölçümünün küçük olması tek başına bitki çeşitliliğini artıran bir etken değildir. ❌<br>• <strong>B) İkliminin çeşitli olmasıyla:</strong> Bölgede Akdeniz, Karadeniz ve karasal iklim özelliklerinin bir arada görülmesi maki, karışık orman ve step bitki topluluklarının aynı bölgede yetişmesini sağlamıştır. (Doğru Cevap ✔️)<br>• <strong>C) Yerşekillerinin sadeliğiyle:</strong> Sade yerşekilleri iklim ve bitki çeşitliliğini artırmaz, aksine tekdüzelik oluşturur. ❌<br>• <strong>D) Yükseltinin az olmasıyla:</strong> Yükseltinin az olması sıcaklık kuşaklarının çeşitlenmesini sağlamaz; Marmara'daki çeşitlilik geçiş konumuyla oluşan iklim çeşitliliğinden kaynaklanır. ❌<br>• <strong>E) Jeolojik yapısıyla:</strong> Jeolojik yapı (faylar, kayaçlar) maki–step–orman ayrımının temel belirleyicisi değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye'de <strong>iklim çeşitliliğinin en fazla olduğu bölge Marmara Bölgesi</strong>dir (3 ana iklim tipinin kesişim alanı). Bu nedenle Marmara'da hem bitki örtüsü hem de tarım ürünü çeşitliliği yüksektir."
+  },
+  {
+    "id": "cogr_sk_14_q13",
+    "testId": "cogr_test_sk_14",
+    "testTitle": "🔥 Soru Kampı 14: Türkiye İklimi ve Doğal Afetler (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 13,
+    "questionText": "Karadeniz iklim tipi ile ilgili aşağıdaki yargılardan yanlış olanı hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yağış maksimumları sonbahardadır."
+      },
+      {
+        "key": "B",
+        "text": "Girinti - çıkıntı azlığı nedeniyle deniz etkisi içerilere kadar sokulur."
+      },
+      {
+        "key": "C",
+        "text": "Yağışlar bütün yıla dağılmıştır."
+      },
+      {
+        "key": "D",
+        "text": "Kıyıya paralel uzanan dağlar yağışı artırmıştır."
+      },
+      {
+        "key": "E",
+        "text": "Ülkemizin en fazla yağış alan iklim tipidir."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Girinti - çıkıntı azlığı nedeniyle deniz etkisi içerilere kadar sokulur.)<br><br>📐 <strong>Konu &amp; Kavram Koordinatı:</strong><br>Karadeniz İklimi — Kıyıya Paralel Dağların Denizel Etkiye ve Yağışa Etkisi<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Karadeniz kıyılarında Kuzey Anadolu Dağları kıyıya paralel ve hemen kıyı gerisinde yüksek bir duvar gibi uzanır. Bu durum kıyı şeridinde girinti–çıkıntının az olmasına ve nemli deniz havasının iç kesimlere <strong>sokulamamasına</strong> yol açar; denizel etki dar bir kıyı kuşağında sınırlı kalır.<br><br>• <strong>A) Yağış maksimumları sonbahardadır:</strong> Doğrudur; Karadeniz ikliminde en fazla yağış sonbahar mevsiminde düşer. ❌<br>• <strong>B) Girinti - çıkıntı azlığı nedeniyle deniz etkisi içerilere kadar sokulur:</strong> Yanlıştır! Dağların kıyıya paralel uzanması ve girinti–çıkıntının azlığı nedeniyle deniz etkisi içerilere <strong>sokulamaz</strong> (deniz etkisinin içerilere sokulduğu yer dağların kıyıya dik uzandığı Ege kıyılarıdır). (Doğru Cevap ✔️)<br>• <strong>C) Yağışlar bütün yıla dağılmıştır:</strong> Doğrudur; Karadeniz iklimi Türkiye'de yağış rejimi düzenli olan tek iklim tipidir. ❌<br>• <strong>D) Kıyıya paralel uzanan dağlar yağışı artırmıştır:</strong> Doğrudur; denizden gelen nemli hava kütleleri paralel dağ yamaçlarında yükselerek yoğun orografik (yamaç) yağışı bırakır. ❌<br>• <strong>E) Ülkemizin en fazla yağış alan iklim tipidir:</strong> Doğrudur; özellikle Doğu Karadeniz (Rize çevresi) yıllık 2000 mm'yi aşan yağışla Türkiye'nin en yağışlı alanıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Dağlar kıyıya paralel (Karadeniz &amp; Akdeniz):</strong> Deniz etkisi içeri sokulamaz, kıyı–iç iklim farkı fazladır, yamaç yağışı boldur. <strong>Dağlar kıyıya dik (Ege):</strong> Deniz etkisi graben oluklarından 150–200 km içeri sokulur."
+  },
+  {
+    "id": "cogr_sk_14_q14",
+    "testId": "cogr_test_sk_14",
+    "testTitle": "🔥 Soru Kampı 14: Türkiye İklimi ve Doğal Afetler (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 14,
+    "questionText": "Aşağıdakilerden hangisi Türkiye'de iklim çeşitliliğinin fazla olduğuna kanıt olarak gösterilemez?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tarım ürünü çeşitliliğinin fazla olması"
+      },
+      {
+        "key": "B",
+        "text": "Toprak türlerinin çeşitli olması"
+      },
+      {
+        "key": "C",
+        "text": "Maden çeşitliliğinin fazla olması"
+      },
+      {
+        "key": "D",
+        "text": "Akarsu rejimlerinin farklılık göstermesi"
+      },
+      {
+        "key": "E",
+        "text": "Bitki örtüsü çeşitliliğinin fazla olması"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Maden çeşitliliğinin fazla olması)<br><br>📐 <strong>Konu &amp; Kavram Koordinatı:</strong><br>Türkiye'de İklim Çeşitliliğinin Sonuçları — İklim vs. Jeolojik Yapı Ayrımı<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Türkiye'de iklim çeşitliliğinin fazla olması; tarım ürünlerinin, zonal toprak türlerinin, doğal bitki örtüsünün ve akarsu rejimlerinin çeşitlenmesini sağlar. Buna karşılık <strong>maden çeşitliliği</strong>, iklimle değil yerin derinliklerindeki jeolojik süreçlerle ilgilidir.<br><br>• <strong>A) Tarım ürünü çeşitliliğinin fazla olması:</strong> Farklı sıcaklık ve yağış isteyen ürünlerin (çay, muz, buğday, pamuk) aynı ülkede yetişmesi iklim çeşitliliğinin kanıtıdır. ❌<br>• <strong>B) Toprak türlerinin çeşitli olması:</strong> Kahverengi orman, terra rossa, bozkır ve çernezyom gibi zonal toprakların varlığı farklı iklim tiplerinin sonucudur. ❌<br>• <strong>C) Maden çeşitliliğinin fazla olması:</strong> Türkiye'nin farklı jeolojik zamanlarda geçirdiği volkanizma, dağ oluşumu (orojenez), başkalaşım ve tortullanma olaylarının sonucudur; iklim çeşitliliğine kanıt gösterilemez. (Doğru Cevap ✔️)<br>• <strong>D) Akarsu rejimlerinin farklılık göstermesi:</strong> Yağış rejimlerinin ve kar erime dönemlerinin bölgelere göre değişmesi akarsu rejimlerini çeşitlendirir; iklim çeşitliliğinin kanıtıdır. ❌<br>• <strong>E) Bitki örtüsü çeşitliliğinin fazla olması:</strong> Orman, maki, bozkır ve alpin çayırların bir arada bulunması iklim çeşitliliğinin doğrudan kanıtıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Maden çeşitliliği, jeotermal/kaplıca kaynakları, fay hatları ve deprem kuşakları</strong> her zaman <strong>jeolojik yapıya</strong> (özel konum) bağlıdır; iklim veya matematik konumla açıklanamaz."
+  },
+  {
+    "id": "cogr_sk_14_q15",
+    "testId": "cogr_test_sk_14",
+    "testTitle": "🔥 Soru Kampı 14: Türkiye İklimi ve Doğal Afetler (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 15,
+    "questionText": "Aşağıda verilen illerden hangisinin gerçek sıcaklığı ile indirgenmiş sıcaklığı arasındaki fark daha az olur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yozgat"
+      },
+      {
+        "key": "B",
+        "text": "Ankara"
+      },
+      {
+        "key": "C",
+        "text": "Bingöl"
+      },
+      {
+        "key": "D",
+        "text": "Denizli"
+      },
+      {
+        "key": "E",
+        "text": "Tekirdağ"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Tekirdağ)<br><br>📐 <strong>Konu &amp; Kavram Koordinatı:</strong><br>Gerçek Sıcaklık ve İndirgenmiş Sıcaklık Farkı — Yükselti İlişkisi<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>İndirgenmiş sıcaklık hesaplanırken bir merkezin yükseltisinin her 200 metresi için gerçek sıcaklığa +1 °C eklenir. Dolayısıyla gerçek sıcaklık ile indirgenmiş sıcaklık arasındaki fark <strong>doğrudan merkezin yükseltisiyle doğru orantılıdır</strong>: Yükselti ne kadar azsa (deniz seviyesine ne kadar yakınsa) iki sıcaklık arasındaki fark o kadar az olur.<br><br>• <strong>A) Yozgat:</strong> İç Anadolu'da yaklaşık 1300 m yükseltide yer aldığı için gerçek ve indirgenmiş sıcaklık farkı oldukça fazladır (~6,5 °C). ❌<br>• <strong>B) Ankara:</strong> İç Anadolu'da yaklaşık 850–900 m yükseltidedir; sıcaklık farkı yüksektir (~4,5 °C). ❌<br>• <strong>C) Bingöl:</strong> Doğu Anadolu'da yaklaşık 1150 m yükseltide yer aldığı için sıcaklık farkı fazladır (~5,7 °C). ❌<br>• <strong>D) Denizli:</strong> Ege Bölgesi'nin iç kesiminde yaklaşık 350–400 m yükseltidedir; kıyı iline göre fark daha fazladır (~2 °C). ❌<br>• <strong>E) Tekirdağ:</strong> Marmara Denizi kıyısında, deniz seviyesine çok yakın bir yükseltide yer aldığından gerçek sıcaklığı ile indirgenmiş sıcaklığı arasındaki fark verilen iller arasında en azdır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>\"Gerçek sıcaklık – indirgenmiş sıcaklık farkı en az\"</strong> = <strong>En alçak / kıyı ili</strong> (Tekirdağ, İzmir, Samsun, Antalya vb.). <strong>\"Fark en fazla\"</strong> = <strong>En yüksek il</strong> (Erzurum, Kars, Ardahan, Hakkâri vb.)."
+  },
+  {
+    "id": "cogr_sk_15_q1",
+    "testId": "cogr_test_sk_15",
+    "testTitle": "🔥 Soru Kampı 15: Nüfus, Göç ve Yerleşme (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 1,
+    "questionText": "Türkiye'nin son elli yıllık nüfus verileri incelendiğinde; aritmetik ve fizyolojik nüfus yoğunluklarında büyük artışlar meydana gelmesine karşın, tarımsal nüfus yoğunluğunun azaldığı görülür.\nAşağıdakilerden hangisi bu durumu en iyi açıklar?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tarıma verilen önemin azalması"
+      },
+      {
+        "key": "B",
+        "text": "Tarım alanlarının azalması"
+      },
+      {
+        "key": "C",
+        "text": "İç göçlerin artması"
+      },
+      {
+        "key": "D",
+        "text": "Tarımda makineleşmeyle insan gücüne duyulan ihtiyacın azalması"
+      },
+      {
+        "key": "E",
+        "text": "Tarım ürünleri tüketiminin artması"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Tarımda makineleşmeyle insan gücüne duyulan ihtiyacın azalması)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Nüfus Yoğunluğu Türleri (Aritmetik, Fizyolojik ve Tarımsal Nüfus Yoğunluğu)<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Aritmetik yoğunluk (Toplam Nüfus / Yüzölçümü) ve fizyolojik yoğunluk (Toplam Nüfus / Tarım Alanı) toplam nüfus arttıkça yükselir. Tarımsal nüfus yoğunluğu (Tarımda Çalışan Nüfus / Tarım Alanı) ise tarım sektöründe çalışan nüfusun azalmasıyla düşer.<br><br>• <strong>A) Tarıma verilen önemin azalması:</strong> Türkiye'de tarımsal üretim miktarı artmaya devam etmektedir; yoğunluğun azalması tarıma önem verilmemesiyle değil, üretim yöntemlerinin modernleşmesiyle ilgilidir. ❌<br>• <strong>B) Tarım alanlarının azalması:</strong> Paydada yer alan tarım alanları azalsaydı tarımsal nüfus yoğunluğu azalmaz, aksine artardı. ❌<br>• <strong>C) İç göçlerin artması:</strong> İç göçler yalnızca kırdan kente değil kentten kente de gerçekleşir; bu nedenle tarımda çalışan nüfusun azalmasını doğrudan ve en temel sebebiyle açıklamaz. ❌<br>• <strong>D) Tarımda makineleşmeyle insan gücüne duyulan ihtiyacın azalması:</strong> Tarımda makineleşmenin yaygınlaşmasıyla birim tarım alanında çalışan iş gücü azalmış, kırdan kente göç hızlanmış ve tarımsal nüfus yoğunluğu düşmüştür. (Doğru Cevap ✔️)<br>• <strong>E) Tarım ürünleri tüketiminin artması:</strong> Tüketim artışı toplam nüfusun büyümesinin bir sonucudur; tarımsal nüfus yoğunluğunun düşmesini açıklamaz. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Tarımsal nüfus yoğunluğu formülünde pay <em>tarımda çalışan nüfus</em>, payda <em>tarım alanıdır</em>. Makineleşme payı küçülttüğü için tarımsal nüfus yoğunluğunu düşürür."
+  },
+  {
+    "id": "cogr_sk_15_q2",
+    "testId": "cogr_test_sk_15",
+    "testTitle": "🔥 Soru Kampı 15: Nüfus, Göç ve Yerleşme (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 2,
+    "questionText": "Haritada noktalarla gösterilen beş ayrı bölümden hangisinde kırsal nüfus oranının daha fazla olduğu söylenebilir?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk15_q02.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "I"
+      },
+      {
+        "key": "B",
+        "text": "II"
+      },
+      {
+        "key": "C",
+        "text": "III"
+      },
+      {
+        "key": "D",
+        "text": "IV"
+      },
+      {
+        "key": "E",
+        "text": "V"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (II — Doğu Karadeniz Bölümü)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Kır ve Kent Nüfusunun Bölgesel Dağılışı<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Sanayileşme, ulaşım ve kentleşme düzeyinin düşük olduğu, dağlık ve engebeli bölümlerde kırsal nüfus oranı Türkiye ortalamasının üzerindedir.<br><br>• <strong>A) I (Yukarı Sakarya Bölümü):</strong> Ankara ve Eskişehir gibi büyük kentleri barındırdığı için kentsel nüfus oranı oldukça yüksektir. ❌<br>• <strong>B) II (Doğu Karadeniz Bölümü):</strong> Dağlık ve engebeli arazi yapısı, sanayinin sınırlı olması ve tarıma dayalı dağınık kırsal yerleşmeler nedeniyle kırsal nüfus oranı diğer bölümlere göre daha fazladır. (Doğru Cevap ✔️)<br>• <strong>C) III (Kıyı Ege / Asıl Ege Bölümü):</strong> İzmir merkezli sanayi, ticaret ve turizm geliştiği için kentsel nüfus oranı yüksektir. ❌<br>• <strong>D) IV (Adana / Çukurova Bölümü):</strong> Adana, Mersin ve Hatay çevresinde sanayi ve tarıma dayalı kentleşme yüksek olduğundan kırsal oran düşüktür. ❌<br>• <strong>E) V (Güney Marmara Bölümü):</strong> Bursa ve Balıkesir çevresinde gelişmiş sanayi ve ulaşım nedeniyle kentsel nüfus baskındır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Harita sorularında kırsal nüfus oranının en yüksek olduğu yer sorulduğunda ilk olarak <strong>Karadeniz (özellikle Doğu ve Batı Karadeniz)</strong> ile Doğu Anadolu'nun dağlık bölümlerine odaklanın."
+  },
+  {
+    "id": "cogr_sk_15_q3",
+    "testId": "cogr_test_sk_15",
+    "testTitle": "🔥 Soru Kampı 15: Nüfus, Göç ve Yerleşme (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 3,
+    "questionText": "Tarımda makine kullanımının artması aşağıda verilen illerden hangisinde daha fazla göç yaşanmasına neden olur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Trabzon"
+      },
+      {
+        "key": "B",
+        "text": "Sinop"
+      },
+      {
+        "key": "C",
+        "text": "Muğla"
+      },
+      {
+        "key": "D",
+        "text": "Yozgat"
+      },
+      {
+        "key": "E",
+        "text": "Bingöl"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Yozgat)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de İç Göçlerin Nedenleri — Tarımda Makineleşme ve Yer Şekilleri İlişkisi<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Tarımda makineleşme, yer şekillerinin sade (düz/platoluk) ve tarım parsellerinin geniş olduğu alanlarda hızla yaygınlaşır; bu durum kırsalda işsiz kalan tarım işçilerinin kente göç etmesine yol açar.<br><br>• <strong>A) Trabzon:</strong> Doğu Karadeniz'in engebeli ve dik yamaçlı yapısında tarımda makine kullanımı oldukça sınırlıdır. ❌<br>• <strong>B) Sinop:</strong> Küre Dağları nedeniyle dağlık ve parçalı tarım arazilerine sahiptir; makineleşme etkisi düşüktür. ❌<br>• <strong>C) Muğla:</strong> Menteşe Dağları nedeniyle engebeli bir araziye sahiptir; ayrıca ekonomide turizm belirleyicidir. ❌<br>• <strong>D) Yozgat:</strong> İç Anadolu'da yer alan, yer şekilleri sade ve geniş tahıl tarım alanlarına sahip bir il olduğundan tarımda makineleşmenin artması en fazla iş gücü fazlası ve göçe neden olur. (Doğru Cevap ✔️)<br>• <strong>E) Bingöl:</strong> Doğu Anadolu'nun yüksek ve engebeli yapısında yer alır; makine kullanımına elverişli geniş ovalar sınırlıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>\"Tarımda makineleşme → göç\" sorularında <strong>en düz ve tarım alanı en geniş</strong> ili (İç Anadolu, Güneydoğu Anadolu veya geniş ovalı illeri) seçin; dağlık/engebeli illeri eleyin."
+  },
+  {
+    "id": "cogr_sk_15_q4",
+    "testId": "cogr_test_sk_15",
+    "testTitle": "🔥 Soru Kampı 15: Nüfus, Göç ve Yerleşme (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 4,
+    "questionText": "Aşağıdakilerden hangisi köy altı yerleşmeleri arasında gösterilemez?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Oba"
+      },
+      {
+        "key": "B",
+        "text": "Yayla"
+      },
+      {
+        "key": "C",
+        "text": "Nahiye"
+      },
+      {
+        "key": "D",
+        "text": "Ağıl"
+      },
+      {
+        "key": "E",
+        "text": "Dalyan"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Nahiye)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Kırsal Yerleşmeler — Sürekli ve Geçici Köy Altı Yerleşmeleri<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Köy altı yerleşmeleri, idari olarak bir köye bağlı bulunan ve köyden daha küçük olan sürekli (mahalle, divan, mezra, çiftlik) veya geçici (yayla, kom, oba, ağıl, dam, dalyan) yerleşmelerdir.<br><br>• <strong>A) Oba:</strong> Göçebe hayvancılıkla uğraşan ailelerin çadırlardan oluşturduğu geçici köy altı yerleşmesidir (Toroslar ve Orta Karadeniz). ❌<br>• <strong>B) Yayla:</strong> Yaz aylarında hayvancılık ve serinleme amacıyla çıkılan, Türkiye'de en yaygın geçici köy altı yerleşmesidir. ❌<br>• <strong>C) Nahiye:</strong> Köy altı yerleşmesi değil, birden fazla köyü kapsayan (köyden büyük, ilçeden küçük) eski bir idari birim olan <em>bucak</em> anlamına gelir. (Doğru Cevap ✔️)<br>• <strong>D) Ağıl:</strong> Küçükbaş hayvanların gece barınması için çevresi çit veya taş duvarla çevrili geçici köy altı yerleşmesidir. ❌<br>• <strong>E) Dalyan:</strong> Kıyı ve lagünlerde balıkçılık ve balık üretimi amacıyla kurulan geçici köy altı yerleşmesidir (Ege ve Akdeniz kıyıları). ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Köy altı yerleşmeleri mutlaka <strong>köyden küçük</strong> birimlerdir; <em>nahiye (bucak), belde, kasaba</em> gibi köyden büyük idari/yerleşim birimleri köy altı yerleşmesi değildir."
+  },
+  {
+    "id": "cogr_sk_15_q5",
+    "testId": "cogr_test_sk_15",
+    "testTitle": "🔥 Soru Kampı 15: Nüfus, Göç ve Yerleşme (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 5,
+    "questionText": "Türkiye'de 2015 yılı verilerine göre kilometre kareye 102 kişi düşmektedir. Buna rağmen her yerde aynı yoğunluk söz konusu olmaz.\nAşağıda verilenlerden hangisinin nüfus yoğunluğunun farklı olması üzerindeki etkisi diğerlerinden daha azdır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İş olanaklarının fazla olması"
+      },
+      {
+        "key": "B",
+        "text": "Verimli tarım alanlarının fazlalığı"
+      },
+      {
+        "key": "C",
+        "text": "Bitki örtüsünün yoğunluğu"
+      },
+      {
+        "key": "D",
+        "text": "İklim koşullarının elverişli olması"
+      },
+      {
+        "key": "E",
+        "text": "Ulaşımın gelişmiş olması"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Bitki örtüsünün yoğunluğu)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Nüfusun Dağılışını Etkileyen Doğal ve Beşerî Faktörler<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Türkiye'de nüfus dağılışı üzerinde iklim, yer şekilleri, su kaynakları gibi doğal etmenler ile sanayi, tarım, ulaşım ve iş olanakları gibi beşerî etmenler güçlü biçimde belirleyicidir.<br><br>• <strong>A) İş olanaklarının fazla olması:</strong> Sanayi ve hizmet sektörlerinin yoğunlaştığı merkezler (İstanbul, Kocaeli, İzmir, Ankara) yoğun göç alarak yüksek nüfus yoğunluğuna ulaşır. ❌<br>• <strong>B) Verimli tarım alanlarının fazlalığı:</strong> Çukurova, Gediz, Bafra ve Çarşamba gibi verimli ovalar yoğun nüfuslanmayı doğrudan destekler. ❌<br>• <strong>C) Bitki örtüsünün yoğunluğu:</strong> Ekvatoral kuşaktaki gür yağmur ormanları yerleşmeyi sınırlandırsa da orta kuşak ülkesi olan Türkiye'de bitki örtüsü yoğunluğu nüfus dağılışını belirleyen temel bir faktör değildir. (Doğru Cevap ✔️)<br>• <strong>D) İklim koşullarının elverişli olması:</strong> Kıyı bölgelerinin ılıman iklimi iç bölgelere göre çok daha fazla nüfuslanmasını sağlar. ❌<br>• <strong>E) Ulaşımın gelişmiş olması:</strong> Ana ulaşım kavşakları ve liman kentleri ticaretin gelişmesiyle nüfusu kendine çeker. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye'de nüfus dağılışında <strong>bitki örtüsü</strong> ikincil/zayıf bir etkendir; Karadeniz kıyıları hem en gür ormanlara hem de yoğun kıyı nüfusuna sahiptir."
+  },
+  {
+    "id": "cogr_sk_15_q6",
+    "testId": "cogr_test_sk_15",
+    "testTitle": "🔥 Soru Kampı 15: Nüfus, Göç ve Yerleşme (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 6,
+    "questionText": "Yukarıdaki haritada gösterilen taralı alanların ortak özelliklerinden biri değildir?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk15_q06.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "Endüstrinin gelişmiş olması"
+      },
+      {
+        "key": "B",
+        "text": "Nüfus artışında doğurganlığın etkili olması"
+      },
+      {
+        "key": "C",
+        "text": "Nüfus yoğunluğunun fazla olması"
+      },
+      {
+        "key": "D",
+        "text": "Nitelikli iş gücünün yüksek olması"
+      },
+      {
+        "key": "E",
+        "text": "Üçüncül ekonomik etkinliklerin gelişmiş olması"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Nüfus artışında doğurganlığın etkili olması)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Yoğun Nüfuslu Sanayi ve Hizmet Bölgelerinin Demografik Özellikleri<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Haritada taralı olarak gösterilen alanlar Çatalca-Kocaeli (İstanbul-Kocaeli), Kıyı Ege (İzmir çevresi) ve Çukurova (Adana-Mersin) gibi Türkiye'nin en gelişmiş ve yoğun nüfuslu merkezleridir.<br><br>• <strong>A) Endüstrinin gelişmiş olması:</strong> Üç alan da Türkiye'nin başlıca sanayi bölgeleri arasında yer alır. ❌<br>• <strong>B) Nüfus artışında doğurganlığın etkili olması:</strong> Gelişmiş ve kentleşmiş bu bölgelerde doğurganlık oranları düşüktür; hızlı nüfus artışının temel nedeni doğurganlık değil, aldıkları yoğun iç göçlerdir. (Doğru Cevap ✔️)<br>• <strong>C) Nüfus yoğunluğunun fazla olması:</strong> Her üç alan da Türkiye ortalamasının çok üzerinde aritmetik nüfus yoğunluğuna sahiptir. ❌<br>• <strong>D) Nitelikli iş gücünün yüksek olması:</strong> Eğitim, üniversite, finans ve teknoloji olanakları nedeniyle nitelikli iş gücü bu merkezlerde toplanmıştır. ❌<br>• <strong>E) Üçüncül ekonomik etkinliklerin gelişmiş olması:</strong> Ticaret, ulaşım, bankacılık, eğitim ve sağlık gibi hizmet (üçüncül) faaliyetleri oldukça gelişmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Gelişmiş sanayi bölgelerinde (İstanbul, İzmir, Çukurova) <strong>gerçek nüfus artışı yüksek</strong>, <strong>doğal nüfus artışı (doğurganlık) düşüktür</strong>. Bu ayrım EKYS'de sık sorulur."
+  },
+  {
+    "id": "cogr_sk_15_q7",
+    "testId": "cogr_test_sk_15",
+    "testTitle": "🔥 Soru Kampı 15: Nüfus, Göç ve Yerleşme (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 7,
+    "questionText": "İstanbul, Bursa ve İzmir gibi kentler aktif faylar üzerinde bulunduğu için deprem riski yüksek alanlardır. Buna rağmen buralar Türkiye'nin yoğun nüfuslu alanları içinde yer almaktadır.\nAşağıdakilerden hangisi bu bölgelerin fazla nüfuslanmasının nedenlerinden biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İklim koşullarının elverişli olması"
+      },
+      {
+        "key": "B",
+        "text": "Ulaşımın gelişmiş olması"
+      },
+      {
+        "key": "C",
+        "text": "Endüstri tesislerinin fazla olması"
+      },
+      {
+        "key": "D",
+        "text": "Yer şekillerinin sade olması"
+      },
+      {
+        "key": "E",
+        "text": "Su kaynaklarının bol olması"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Su kaynaklarının bol olması)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Yoğun Nüfuslu Kentlerin Çekici Faktörleri<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>İstanbul, Bursa ve İzmir aktif deprem kuşakları üzerinde yer almalarına karşın güçlü beşerî ve doğal avantajlarıyla yoğun nüfuslanmıştır.<br><br>• <strong>A) İklim koşullarının elverişli olması:</strong> Ilıman kıyı iklimi yıl boyu yaşam ve ekonomik faaliyetler için uygundur. ❌<br>• <strong>B) Ulaşımın gelişmiş olması:</strong> Deniz, kara, demir ve hava yolu bağlantılarıyla ticaret ve sanayi akışının merkezindedirler. ❌<br>• <strong>C) Endüstri tesislerinin fazla olması:</strong> Geniş istihdam olanakları yoğun iç göç çekilmesini sağlar. ❌<br>• <strong>D) Yer şekillerinin sade olması:</strong> Çatalca-Kocaeli platosu, Bursa Ovası ve Ege graben/kıyı ovaları yerleşmeye ve ulaşıma elverişlidir. ❌<br>• <strong>E) Su kaynaklarının bol olması:</strong> Bu kentler (özellikle İstanbul ve İzmir) zengin doğal akarsu/su kaynaklarına sahip oldukları için değil, ekonomik çekicilikleri nedeniyle büyümüştür; aksine su ihtiyaçlarını çevre havzalardan karşılamaktadırlar. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Marmara ve Kıyı Ege metropollerinin yoğun nüfuslanmasında <strong>sanayi, ulaşım, iklim ve sade yer şekilleri</strong> etkilidir; <em>bol su kaynakları</em> bu kentlerin belirleyici nedeni değildir."
+  },
+  {
+    "id": "cogr_sk_15_q8",
+    "testId": "cogr_test_sk_15",
+    "testTitle": "🔥 Soru Kampı 15: Nüfus, Göç ve Yerleşme (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 8,
+    "questionText": "Aşağıdakilerden hangisi Teke ve Taşeli Platolarının seyrek nüfuslanmasının temel nedenidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yıllık ortalama sıcaklığın düşük olması"
+      },
+      {
+        "key": "B",
+        "text": "En önemli ekonomik faaliyetin kıl keçisi yetiştiriciliği olması"
+      },
+      {
+        "key": "C",
+        "text": "Yağış miktarının az olması"
+      },
+      {
+        "key": "D",
+        "text": "Karstik alanların geniş olması"
+      },
+      {
+        "key": "E",
+        "text": "Ulaşımın gelişmemiş olması"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Karstik alanların geniş olması)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Seyrek Nüfuslu Alanlar — Teke ve Taşeli Platoları<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Akdeniz Bölgesi'nde yer alan Teke ve Taşeli Platoları, kıyıda ve ılıman iklim kuşağında bulunmalarına rağmen Türkiye'nin en seyrek nüfuslu alanlarındandır.<br><br>• <strong>A) Yıllık ortalama sıcaklığın düşük olması:</strong> Akdeniz ikliminin etkisinde oldukları için yıllık ortalama sıcaklıklar yüksektir. ❌<br>• <strong>B) En önemli ekonomik faaliyetin kıl keçisi yetiştiriciliği olması:</strong> Bu durum seyrek nüfuslanmanın temel nedeni değil, karstik ve engebeli yapının bir sonucudur. ❌<br>• <strong>C) Yağış miktarının az olması:</strong> Akdeniz kıyısında yer aldıkları için yıllık yağış miktarı yetersiz değildir; ancak sular kalkerli araziden hızla yer altına sızar. ❌<br>• <strong>D) Karstik alanların geniş olması:</strong> Kalkerli karstik arazi yapısı yüzey sularının tutunmasını engeller, tarıma elverişli toprak örtüsünü daraltır ve engebeli yapı oluşturarak yerleşmeyi sınırlandırır. (Doğru Cevap ✔️)<br>• <strong>E) Ulaşımın gelişmemiş olması:</strong> Ulaşımın zor olması dağlık ve karstik arazi yapısının ikincil bir sonucudur; temel neden arazinin karstik/engebeli yapısıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Teke ve Taşeli Platoları</strong> = <strong>Karstik (kalkerli) arazi + engebe</strong> nedeniyle seyrek nüfuslanma! İklimleri elverişlidir, sakın iklimle karıştırmayın."
+  },
+  {
+    "id": "cogr_sk_15_q9",
+    "testId": "cogr_test_sk_15",
+    "testTitle": "🔥 Soru Kampı 15: Nüfus, Göç ve Yerleşme (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 9,
+    "questionText": "Türkiye'de genel olarak uygun iklim koşullarına bağlı olarak kıyı bölgeleri iç bölgelerden daha çok nüfuslanmıştır.\nBuna göre, yukarıdaki haritada işaretli alanlardan hangileri kıyıda yer aldığı halde yoğun nüfuslanmış alanlar arasında yer almaz?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk15_q09.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "I ve II"
+      },
+      {
+        "key": "B",
+        "text": "I ve III"
+      },
+      {
+        "key": "C",
+        "text": "II ve IV"
+      },
+      {
+        "key": "D",
+        "text": "IV ve V"
+      },
+      {
+        "key": "E",
+        "text": "III ve IV"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (I ve III — Yıldız Dağları ve Menteşe Yöresi)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Kıyıda Olup Seyrek Nüfuslanan Alanlar<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Haritadaki numaralı kıyı alanları incelendiğinde: <strong>I</strong> Yıldız Dağları (Istranca), <strong>II</strong> İzmir çevresi (Kıyı Ege), <strong>III</strong> Menteşe Yöresi, <strong>IV</strong> Çukurova ve <strong>V</strong> Doğu Karadeniz kıyı şerididir.<br><br>• <strong>A) I ve II:</strong> I (Yıldız Dağları) seyrek nüfusludur ancak II (İzmir çevresi) yoğun nüfusludur. ❌<br>• <strong>B) I ve III:</strong> Hem Yıldız Dağları (I) hem de Menteşe Yöresi (III) deniz kıyısında ve ılıman iklimde olmalarına karşın dağlık, engebeli ve ana ulaşım yollarına sapa kaldıkları için seyrek nüfuslanmıştır. (Doğru Cevap ✔️)<br>• <strong>C) II ve IV:</strong> İzmir çevresi (II) ve Çukurova (IV) Türkiye'nin en yoğun nüfuslu kıyı alanlarıdır. ❌<br>• <strong>D) IV ve V:</strong> Çukurova (IV) ve Doğu Karadeniz kıyı kuşağı (V) yoğun nüfuslu alanlardır. ❌<br>• <strong>E) III ve IV:</strong> III (Menteşe Yöresi) seyrek nüfusludur ancak IV (Çukurova) yoğun nüfusludur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Kıyıda olup seyrek nüfuslanan 5 klasik alanı ezberleyin: <strong>Yıldız Dağları, Biga/Gelibolu (Çanakkale), Menteşe Yöresi, Teke-Taşeli Platoları, Sinop çevresi</strong>."
+  },
+  {
+    "id": "cogr_sk_15_q10",
+    "testId": "cogr_test_sk_15",
+    "testTitle": "🔥 Soru Kampı 15: Nüfus, Göç ve Yerleşme (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 10,
+    "questionText": "Aşağıda İzmir ve komşu illerin gösterildiği bir harita verilmiştir.\nİzmir'in komşu olduğu illere göre, nüfus miktarının fazla olmasında aşağıdakilerden hangisinin etkisi daha azdır?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk15_q10.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "Endüstrinin gelişmiş olması"
+      },
+      {
+        "key": "B",
+        "text": "Hinterlandı gelişmiş limana sahip olması"
+      },
+      {
+        "key": "C",
+        "text": "Tarıma elverişli geniş topraklara sahip olması"
+      },
+      {
+        "key": "D",
+        "text": "Ulaşım olanaklarının ve çeşitliliğin fazla olması"
+      },
+      {
+        "key": "E",
+        "text": "Belde ve köy sayısının fazla olması"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Belde ve köy sayısının fazla olması)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Şehirlerin Büyümesinde Fonksiyonel Etmenler — İzmir Örneği<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>İzmir, komşuları olan Balıkesir, Manisa ve Aydın ile benzer iklim özelliklerine sahip olmasına rağmen gelişmiş kentsel fonksiyonları sayesinde çok daha büyük bir nüfus kütlesi toplamıştır.<br><br>• <strong>A) Endüstrinin gelişmiş olması:</strong> Petrokimya, otomotiv, gıda ve tekstil gibi güçlü sanayi kolları yoğun iş gücü çekmektedir. ❌<br>• <strong>B) Hinterlandı gelişmiş limana sahip olması:</strong> Dağların kıyıya dik uzanması sayesinde iç kesimlerle kolay bağlanan İzmir Limanı Türkiye'nin en önemli ihracat limanlarındandır. ❌<br>• <strong>C) Tarıma elverişli geniş topraklara sahip olması:</strong> Gediz, Küçük Menderes ve Bakırçay ovalarının verimli toprakları tarıma dayalı sanayi ve ticareti besler. ❌<br>• <strong>D) Ulaşım olanaklarının ve çeşitliliğin fazla olması:</strong> Kara, demir, deniz ve uluslararası hava yolu bağlantıları İzmir'i bölgesel merkez yapmıştır. ❌<br>• <strong>E) Belde ve köy sayısının fazla olması:</strong> İzmir'in nüfus büyüklüğü kırsal yerleşim (belde/köy) sayısının çokluğundan değil, kent merkezindeki sanayi, liman ve hizmet yoğunluğundan kaynaklanır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Büyükşehirlerin nüfus üstünlüğü hiçbir zaman \"köy/belde sayısının fazlalığı\" ile açıklanmaz; belirleyici olan <strong>kentsel fonksiyonlar (sanayi, liman, ulaşım, ticaret)</strong>dır."
+  },
+  {
+    "id": "cogr_sk_15_q11",
+    "testId": "cogr_test_sk_15",
+    "testTitle": "🔥 Soru Kampı 15: Nüfus, Göç ve Yerleşme (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 11,
+    "questionText": "Antalya ve Muğla'nın mevsimlik işçi göçü almasının nedeni aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Endüstri kuruluşlarının yoğun olması"
+      },
+      {
+        "key": "B",
+        "text": "Tarım alanlarının geniş olması"
+      },
+      {
+        "key": "C",
+        "text": "Ulaşımın gelişmiş olması"
+      },
+      {
+        "key": "D",
+        "text": "Turizmin gelişmiş olması"
+      },
+      {
+        "key": "E",
+        "text": "Ticaretin canlı olması"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Turizmin gelişmiş olması)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Mevsimlik (Geçici) Göçler — Turizm Kaynaklı Göçler<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Mevsimlik göçler yılın belirli dönemlerinde tarım, turizm, hayvancılık (yaylacılık) veya inşaat faaliyetleri için yapılan geçici nüfus hareketleridir.<br><br>• <strong>A) Endüstri kuruluşlarının yoğun olması:</strong> Sanayi kuruluşları yıl boyu üretim yaptığı için mevsimlik değil, sürekli göç çeker; ayrıca Antalya ve Muğla'da ağır sanayi yoğun değildir. ❌<br>• <strong>B) Tarım alanlarının geniş olması:</strong> Muğla engebeli bir ildir; Antalya'da ise seracılık yıl boyu sürer. Her iki ilin ortak mevsimlik işçi çekim nedeni tarım alanı genişliği değildir. ❌<br>• <strong>C) Ulaşımın gelişmiş olması:</strong> Ulaşım turizmi destekleyen bir unsurdur ancak mevsimlik işçi göçünün doğrudan sebebi değildir. ❌<br>• <strong>D) Turizmin gelişmiş olması:</strong> Yaz sezonunda Antalya (Alanya, Kemer, Side, Belek) ve Muğla (Bodrum, Marmaris, Fethiye) kıyı turizmi nedeniyle konaklama ve hizmet sektöründe yoğun mevsimlik işçi göçü alır. (Doğru Cevap ✔️)<br>• <strong>E) Ticaretin canlı olması:</strong> Ticari canlılık turizm sezonunun bir sonucudur; ana neden turizm faaliyetleridir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mevsimlik göç eşleştirmeleri: <strong>Adana/Şanlıurfa → pamuk</strong>, <strong>Ordu/Giresun → fındık</strong>, <strong>Rize → çay</strong>, <strong>Antalya/Muğla/Aydın → turizm</strong>."
+  },
+  {
+    "id": "cogr_sk_15_q12",
+    "testId": "cogr_test_sk_15",
+    "testTitle": "🔥 Soru Kampı 15: Nüfus, Göç ve Yerleşme (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 12,
+    "questionText": "Türkiye'deki yerleşmelerin tamamı deniz, göl ve akarsu gibi su kenarlarında ya da suya yakın yerlerde kurulmuştur.\nBuna göre, aşağıda verilen akarsulardan hangisinin havzası içinde yerleşme sayısı ve yoğunluğu daha azdır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ergene Havzası"
+      },
+      {
+        "key": "B",
+        "text": "Çoruh Havzası"
+      },
+      {
+        "key": "C",
+        "text": "Manavgat Havzası"
+      },
+      {
+        "key": "D",
+        "text": "Gediz Havzası"
+      },
+      {
+        "key": "E",
+        "text": "Seyhan ve Ceyhan Havzası"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Çoruh Havzası)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Akarsu Havzaları ve Yerleşme Yoğunluğu İlişkisi<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Su kaynakları yerleşme için elverişli olsa da akarsu havzasının jeomorfolojik yapısı (vadi tipi, eğim, tarım alanı genişliği) yerleşme yoğunluğunu doğrudan sınırlar.<br><br>• <strong>A) Ergene Havzası:</strong> Trakya'da yer şekilleri sade, tarım ve sanayinin yoğunlaştığı (Çorlu, Çerkezköy, Lüleburgaz) kalabalık bir havzadır. ❌<br>• <strong>B) Çoruh Havzası:</strong> Doğu Karadeniz'in iç kesiminde çok derin, dar ve dik yamaçlı çentik vadiler boyunca uzandığı için tarım alanı ve düz yerleşme zemini son derece kısıtlıdır; yerleşme sayısı ve yoğunluğu en azdır. (Doğru Cevap ✔️)<br>• <strong>C) Manavgat Havzası:</strong> Akdeniz kıyısında tarım ve özellikle turizm faaliyetleri nedeniyle yoğun yerleşilmiştir. ❌<br>• <strong>D) Gediz Havzası:</strong> Ege'de geniş graben ovası boyunca verimli tarım, ulaşım ve sanayiye bağlı yoğun yerleşmeler bulunur. ❌<br>• <strong>E) Seyhan ve Ceyhan Havzası:</strong> Çukurova gibi Türkiye'nin en büyük delta ovasını oluşturduğu için çok yoğun nüfuslanmıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Çoruh Nehri</strong> Türkiye'nin en hızlı akan, en dar ve derin vadili akarsularındandır; hidroelektrik potansiyeli yüksek, yerleşme yoğunluğu ise çok düşüktür."
+  },
+  {
+    "id": "cogr_sk_15_q13",
+    "testId": "cogr_test_sk_15",
+    "testTitle": "🔥 Soru Kampı 15: Nüfus, Göç ve Yerleşme (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 13,
+    "questionText": "Aşağıdakilerden hangisi Türkiye'de toplu yerleşmelerin yaygın olduğu alanların özelliklerinden biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tarım alanları geniştir."
+      },
+      {
+        "key": "B",
+        "text": "Su kaynakları fazladır."
+      },
+      {
+        "key": "C",
+        "text": "Yağış miktarı azdır."
+      },
+      {
+        "key": "D",
+        "text": "Mesken yapımında genellikle kerpiç kullanılır."
+      },
+      {
+        "key": "E",
+        "text": "Yer şekilleri sadedir."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Su kaynakları fazladır.)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Kırsal Yerleşme Dokuları — Toplu ve Dağınık Yerleşme Koşulları<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Türkiye'de toplu yerleşmeler özellikle İç Anadolu ve Güneydoğu Anadolu gibi kurak ve yarı kurak, düz arazilerde su kaynaklarının (kuyu, çeşme, akarsu) çevresinde evlerin birbirine yakın kurulmasıyla oluşur.<br><br>• <strong>A) Tarım alanları geniştir:</strong> Düzlüklerin geniş olduğu bu alanlarda tarım arazileri geniş ve parçalanmamıştır. ❌<br>• <strong>B) Su kaynakları fazladır:</strong> Yanlıştır; su kaynaklarının fazla olması toplu değil, <strong>dağınık yerleşmelerin</strong> (ör. Karadeniz) temel koşuludur. Toplu yerleşmelerde su kaynakları kıt/sınırlıdır. (Doğru Cevap ✔️)<br>• <strong>C) Yağış miktarı azdır:</strong> Kurak/yarı kurak iklim koşulları suyun belirli noktalarda toplanmasına ve toplu yerleşmeye yol açar. ❌<br>• <strong>D) Mesken yapımında genellikle kerpiç kullanılır:</strong> Yağışın az ve bitki örtüsünün cılız olduğu bozkır alanlarında geleneksel yapı malzemesi kerpiçtir. ❌<br>• <strong>E) Yer şekilleri sadedir:</strong> Düz ve sade arazi yapısı evlerin bir arada toplanmasını kolaylaştırır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Toplu yerleşme</strong> = Düz arazi + <em>Su kıt</em> + Kerpiç (İç/Güneydoğu Anadolu). <strong>Dağınık yerleşme</strong> = Engebeli arazi + <em>Su bol</em> + Ahşap (Karadeniz)."
+  },
+  {
+    "id": "cogr_sk_15_q14",
+    "testId": "cogr_test_sk_15",
+    "testTitle": "🔥 Soru Kampı 15: Nüfus, Göç ve Yerleşme (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 14,
+    "questionText": "Yer şekillerinin engebeli olduğu deniz kıyısındaki alanlarda yükselen hava kütleleri yağış miktarını artırdığı için ormanlar da geniş alan kaplar. Burada ahşap meskenlere yaygın olarak rastlanılır.\nBuna göre, haritada işaretli alanların hangisinde ahşap meskenlere yaygın olarak rastlanılır?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk15_q14.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "I"
+      },
+      {
+        "key": "B",
+        "text": "II"
+      },
+      {
+        "key": "C",
+        "text": "III"
+      },
+      {
+        "key": "D",
+        "text": "IV"
+      },
+      {
+        "key": "E",
+        "text": "V"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (II — Batı Karadeniz Kıyı Kuşağı)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Doğal Çevre ve Geleneksel Mesken Tipleri (Ahşap, Taş, Kerpiç)<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Kırsal kesimde geleneksel mesken malzemesi doğal çevre koşullarından (iklim, bitki örtüsü, kayaç yapısı) doğrudan etkilenir. Bol yağışlı ve gür ormanlı Karadeniz kıyı kuşağında ahşap meskenler yaygındır.<br><br>• <strong>A) I (Kıyı Ege / İç Batı Anadolu):</strong> Akdeniz ikliminin görüldüğü bu alanda taş ve tuğla meskenler yaygındır. ❌<br>• <strong>B) II (Batı Karadeniz — Kastamonu/Bartın çevresi):</strong> Dağların kıyıya paralel uzanmasıyla yamaç yağışlarının ve gür orman örtüsünün yoğunlaştığı bu bölgede ahşap meskenler geleneksel olarak yaygındır. (Doğru Cevap ✔️)<br>• <strong>C) III (Konya Ovası / Tuz Gölü güneyi):</strong> Yarı kurak step iklimi nedeniyle kerpiç meskenler yaygındır. ❌<br>• <strong>D) IV (Doğu Anadolu):</strong> Karasal iklim ve volkanik/kayaç yapısı nedeniyle taş ve kerpiç meskenler öne çıkar. ❌<br>• <strong>E) V (Güneydoğu Anadolu):</strong> Kurak iklim ve kalker/bazalt kayaçlara bağlı olarak taş ve kerpiç meskenler yaygındır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mesken eşleştirmeleri: <strong>Karadeniz → Ahşap</strong>, <strong>İç/Güneydoğu Anadolu → Kerpiç</strong>, <strong>Akdeniz (kalker), Nevşehir/Erzurum (volkanik) → Taş</strong>."
+  },
+  {
+    "id": "cogr_sk_15_q15",
+    "testId": "cogr_test_sk_15",
+    "testTitle": "🔥 Soru Kampı 15: Nüfus, Göç ve Yerleşme (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 15,
+    "questionText": "Adana ve Samsun'un çevresindeki kentlere göre nüfuslarının fazla olmasında aşağıdakilerden hangisinin etkisi olmamıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Verimli delta düzlüklerinin geniş yer kaplamasının"
+      },
+      {
+        "key": "B",
+        "text": "Turizm çeşitliliğinin fazla olmasının"
+      },
+      {
+        "key": "C",
+        "text": "Ulaşım olanaklarının gelişmiş olmasının"
+      },
+      {
+        "key": "D",
+        "text": "Endüstriyel tarım ürünlerinin üretilmesinin"
+      },
+      {
+        "key": "E",
+        "text": "Sanayi tesislerinin fazla olmasının"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Turizm çeşitliliğinin fazla olmasının)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Delta Ovalarına Dayalı Yoğun Nüfuslu Kentler — Adana ve Samsun<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Adana (Çukurova) ve Samsun (Bafra ve Çarşamba deltaları), bulundukları bölgelerin en verimli tarım alanlarına, gelişmiş ulaşım ağlarına ve tarıma dayalı sanayiye sahip bölgesel merkezleridir.<br><br>• <strong>A) Verimli delta düzlüklerinin geniş yer kaplamasının:</strong> Çukurova ile Bafra-Çarşamba delta ovaları yoğun tarımsal üretim ve yerleşmeye imkân tanır. ❌<br>• <strong>B) Turizm çeşitliliğinin fazla olmasının:</strong> Antalya, Muğla veya İstanbul'un aksine Adana ve Samsun'un çevre illerden daha fazla nüfuslanmasında turizm çeşitliliği belirleyici bir etken değildir. (Doğru Cevap ✔️)<br>• <strong>C) Ulaşım olanaklarının gelişmiş olmasının:</strong> Samsun Karadeniz'in iç kesimlere en kolay açılan liman ve kara/demir yolu kapısı, Adana ise Çukurova'nın ana ulaşım düğüm noktasıdır. ❌<br>• <strong>D) Endüstriyel tarım ürünlerinin üretilmesinin:</strong> Pamuk, mısır, soya, tütün ve şeker pancarı gibi sanayi bitkileri ekonomik canlılığı artırır. ❌<br>• <strong>E) Sanayi tesislerinin fazla olmasının:</strong> Tarıma dayalı sanayi (tekstil, gıda, yağ, tütün) ve diğer sanayi kolları iş olanakları yaratarak nüfusu çeker. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Adana</strong> ve <strong>Samsun</strong> ortak sorulduğunda anahtar kelimeler: <strong>Delta ovası + Endüstriyel tarım + Tarıma dayalı sanayi + Gelişmiş ulaşım (geçit/liman)</strong>."
+  },
+  {
+    "id": "cogr_sk_16_q1",
+    "testId": "cogr_test_sk_16",
+    "testTitle": "🔥 Soru Kampı 16: Türkiye Ekonomik Coğrafyası (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 1,
+    "questionText": "Ülkemizde yaz aylarında genel olarak nüfus kıyı kesimlerde artış gösterir. Özellikle turizm merkezlerindeki artış bu durumun temel nedenidir.\n\nYukarıdaki haritada işaretli yerlerden hangisindeki nüfus artışı yukarıdaki durumla daha az ilgilidir?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk16_q01.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "I"
+      },
+      {
+        "key": "B",
+        "text": "II"
+      },
+      {
+        "key": "C",
+        "text": "III"
+      },
+      {
+        "key": "D",
+        "text": "IV"
+      },
+      {
+        "key": "E",
+        "text": "V"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (I — Çukurova / Adana–Mersin Kıyı Kesimi)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Mevsimlik Göçler, Kıyı Turizmi ve Tarımsal İş Gücü Hareketleri<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Haritada işaretli kıyı merkezlerinin tamamında yaz aylarında mevsimlik nüfus artışı yaşanır; ancak bu artışın temel ekonomik nedeni I numaralı merkezde diğerlerinden ayrılır:<br><br>• <strong>A) I:</strong> Çukurova (Adana–Mersin çevresi) Türkiye'nin en önemli tarım alanlarından biridir. Bu bölgedeki mevsimlik nüfus artışı kıyı turizminden çok pamuk, sebze-meyve ve narenciye hasadında çalışan mevsimlik tarım işçilerinden kaynaklanır. (Doğru Cevap ✔️)<br>• <strong>B) II:</strong> Antalya kıyı şeridi (Kemer, Belek, Side, Alanya) Türkiye'de yaz/kıyı turizminin başkentidir; yaz nüfus artışı doğrudan turizmle ilgilidir. ❌<br>• <strong>C) III:</strong> Muğla kıyıları (Bodrum, Marmaris, Datça, Fethiye) yaz aylarında yoğun yerli ve yabancı turist akınıyla nüfusu katlanan merkezlerdir. ❌<br>• <strong>D) IV:</strong> İzmir kıyı kesimi (Çeşme, Kuşadası, Foça) deniz turizmi ve yazlık yerleşmeler nedeniyle yazın yoğun nüfus artışı yaşar. ❌<br>• <strong>E) V:</strong> Edremit Körfezi ve Kuzey Ege kıyıları (Ayvalık, Akçay, Altınoluk, Assos) yazlık konutlar ve kıyı turizmi etkisiyle yaz aylarında kalabalıklaşır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mevsimlik göç sorularında <strong>Çukurova (Adana)</strong>, <strong>Ordu–Giresun (fındık)</strong>, <strong>Rize (çay)</strong> ve <strong>Şanlıurfa (pamuk)</strong> tarım işçiliğiyle; <strong>Antalya, Muğla, İzmir, Aydın ve Edremit Körfezi</strong> ise kıyı turizmiyle ilişkilendirilir."
+  },
+  {
+    "id": "cogr_sk_16_q2",
+    "testId": "cogr_test_sk_16",
+    "testTitle": "🔥 Soru Kampı 16: Türkiye Ekonomik Coğrafyası (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 2,
+    "questionText": "Aşağıdaki sanayi kollarından hangisinin dağılışı, ham madde kaynağının dağılışına paralel olmak zorundadır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Seramik"
+      },
+      {
+        "key": "B",
+        "text": "Dokuma"
+      },
+      {
+        "key": "C",
+        "text": "Kimya"
+      },
+      {
+        "key": "D",
+        "text": "Cam"
+      },
+      {
+        "key": "E",
+        "text": "Şeker"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Şeker)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Sanayi Tesislerinin Yer Seçimi — Ham Maddeye Yakınlık İlkesi<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Bazı sanayi kollarında ham madde hasat edildikten sonra kısa sürede bozulduğu veya hacimce ağır olup taşıma maliyeti çok yüksek olduğu için fabrika mutlaka ham madde kaynağının hemen yanına kurulur:<br><br>• <strong>A) Seramik:</strong> Ham maddesi (kil, kaolen, kuvars) bozulmayan madenlerdir; taşınabilir olduğu için ham maddeye mutlak paralellik zorunluluğu yoktur. ❌<br>• <strong>B) Dokuma:</strong> Pamuk, yün ve sentetik elyaf bozulmadan uzun mesafelere taşınabildiği için İstanbul ve Bursa gibi pazar/ulaşım odaklı merkezlerde de kurulabilir. ❌<br>• <strong>C) Kimya:</strong> Petrol ve kimyasal ham maddeler boru hatları veya deniz yoluyla taşınabildiğinden (ör. İzmit, İzmir, Mersin rafinerileri) ham maddeye paralel olmak zorunda değildir. ❌<br>• <strong>D) Cam:</strong> Silis kumu ve soda kolayca taşınabildiğinden cam fabrikaları pazar ve enerji olanaklarına göre (İstanbul, Kırklareli, Mersin, Eskişehir) kurulabilir. ❌<br>• <strong>E) Şeker:</strong> Şeker pancarı söküldükten sonra çabuk bozulan ve şeker oranını hızla kaybeden bir ürün olduğu için şeker fabrikalarının tamamı şeker pancarı tarım alanlarının hemen yakınına kurulmak zorundadır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Ham maddeye <strong>mutlaka</strong> yakın kurulması gereken çabuk bozulabilir tarımsal sanayi üçlüsünü unutma: <strong>Şeker (pancar)</strong>, <strong>Çay (Doğu Karadeniz)</strong> ve <strong>Et–Süt / Konserve–Salça</strong>."
+  },
+  {
+    "id": "cogr_sk_16_q3",
+    "testId": "cogr_test_sk_16",
+    "testTitle": "🔥 Soru Kampı 16: Türkiye Ekonomik Coğrafyası (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 3,
+    "questionText": "Çukurova'daki buğday Erzurum Pasinler Ovası'na göre daha erken hasat edilmektedir.\n\nBu durumun oluşmasında etkili olan etkenler aşağıdakilerden hangisinde birlikte verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yağış rejimi - Enlem"
+      },
+      {
+        "key": "B",
+        "text": "Yağış miktarı - Enlem"
+      },
+      {
+        "key": "C",
+        "text": "Enlem - Yükselti"
+      },
+      {
+        "key": "D",
+        "text": "Enlem - Bakı"
+      },
+      {
+        "key": "E",
+        "text": "Bakı - Yükselti"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Enlem - Yükselti)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Sıcaklığın Dağılışı ve Tarım Ürünlerinin Olgunlaşma Süresi<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Bir tarım ürününün hasat zamanı doğrudan bölgenin sıcaklık ortalamalarına bağlıdır. Çukurova (~37° K, deniz seviyesi) ile Erzurum Pasinler Ovası (~40° K, ~1650 m) arasındaki sıcaklık ve hasat farkını belirleyen temel etkenler şunlardır:<br><br>• <strong>A) Yağış rejimi - Enlem:</strong> Olgunlaşma ve erken hasat yağış rejiminden ziyade sıcaklık toplamıyla ilgilidir. ❌<br>• <strong>B) Yağış miktarı - Enlem:</strong> Yağış miktarı tek başına erken olgunlaşmayı belirlemez; hatta fazla yaz yağışı buğday hasadını geciktirir. ❌<br>• <strong>C) Enlem - Yükselti:</strong> Çukurova'nın Ekvator'a daha yakın olması (enlem) ve deniz seviyesinde bulunması (yükseltinin çok az olması), Pasinler Ovası'na kıyasla sıcaklıkların çok daha yüksek olmasını ve buğdayın Mayıs–Haziran'da (Pasinler'de Temmuz–Ağustos'ta) hasat edilmesini sağlar. (Doğru Cevap ✔️)<br>• <strong>D) Enlem - Bakı:</strong> Her iki ova da düz tabanlı ova olup güney yamaç/kuzey yamaç karşılaştırması (bakı) söz konusu değildir. ❌<br>• <strong>E) Bakı - Yükselti:</strong> Bakı etkisi dağ yamaçları arasındaki farkı açıklar; iki farklı enlemdeki ova karşılaştırmasında enlem belirleyicidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye'de <strong>güney–kuzey</strong> yönlü olgunlaşma farkında <strong>enlem</strong>, <strong>batı–doğu</strong> veya <strong>kıyı–iç kesim</strong> yönlü olgunlaşma farkında <strong>yükselti ve karasallık</strong> etkilidir. Adana–Erzurum ikilisinde hem enlem hem yükselti birlikte devreye girer."
+  },
+  {
+    "id": "cogr_sk_16_q4",
+    "testId": "cogr_test_sk_16",
+    "testTitle": "🔥 Soru Kampı 16: Türkiye Ekonomik Coğrafyası (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 4,
+    "questionText": "Aşağıdaki haritada ●, ▲, ■ sembolleriyle belirtilen üç farklı tarım ürününün en fazla yetiştiği alanlar verilmiştir.\n\nVerilen üç ürün aşağıdakilerden hangisinde doğru olarak bir arada verilmiştir?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk16_q04.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "● Pirinç – ▲ Mısır – ■ Tütün"
+      },
+      {
+        "key": "B",
+        "text": "● Ayçiçeği – ▲ Pamuk – ■ Zeytin"
+      },
+      {
+        "key": "C",
+        "text": "● Aspir – ▲ Pamuk – ■ Tütün"
+      },
+      {
+        "key": "D",
+        "text": "● Pirinç – ▲ Kırmızı mercimek – ■ Haşhaş"
+      },
+      {
+        "key": "E",
+        "text": "● Ayçiçeği – ▲ Antep fıstığı – ■ Pamuk"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (● Ayçiçeği – ▲ Pamuk – ■ Zeytin)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Başlıca Tarım Ürünlerinin Bölgesel Dağılışı ve Üretim Liderleri<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Haritada işaretlenen üç merkez Türkiye tarım coğrafyasının en karakteristik üretim bölgeleridir: ● <strong>Trakya (Tekirdağ / Ergene Havzası)</strong>, ▲ <strong>Şanlıurfa (GAP)</strong> ve ■ <strong>Kıyı Ege (Aydın–İzmir çevresi)</strong>.<br><br>• <strong>A) ● Pirinç – ▲ Mısır – ■ Tütün:</strong> Mısır üretiminde Şanlıurfa değil İç Anadolu (Konya) ilk sıradadır. ❌<br>• <strong>B) ● Ayçiçeği – ▲ Pamuk – ■ Zeytin:</strong> Trakya (Tekirdağ–Edirne) ayçiçeğinde, GAP ile birlikte Şanlıurfa pamukta, Ege kıyıları (Aydın–İzmir–Manisa) ise zeytin üretiminde Türkiye'nin lider alanlarıdır. (Doğru Cevap ✔️)<br>• <strong>C) ● Aspir – ▲ Pamuk – ■ Tütün:</strong> Aspir kuraklığa dayanıklı bir yağ bitkisi olup en fazla İç Anadolu'da (Ankara–Konya–Eskişehir) yetiştirilir, Trakya'da değil. ❌<br>• <strong>D) ● Pirinç – ▲ Kırmızı mercimek – ■ Haşhaş:</strong> Haşhaş kıyı Ege'de değil, devlet kontrolünde İç Batı Anadolu'da (Afyonkarahisar, Kütahya, Uşak, Denizli) yoğunlaşır. ❌<br>• <strong>E) ● Ayçiçeği – ▲ Antep fıstığı – ■ Pamuk:</strong> Pamuğun en fazla yetiştiği yer GAP sonrasında Kıyı Ege'den Güneydoğu Anadolu'ya (Şanlıurfa) kaymıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Harita sorularında klasik eşleştirmeleri ezberle: <strong>Trakya = Ayçiçeği & Pirinç</strong>, <strong>Şanlıurfa (GAP) = Pamuk & Kırmızı Mercimek & Antep Fıstığı</strong>, <strong>Kıyı Ege (Aydın–İzmir) = Zeytin & İncir & Üzüm</strong>."
+  },
+  {
+    "id": "cogr_sk_16_q5",
+    "testId": "cogr_test_sk_16",
+    "testTitle": "🔥 Soru Kampı 16: Türkiye Ekonomik Coğrafyası (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 5,
+    "questionText": "Nadas, toprağın nemliliğini kontrol altına almak için uygulanır. Yağışın yetersiz olduğu alanlarda yaygındır.\n\nBuna göre, iklim özellikleri düşünülürse aşağıdaki tarım bölgelerinin hangisinde nadasa duyulan gereksinim daha azdır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Konya"
+      },
+      {
+        "key": "B",
+        "text": "Şanlıurfa"
+      },
+      {
+        "key": "C",
+        "text": "Karaman"
+      },
+      {
+        "key": "D",
+        "text": "Iğdır"
+      },
+      {
+        "key": "E",
+        "text": "Samsun"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Samsun)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Tarım Yöntemleri — Nadas (Kuru Tarım) ve İklim İlişkisi<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Nadas, yağışın yetersiz ve sulama olanaklarının kısıtlı olduğu kurak–yarı kurak alanlarda toprağın nem ve mineral biriktirmesi için bir yıl ekilip bir yıl boş bırakılmasıdır. Yağışın bol ve düzenli olduğu iklimlerde nadasa ihtiyaç kalmaz:<br><br>• <strong>A) Konya:</strong> Türkiye'nin en az yağış alan yerlerinden (Tuz Gölü çevresi) olduğu için nadas tarımı oldukça yaygındır. ❌<br>• <strong>B) Şanlıurfa:</strong> Şiddetli yaz kuraklığı ve yüksek buharlaşma nedeniyle sulanamayan arazilerde nadas gereksinimi yüksektir. ❌<br>• <strong>C) Karaman:</strong> İç Anadolu'nun yarı kurak karasal iklim kuşağında yer aldığından nadas uygulaması yaygındır. ❌<br>• <strong>D) Iğdır:</strong> Çevresi yüksek dağlarla çevrili çukur bir ova olduğundan Doğu Anadolu'nun en az yağış alan (kurak) yeridir; nadas gereksinimi fazladır. ❌<br>• <strong>E) Samsun:</strong> Karadeniz iklimi etkisi altında olup yıl boyunca düzenli yağış alır; ayrıca Bafra ve Çarşamba deltaları su kaynakları bakımından zengindir. Bu nedenle nadasa duyulan gereksinim en azdır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Nadasın <strong>en az</strong> olduğu bölge <strong>Karadeniz kıyıları</strong>, <strong>en fazla</strong> olduğu bölge ise <strong>İç Anadolu</strong>'dur. Nadası azaltmanın en etkili yolu <strong>sulamayı yaygınlaştırmak</strong> ve <strong>nöbetleşe ekim</strong> yapmaktır."
+  },
+  {
+    "id": "cogr_sk_16_q6",
+    "testId": "cogr_test_sk_16",
+    "testTitle": "🔥 Soru Kampı 16: Türkiye Ekonomik Coğrafyası (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 6,
+    "questionText": "Yaz süresi uzun ve sıcaklık ortalamaları fazla olan yörelerde yılda birden fazla ürün alma olasılığı daha fazladır.\n\nBuna göre, yukarıdaki haritada numaralandırılmış yörelerden hangisinde yılda birden fazla ürün alma olasılığı daha fazladır?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk16_q06.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "I"
+      },
+      {
+        "key": "B",
+        "text": "II"
+      },
+      {
+        "key": "C",
+        "text": "III"
+      },
+      {
+        "key": "D",
+        "text": "IV"
+      },
+      {
+        "key": "E",
+        "text": "V"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (IV — Çukurova / Mersin–Adana Kıyı Kesimi)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de İklim Koşulları, Vejetasyon Süresi ve Yılda Birden Fazla Ürün Alma<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Aynı tarladan bir yıl içinde iki veya üç kez hasat yapılabilmesi için don olaylarının nadir olması, yaz süresinin uzun ve yıllık sıcaklık ortalamasının yüksek olması gerekir:<br><br>• <strong>A) I:</strong> Çanakkale çevresi (Kuzey Ege–Güney Marmara) IV numaralı yere göre daha kuzeydedir; sıcaklık ortalaması ve yaz süresi daha kısadır. ❌<br>• <strong>B) II:</strong> Batı Karadeniz kıyısı bulutluluk oranı yüksek, güneşlenme süresi kısa ve daha kuzeyde yer alan bir bölgedir. ❌<br>• <strong>C) III:</strong> İç Anadolu (Ankara–Kırşehir çevresi) karasal iklimlidir; kışlar soğuk ve donlu geçtiği için vejetasyon süresi kısadır. ❌<br>• <strong>D) IV:</strong> Çukurova (Adana–Mersin kıyısı) en güneyde (düşük enlem) ve deniz seviyesinde yer alır. Akdeniz iklimi sayesinde kışlar ılık, yazlar çok uzun ve sıcaktır; sulama ile yılda 2–3 ürün (buğday sonrası soya/mısır vb.) alınabilir. (Doğru Cevap ✔️)<br>• <strong>E) V:</strong> Doğu Anadolu (Elazığ–Bingöl–Muş çevresi) yüksek ve karasal olduğu için kışlar uzun, tarım mevsimi oldukça kısadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Yılda birden fazla ürün alma, seracılık ve turfanda sebzecilik sorularında haritada daima <strong>Akdeniz kıyı şeridini (Antalya–Mersin–Adana)</strong> ara!"
+  },
+  {
+    "id": "cogr_sk_16_q7",
+    "testId": "cogr_test_sk_16",
+    "testTitle": "🔥 Soru Kampı 16: Türkiye Ekonomik Coğrafyası (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 7,
+    "questionText": "Türkiye'de yağışların yetersiz olduğu tarım bölgelerinde sulama sorununun çözülmesinden sonra tarımda üretimi artırmak için aşağıdakilerden hangisine öncelikle önem verilmelidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meraların ıslah edilmesine"
+      },
+      {
+        "key": "B",
+        "text": "Pazarlama imkânlarının artırılmasına"
+      },
+      {
+        "key": "C",
+        "text": "Gübre kullanımına"
+      },
+      {
+        "key": "D",
+        "text": "Yeni tarım alanlarının açılmasına"
+      },
+      {
+        "key": "E",
+        "text": "Ulaşım koşullarının geliştirilmesine"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Gübre kullanımına)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye Tarımında Verimi Artıran Faktörler — İntansif (Modern) Tarım<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Türkiye tarımında birim alandan alınan verimi artırmak için uygulanan modern (intansif) yöntemler öncelik sırasına sahiptir. Yağışın yetersiz olduğu bölgelerde birinci sorun <strong>sulama</strong>dır; su sağlandıktan sonra toprağın besin dengesini artırmak gerekir:<br><br>• <strong>A) Meraların ıslah edilmesine:</strong> Bitkisel üretimden ziyade büyükbaş ve küçükbaş mera hayvancılığını geliştirmeye yönelik bir önlemdir. ❌<br>• <strong>B) Pazarlama imkânlarının artırılmasına:</strong> Üretim gerçekleştikten sonraki ticari ve ekonomik gelir aşamasıyla ilgilidir; tarladaki fiziksel verimi doğrudan artırmaz. ❌<br>• <strong>C) Gübre kullanımına:</strong> Sulama sorunu çözüldükten sonra toprağa bilinçli ve dengeli gübre verilmesi (ve ardından tohum ıslahı), bitkisel üretim ve birim alan verimini doğrudan ve en hızlı artıran öncelikli adımdır. (Doğru Cevap ✔️)<br>• <strong>D) Yeni tarım alanlarının açılmasına:</strong> Türkiye'de tarım alanları doğal sınırına ulaşmıştır; yeni alan açmak (ekstansif yöntem) orman ve mera tahribatı ile erozyona yol açar. ❌<br>• <strong>E) Ulaşım koşullarının geliştirilmesine:</strong> Ürünlerin pazara nakliyesini kolaylaştırır ancak tarımsal verimi (üretim miktarını) doğrudan artıran temel girdi değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye tarımında verimi artırmanın altın sırası: <strong>1. Sulama → 2. Gübreleme → 3. Kaliteli tohum (tohum ıslahı) → 4. Zirai mücadele & Toprak analizi</strong>. Alanı genişletmek değil, <strong>birim alandan alınan verimi</strong> artırmak esastır."
+  },
+  {
+    "id": "cogr_sk_16_q8",
+    "testId": "cogr_test_sk_16",
+    "testTitle": "🔥 Soru Kampı 16: Türkiye Ekonomik Coğrafyası (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 8,
+    "questionText": "Aşağıdakilerden hangisinde birlikte verilen yörelerde yetiştirilen tarım ürünleri birbirine diğerlerinden daha çok benzerlik gösterir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bartın – Eskişehir"
+      },
+      {
+        "key": "B",
+        "text": "Antalya – Konya"
+      },
+      {
+        "key": "C",
+        "text": "Balıkesir – Adana"
+      },
+      {
+        "key": "D",
+        "text": "Samsun – Erzurum"
+      },
+      {
+        "key": "E",
+        "text": "Iğdır – Rize"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Balıkesir – Adana)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de İklim Tipleri ve Tarım Ürünü Benzerliği<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>İki farklı yörede yetiştirilen tarım ürünlerinin benzerlik göstermesi, bu yörelerin <strong>aynı iklim tipine</strong> sahip olmasıyla doğrudan ilgilidir:<br><br>• <strong>A) Bartın – Eskişehir:</strong> Bartın Karadeniz iklimi (nemli–yağışlı), Eskişehir ise karasal iklim (kurak–soğuk kışlı) özellikleri taşır; tarım ürünleri farklıdır. ❌<br>• <strong>B) Antalya – Konya:</strong> Antalya Akdeniz iklimi (turunçgil, muz, seracılık), Konya ise karasal step iklimi (buğday, arpa, şeker pancarı) bölgesidir. ❌<br>• <strong>C) Balıkesir – Adana:</strong> Her iki il de Akdeniz ikliminin etkisi altındadır (yazlar sıcak ve kurak, kışlar ılık ve yağışlı). Bu nedenle zeytin, buğday, mısır, domates, sebze-meyve ve yer yer pamuk gibi ortak tarım ürünleri yetiştirilir. (Doğru Cevap ✔️)<br>• <strong>D) Samsun – Erzurum:</strong> Samsun ılıman ve yağışlı Karadeniz kıyısı, Erzurum ise sert karasal yüksek plato iklimidir. ❌<br>• <strong>E) Iğdır – Rize:</strong> Iğdır az yağışlı karasal mikroklima (pamuk, kayısı), Rize ise Türkiye'nin en yağışlı iklimine (çay, kivi) sahiptir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Tarım ürünü benzerliği sorulduğunda illerin mesafesine değil <strong>iklim tipine</strong> bak! Güney Marmara kıyıları (Balıkesir, Bursa, Çanakkale), Ege kıyıları ve Akdeniz kıyıları (Adana, Mersin, Antalya) aynı <strong>Akdeniz iklim kuşağındadır</strong>."
+  },
+  {
+    "id": "cogr_sk_16_q9",
+    "testId": "cogr_test_sk_16",
+    "testTitle": "🔥 Soru Kampı 16: Türkiye Ekonomik Coğrafyası (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 9,
+    "questionText": "Yetişme koşulları dikkate alındığında aşağıdaki ürün çiftlerinden hangileri doğal koşullar altında aynı iklim bölgesinde yetiştirilemez?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Buğday - Üzüm"
+      },
+      {
+        "key": "B",
+        "text": "Portakal - Zeytin"
+      },
+      {
+        "key": "C",
+        "text": "Pamuk - Çay"
+      },
+      {
+        "key": "D",
+        "text": "İncir - Tütün"
+      },
+      {
+        "key": "E",
+        "text": "Şeker pancarı - Elma"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Pamuk - Çay)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Tarım Ürünlerinin İklim İstekleri — Yaz Kuraklığı İsteyenler ve Her Mevsim Yağış İsteyenler<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Birbirine taban tabana zıt iklim koşulları isteyen iki ürün doğal ortamda aynı bölgede yetiştirilemez:<br><br>• <strong>A) Buğday - Üzüm:</strong> Her ikisi de yetişme alanı çok geniş, yaz kuraklığına uyumlu ürünlerdir; İç Anadolu, Ege ve Güneydoğu Anadolu'da birlikte yetişirler. ❌<br>• <strong>B) Portakal - Zeytin:</strong> İkisi de kış ılıklığı isteyen Akdeniz iklimi ürünleridir; Akdeniz ve Güney Ege kıyılarında birlikte yetişirler. ❌<br>• <strong>C) Pamuk - Çay:</strong> Pamuk olgunlaşma (koza açma) döneminde mutlaka <strong>yaz kuraklığı ve yüksek güneşlenme</strong> ister; oysa çay her mevsim <strong>bol yağış, yüksek nem ve yıkanmış asitli toprak</strong> (Doğu Karadeniz) ister. Zıt iklim istekleri nedeniyle doğal koşullarda aynı iklim bölgesinde yetişemezler. (Doğru Cevap ✔️)<br>• <strong>D) İncir - Tütün:</strong> Her ikisi de Ege Bölgesi'nde (özellikle Aydın–Manisa–İzmir çevresinde) aynı iklim koşullarında yaygın biçimde yetiştirilir. ❌<br>• <strong>E) Şeker pancarı - Elma:</strong> İkisi de soğuğa dayanıklı olup İç Anadolu'da (Konya, Niğde, Karaman, Aksaray, Isparta çevresi) birlikte yetişirler. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Karadeniz kıyılarında (özellikle Doğu Karadeniz'de)</strong> yaz yağışları nedeniyle <strong>pamuk, buğday, kırmızı mercimek ve nohut</strong> gibi yaz kuraklığı isteyen ürünler yetişmez; buna karşılık <strong>çay ve fındık</strong> da yazları kurak geçen bölgelerde doğal olarak yetişmez."
+  },
+  {
+    "id": "cogr_sk_16_q10",
+    "testId": "cogr_test_sk_16",
+    "testTitle": "🔥 Soru Kampı 16: Türkiye Ekonomik Coğrafyası (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 10,
+    "questionText": "Aşağıdaki tarım ürünlerinden hangisinin üretimi devlet tarafından sınırlandırılmamıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kenevir"
+      },
+      {
+        "key": "B",
+        "text": "Pirinç"
+      },
+      {
+        "key": "C",
+        "text": "Tütün"
+      },
+      {
+        "key": "D",
+        "text": "Üzüm"
+      },
+      {
+        "key": "E",
+        "text": "Haşhaş"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Üzüm)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Devlet Kontrolünde Yetiştirilen Tarım Ürünleri<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Türkiye'de bazı tarım ürünlerinin ekim alanları ve üretim miktarları; uyuşturucuyla mücadele, halk sağlığı, kaliteyi koruma veya üretim fazlasını önleme gerekçeleriyle devlet tarafından sınırlandırılmıştır:<br><br>• <strong>A) Kenevir:</strong> Uyuşturucu madde elde edilmesini önlemek amacıyla yalnızca izin verilen illerde ve devlet denetiminde ekilir. ❌<br>• <strong>B) Pirinç:</strong> Çeltik tarlaları sulak ve bataklık ortam oluşturduğu için sivrisinek üremesi ve <strong>sıtma hastalığı</strong> riski taşır; bu nedenle yerleşim yerlerinden uzaklık ve ekim izni açısından devlet kontrolündedir. ❌<br>• <strong>C) Tütün:</strong> Kaliteyi korumak ve aşırı arzı önlemek amacıyla ekim alanları devletçe sınırlandırılmıştır. ❌<br>• <strong>D) Üzüm:</strong> İklim seçiciliği az olan, Türkiye'nin neredeyse tamamında yetiştirilen bir üründür; üretimi veya ekim alanı devlet tarafından sınırlandırılmamıştır. (Doğru Cevap ✔️)<br>• <strong>E) Haşhaş:</strong> Uyuşturucu ham maddesi içerdiğinden Birleşmiş Milletler ve TMO denetiminde, sadece belirlenen illerde (başta Afyonkarahisar) izinle yetiştirilir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Devlet kontrolündeki ürünleri <strong>\"K-P-T-H-Ç-Ş\"</strong> (<strong>K</strong>enevir, <strong>P</strong>irinç, <strong>T</strong>ütün, <strong>H</strong>aşhaş, <strong>Ç</strong>ay, <strong>Ş</strong>eker pancarı) kodlamasıyla aklında tut; üzüm, buğday, zeytin ve pamuk bu listede yoktur!"
+  },
+  {
+    "id": "cogr_sk_16_q11",
+    "testId": "cogr_test_sk_16",
+    "testTitle": "🔥 Soru Kampı 16: Türkiye Ekonomik Coğrafyası (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 11,
+    "questionText": "Yukarıdaki haritada taralı yerlerden hangisinde belirtilen hayvancılık türü yoğun bir şekilde yapılmaz?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk16_q11.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "I - Kümes hayvancılığı"
+      },
+      {
+        "key": "B",
+        "text": "II - Tiftik keçisi"
+      },
+      {
+        "key": "C",
+        "text": "III - Büyükbaş mera"
+      },
+      {
+        "key": "D",
+        "text": "IV - Koyun"
+      },
+      {
+        "key": "E",
+        "text": "V - Arıcılık"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (III - Büyükbaş mera)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Hayvancılık Türlerinin Bölgesel Dağılışı<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Haritadaki beş merkez ile eşleştirilen hayvancılık faaliyetlerini iklim, bitki örtüsü ve beşerî koşullar açısından inceleyelim:<br><br>• <strong>A) I - Kümes hayvancılığı:</strong> Balıkesir–Çanakkale (Güney Marmara) büyük tüketim merkezlerine yakınlığı nedeniyle Türkiye'de kümes hayvancılığının en yoğun yapıldığı alanlardandır. ❌<br>• <strong>B) II - Tiftik keçisi:</strong> Ankara çevresi tiftik (Ankara) keçisinin ana vatanı ve Türkiye'de en yoğun yetiştirildiği merkezdir. ❌<br>• <strong>C) III - Büyükbaş mera:</strong> III numaralı alan Antalya–Batı Toroslar kesimidir. Akdeniz iklimi nedeniyle yazlar sıcak ve kurak geçtiğinden burada gür çayırlar oluşmaz; bu yörede <strong>kıl keçisi</strong> yaygındır, büyükbaş mera hayvancılığı yoğun olarak yapılmaz. (Doğru Cevap ✔️)<br>• <strong>D) IV - Koyun:</strong> Şanlıurfa çevresinde (Güneydoğu Anadolu) yaygın bozkır bitki örtüsü nedeniyle koyun yetiştiriciliği oldukça yoğun yapılır. ❌<br>• <strong>E) V - Arıcılık:</strong> Ordu–Giresun çevresi (Orta ve Doğu Karadeniz) zengin bitki örtüsüyle Türkiye bal üretiminde ilk sıralardadır (Ordu 1. sıradadır). ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye'de <strong>büyükbaş mera hayvancılığı</strong> dendiğinde haritada yalnızca <strong>Erzurum–Kars–Ardahan</strong> ile <strong>Doğu Karadeniz</strong>'i ara; <strong>Toroslar ve Akdeniz</strong> ise <strong>kıl keçisinin</strong> alanıdır!"
+  },
+  {
+    "id": "cogr_sk_16_q12",
+    "testId": "cogr_test_sk_16",
+    "testTitle": "🔥 Soru Kampı 16: Türkiye Ekonomik Coğrafyası (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 12,
+    "questionText": "Aşağıdaki Türkiye haritasında bazı alanlar numaralarla gösterilmiştir.\n\nHaritadaki numaralı alanlardan hangisinde ön plana çıkan hayvancılık faaliyetinin iklim-bitki örtüsü bağlılığı daha azdır?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk16_q12.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "I"
+      },
+      {
+        "key": "B",
+        "text": "II"
+      },
+      {
+        "key": "C",
+        "text": "III"
+      },
+      {
+        "key": "D",
+        "text": "IV"
+      },
+      {
+        "key": "E",
+        "text": "V"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (II — Bolu–Sakarya / Doğu Marmara–Batı Karadeniz Geçişi)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Hayvancılık Türlerinin Doğal Koşullara (İklim ve Bitki Örtüsüne) Bağlılığı<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Mera hayvancılığı ve arıcılık iklim ile bitki örtüsüne doğrudan bağımlıyken, kapalı modern tesislerde yapılan <strong>kümes ve besi (ahır) hayvancılığı</strong> doğal koşullardan en az etkilenir:<br><br>• <strong>A) I:</strong> Erzurum–Kars Platosu'nda yaz yağışlarıyla oluşan gür çayırlara bağlı <strong>büyükbaş mera hayvancılığı</strong> ön plandadır; iklime bağlılığı çok yüksektir. ❌<br>• <strong>B) II:</strong> Bolu–Sakarya–Düzce çevresi (İstanbul–Ankara aksı) Türkiye'de <strong>kümes hayvancılığının</strong> en yoğun merkezlerinden biridir. Kapalı, iklimlendirilmiş tesislerde suni yemle yapıldığı için iklim ve bitki örtüsüne bağlılığı en azdır. (Doğru Cevap ✔️)<br>• <strong>C) III:</strong> Muğla (Menteşe Yöresi) kızılçam ormanlarına ve zengin floraya dayalı <strong>arıcılık (çam balı)</strong> ile öne çıkar; bitki örtüsüne doğrudan bağlıdır. ❌<br>• <strong>D) IV:</strong> Teke Yöresi'nde (Batı Toroslar) engebeli arazi ve maki bitki örtüsüne dayalı <strong>kıl keçisi</strong> yetiştiriciliği ön plandadır; doğal koşullara bağlıdır. ❌<br>• <strong>E) V:</strong> İç Anadolu'da (Sivas–Yozgat–Kayseri çevresi) bozkır bitki örtüsüne bağlı <strong>küçükbaş (koyun) mera hayvancılığı</strong> yaygındır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Doğal koşullara (iklim ve bitki örtüsüne) bağlılığı <strong>en az</strong> olan iki hayvancılık türü <strong>kümes hayvancılığı</strong> ve <strong>besi (ahır) hayvancılığı</strong>dır; bunlar büyük şehirlerin çevresinde yoğunlaşır."
+  },
+  {
+    "id": "cogr_sk_16_q13",
+    "testId": "cogr_test_sk_16",
+    "testTitle": "🔥 Soru Kampı 16: Türkiye Ekonomik Coğrafyası (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 13,
+    "questionText": "Kümes hayvancılığının özellikle Ege, Marmara ve İç Anadolu'da yoğunlaşmasının temel sebebi nedir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Büyük pazar konumundaki şehirlere yakın olması"
+      },
+      {
+        "key": "B",
+        "text": "Elverişli iklim şartları"
+      },
+      {
+        "key": "C",
+        "text": "Nitelikli iş gücü potansiyeli"
+      },
+      {
+        "key": "D",
+        "text": "Yolların geçtiği önemli kavşak noktaları olmaları"
+      },
+      {
+        "key": "E",
+        "text": "Tesis kurma maliyetinin düşük oluşu"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Büyük pazar konumundaki şehirlere yakın olması)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Kümes Hayvancılığı — Pazar ve Tüketim Odaklı Dağılış<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Kümes hayvancılığı (beyaz et ve yumurta üretimi) kapalı ve modern kümeslerde yapıldığı için doğal çevre koşullarından ziyade <strong>beşerî ve ekonomik faktörlere</strong> göre dağılış gösterir:<br><br>• <strong>A) Büyük pazar konumundaki şehirlere yakın olması:</strong> İstanbul, Ankara, İzmir, Bursa ve Konya gibi nüfusun çok yoğun olduğu büyük tüketim merkezlerinin beyaz et ve yumurta talebini hızlı ve düşük nakliye maliyetiyle karşılamak temel yer seçim sebebidir. (Doğru Cevap ✔️)<br>• <strong>B) Elverişli iklim şartları:</strong> Kümesler iklim kontrollü kapalı tesisler olduğundan iklim şartları belirleyici değildir. ❌<br>• <strong>C) Nitelikli iş gücü potansiyeli:</strong> Yardımcı bir etken olabilir ancak tesislerin bu üç bölgede toplanmasının temel nedeni değildir. ❌<br>• <strong>D) Yolların geçtiği önemli kavşak noktaları olmaları:</strong> Ulaşım önemli olmakla birlikte asıl belirleyici unsur doğrudan tüketici nüfusun (pazarın) büyüklüğüdür. ❌<br>• <strong>E) Tesis kurma maliyetinin düşük oluşu:</strong> Büyük şehir çevrelerinde arazi fiyatları aksine daha yüksektir; maliyet düşüklüğü temel sebep değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Kümes hayvancılığı = Nüfus / Tüketim / Büyük Pazarlara Yakınlık</strong>. Bu yüzden Türkiye'de kümes hayvancılığında <strong>Manisa, Balıkesir, Bolu, Sakarya, Afyonkarahisar ve Konya</strong> ilk sıralardadır."
+  },
+  {
+    "id": "cogr_sk_16_q14",
+    "testId": "cogr_test_sk_16",
+    "testTitle": "🔥 Soru Kampı 16: Türkiye Ekonomik Coğrafyası (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 14,
+    "questionText": "Türkiye'de Erzurum-Kars Yöresi ve Doğu Karadeniz kıyı kesimi büyükbaş mera hayvancılığının en çok yapıldığı yerlerdir.\n\nBuna göre, büyükbaş mera hayvancılığının yapıldığı yörelerin ortak özelliği aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yağış miktarının fazla olması"
+      },
+      {
+        "key": "B",
+        "text": "Yaz yağışlarının fazla olması"
+      },
+      {
+        "key": "C",
+        "text": "Tarım alanlarının parçalı olması"
+      },
+      {
+        "key": "D",
+        "text": "Kışların uzun ve sert geçmesi"
+      },
+      {
+        "key": "E",
+        "text": "Tarım mevsimi süresinin kısa olması"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Yaz yağışlarının fazla olması)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Büyükbaş Mera Hayvancılığı — Yaz Yağışları ve Gür Çayır İlişkisi<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Büyükbaş hayvanlar (sığır, manda) yaz boyunca yeşil kalan uzun boylu ve gür <strong>çayır (alpin çayır)</strong> otlaklarına ihtiyaç duyar. Erzurum–Kars ile Doğu Karadeniz'in bu faaliyette ortaklaşmasının nedeni iklimin yaz dönemindeki yağış özelliğidir:<br><br>• <strong>A) Yağış miktarının fazla olması:</strong> Doğu Karadeniz yıllık toplam yağışta Türkiye'de 1. sıradadır (~2000 mm); ancak Erzurum–Kars'ta yıllık toplam yağış (~450–550 mm) çok fazla değildir. Bu nedenle ortak özellik toplam yağış değil, yağışın yaz mevsimine denk gelmesidir. ❌<br>• <strong>B) Yaz yağışlarının fazla olması:</strong> Her iki yörede de yaz aylarının yağışlı geçmesi otların yazın kurumasını önler ve büyükbaş mera hayvancılığına elverişli gür çayırları oluşturur. (Doğru Cevap ✔️)<br>• <strong>C) Tarım alanlarının parçalı olması:</strong> Doğu Karadeniz çok engebeli ve parçalıdır; ancak Erzurum–Kars geniş platolar hâlindedir. ❌<br>• <strong>D) Kışların uzun ve sert geçmesi:</strong> Erzurum–Kars için doğrudur fakat Doğu Karadeniz kıyı kesiminde denizellik sayesinde kışlar ılık geçer. ❌<br>• <strong>E) Tarım mevsimi süresinin kısa olması:</strong> Erzurum–Kars'ta yükselti nedeniyle kısadır; Doğu Karadeniz kıyısında ise ılıman iklim nedeniyle tarım mevsimi daha uzundur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Yaz yağışı → Gür çayır → Büyükbaş mera hayvancılığı</strong> (Erzurum–Kars & Doğu Karadeniz). <strong>İlkbahar yağışı → Bozkır → Küçükbaş hayvancılık</strong> (İç Anadolu & Güneydoğu Anadolu)."
+  },
+  {
+    "id": "cogr_sk_16_q15",
+    "testId": "cogr_test_sk_16",
+    "testTitle": "🔥 Soru Kampı 16: Türkiye Ekonomik Coğrafyası (4)",
+    "topicId": "cografya",
+    "topicName": "Türkiye Coğrafyası",
+    "category": "Genel Kültür",
+    "questionNumber": 15,
+    "questionText": "Bir yörede yetiştirilen hayvan türleri, o yörenin iklim ve bitki örtüsü koşullarına göre değişmektedir.\n\nBuna göre, ilkbahar yağışlarının fazla ve bozkır bitki örtüsünün yaygın olduğu Türkiye'nin bir yöresinde, hangi hayvancılığın en yaygın olduğu söylenebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Büyükbaş hayvancılık"
+      },
+      {
+        "key": "B",
+        "text": "Küçükbaş hayvancılık"
+      },
+      {
+        "key": "C",
+        "text": "Arıcılık"
+      },
+      {
+        "key": "D",
+        "text": "Kümes hayvancılığı"
+      },
+      {
+        "key": "E",
+        "text": "İpek böcekçiliği"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Küçükbaş hayvancılık)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de İklim–Bitki Örtüsü ve Hayvancılık İlişkisi — Bozkır ve Küçükbaş Hayvancılık<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Karasal iklimin etkili olduğu iç bölgelerde ilkbahar yağışlarıyla yeşerip yaz kuraklığıyla sararan kısa boylu ot topluluğuna <strong>bozkır (step)</strong> denir. Bu bitki örtüsüne en iyi uyum sağlayan hayvan türü küçükbaşlardır:<br><br>• <strong>A) Büyükbaş hayvancılık:</strong> Uzun boylu ve yazın da yeşil kalan gür çayırlar (yaz yağışlı iklim) ister; kısa boylu bozkırda mera büyükbaşçılığı verimli değildir. ❌<br>• <strong>B) Küçükbaş hayvancılık:</strong> Koyun ve tiftik keçisi, ilkbahar yağışlı ve bozkır bitki örtülü geniş düzlüklerde (İç Anadolu, Güneydoğu Anadolu ve Doğu Anadolu'nun alçak ovaları) en yaygın yetiştirilen hayvan türleridir. (Doğru Cevap ✔️)<br>• <strong>C) Arıcılık:</strong> Engebeli, bitki çeşitliliği (çiçek ve çam ormanı) çok zengin dağlık yörelerde (Ordu, Muğla, Adana, Kars, Hakkâri) ön plana çıkar. ❌<br>• <strong>D) Kümes hayvancılığı:</strong> Doğal bitki örtüsüne değil, büyük şehirlere (pazara) yakınlığa göre dağılış gösterir. ❌<br>• <strong>E) İpek böcekçiliği:</strong> Bozkır otlarına değil, dut ağacı yapraklarına bağlıdır (Diyarbakır, Antalya, Ankara, Bursa çevresi). ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye'de en geniş yayılış alanına sahip iklim <strong>karasal iklim</strong>, en yaygın bitki örtüsü <strong>bozkır</strong>, buna bağlı olarak sayıca en fazla yetiştirilen hayvan türü de <strong>koyun (küçükbaş)</strong>tur."
   }
 ];
