@@ -1074,7 +1074,7 @@ class EKYSApp {
       'cografya-soru-kampi': {
         parentKey: 'cografya-subtopics',
         title: '🔥 Soru Kampı',
-        desc: 'Türkiye Coğrafyası Soru Kampı mini testleri (Haritalı & Çözümlü):',
+        desc: 'Türkiye Coğrafyası Soru Kampı mini testleri (4 Bölüm • Haritalı & Çözümlü):',
         items: [
           {
             id: 'cogr_test_sk_1_card',
@@ -1082,6 +1082,30 @@ class EKYSApp {
             icon: '🔥',
             desc: 'Türkiye\'nin Matematik ve Özel Konumu, Paralel-Meridyen, Yerel Saat, Gölge Boyu ve Haritalı Sorular (15 Soru • 3 Haritalı).',
             filterKey: 'cogr_test_sk_1',
+            badge: '15 Soru • Soru Kampı'
+          },
+          {
+            id: 'cogr_test_sk_2_card',
+            name: '🔥 Soru Kampı 2: Türkiye İklimi ve Doğal Afetler (1)',
+            icon: '🔥',
+            desc: 'Türkiye\'de Sıcaklık, Basınç, Rüzgârlar, Yağış Dağılışı, İklim Tipleri, Bitki Örtüsü ve Doğal Afetler (15 Soru • 7 Haritalı).',
+            filterKey: 'cogr_test_sk_2',
+            badge: '🔥 YENİ • 15 Soru'
+          },
+          {
+            id: 'cogr_test_sk_3_card',
+            name: '🔥 Soru Kampı 3: Nüfus, Göç ve Yerleşme (1)',
+            icon: '🔥',
+            desc: 'Türkiye Nüfus Artış Hızı, Nüfus Piramidi, Mevsimlik & Kalıcı Göç, Yerleşme Tipleri ve Harita/Grafik Soruları (15 Soru • 5 Görselli).',
+            filterKey: 'cogr_test_sk_3',
+            badge: '🔥 YENİ • 15 Soru'
+          },
+          {
+            id: 'cogr_test_sk_4_card',
+            name: '🔥 Soru Kampı 4: Türkiye Ekonomik Coğrafyası (1)',
+            icon: '🔥',
+            desc: 'Tarım Ürünleri, Hayvancılık, Madenler, Enerji Kaynakları, Sanayi ve Ulaşım Haritalı Sorular (15 Soru • 5 Haritalı).',
+            filterKey: 'cogr_test_sk_4',
             badge: '🔥 YENİ • 15 Soru'
           }
         ]
@@ -1095,10 +1119,10 @@ class EKYSApp {
             id: 'cogr_soru_kampi_cat',
             name: '🔥 Soru Kampı',
             icon: '🔥',
-            desc: 'KPSS / AGS / EKYS Türkiye Coğrafyası Soru Kampı mini testleri (1 Test • 15 Soru).',
+            desc: 'KPSS / AGS / EKYS Türkiye Coğrafyası Soru Kampı mini testleri (4 Test • 60 Soru).',
             filterKey: 'cogr_test_sk_1',
             targetSubtopic: 'cografya-soru-kampi',
-            badge: '🔥 1 Test • 15 Soru'
+            badge: '🔥 4 Test • 60 Soru'
           },
           {
             id: 'cogr_ekonomi_cat',
