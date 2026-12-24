@@ -1071,11 +1071,35 @@ class EKYSApp {
           }
         ]
       },
+      'cografya-soru-kampi': {
+        parentKey: 'cografya-subtopics',
+        title: '🔥 Soru Kampı',
+        desc: 'Türkiye Coğrafyası Soru Kampı mini testleri (Haritalı & Çözümlü):',
+        items: [
+          {
+            id: 'cogr_test_sk_1_card',
+            name: '🔥 Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)',
+            icon: '🔥',
+            desc: 'Türkiye\'nin Matematik ve Özel Konumu, Paralel-Meridyen, Yerel Saat, Gölge Boyu ve Haritalı Sorular (15 Soru • 3 Haritalı).',
+            filterKey: 'cogr_test_sk_1',
+            badge: '🔥 YENİ • 15 Soru'
+          }
+        ]
+      },
       'cografya-subtopics': {
         parentKey: 'genel-kultur',
         title: '🗺️ Coğrafya Konu Testleri & Çıkmış Sorular',
         desc: 'Çözmek istediğiniz Coğrafya ana konusunu seçin (Her konunun altında bağımsız testler yer alır):',
         items: [
+          {
+            id: 'cogr_soru_kampi_cat',
+            name: '🔥 Soru Kampı',
+            icon: '🔥',
+            desc: 'KPSS / AGS / EKYS Türkiye Coğrafyası Soru Kampı mini testleri (1 Test • 15 Soru).',
+            filterKey: 'cogr_test_sk_1',
+            targetSubtopic: 'cografya-soru-kampi',
+            badge: '🔥 1 Test • 15 Soru'
+          },
           {
             id: 'cogr_ekonomi_cat',
             name: '🌾 Ekonomik Coğrafya Testleri',

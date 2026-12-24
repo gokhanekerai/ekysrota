@@ -129393,5 +129393,545 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     ],
     "correctAnswer": "D",
     "explanation": "✅ <strong>Doğru Cevap: D</strong> (Konuşma halkası)<br><br>📐 <strong>Konu &amp; Kuramsal Koordinat:</strong><br>Öğretim Yöntem ve Teknikleri (ÖYT) → Öğretim Teknikleri → <strong>Konuşma Halkası</strong>. Konuşma halkası; bir öykü, olay veya fotoğraf üzerinden öğrencilerin çember düzeninde oturarak, bir konuşma nesnesini sırayla ellerine alıp empati kurarak duygu ve düşüncelerini paylaştıkları, saygı ve gönüllülüğe dayalı tekniktir.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Soruda “kısa bir öykü okunması”, “çember biçiminde oturma”, “elindeki nesneyi sırayla alma”, “kendisini öyküdeki kişinin yerine koyarak hissettiklerini açıklama (empati)” ve “konuşmak istemeyen öğrencinin pas geçip nesneyi devretmesi” unsurlarının tamamı <strong>konuşma halkası</strong>nın klasik uygulama kurallarıdır.<br><br>• <strong>A) İstasyon:</strong> Grupların farklı masaları dolaşarak yarım bırakılmış ürünleri geliştirdiği tekniktir. ❌<br>• <strong>B) Akvaryum (İç Çember):</strong> Tartışmacıların iç çemberde, gözlemci/dinleyicilerin dış çemberde yer aldığı ve isteyerek yer değiştirilebilen tartışma tekniğidir. ❌<br>• <strong>C) Görüş geliştirme:</strong> Tartışmalı bir önermeye katılma düzeylerine göre gerekçe sunulan ve fikir değiştirilebilen tekniktir. ❌<br>• <strong>D) Konuşma halkası:</strong> Çember düzeni, konuşma nesnesi (kart/top/kalem), empati sorusu ve “pas geçme” hakkı bu tekniğin ayırt edici özellikleridir. (Doğru Cevap ✔️)<br>• <strong>E) Rulman (top taşıma):</strong> Öğrencilerin iç içe iki çemberde yüz yüze eşleşip fikir paylaştığı ve çemberlerden birinin dönerek eşlerin değiştiği tekniktir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Çember düzenindeki üç tekniği kesinlikle karıştırmayın: <strong>Konuşma Halkası</strong> = <em>tek çember + konuşma nesnesi + sırayla empati + pas geçme hakkı</em>; <strong>Akvaryum</strong> = <em>iç içe iki halka, dış halkadakiler iç halkadakilere soru sorar</em>; <strong>Rulman</strong> = <em>iç içe iki halka yüz yüze birebir konuşur, biri sabit kalırken diğeri dönerek sürekli eş değiştirir</em>."
+  },
+  {
+    "id": "cogr_sk_1_q1",
+    "testId": "cogr_test_sk_1",
+    "testTitle": "Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)",
+    "topicId": "cogr_test_sk_1",
+    "topicName": "Türkiye Coğrafyası — Soru Kampı",
+    "category": "Genel Kültür",
+    "questionNumber": 1,
+    "questionText": "Türkiye'de güneyden kuzeye doğru gidildikçe güneş ışınlarının düşme açısının daralmasına bağlı olarak birtakım değişiklikler ortaya çıkar. Bu değişiklikler enlem etkisi olarak açıklanır.\nBuna göre, aşağıdakilerden hangisi enlem etkisi ile açıklanamaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Diyarbakır'ın yıllık ortalama sıcaklığının Kars'tan yüksek olması"
+      },
+      {
+        "key": "B",
+        "text": "Karadeniz'in Akdeniz'den daha soğuk olması"
+      },
+      {
+        "key": "C",
+        "text": "Kışın Samsun'un Ankara'dan sıcak olması"
+      },
+      {
+        "key": "D",
+        "text": "Toroslar'da kalıcı kar sınırının Kuzey Anadolu Dağları'ndan yüksek olması"
+      },
+      {
+        "key": "E",
+        "text": "Antalya'da yaz turizminin İzmir'den daha uzun sürmesi"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Kışın Samsun'un Ankara'dan sıcak olması)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'nin Mutlak (Matematik) Konumu — Enlem Etkisi ile Göreceli (Özel) Konum (Denizellik ve Yükselti) Karşılaştırması.<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Türkiye Kuzey Yarım Küre'de yer aldığı için güneyden kuzeye gidildikçe güneş ışınlarının düşme açısı küçülür ve sıcaklık genel olarak azalır. Enlem etkisine ters düşen sıcaklık dağılışları ise denizellik, karasallık veya yükselti gibi göreceli konum faktörleriyle açıklanır.<br><br>• <strong>A) Diyarbakır'ın yıllık ortalama sıcaklığının Kars'tan yüksek olması:</strong> Diyarbakır (~38°K) Kars'tan (~40,5°K) daha güneyde yer aldığı için güneş ışınlarını daha dik açıyla alır; bu durum enlem etkisiyle uyumludur. ❌<br>• <strong>B) Karadeniz'in Akdeniz'den daha soğuk olması:</strong> Karadeniz daha kuzey enlemlerde yer aldığı için Akdeniz'e göre daha soğuktur; doğrudan enlem etkisinin sonucudur. ❌<br>• <strong>C) Kışın Samsun'un Ankara'dan sıcak olması (Doğru Cevap ✔️):</strong> Samsun (~41,3°K) Ankara'dan (~39,9°K) daha kuzeydedir. Enlem etkisine göre Ankara'nın daha sıcak olması gerekirken kışın Samsun'un daha sıcak olması <strong>denizellik (nemlilik) ve yükselti</strong> (göreceli konum) ile açıklanır; enlem etkisine ters düşer.<br>• <strong>D) Toroslar'da kalıcı kar sınırının Kuzey Anadolu Dağları'ndan yüksek olması:</strong> Güneydeki Toroslar'da sıcaklık ortalaması daha yüksek olduğu için kalıcı kar (toktağan kar) sınırı daha yüksekten başlar; enlem etkisidir. ❌<br>• <strong>E) Antalya'da yaz turizminin İzmir'den daha uzun sürmesi:</strong> Antalya (~37°K) İzmir'den (~38,5°K) daha güneyde olduğundan yazlar daha erken başlar ve daha geç biter; enlem etkisidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bir karşılaştırmada <strong>daha kuzeydeki bir merkez daha sıcaksa</strong> (örneğin kışın Samsun &gt; Ankara veya Sinop &gt; Konya) bu durum kesinlikle enlemle çelişir ve sebebi <strong>denizellik / yükselti</strong> yani göreceli konumdur."
+  },
+  {
+    "id": "cogr_sk_1_q2",
+    "testId": "cogr_test_sk_1",
+    "testTitle": "Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)",
+    "topicId": "cogr_test_sk_1",
+    "topicName": "Türkiye Coğrafyası — Soru Kampı",
+    "category": "Genel Kültür",
+    "questionNumber": 2,
+    "questionText": "Van ve Hakkari'nin yerel saatlerinin ulusal saatten 2 dakika geri olduğu tespit edilmiştir.\nBuna göre, bu illerle ilgili olarak aşağıdakilerden hangisi söylenemez?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Öğle vakitleri aynıdır."
+      },
+      {
+        "key": "B",
+        "text": "Boylamları aynıdır."
+      },
+      {
+        "key": "C",
+        "text": "45°D meridyenine göre batıdadır."
+      },
+      {
+        "key": "D",
+        "text": "Gün içinde ulusal saatle 12.00'de cisimlerin gölge boyu en kısa olmaz."
+      },
+      {
+        "key": "E",
+        "text": "Başlangıç Meridyeni'ne uzaklıkları aynıdır."
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Başlangıç Meridyeni'ne uzaklıkları aynıdır.)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'nin Mutlak (Matematik) Konumu — Boylam, Yerel Saat, Ulusal Saat (45° Doğu / Iğdır Meridyeni) ve Meridyenler Arası Mesafe.<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Türkiye'de yıl boyu 45° Doğu (Iğdır) meridyeninin yerel saati ulusal saat olarak kullanılır. Van ve Hakkari'nin yerel saatlerinin ulusal saatten 2 dakika geri olması, her iki ilin de 45° Doğu'nun 30' (yarım derece) batısında, yani aynı meridyen (44°30' Doğu) üzerinde bulunduğunu gösterir.<br><br>• <strong>A) Öğle vakitleri aynıdır:</strong> Aynı meridyen üzerindeki tüm noktalarda Güneş aynı anda tepe noktasına ulaşır; dolayısıyla öğle vakitleri (yerel saat 12.00) aynıdır. ❌<br>• <strong>B) Boylamları aynıdır:</strong> Yerel saatleri birbirine eşit olan iki merkez mutlaka aynı boylam (meridyen) üzerindedir. ❌<br>• <strong>C) 45°D meridyenine göre batıdadır:</strong> Yerel saat doğuda ileri, batıda geridir. Ulusal saatten (45°D) 2 dakika geri olduklarına göre bu iller 45°D meridyeninin batısındadır. ❌<br>• <strong>D) Gün içinde ulusal saatle 12.00'de cisimlerin gölge boyu en kısa olmaz:</strong> Cisimlerin gölge boyu <strong>yerel saatle 12.00'de</strong> en kısa olur. Ulusal saat 12.00 iken bu illerde yerel saat 11.58'dir; en kısa gölge ulusal saatle 12.02'de oluşur. ❌<br>• <strong>E) Başlangıç Meridyeni'ne uzaklıkları aynıdır (Doğru Cevap ✔️):</strong> Aynı meridyen üzerindeki merkezlerin Başlangıç Meridyeni'ne (0° Greenwich) olan <strong>zaman farkları</strong> aynıdır ancak <strong>kuş uçuşu mesafeleri aynı değildir</strong>. Meridyenler arası mesafe Ekvator'dan kutuplara doğru daraldığından, daha kuzeydeki Van Başlangıç Meridyeni'ne Hakkari'den daha yakındır.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Aynı meridyen üzerindeki noktaların Başlangıç Meridyeni'ne <strong>zaman farkı aynı</strong>, <strong>kuş uçuşu uzaklığı farklıdır</strong>! Kuzeydeki merkez her zaman Başlangıç Meridyeni'ne kilometre cinsinden daha yakındır."
+  },
+  {
+    "id": "cogr_sk_1_q3",
+    "testId": "cogr_test_sk_1",
+    "testTitle": "Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)",
+    "topicId": "cogr_test_sk_1",
+    "topicName": "Türkiye Coğrafyası — Soru Kampı",
+    "category": "Genel Kültür",
+    "questionNumber": 3,
+    "questionText": "Yukarıdaki Türkiye haritasında A'dan B'ye gidildiğinde;\nI. yerel saat,\nII. Başlangıç Meridyeni'ne uzaklık,\nIII. Güneş ışınlarının düşme açısı\nifadelerinden hangilerinde değişim gözlenmez?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk1_q03.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "II ve III"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Yalnız I)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'nin Mutlak (Matematik) Konumu — Aynı Meridyen Üzerinde Kuzeyden Güneye Hareketin Sonuçları.<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Haritada A ve B noktaları aynı meridyen (32° Doğu) üzerinde yer almakta olup A'dan B'ye gidildiğinde kuzeyden güneye (Ekvator'a doğru) hareket edilmektedir.<br><br>• <strong>I. Öncül (yerel saat):</strong> A ve B noktaları aynı meridyen (32°D) üzerinde bulunduğu için boylam değişmez; dolayısıyla <strong>yerel saatte değişim gözlenmez</strong>. ✔️<br>• <strong>II. Öncül (Başlangıç Meridyeni'ne uzaklık):</strong> Dünya'nın küresel şeklinden dolayı meridyenler arası mesafe kutuplardan Ekvator'a doğru genişler. Kuzeyden güneye (A'dan B'ye) inildikçe Başlangıç Meridyeni'ne kuş uçuşu uzaklık <strong>artar</strong> (değişim gözlenir). ❌<br>• <strong>III. Öncül (Güneş ışınlarının düşme açısı):</strong> Türkiye Kuzey Yarım Küre'de olduğundan kuzeyden güneye (Ekvator'a doğru) gidildikçe güneş ışınlarının düşme açısı <strong>büyür</strong> (değişim gözlenir). ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Aynı meridyen boyunca kuzey-güney yönünde hareket edildiğinde <strong>değişmeyenler</strong> yalnızca boylam, yerel saat, öğle vakti ve Başlangıç Meridyeni ile zaman farkıdır; <strong>kuş uçuşu uzaklık ve güneş açısı mutlaka değişir</strong>."
+  },
+  {
+    "id": "cogr_sk_1_q4",
+    "testId": "cogr_test_sk_1",
+    "testTitle": "Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)",
+    "topicId": "cogr_test_sk_1",
+    "topicName": "Türkiye Coğrafyası — Soru Kampı",
+    "category": "Genel Kültür",
+    "questionNumber": 4,
+    "questionText": "I. Dört mevsimin belirgin olarak yaşanması\nII. Cephe yağışlarının etkili olması\nIII. En uzun gecenin 21 Aralık'ta yaşanması\nIV. Batı rüzgarlarının etkisi altında olması\nYukarıda numaralandırılmış ifadelerden hangileri Türkiye'nin orta kuşakta yer aldığını kanıtlar?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I ve II"
+      },
+      {
+        "key": "B",
+        "text": "I ve IV"
+      },
+      {
+        "key": "C",
+        "text": "III ve IV"
+      },
+      {
+        "key": "D",
+        "text": "I, II ve IV"
+      },
+      {
+        "key": "E",
+        "text": "II, III ve IV"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (I, II ve IV)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'nin Mutlak (Matematik) Konumu — Orta Kuşak (30°–60° Enlemleri) ile Kuzey Yarım Küre Özelliklerinin Ayrımı.<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Türkiye 36°–42° Kuzey paralelleri arasında bulunduğu için hem Kuzey Yarım Küre'de hem de Orta Kuşak'ta yer alır. Ancak bu iki durumun kanıtları birbirinden farklıdır.<br><br>• <strong>I. Öncül (Dört mevsimin belirgin olarak yaşanması):</strong> Yıl içinde dört mevsimin belirgin şekilde yaşanması yalnızca <strong>Orta Kuşak</strong> ülkelerine özgü bir özelliktir. ✔️<br>• <strong>II. Öncül (Cephe yağışlarının etkili olması):</strong> Ekvator'dan gelen sıcak hava ile kutuplardan gelen soğuk havanın karşılaştığı alan Orta Kuşak'tır; cephesel (frontal) yağışlar Orta Kuşak'ın kanıtıdır. ✔️<br>• <strong>III. Öncül (En uzun gecenin 21 Aralık'ta yaşanması):</strong> Bu durum Orta Kuşak'ı değil, Türkiye'nin <strong>Kuzey Yarım Küre</strong>'de yer aldığını kanıtlar (Kuzey Yarım Küre'deki tropikal veya kutup kuşağı ülkelerinde de en uzun gece 21 Aralık'tadır). ❌<br>• <strong>IV. Öncül (Batı rüzgarlarının etkisi altında olması):</strong> Sürekli rüzgârlardan Batı Rüzgârları 30°–60° enlemleri arasında eser; dolayısıyla Orta Kuşak'ın kesin kanıtıdır. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Orta Kuşak kanıtlarını <strong>A-B-C-D</strong> koduyla ezberle: <strong>A</strong>kdeniz iklimi, <strong>B</strong>atı rüzgârları, <strong>C</strong>ephe yağışları, <strong>D</strong>ört mevsimin belirgin yaşanması! 21 Haziran/21 Aralık tarihli ifadeler ise <strong>Yarım Küre</strong> kanıtıdır."
+  },
+  {
+    "id": "cogr_sk_1_q5",
+    "testId": "cogr_test_sk_1",
+    "testTitle": "Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)",
+    "topicId": "cogr_test_sk_1",
+    "topicName": "Türkiye Coğrafyası — Soru Kampı",
+    "category": "Genel Kültür",
+    "questionNumber": 5,
+    "questionText": "Aşağıdaki illerin hangilerinde yerel saat ile ulusal saat arasındaki fark en az ve en fazla olur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "En az: Erzurum — En fazla: İzmir"
+      },
+      {
+        "key": "B",
+        "text": "En az: İzmit — En fazla: Diyarbakır"
+      },
+      {
+        "key": "C",
+        "text": "En az: Ankara — En fazla: Van"
+      },
+      {
+        "key": "D",
+        "text": "En az: Eskişehir — En fazla: Malatya"
+      },
+      {
+        "key": "E",
+        "text": "En az: Konya — En fazla: Sivas"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (En az: Erzurum — En fazla: İzmir)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'nin Mutlak (Matematik) Konumu — Ulusal Saat (45° Doğu / Iğdır Meridyeni) ve Yerel Saat Farkı.<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Türkiye'de 2016'dan bu yana yıl boyu <strong>45° Doğu (Iğdır)</strong> meridyeninin yerel saati (GMT+3) ulusal saat olarak kullanılmaktadır. Dolayısıyla yerel saat ile ulusal saat arasındaki farkın <strong>en az</strong> olması için ilin <strong>en doğuda</strong> (45°D'ye en yakın), <strong>en fazla</strong> olması için ise <strong>en batıda</strong> (45°D'ye en uzak) olması gerekir.<br><br>• <strong>A) En az: Erzurum — En fazla: İzmir (Doğru Cevap ✔️):</strong> Erzurum (~41°16' D) 45° Doğu meridyenine çok yakın olduğu için yerel saat farkı yaklaşık 15 dakika ile en azdır; İzmir (~27°08' D) ise Türkiye'nin en batısındaki illerden biri olduğu için 45° Doğu ile yaklaşık 71 dakika farkla en fazladır.<br>• <strong>B) En az: İzmit — En fazla: Diyarbakır:</strong> İzmit (~30°D) eski kış saati uygulamasında referans meridyendi; güncel 45°D sisteminde İzmit'in farkı yaklaşık 60 dakika iken doğudaki Diyarbakır'ın (~40°D) farkı sadece ~20 dakikadır (sıralama terstir). ❌<br>• <strong>C) En az: Ankara — En fazla: Van:</strong> Van (~43°20' D) 45°D'ye Ankara'dan (~32°50' D) çok daha yakındır; bu nedenle Van'da fark en fazla değil, en azlardan biridir. ❌<br>• <strong>D) En az: Eskişehir — En fazla: Malatya:</strong> Malatya (~38°20' D) Eskişehir'den (~30°30' D) daha doğudadır; dolayısıyla Malatya'nın farkı Eskişehir'den daha azdır. ❌<br>• <strong>E) En az: Konya — En fazla: Sivas:</strong> Sivas (~37°D) Konya'dan (~32°30' D) daha doğuda olduğundan Sivas'ta ulusal saat farkı daha azdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye'de ulusal saat artık yıl boyu <strong>45° Doğu (Iğdır)</strong> meridyeni olduğu için <strong>doğuya gidildikçe yerel-ulusal saat farkı azalır, batıya gidildikçe artar</strong>. Eski 30°D (İzmit) çeldiricisine asla düşme!"
+  },
+  {
+    "id": "cogr_sk_1_q6",
+    "testId": "cogr_test_sk_1",
+    "testTitle": "Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)",
+    "topicId": "cogr_test_sk_1",
+    "topicName": "Türkiye Coğrafyası — Soru Kampı",
+    "category": "Genel Kültür",
+    "questionNumber": 6,
+    "questionText": "I. Sinop'ta yıl içinde gölge boyunun Antalya'dan uzun olması\nII. Bitlis'te yıllık sıcaklık ortalamasının İzmir'den düşük olması\nIII. Karadeniz'in tuzluluk oranının Akdeniz'den düşük olması\nIV. Akdeniz'de yaz turizmi süresinin Ege'den daha uzun olması\nV. Sinop'ta güneşin doğuş-batış süresinin Adana'dan uzun olması\nYukarıdaki numaralandırılmış ifadelerden hangisi üzerinde mutlak konumun etkili olduğu söylenemez?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I"
+      },
+      {
+        "key": "B",
+        "text": "II"
+      },
+      {
+        "key": "C",
+        "text": "III"
+      },
+      {
+        "key": "D",
+        "text": "IV"
+      },
+      {
+        "key": "E",
+        "text": "V"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (II)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'nin Mutlak (Matematik) Konumu ile Göreceli (Özel) Konumu Arasındaki Farklar — Aynı Enlemdeki Merkezlerin Karşılaştırılması.<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Mutlak konum, bir yerin Ekvator'a ve Başlangıç Meridyeni'ne göre konumudur (enlem ve boylam etkileri). Aynı enlemdeki iki merkezin sıcaklık farklılıkları ise mutlak konumla değil, göreceli konumla açıklanır.<br><br>• <strong>I. Öncül (Sinop'ta yıl içinde gölge boyunun Antalya'dan uzun olması):</strong> Sinop daha kuzeyde olduğu için güneş ışınlarını daha eğik açıyla alır ve gölge boyu yıl boyu Antalya'dan uzundur; <strong>mutlak konum (enlem)</strong> etkilidir. ✔️<br>• <strong>II. Öncül (Bitlis'te yıllık sıcaklık ortalamasının İzmir'den düşük olması):</strong> Bitlis (~38°24' K) ile İzmir (~38°25' K) <strong>yaklaşık aynı enlemde</strong> yer alır. Bitlis'in çok daha soğuk olması enlemle (mutlak konumla) değil, <strong>yükselti ve karasallık</strong> (göreceli/özel konum) ile açıklanır; mutlak konum etkili değildir. ❌<br>• <strong>III. Öncül (Karadeniz'in tuzluluk oranının Akdeniz'den düşük olması):</strong> Güneyden kuzeye doğru sıcaklık ve buharlaşma azaldığından Karadeniz daha az tuzludur; <strong>mutlak konum (enlem)</strong> etkilidir. ✔️<br>• <strong>IV. Öncül (Akdeniz'de yaz turizmi süresinin Ege'den daha uzun olması):</strong> Akdeniz daha güneyde yer aldığı için güneş ışınlarını daha dik alır ve deniz suyu sıcaklığı daha uzun süre yüksektir; <strong>mutlak konum (enlem)</strong> etkilidir. ✔️<br>• <strong>V. Öncül (Sinop'ta güneşin doğuş-batış süresinin Adana'dan uzun olması):</strong> Kuzeye gidildikçe Dünya'nın çizgisel hızı azaldığı için Sinop'ta tan ve gurup (alacakaranlık) süreleri Adana'dan uzundur; <strong>mutlak konum (enlem)</strong> etkilidir. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru kökünde <strong>batıdan doğuya</strong> (İzmir–Afyon–Konya–Bitlis–Van hattı gibi aynı enlem üzerindeki iller) sıcaklık farkı soruluyorsa sebep kesinlikle enlem değil, <strong>yükselti ve karasallık (göreceli konum)</strong>tur!"
+  },
+  {
+    "id": "cogr_sk_1_q7",
+    "testId": "cogr_test_sk_1",
+    "testTitle": "Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)",
+    "topicId": "cogr_test_sk_1",
+    "topicName": "Türkiye Coğrafyası — Soru Kampı",
+    "category": "Genel Kültür",
+    "questionNumber": 7,
+    "questionText": "Bir ülkenin jeopolitik konumu; o ülkenin coğrafi unsurlarını, dünya güç dengesini sürekli ve çok yönlü etkileyecek tarzda kullanabilmesi olarak nitelendirilir.\nBuna göre, aşağıdakilerden hangisi Türkiye'nin jeopolitik önemini yansıtmaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İstanbul ve Çanakkale Boğazlarına sahip olması"
+      },
+      {
+        "key": "B",
+        "text": "Orta Doğu petrollerine yakın olması"
+      },
+      {
+        "key": "C",
+        "text": "Dünya transit ticaretinde önemli bir yere sahip olması"
+      },
+      {
+        "key": "D",
+        "text": "Alp-Himalaya kıvrım kuşağında yer alması"
+      },
+      {
+        "key": "E",
+        "text": "Üç kıta arasında köprü durumunda olması"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Alp-Himalaya kıvrım kuşağında yer alması)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'nin Göreceli (Özel) Konumu — Jeopolitik Konum ile Jeolojik (Tektonik) Özelliklerin Ayrımı.<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Jeopolitik önem; bir ülkenin coğrafi konumunun uluslararası siyaset, ticaret, enerji koridorları ve stratejik güç dengeleri üzerindeki etkisini ifade eder. Jeolojik özellikler ise yer kabuğu yapısıyla ilgilidir.<br><br>• <strong>A) İstanbul ve Çanakkale Boğazlarına sahip olması:</strong> Karadeniz'i Akdeniz'e ve açık denizlere bağlayan stratejik su yollarına sahip olmak Türkiye'nin en önemli jeopolitik üstünlüklerindendir. ❌<br>• <strong>B) Orta Doğu petrollerine yakın olması:</strong> Enerji kaynakları (Orta Doğu ve Hazar) ile enerji tüketicisi Avrupa arasında bulunmak jeopolitik önemi doğrudan artırır. ❌<br>• <strong>C) Dünya transit ticaretinde önemli bir yere sahip olması:</strong> Uluslararası kara, deniz ve boru hattı koridorlarının kesişiminde yer almak stratejik ve jeopolitik bir değerdir. ❌<br>• <strong>D) Alp-Himalaya kıvrım kuşağında yer alması (Doğru Cevap ✔️):</strong> Bu özellik Türkiye'nin <strong>jeolojik ve jeomorfolojik</strong> yapısını (genç oluşumlu arazi, yüksek ve engebeli yapı, deprem riski, jeotermal kaynaklar) açıklar; doğrudan uluslararası güç dengesini belirleyen bir jeopolitik unsur değildir.<br>• <strong>E) Üç kıta arasında köprü durumunda olması:</strong> Asya, Avrupa ve Afrika kıtalarının birbirine en çok yaklaştığı kavşakta bulunmak Türkiye'nin temel jeopolitik avantajıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Jeopolitik</strong> (siyasi-stratejik-ticari güç) ile <strong>jeolojik</strong> (yer kabuğu, fay hattı, kıvrım kuşağı, deprem) kavramlarını asla karıştırma! Alp-Himalaya kuşağı bir jeolojik özelliktir."
+  },
+  {
+    "id": "cogr_sk_1_q8",
+    "testId": "cogr_test_sk_1",
+    "testTitle": "Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)",
+    "topicId": "cogr_test_sk_1",
+    "topicName": "Türkiye Coğrafyası — Soru Kampı",
+    "category": "Genel Kültür",
+    "questionNumber": 8,
+    "questionText": "Türkiye Kuzey Yarım Küre'de yer alan bir ülkedir.\nAşağıdakilerden hangisi bu duruma kanıt oluşturmaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Güneyden kuzeye doğru sıcaklık ortalamalarının azalması"
+      },
+      {
+        "key": "B",
+        "text": "En uzun gündüzün 21 Haziran'da yaşanması"
+      },
+      {
+        "key": "C",
+        "text": "Karadeniz'in tuzluluk oranının Akdeniz'den az olması"
+      },
+      {
+        "key": "D",
+        "text": "2. ve 3. saat dilimleri içerisinde yer alması"
+      },
+      {
+        "key": "E",
+        "text": "Güneyden kuzeye doğru çizgisel hızın azalması"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (2. ve 3. saat dilimleri içerisinde yer alması)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'nin Mutlak (Matematik) Konumu — Kuzey Yarım Küre (Enlem) ile Doğu Yarım Küre (Boylam) Kanıtlarının Ayrımı.<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Türkiye 36°–42° Kuzey paralelleri (Kuzey Yarım Küre) ve 26°–45° Doğu meridyenleri (Doğu Yarım Küre) arasında yer alır. Enlem etkileri Kuzey Yarım Küre'yi, boylam ve saat dilimi etkileri ise Doğu Yarım Küre'yi kanıtlar.<br><br>• <strong>A) Güneyden kuzeye doğru sıcaklık ortalamalarının azalması:</strong> Güneyin Ekvator'a, kuzeyin kutba daha yakın olduğunu gösterir; Kuzey Yarım Küre kanıtıdır. ❌<br>• <strong>B) En uzun gündüzün 21 Haziran'da yaşanması:</strong> 21 Haziran'da güneş ışınları Yengeç Dönencesi'ne dik geldiğinden yalnızca Kuzey Yarım Küre'de en uzun gündüz yaşanır; Kuzey Yarım Küre kanıtıdır. ❌<br>• <strong>C) Karadeniz'in tuzluluk oranının Akdeniz'den az olması:</strong> Kuzeydeki denizin daha soğuk olması ve daha az buharlaşması, kuzeye gidildikçe Ekvator'dan uzaklaşıldığını gösterir; Kuzey Yarım Küre kanıtıdır. ❌<br>• <strong>D) 2. ve 3. saat dilimleri içerisinde yer alması (Doğru Cevap ✔️):</strong> Saat dilimleri <strong>boylam (meridyen)</strong> ile ilgilidir. Türkiye'nin +2. ve +3. saat dilimlerinde bulunması, Başlangıç Meridyeni'nin doğusunda yani <strong>Doğu Yarım Küre'de</strong> (26°–45° Doğu) yer aldığını kanıtlar; Kuzey Yarım Küre'de olduğunu kanıtlamaz.<br>• <strong>E) Güneyden kuzeye doğru çizgisel hızın azalması:</strong> Çizgisel hız Ekvator'da en fazla, kutuplarda en azdır; kuzeye doğru azalması Kuzey Kutbu'na yaklaşıldığını gösterir ve Kuzey Yarım Küre kanıtıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Seçeneklerde <strong>saat dilimi, yerel saat farkı (76 dakika), Greenwich'e göre ileri saat</strong> gibi ifadeler görürsen bunlar daima <strong>boylam / Doğu Yarım Küre</strong> kanıtıdır; Kuzey Yarım Küre ile ilgisi yoktur!"
+  },
+  {
+    "id": "cogr_sk_1_q9",
+    "testId": "cogr_test_sk_1",
+    "testTitle": "Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)",
+    "topicId": "cogr_test_sk_1",
+    "topicName": "Türkiye Coğrafyası — Soru Kampı",
+    "category": "Genel Kültür",
+    "questionNumber": 9,
+    "questionText": "Türkiye'de I ve II nolu doğrultular boyunca gidildikçe yıllık ortalama sıcaklıklar azalmaktadır.\nBu durumu ortaya çıkaran temel faktörler aşağıdaki seçeneklerden hangisinde doğru verilmiştir?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk1_q09.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "I: Yükselti – II: Enlem"
+      },
+      {
+        "key": "B",
+        "text": "I: Boylam – II: Enlem"
+      },
+      {
+        "key": "C",
+        "text": "I: Karasallık – II: Boylam"
+      },
+      {
+        "key": "D",
+        "text": "I: Yükselti – II: Karasallık"
+      },
+      {
+        "key": "E",
+        "text": "I: Enlem – II: Yükselti"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (I: Yükselti – II: Enlem)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'nin Coğrafi Konumu (36°–42° Kuzey paralelleri, 26°–45° Doğu meridyenleri) — Mutlak (Matematik) Konum ve Göreceli (Özel) Konumun Sıcaklık Dağılışına Etkisi<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Görselde I numaralı ok batıdan doğuya (26°D'den 45°D'ye), II numaralı ok ise güneyden kuzeye (36°K'den 42°K'ye) doğru ilerlemektedir. Türkiye'de batıdan doğuya gidildikçe ortalama yükselti düzenli olarak arttığı için sıcaklıklar azalır; güneyden kuzeye gidildikçe ise güneş ışınlarının düşme açısı küçüldüğünden (enlem etkisi) sıcaklıklar azalır.<br><br>• <strong>A) I: Yükselti – II: Enlem (Doğru Cevap ✔️):</strong> I yönünde (batı-doğu) sıcaklığın düşmesinin temel nedeni yükseltinin artması (göreceli konum), II yönünde (güney-kuzey) sıcaklığın düşmesinin temel nedeni ise enlemdir (mutlak konum).<br>• <strong>B) I: Boylam – II: Enlem ❌:</strong> Boylamın sıcaklık üzerinde doğrudan bir etkisi yoktur; yalnızca yerel saat ve saat dilimi farklılıklarını belirler.<br>• <strong>C) I: Karasallık – II: Boylam ❌:</strong> II yönü enlem değişimini gösterir, boylamı değil; ayrıca I yönünde temel faktör yükseltidir.<br>• <strong>D) I: Yükselti – II: Karasallık ❌:</strong> II yönünde güneyden kuzeye gidildikçe (örneğin Akdeniz'den Karadeniz'e) sıcaklık azalışının temel nedeni karasallık değil, enlemdir.<br>• <strong>E) I: Enlem – II: Yükselti ❌:</strong> Faktörler ters verilmiştir; aynı enlem boyunca batıdan doğuya gidilirken enlem değişmez.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye haritasında <strong>güney → kuzey</strong> yönlü sıcaklık azalışı sorulursa cevap <strong>Enlem (Mutlak Konum)</strong>, <strong>batı → doğu</strong> yönlü sıcaklık azalışı sorulursa temel cevap <strong>Yükselti (Göreceli Konum)</strong> olur."
+  },
+  {
+    "id": "cogr_sk_1_q10",
+    "testId": "cogr_test_sk_1",
+    "testTitle": "Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)",
+    "topicId": "cogr_test_sk_1",
+    "topicName": "Türkiye Coğrafyası — Soru Kampı",
+    "category": "Genel Kültür",
+    "questionNumber": 10,
+    "questionText": "Yukarıdaki Türkiye haritasında A merkezinden numaralandırılmış oklar yönünde ilerlendiğinde, hangi yönde hem Ekvator'dan hem de Başlangıç Meridyeni'nden uzaklaşılır?",
+    "hasImage": true,
+    "image": "assets/images/cogr_sk1_q10.png",
+    "options": [
+      {
+        "key": "A",
+        "text": "I"
+      },
+      {
+        "key": "B",
+        "text": "II"
+      },
+      {
+        "key": "C",
+        "text": "III"
+      },
+      {
+        "key": "D",
+        "text": "IV"
+      },
+      {
+        "key": "E",
+        "text": "V"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (IV)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'nin Mutlak (Matematik) Konumu — Kuzey Yarım Küre (36°–42°K) ve Doğu Yarım Küre (26°–45°D) Yön İlişkileri<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Türkiye, Ekvator'un (0°) kuzeyinde ve Başlangıç Meridyeni'nin (0° Greenwich) doğusunda yer alır. Bu nedenle Türkiye'deki bir noktadan Ekvator'dan uzaklaşmak için <strong>kuzeye</strong>, Başlangıç Meridyeni'nden uzaklaşmak için ise <strong>doğuya</strong> doğru gidilmelidir. Her ikisinden aynı anda uzaklaşmak için bileşke yön olan <strong>kuzeydoğu</strong> doğrultusu izlenmelidir.<br><br>• <strong>A) I ❌:</strong> Güney yönüdür; Ekvator'a yaklaşılır, Başlangıç Meridyeni'ne olan boylam farkı değişmez.<br>• <strong>B) II ❌:</strong> Batı yönüdür; Başlangıç Meridyeni'ne yaklaşılır, Ekvator'a olan uzaklık değişmez.<br>• <strong>C) III ❌:</strong> Kuzey yönüdür; yalnızca Ekvator'dan uzaklaşılır, Başlangıç Meridyeni'ne olan boylam farkı değişmez (meridyenler arası mesafe daraldığı için kuş uçuşu mesafe hatta azalır).<br>• <strong>D) IV (Doğru Cevap ✔️):</strong> Kuzeydoğu yönüdür; hem enlem derecesi büyüdüğü için Ekvator'dan hem de doğu boylam derecesi büyüdüğü için Başlangıç Meridyeni'nden uzaklaşılır.<br>• <strong>E) V ❌:</strong> Doğu yönüdür; yalnızca Başlangıç Meridyeni'nden uzaklaşılır, Ekvator'a olan uzaklık değişmez.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkiye'nin kuzeydoğu köşesi (Ardahan–Kars–Iğdır çevresi) hem Ekvator'a hem Başlangıç Meridyeni'ne en uzak bölgedir; güneybatı köşesi (Muğla–Datça çevresi) ise her ikisine en yakın bölgedir."
+  },
+  {
+    "id": "cogr_sk_1_q11",
+    "testId": "cogr_test_sk_1",
+    "testTitle": "Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)",
+    "topicId": "cogr_test_sk_1",
+    "topicName": "Türkiye Coğrafyası — Soru Kampı",
+    "category": "Genel Kültür",
+    "questionNumber": 11,
+    "questionText": "Bir ülkenin sınırları içerisindeki limanların ve kara yollarının başka ülkeler tarafından kullanılmasıyla yapılan ticarete, transit ticaret adı verilir.\nBuna göre;\nI. İstanbul ve Çanakkale Boğazlarına sahip olması,\nII. petrol zengini ülkelere komşu olması,\nIII. teknoloji bakımından gelişmiş Avrupa'ya yakın olması,\nIV. doğu-batı yönünde geniş olması,\nV. üç kıtanın birbirine yaklaştığı yerde bulunması\nifadelerinden hangisi Türkiye'nin transit ticaretteki önemini arttırmaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I"
+      },
+      {
+        "key": "B",
+        "text": "II"
+      },
+      {
+        "key": "C",
+        "text": "III"
+      },
+      {
+        "key": "D",
+        "text": "IV"
+      },
+      {
+        "key": "E",
+        "text": "V"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (IV)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'nin Göreceli (Özel) Konumu — Jeopolitik Konum ve Transit Ticaret Potansiyeli<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Bir ülkenin transit ticarette önemli olabilmesi için uluslararası ticaret yollarının kesişiminde yer alması, stratejik su yollarına sahip olması ve üretim–tüketim merkezleri arasında köprü görevi görmesi gerekir.<br><br>• <strong>I. Öncül:</strong> İstanbul ve Çanakkale Boğazlarına sahip olması, Karadeniz'e kıyısı olan ülkelerin açık denizlere ulaşmasını sağladığı için deniz yolu transit ticaret önemini doğrudan artırır. ❌<br>• <strong>II. Öncül:</strong> Petrol ve doğal gaz zengini Orta Doğu ile Hazar havzası ülkelerine komşu olması, enerji ve ham madde taşımacılığında Türkiye'yi kilit geçiş güzergâhı hâline getirir. ❌<br>• <strong>III. Öncül:</strong> Teknoloji ve sanayi bakımından gelişmiş Avrupa pazarına yakın olması, Asya ile Avrupa arasındaki kara ve demir yolu transit ticaretini canlı tutar. ❌<br>• <strong>IV. Öncül (Doğru Cevap ✔️):</strong> Bir ülkenin doğu-batı yönünde geniş olması (boylam genişliği) tek başına transit ticaret önemini artırmaz; bu özellik daha çok yerel saat farkının (76 dakika) fazla olmasıyla ilgilidir.<br>• <strong>V. Öncül:</strong> Asya, Avrupa ve Afrika kıtalarının birbirine en çok yaklaştığı kavşak noktada yer alması, kıtalar arası transit ulaşım ve ticaret değerini en üst düzeye çıkarır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Transit ticaret sorularında <strong>boğazlar, kıtalar arası köprü konumu, enerji kaynakları–Avrupa pazarı bağlantısı</strong> her zaman artırıcı faktördür; ülkenin yüz ölçümü veya doğu-batı genişliği ise tek başına transit avantajı sağlamaz."
+  },
+  {
+    "id": "cogr_sk_1_q12",
+    "testId": "cogr_test_sk_1",
+    "testTitle": "Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)",
+    "topicId": "cogr_test_sk_1",
+    "topicName": "Türkiye Coğrafyası — Soru Kampı",
+    "category": "Genel Kültür",
+    "questionNumber": 12,
+    "questionText": "I. Doğusu ile batısı arasında 76 dakikalık zaman farkının olması\nII. 2. ve 3. saat dilimlerinde yer alması\nIII. Yerel saatinin Başlangıç Meridyeni'nden ileri olması\nIV. Doğuya doğru sıcaklıkların azalması\nV. Doğu Yarım Küre'de yer alması\nYukarıda numaralandırılmış ifadelerden hangisi Türkiye'nin boylam değerleri ile açıklanamaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I"
+      },
+      {
+        "key": "B",
+        "text": "II"
+      },
+      {
+        "key": "C",
+        "text": "III"
+      },
+      {
+        "key": "D",
+        "text": "IV"
+      },
+      {
+        "key": "E",
+        "text": "V"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (IV)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'nin Mutlak (Matematik) Konumu — Boylam Değerlerinin (26°–45° Doğu Meridyenleri) Sonuçları<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Boylam (meridyen) değerleri yalnızca zaman, yerel saat, saat dilimleri ve Doğu/Batı Yarım Küre konumu üzerinde etkilidir; iklim ve sıcaklık üzerinde doğrudan bir etkisi bulunmaz.<br><br>• <strong>I. Öncül:</strong> 26°D ile 45°D meridyenleri arasında 19 meridyen farkı vardır (19 × 4 dk = 76 dakika); doğrudan boylam değerleriyle açıklanır. ❌<br>• <strong>II. Öncül:</strong> 30°D (2. saat dilimi) ve 45°D (3. saat dilimi) meridyenlerinin Türkiye'den geçmesi boylam değerlerinin sonucudur. ❌<br>• <strong>III. Öncül:</strong> Türkiye 0° Başlangıç Meridyeni'nin doğusunda yer aldığı için yerel saati Greenwich'ten ileridir; boylamla açıklanır. ❌<br>• <strong>IV. Öncül (Doğru Cevap ✔️):</strong> Doğuya doğru sıcaklıkların azalması boylamla değil, batıdan doğuya doğru <strong>yükseltinin ve karasallığın artması</strong> (göreceli/özel konum) ile açıklanır.<br>• <strong>V. Öncül:</strong> Meridyen derecelerinin doğuya doğru büyümesi (26°D → 45°D) Türkiye'nin Doğu Yarım Küre'de bulunduğunu gösterir; boylamla açıklanır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Boylam = <strong>Sadece Zaman</strong> (yerel saat, saat dilimi, güneşin doğuş-batış saati). Şıklarda <strong>sıcaklık, yağış, iklim veya bitki örtüsü</strong> görüyorsan o ifade kesinlikle boylamla açıklanamaz!"
+  },
+  {
+    "id": "cogr_sk_1_q13",
+    "testId": "cogr_test_sk_1",
+    "testTitle": "Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)",
+    "topicId": "cogr_test_sk_1",
+    "topicName": "Türkiye Coğrafyası — Soru Kampı",
+    "category": "Genel Kültür",
+    "questionNumber": 13,
+    "questionText": "Ekvator'dan kutuplara doğru gidildikçe sıcaklığın azalması enlem etkisi ile açıklanır.\nBuna göre, aşağıda verilenlerden hangisi enlem-sıcaklık ilişkisine ters düşer?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Antalya'da denize girme süresinin Sinop'tan uzun olması"
+      },
+      {
+        "key": "B",
+        "text": "Akdeniz'de tuzluluk oranının Karadeniz'den fazla olması"
+      },
+      {
+        "key": "C",
+        "text": "Ülkemizde güneyden esen rüzgârların sıcaklığı artırması"
+      },
+      {
+        "key": "D",
+        "text": "Ege kıyılarında kuzeye doğru ilerlendikçe sıcaklıkların düşmesi"
+      },
+      {
+        "key": "E",
+        "text": "Doğuya doğru karın yerde kalma süresinin uzaması"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Doğuya doğru karın yerde kalma süresinin uzaması)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'nin Mutlak Konumu — Enlem–Sıcaklık İlişkisi ve Göreceli Konumla Çelişen Durumlar<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Enlem-sıcaklık ilişkisine göre Türkiye'de güneyden kuzeye gidildikçe güneş ışınlarının geliş açısı daralır ve sıcaklık azalır. Bu kurala uymayan veya enlem değişimi olmadan (batı-doğu yönünde) ortaya çıkan sıcaklık farkları göreceli konumun sonucudur.<br><br>• <strong>A) Antalya'da denize girme süresinin Sinop'tan uzun olması ❌:</strong> Antalya daha güneyde (Ekvator'a daha yakın) olduğu için daha sıcaktır; enlem-sıcaklık ilişkisine uygundur.<br>• <strong>B) Akdeniz'de tuzluluk oranının Karadeniz'den fazla olması ❌:</strong> Akdeniz daha güneyde yer aldığı için sıcaklık ve buharlaşma fazladır; tuzluluğun yüksek olması enlem-sıcaklık ilişkisine uygundur.<br>• <strong>C) Ülkemizde güneyden esen rüzgârların sıcaklığı artırması ❌:</strong> Kuzey Yarım Küre'de güneyden (Ekvator yönünden) gelen rüzgârlar sıcaklığı artırır; enlem etkisine uygundur.<br>• <strong>D) Ege kıyılarında kuzeye doğru ilerlendikçe sıcaklıkların düşmesi ❌:</strong> Aynı kıyı kuşağında güneyden kuzeye gidildikçe sıcaklığın düşmesi doğrudan enlem-sıcaklık ilişkisinin sonucudur.<br>• <strong>E) Doğuya doğru karın yerde kalma süresinin uzaması (Doğru Cevap ✔️):</strong> Aynı enlem doğrultusunda batıdan doğuya gidildikçe sıcaklığın düşmesi ve karın yerde kalma süresinin uzaması enlemle açıklanamaz; <strong>yükselti ve karasallık</strong> (göreceli konum) etkisidir.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Enlem-sıcaklık ilişkisi her zaman <strong>güney–kuzey</strong> karşılaştırması yapar. Cümlede <strong>\"doğuya doğru\"</strong>, <strong>\"kıyıdan iç kesimlere\"</strong> veya <strong>\"kuzeydeki merkezin güneydekinden sıcak olması\"</strong> gibi ifadeler varsa enlemle çelişir (göreceli konumdur)."
+  },
+  {
+    "id": "cogr_sk_1_q14",
+    "testId": "cogr_test_sk_1",
+    "testTitle": "Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)",
+    "topicId": "cogr_test_sk_1",
+    "topicName": "Türkiye Coğrafyası — Soru Kampı",
+    "category": "Genel Kültür",
+    "questionNumber": 14,
+    "questionText": "Aşağıdakilerden hangisinin Antalya Bölümü ile Doğu Karadeniz Bölümü arasında farklılık göstermesi mutlak konum ile açıklanamaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Orman üst sınırı"
+      },
+      {
+        "key": "B",
+        "text": "Gündüz süresi uzunluğu"
+      },
+      {
+        "key": "C",
+        "text": "Yaz turizmi süresi"
+      },
+      {
+        "key": "D",
+        "text": "Yıllık yağış miktarı"
+      },
+      {
+        "key": "E",
+        "text": "Kalıcı kar sınırı"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Yıllık yağış miktarı)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'nin Coğrafi Konumu — Mutlak (Matematik) Konum ile Göreceli (Özel) Konumun Karşılaştırılması<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Antalya Bölümü Türkiye'nin güneyinde (~36°–37°K), Doğu Karadeniz Bölümü ise kuzeyinde (~41°K) yer alır. Bu iki bölüm arasında enleme bağlı sıcaklık ve güneşlenme farklılıkları mutlak konumla açıklanırken, yağış miktarı farklılığı yer şekilleri ve hava kütleleri gibi göreceli konum etkenleriyle açıklanır.<br><br>• <strong>A) Orman üst sınırı ❌:</strong> Sıcaklığa bağlı olarak güneyden kuzeye doğru alçalır (Antalya'da daha yüksek, Doğu Karadeniz'de daha alçaktır); enlem (mutlak konum) ile açıklanır.<br>• <strong>B) Gündüz süresi uzunluğu ❌:</strong> Ekinoks tarihleri dışında farklı enlemlerdeki merkezlerde gündüz süreleri farklıdır; enlem (mutlak konum) ile açıklanır.<br>• <strong>C) Yaz turizmi süresi ❌:</strong> Antalya'nın Ekvator'a daha yakın olması nedeniyle sıcaklık ve güneşlenme süresi fazladır, deniz turizmi sezonu daha uzundur; enlem (mutlak konum) ile açıklanır.<br>• <strong>D) Yıllık yağış miktarı (Doğru Cevap ✔️):</strong> Doğu Karadeniz Bölümü'nün Türkiye'nin en çok yağış alan yeri olması enlemden değil; yüksek dağların kıyıya paralel uzanması, nemli kuzeybatılı/kuzeyli hava kütlelerinin yamaç boyunca yükselmesi (orografik yağış) ve denizellik gibi <strong>göreceli konum</strong> faktörlerinden kaynaklanır.<br>• <strong>E) Kalıcı kar sınırı ❌:</strong> Kalıcı (toktağan) kar alt sınırı sıcaklığa bağlı olarak Ekvator'dan kutuplara doğru alçalır; enlem (mutlak konum) ile açıklanır.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Kalıcı kar sınırı, orman üst sınırı, yerleşme ve tarım üst sınırı</strong> ile <strong>gündüz süresi</strong> klasik <strong>enlem (mutlak konum)</strong> göstergeleridir. <strong>Yağış miktarı, yağış rejimi ve orman alt sınırı</strong> ise daima <strong>göreceli konum</strong> (yer şekilleri, denizellik, nem) sonucudur!"
+  },
+  {
+    "id": "cogr_sk_1_q15",
+    "testId": "cogr_test_sk_1",
+    "testTitle": "Soru Kampı 1: Coğrafi Konum ve Yer Şekilleri (1)",
+    "topicId": "cogr_test_sk_1",
+    "topicName": "Türkiye Coğrafyası — Soru Kampı",
+    "category": "Genel Kültür",
+    "questionNumber": 15,
+    "questionText": "Türkiye'de cisimlerin gölge yönü yıl boyunca kuzeydir.\nBu durum, Türkiye'nin aşağıdaki özelliklerinden hangisi ile açıklanabilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kuzey Yarım Küre'de yer almasıyla"
+      },
+      {
+        "key": "B",
+        "text": "Güneş ışınlarını hiçbir zaman dik almamasıyla"
+      },
+      {
+        "key": "C",
+        "text": "Başlangıç Meridyeni'nin doğusunda yer almasıyla"
+      },
+      {
+        "key": "D",
+        "text": "Orta kuşakta bulunmasıyla"
+      },
+      {
+        "key": "E",
+        "text": "Yengeç Dönencesi'nin kuzeyinde yer almasıyla"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Yengeç Dönencesi'nin kuzeyinde yer almasıyla)<br><br>📐 <strong>Konu &amp; Coğrafi Koordinat:</strong><br>Türkiye'nin Mutlak (Matematik) Konumu — Dönenceler Dışında (Yengeç Dönencesi'nin Kuzeyinde) Yer Almanın Sonuçları<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Türkiye 36°–42° Kuzey paralelleri arasında, yani 23°27' Kuzey enlemindeki <strong>Yengeç Dönencesi'nin kuzeyinde</strong> yer alır. Güneş ışınları yıl boyunca en fazla 23°27' Kuzey enlemine kadar dik gelebildiği için, Türkiye'ye öğle vakti güneş ışınları her zaman <strong>güney</strong> yönünden gelir; bu nedenle cisimlerin öğle gölgeleri yıl boyunca daima <strong>kuzeye</strong> düşer.<br><br>• <strong>A) Kuzey Yarım Küre'de yer almasıyla ❌:</strong> Yeterli değildir; Ekvator (0°) ile Yengeç Dönencesi (23°27'K) arasındaki merkezler de Kuzey Yarım Küre'dedir ancak yılın belirli dönemlerinde güneş kuzeyde kaldığı için gölgeleri güneye de düşer.<br>• <strong>B) Güneş ışınlarını hiçbir zaman dik almamasıyla ❌:</strong> Tek başına gölge yönünün kuzey olduğunu açıklamaz; Oğlak Dönencesi'nin güneyindeki yerler de güneş ışınlarını dik almaz ama orada gölge yönü yıl boyunca güneydir.<br>• <strong>C) Başlangıç Meridyeni'nin doğusunda yer almasıyla ❌:</strong> Boylamla ilgili bir özelliktir; gölge yönü üzerinde etkisi yoktur.<br>• <strong>D) Orta kuşakta bulunmasıyla ❌:</strong> Güney Yarım Küre'de de orta kuşak vardır ve oradaki merkezlerde gölge yönü yıl boyunca güneydir; bu nedenle yönü tek başına belirlemez.<br>• <strong>E) Yengeç Dönencesi'nin kuzeyinde yer almasıyla (Doğru Cevap ✔️):</strong> Hem kuzeyde olmayı hem de dönence dışında kalmayı birlikte ifade ettiği için gölge yönünün yıl boyunca daima kuzeye düşmesinin kesin ve tam nedenidir.<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>ÖSYM ve EKYS sorularında en sık düşülen çeldiricidir: \"Gölge yönü yıl boyunca kuzey\" veya \"bakı yönü daima güney\" denildiğinde <strong>Kuzey Yarım Küre</strong> veya <strong>Orta Kuşak</strong> değil, mutlaka <strong>Yengeç Dönencesi'nin kuzeyinde yer alması</strong> seçilmelidir!"
   }
 ];
