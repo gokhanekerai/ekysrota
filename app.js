@@ -1114,7 +1114,7 @@ class EKYSApp {
             icon: '🔥',
             desc: 'Dağlar, Ovalar, Platolar, Akarsular, Kıyı Tipleri ve Yer Şekilleri Haritalı Sorular (15 Soru • 6 Haritalı).',
             filterKey: 'cogr_test_sk_5',
-            badge: '🔥 YENİ • 15 Soru'
+            badge: '15 Soru • Soru Kampı'
           },
           {
             id: 'cogr_test_sk_6_card',
@@ -1122,7 +1122,7 @@ class EKYSApp {
             icon: '🔥',
             desc: 'Rüzgâr Frekans Gülü, Yağış Oluşum Tipleri, Bitki Örtüsü, Ormanlar ve İklim Grafikleri (15 Soru • 7 Görselli).',
             filterKey: 'cogr_test_sk_6',
-            badge: '🔥 YENİ • 15 Soru'
+            badge: '15 Soru • Soru Kampı'
           },
           {
             id: 'cogr_test_sk_7_card',
@@ -1130,7 +1130,7 @@ class EKYSApp {
             icon: '🔥',
             desc: 'Kır-Kent Yerleşmeleri, Köy Altı Yerleşmeler, Nüfus Yoğunluğu ve Göç Haritalı Sorular (15 Soru • 3 Haritalı).',
             filterKey: 'cogr_test_sk_7',
-            badge: '🔥 YENİ • 15 Soru'
+            badge: '15 Soru • Soru Kampı'
           },
           {
             id: 'cogr_test_sk_8_card',
@@ -1138,6 +1138,38 @@ class EKYSApp {
             icon: '🔥',
             desc: 'Madenler, Enerji Santralleri, Sanayi Kuruluş Yerleri, Limanlar ve Turizm Haritalı Sorular (15 Soru • 5 Haritalı).',
             filterKey: 'cogr_test_sk_8',
+            badge: '15 Soru • Soru Kampı'
+          },
+          {
+            id: 'cogr_test_sk_9_card',
+            name: '🔥 Soru Kampı 9: Coğrafi Konum ve Yer Şekilleri (3)',
+            icon: '🔥',
+            desc: 'İç ve Dış Kuvvetler, Karstik Şekiller, Göller, Akarsu Aşındırma-Biriktirme ve Haritalı Sorular (15 Soru • 5 Haritalı).',
+            filterKey: 'cogr_test_sk_9',
+            badge: '🔥 YENİ • 15 Soru'
+          },
+          {
+            id: 'cogr_test_sk_10_card',
+            name: '🔥 Soru Kampı 10: Türkiye İklimi ve Doğal Afetler (3)',
+            icon: '🔥',
+            desc: 'İklim Elemanları, Basınç-Rüzgârlar, Doğal Afet Dağılışı, Toprak ve Bitki Örtüsü Haritalı Sorular (15 Soru • 5 Haritalı).',
+            filterKey: 'cogr_test_sk_10',
+            badge: '🔥 YENİ • 15 Soru'
+          },
+          {
+            id: 'cogr_test_sk_11_card',
+            name: '🔥 Soru Kampı 11: Nüfus, Göç ve Yerleşme (3)',
+            icon: '🔥',
+            desc: 'Nüfus Politikaları, Demografik Dönüşüm, Kır-Kent Yerleşmeleri ve Göç Hareketleri (15 Soru).',
+            filterKey: 'cogr_test_sk_11',
+            badge: '🔥 YENİ • 15 Soru'
+          },
+          {
+            id: 'cogr_test_sk_12_card',
+            name: '🔥 Soru Kampı 12: Türkiye Ekonomik Coğrafyası (3)',
+            icon: '🔥',
+            desc: 'Tarım, Madenler, Enerji Kaynakları, Sanayi, Ulaşım ve Bölgesel Kalkınma Projeleri (15 Soru • 5 Haritalı).',
+            filterKey: 'cogr_test_sk_12',
             badge: '🔥 YENİ • 15 Soru'
           }
         ]
@@ -1151,10 +1183,10 @@ class EKYSApp {
             id: 'cogr_soru_kampi_cat',
             name: '🔥 Soru Kampı',
             icon: '🔥',
-            desc: 'KPSS / AGS / EKYS Türkiye Coğrafyası Soru Kampı mini testleri (8 Test • 120 Soru).',
+            desc: 'KPSS / AGS / EKYS Türkiye Coğrafyası Soru Kampı mini testleri (12 Test • 180 Soru).',
             filterKey: 'cogr_test_sk_1',
             targetSubtopic: 'cografya-soru-kampi',
-            badge: '🔥 8 Test • 120 Soru'
+            badge: '🔥 12 Test • 180 Soru'
           },
           {
             id: 'cogr_ekonomi_cat',
