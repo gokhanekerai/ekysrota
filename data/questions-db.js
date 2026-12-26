@@ -140193,5 +140193,1769 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     ],
     "correctAnswer": "D",
     "explanation": "✅ <strong>Doğru Cevap: D</strong> (Keban)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Türkiye'de Enerji Kaynakları → Enerji Üretiminin İklim Koşullarına Bağımlılığı<br><br>🔍 <strong>Detaylı Coğrafi ve Pedagojik Analiz:</strong><br>Hidroelektrik (su gücü), güneş ve rüzgâr santrallerinde elektrik üretimi yağış, bulutluluk ve rüzgâr gibi iklim koşullarına göre yıl içinde veya yıllar arasında dalgalanırken; fosil yakıtlı termik santraller ile jeotermal santraller iklim koşullarından doğrudan etkilenmez.<br><br>• <strong>A) Sarayköy (Denizli):</strong> Jeotermal (yer altı sıcak su buharı) enerji santralidir; yerin iç yapısına (fay hatlarına) bağlı olduğu için iklim koşullarından etkilenmez. ❌<br>• <strong>B) Yatağan (Muğla):</strong> Linyit ile çalışan termik santraldir; üretimi iklim koşullarına bağlı değildir. ❌<br>• <strong>C) Çatalağzı (Zonguldak):</strong> Taş kömürü ile çalışan termik santraldir; iklim koşullarından etkilenmez. ❌<br>• <strong>D) Keban (Elâzığ):</strong> Fırat Nehri üzerinde kurulu büyük bir <strong>hidroelektrik santralidir (HES)</strong>. Yağışların bol veya kurak geçmesine ve kar erimelerine bağlı olarak akarsu debisi değiştikçe ürettiği enerji miktarı en fazla değişen santraldir. (Doğru Cevap ✔️)<br>• <strong>E) Ambarlı (İstanbul):</strong> Doğal gazla çalışan termik santraldir; iklim koşullarından bağımsız olarak sürekli elektrik üretebilir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>\"İklim koşullarından en az etkilenen yenilenebilir kaynak\" sorulursa <strong>jeotermal (Sarayköy / Germencik)</strong>; \"iklimden en fazla etkilenen santral\" sorulursa <strong>HES (Keban, Karakaya, Atatürk)</strong> veya <strong>RES / GES</strong> seçilir."
+  },
+  {
+    "id": "inkilap_sk_1_q1",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 1,
+    "questionText": "I. İttihat ve Terakki Cemiyeti\nII. Hürriyet ve İtilaf Fırkası\nIII. Reval Görüşmesi\nYukarıdakilerden hangileri II. Meşrutiyet'in ilanında etkili olmuştur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (I ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>II. Meşrutiyet, 23 Temmuz 1908'de II. Abdülhamit tarafından Kanun-i Esasi'nin yeniden yürürlüğe konulmasıyla ilan edilmiştir. Bu süreçte iç dinamik olarak İttihat ve Terakki Cemiyeti'nin Makedonya'daki eylemleri, dış dinamik olarak ise 9-10 Haziran 1908 tarihli Reval Görüşmesi belirleyici olmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> İttihat ve Terakki Cemiyeti, 1889'da kurulmuş ve özellikle Makedonya'da (Resneli Niyazi ve Enver Bey'in dağa çıkmasıyla) başlattığı hareketle II. Abdülhamit'i meşrutiyeti yeniden ilan etmeye zorlamıştır. Bu nedenle II. Meşrutiyet'in ilanında doğrudan etkilidir. ✔️<br>• <strong>II. Öncül:</strong> Hürriyet ve İtilaf Fırkası, II. Meşrutiyet'in ilanından çok sonra, 21 Kasım 1911 tarihinde İttihat ve Terakki'ye karşı ana muhalefet partisi olarak kurulmuştur. Kronolojik olarak 1908'deki ilanda etkili olması mümkün değildir. ❌<br>• <strong>III. Öncül:</strong> Haziran 1908'de İngiltere Kralı VII. Edward ile Rus Çarı II. Nikolay arasında yapılan Reval Görüşmesi'nde Makedonya'da ıslahat ve Osmanlı topraklarının paylaşımı gündeme gelmiştir. Bu dış tehdit, İttihat ve Terakki'nin devleti parçalanmaktan kurtarmak için meşrutiyet talebini hızlandırmasına yol açmıştır. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>I. Meşrutiyet'in ilanında <strong>Genç Osmanlılar (Jön Türkler)</strong> ve <strong>Tersane (İstanbul) Konferansı (1876)</strong>; II. Meşrutiyet'in ilanında ise <strong>İttihat ve Terakki Cemiyeti</strong> ve <strong>Reval Görüşmesi (1908)</strong> etkilidir. İki meşrutiyeti dış etkenleriyle eşleştirerek ezberle!"
+  },
+  {
+    "id": "inkilap_sk_1_q2",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 2,
+    "questionText": "Aşağıdakilerden hangisi, II. Meşrutiyet'in ilânında etkili olan İttihat ve Terakki Cemiyeti'nin özelliklerinden biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1889'da askerî tıbbiye öğrencileri tarafından İstanbul'da kurulmuştur."
+      },
+      {
+        "key": "B",
+        "text": "1907'de Mustafa Kemal'in kurduğu Vatan ve Hürriyet Cemiyeti'ne katılmıştır."
+      },
+      {
+        "key": "C",
+        "text": "Turancılık fikrini savunmuştur."
+      },
+      {
+        "key": "D",
+        "text": "Mizan ve Meşveret gazeteleri başlıca yayın organlarıdır."
+      },
+      {
+        "key": "E",
+        "text": "1918'de kapatıldıktan sonra, Teceddüt Fırkası adı ile faaliyet göstermiştir."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (1907'de Mustafa Kemal'in kurduğu Vatan ve Hürriyet Cemiyeti'ne katılmıştır.)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>İttihat ve Terakki Cemiyeti, 1889'da İstanbul'da Mekteb-i Tıbbiye-i Askeriye öğrencileri tarafından İttihad-ı Osmanî adıyla kurulmuş, 1908'den 1918'e kadar Osmanlı siyasetine damgasını vurmuştur. 1907'de gerçekleşen birleşmede İttihat ve Terakki başka bir cemiyete katılmamış, aksine diğer cemiyetler İttihat ve Terakki çatısı altında toplanmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) 1889'da askerî tıbbiye öğrencileri tarafından İstanbul'da kurulmuştur:</strong> Doğrudur; İbrahim Temo, Abdullah Cevdet, İshak Sükuti, Mehmet Reşit ve Hikmet Emin tarafından Askerî Tıbbiye'de kurulmuştur. ❌<br>• <strong>B) 1907'de Mustafa Kemal'in kurduğu Vatan ve Hürriyet Cemiyeti'ne katılmıştır:</strong> Yanlıştır. Katılım yönü tam tersidir; Mustafa Kemal'in 1906'da Şam'da kurup Selanik'te şubesini açtığı Vatan ve Hürriyet Cemiyeti'nin kadroları 1907'de İttihat ve Terakki Cemiyeti'ne katılmıştır. (Doğru Cevap ✔️)<br>• <strong>C) Turancılık fikrini savunmuştur:</strong> Doğrudur; özellikle Balkan Savaşları sonrasında Osmanlıcılık zayıflayınca İttihat ve Terakki Türkçülük ve Turancılık (Pantürkizm) fikrini benimsemiştir. ❌<br>• <strong>D) Mizan ve Meşveret gazeteleri başlıca yayın organlarıdır:</strong> Doğrudur; Ahmet Rıza Bey'in çıkardığı Meşveret ve Mizancı Murat'ın çıkardığı Mizan, Jön Türk/İttihat ve Terakki hareketinin temel yayın organlarındandır. ❌<br>• <strong>E) 1918'de kapatıldıktan sonra, Teceddüt Fırkası adı ile faaliyet göstermiştir:</strong> Doğrudur; Kasım 1918'de son kongresinde kendini fesheden cemiyet, Teceddüt Fırkası adıyla yeniden yapılanmıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>ÖSYM ve EKYS sorularında <strong>özne–nesne ters çevirme</strong> tuzağı çok sık kullanılır: \"İttihat ve Terakki, Vatan ve Hürriyet'e katıldı\" ifadesi yanlıştır; doğrusu \"Vatan ve Hürriyet, İttihat ve Terakki'ye katıldı\" şeklindedir."
+  },
+  {
+    "id": "inkilap_sk_1_q3",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 3,
+    "questionText": "İkinci Meşrutiyet döneminde;\nI. Girit,\nII. Bosna-Hersek,\nIII. Yunanistan\nbölgelerinden hangileri kaybedilen topraklar arasındadır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (I ve II)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>23 Temmuz 1908'de II. Meşrutiyet'in ilan edilmesinin hemen ardından Osmanlı Devleti'nde yaşanan iç karışıklığı fırsat bilen devletler ve bölgeler Ekim 1908'de harekete geçmiş; Bulgaristan, Girit ve Bosna-Hersek bu dönemde kaybedilmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> Girit Meclisi, 1908'deki II. Meşrutiyet karışıklığından yararlanarak Yunanistan'a bağlandığını ilan etmiştir (kesinleşmesi 1913 Londra/Atina Antlaşmalarıyla olmuştur). II. Meşrutiyet döneminde kaybedilen topraklar arasındadır. ✔️<br>• <strong>II. Öncül:</strong> Avusturya-Macaristan İmparatorluğu, 5 Ekim 1908'de Bosna-Hersek'i resmen ilhak ettiğini açıklamıştır. II. Meşrutiyet döneminin doğrudan toprak kayıplarındandır. ✔️<br>• <strong>III. Öncül:</strong> Yunanistan, II. Meşrutiyet döneminde değil, çok daha önce II. Mahmut döneminde imzalanan 1829 Edirne Antlaşması ile Osmanlı Devleti'nden ayrılarak bağımsızlığını kazanmıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>II. Meşrutiyet'in ilanı (1908) sırasında kaybedilen üç toprağı <strong>\"B-G-B\"</strong> koduyla aklında tut: <strong>B</strong>ulgaristan (bağımsız oldu), <strong>G</strong>irit (Yunanistan'a bağlandı), <strong>B</strong>osna-Hersek (Avusturya-Macaristan tarafından ilhak edildi)."
+  },
+  {
+    "id": "inkilap_sk_1_q4",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 4,
+    "questionText": "31 Mart Olayı sonrasında;\nI. padişahın tahttan indirilmesi,\nII. yenilik taraftarlarının yönetim üzerindeki gücünü artırması,\nIII. ordunun siyasete karışması\ngelişmelerinden hangilerinin ortaya çıktığı savunulabilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>31 Mart Olayı (13 Nisan 1909), Türk tarihinde mevcut meşrutiyet rejimine karşı çıkarılan ilk isyandır. Selanik'ten gelen Hareket Ordusu tarafından bastırılmasının ardından Osmanlı siyasal sisteminde köklü güç dengesi değişiklikleri yaşanmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> İsyanın bastırılmasından sonra Meclis-i Umumi (Ayan ve Mebusan Meclisleri ortak oturumu) kararıyla II. Abdülhamit tahttan indirilmiş ve yerine V. Mehmet Reşat getirilmiştir. Böylece Osmanlı tarihinde ilk kez bir padişah meclis kararıyla tahttan indirilmiştir. ✔️<br>• <strong>II. Öncül:</strong> İsyanın bastırılmasıyla meşrutiyet yanlısı İttihat ve Terakki Cemiyeti ile yenilik taraftarları yönetimdeki ağırlığını artırmış; 1909 Kanun-i Esasi değişiklikleriyle padişahın yetkileri kısıtlanarak meclis üstünlüğü güçlendirilmiştir. ✔️<br>• <strong>III. Öncül:</strong> Hareket Ordusu'nun rejimi koruma gerekçesiyle İstanbul'a gelip siyasete müdahale etmesi ve ardından ordu mensuplarının siyasi kamplaşmalar içinde yer alması, ordunun siyasete karışması sürecini derinleştirmiştir (bu durum daha sonra Balkan Savaşları'ndaki yenilginin de temel nedenlerinden biri olmuştur). ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>31 Mart Olayı'nın 3 kritik sonucunu unutma: <strong>(1)</strong> II. Abdülhamit meclis kararıyla tahttan indirildi, <strong>(2)</strong> 1909 Kanun-i Esasi değişikliği ile tam demokratik-parlamenter yapıya yaklaşıldı, <strong>(3)</strong> İttihat ve Terakki ile ordunun siyasetteki etkisi arttı."
+  },
+  {
+    "id": "inkilap_sk_1_q5",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 5,
+    "questionText": "31 Mart İsyanı'nı bastırmak için Selanik'ten İstanbul'a gelen Hareket Ordusu'nun komutanı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mustafa Kemal Paşa"
+      },
+      {
+        "key": "B",
+        "text": "Mahmut Şevket Paşa"
+      },
+      {
+        "key": "C",
+        "text": "Hüseyin Avni Paşa"
+      },
+      {
+        "key": "D",
+        "text": "Mehmet Nuri Paşa"
+      },
+      {
+        "key": "E",
+        "text": "Selahattin Adil Paşa"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Mahmut Şevket Paşa)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>13 Nisan 1909'da İstanbul'da patlak veren 31 Mart İsyanı'nı bastırmak amacıyla Selanik'teki 3. Ordu birliklerinden oluşturulan Hareket Ordusu, İstanbul'a yürümüş ve 24 Nisan 1909'da şehre girerek isyanı bastırmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Mustafa Kemal Paşa:</strong> Hareket Ordusu'nun komutanı değil, <strong>Kurmay Başkanı</strong>dır (o dönemde Kolağası rütbesindedir; orduya \"Hareket Ordusu\" adını da o vermiştir). ❌<br>• <strong>B) Mahmut Şevket Paşa:</strong> Selanik'teki 3. Ordu Komutanı olan Mahmut Şevket Paşa, Hareket Ordusu'nun komutasını üstlenerek İstanbul'a girmiş ve 31 Mart İsyanı'nı bastırmıştır. (Doğru Cevap ✔️)<br>• <strong>C) Hüseyin Avni Paşa:</strong> Sultan Abdülaziz'in tahttan indirilmesinde (1876) rol oynayan seraskerdir; 1876'da Çerkes Hasan Olayı'nda öldürülmüştür. ❌<br>• <strong>D) Mehmet Nuri Paşa:</strong> Hareket Ordusu'nun komutanı değildir. ❌<br>• <strong>E) Selahattin Adil Paşa:</strong> Çanakkale Savaşı ve Kurtuluş Savaşı'nda (Güney Cephesi) görev yapmış Osmanlı/Türk komutanıdır; Hareket Ordusu komutanı değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru <strong>\"Hareket Ordusu'nun komutanı\"</strong> derse cevap <strong>Mahmut Şevket Paşa</strong>; <strong>\"Hareket Ordusu'nun kurmay başkanı\"</strong> veya <strong>\"orduya bu adı veren kişi\"</strong> derse cevap <strong>Mustafa Kemal</strong>'dir. A şıkkındaki çeldiriciye düşme!"
+  },
+  {
+    "id": "inkilap_sk_1_q6",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 6,
+    "questionText": "Türk tarihinde çok partili hayata ilk kez hangi dönemde geçilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tanzimat Dönemi"
+      },
+      {
+        "key": "B",
+        "text": "II. Meşrutiyet Dönemi"
+      },
+      {
+        "key": "C",
+        "text": "İstibdat Dönemi"
+      },
+      {
+        "key": "D",
+        "text": "I. Meşrutiyet Dönemi"
+      },
+      {
+        "key": "E",
+        "text": "Cumhuriyet Dönemi"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (II. Meşrutiyet Dönemi)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Türk siyasi tarihinde ilk kez çok partili siyasal hayat, 23 Temmuz 1908'de ilan edilen II. Meşrutiyet Dönemi'nde başlamıştır. Bu dönemde İttihat ve Terakki Cemiyeti (Fırkası), Osmanlı Ahrar Fırkası ve Hürriyet ve İtilaf Fırkası gibi çok sayıda siyasi parti kurulup seçimlere katılmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Tanzimat Dönemi:</strong> 1839–1876 yıllarını kapsar; anayasa, parlamento ve siyasi parti henüz yoktur. ❌<br>• <strong>B) II. Meşrutiyet Dönemi:</strong> 1908–1918 yılları arasında, özellikle 1909 Kanun-i Esasi değişiklikleriyle cemiyet ve parti kurma hakkı güvence altına alınmış ve Türk tarihinde ilk kez çok partili hayata geçilmiştir. (Doğru Cevap ✔️)<br>• <strong>C) İstibdat Dönemi:</strong> 1878–1908 yılları arasında Meclis-i Mebusan'ın kapalı tutulduğu, siyasi partilerin yasak olduğu baskı dönemidir. ❌<br>• <strong>D) I. Meşrutiyet Dönemi:</strong> 1876–1878 yıllarında Türk tarihinde ilk kez anayasal ve parlamenter sisteme geçilmiş, ancak bu dönemde herhangi bir siyasi parti kurulmamıştır. ❌<br>• <strong>E) Cumhuriyet Dönemi:</strong> Çok partili hayata geçiş denemeleri (Terakkiperver Cumhuriyet Fırkası, Serbest Cumhuriyet Fırkası) yapılmış ve 1946'da kalıcı çok partili hayata geçilmiştir; ancak \"Türk tarihinde ilk kez\" ifadesi II. Meşrutiyet'i işaret eder. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru köküne dikkat et: <strong>\"Türk tarihinde ilk kez çok partili hayat\"</strong> → <strong>II. Meşrutiyet (1908)</strong>; <strong>\"Cumhuriyet döneminde ilk muhalefet partisi\"</strong> → <strong>Terakkiperver Cumhuriyet Fırkası (1924)</strong>; <strong>\"Kesintisiz çok partili hayat\"</strong> → <strong>1946 (Demokrat Parti)</strong>."
+  },
+  {
+    "id": "inkilap_sk_1_q7",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 7,
+    "questionText": "II. Meşrutiyet Dönemi'nde Prens Sabahattin önderliğinde kurulan Türk siyasî tarihinin ilk muhalefet partisi aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Osmanlı Ahrar Fırkası"
+      },
+      {
+        "key": "B",
+        "text": "İttihad-ı Muhammedî Fırkası"
+      },
+      {
+        "key": "C",
+        "text": "Fedakâran-ı Millet Fırkası"
+      },
+      {
+        "key": "D",
+        "text": "Mutedil Hürriyetperverân Fırkası"
+      },
+      {
+        "key": "E",
+        "text": "Hürriyet ve İtilaf Fırkası"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Osmanlı Ahrar Fırkası)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>II. Meşrutiyet'in ilanının hemen ardından 14 Eylül 1908 tarihinde kurulan Osmanlı Ahrar Fırkası, Prens Sabahattin'in \"Teşebbüs-i Şahsî ve Adem-i Merkeziyet\" (bireysel girişimcilik ve yerinden yönetim) görüşlerini benimseyen, Türk siyasi tarihinin ilk resmî muhalefet partisidir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Osmanlı Ahrar Fırkası:</strong> 14 Eylül 1908'de Prens Sabahattin'in fikri önderliğinde İttihat ve Terakki'ye karşı kurulan Türk siyasi tarihinin ilk muhalefet partisidir. (Doğru Cevap ✔️)<br>• <strong>B) İttihad-ı Muhammedî Fırkası:</strong> 5 Nisan 1909'da Derviş Vahdeti öncülüğünde kurulmuş, 31 Mart Olayı'nın çıkmasında etkili olmuştur. ❌<br>• <strong>C) Fedakâran-ı Millet Fırkası:</strong> II. Meşrutiyet'in başlarında sürgünden dönen bazı Jön Türklerin kurduğu kısa ömürlü bir cemiyettir; Prens Sabahattin'in kurduğu ilk muhalefet partisi değildir. ❌<br>• <strong>D) Mutedil Hürriyetperverân Fırkası:</strong> 1909 sonlarında İsmail Kemal Bey öncülüğünde kurulan ve sonradan Hürriyet ve İtilaf'a katılan bir fırkadır. ❌<br>• <strong>E) Hürriyet ve İtilaf Fırkası:</strong> 21 Kasım 1911'de İttihat ve Terakki karşıtı tüm muhalif grupların birleşmesiyle kurulan en büyük muhalefet partisidir, ancak ilk muhalefet partisi değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Prens Sabahattin + Adem-i Merkeziyetçilik + İlk Muhalefet Partisi</strong> üçlüsünü gördüğün anda cevabın <strong>Osmanlı Ahrar Fırkası (1908)</strong> olduğunu işaretle!"
+  },
+  {
+    "id": "inkilap_sk_1_q8",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 8,
+    "questionText": "Aşağıdakilerden hangisi birtakım gizli yollarla Trablusgarp'a yardıma giden Osmanlı subaylarından biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Enver Paşa"
+      },
+      {
+        "key": "B",
+        "text": "Mustafa Kemal Paşa"
+      },
+      {
+        "key": "C",
+        "text": "İsmet Paşa"
+      },
+      {
+        "key": "D",
+        "text": "Ali Fuat Paşa"
+      },
+      {
+        "key": "E",
+        "text": "Nuri Paşa"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (İsmet Paşa)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1911–1912 Trablusgarp Savaşı'nda Osmanlı Devleti, Mısır'ın İngiliz işgalinde olması ve donanmanın yetersizliği nedeniyle bölgeye resmî ordu gönderememiş; bunun üzerine aralarında Mustafa Kemal, Enver Bey, Nuri (Conker), Fethi (Okyar) ve Fuat (Bulca) gibi isimlerin bulunduğu gönüllü subaylar kılık değiştirerek Mısır ve Tunus üzerinden gizlice Trablusgarp'a gitmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Enver Paşa:</strong> Tüccar Hamdi takma adıyla gizlice Trablusgarp'a giderek Bingazi'de yerel halkı İtalyanlara karşı örgütlemiştir. ❌<br>• <strong>B) Mustafa Kemal Paşa:</strong> \"Gazeteci Mustafa Şerif\" takma adıyla Mısır üzerinden gizlice Trablusgarp'a geçmiş; Derne ve Tobruk'ta İtalyanlara karşı başarılı savunmalar yönetmiştir. ❌<br>• <strong>C) İsmet Paşa:</strong> İsmet İnönü, Trablusgarp Savaşı yıllarında (1910–1913) <strong>Yemen'de</strong> görevliydi (Yemen İsyanı'nı bastırma harekâtı ve İmam Yahya ile yürütülen barış görüşmelerinde bulunmuştur). Trablusgarp'a giden subaylar arasında yer almamıştır. (Doğru Cevap ✔️)<br>• <strong>D) Ali Fuat Paşa:</strong> Dönemin Millî Mücadele kadrosundan olan gönüllü/yurt dışı görevli Osmanlı subayları arasında sınav kaynaklarında çeldirici dışı grupta verilmektedir (Trablusgarp'ta özellikle Ali Fethi Okyar, Ali Çetinkaya ve Fuat Bulca aktif görev almıştır). ❌<br>• <strong>E) Nuri Paşa:</strong> Nuri Conker (ve Nuri Killigil), Mustafa Kemal ve Enver Bey ile birlikte gizlice Trablusgarp'a gidip Derne-Tobruk ve Bingazi hatlarında savaşan gönüllü subaylardandır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Trablusgarp'a gizlice giden gönüllü subaylar sorulduğunda <strong>İsmet İnönü</strong>'yü hemen ele; çünkü İsmet İnönü 1910–1913 arasında <strong>Yemen</strong>'deydi!"
+  },
+  {
+    "id": "inkilap_sk_1_q9",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 9,
+    "questionText": "I. Derne\nII. Tobruk\nIII. Anafartalar\nYukarıdaki cephelerden hangilerinde Mustafa Kemal emperyalizme karşı mücadele vermiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Mustafa Kemal, sömürgeci (emperyalist) güçlere karşı ilk askerî mücadelesini 1911–1912 Trablusgarp Savaşı'nda İtalya'ya karşı vermiş; ardından I. Dünya Savaşı'nda Çanakkale Cephesi'nde (1915) İngiliz ve Fransız emperyalizmine karşı büyük zaferler kazanmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> Derne, 1911–1912 Trablusgarp Savaşı'nda Mustafa Kemal'in sömürge arayışındaki İtalyan emperyalizmine karşı yerel halkı örgütleyerek direniş yürüttüğü cephelerden biridir. ✔️<br>• <strong>II. Öncül:</strong> Tobruk, yine Trablusgarp Savaşı sırasında Mustafa Kemal'in İtalyan kuvvetlerini kıyı şeridinde durdurduğu ve ilk önemli askerî başarısını kazandığı bölgedir. ✔️<br>• <strong>III. Öncül:</strong> Anafartalar, 1915 Çanakkale Savaşı'nda Mustafa Kemal'in Anafartalar Grup Komutanı olarak İngiltere ve Fransa öncülüğündeki İtilaf (emperyalist) devletlerinin İstanbul'u işgal etme planını bozduğu cephedir. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Derne ve Tobruk (1911-1912)</strong> Mustafa Kemal'in emperyalizme karşı <strong>ilk</strong> mücadelesi; <strong>Anafartalar, Conkbayırı, Arıburnu (1915)</strong> ise onun yurt içinde ve dünyada tanınmasını sağlayan Çanakkale zaferleridir. Üçü de anti-emperyalist mücadele alanlarıdır."
+  },
+  {
+    "id": "inkilap_sk_1_q10",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 10,
+    "questionText": "İtalya, Trablusgarp Savaşı sırasında Osmanlı Devleti'ni barışa zorlamak amacı ile aşağıdaki yerlerden hangisini işgal etmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "On İki Ada"
+      },
+      {
+        "key": "B",
+        "text": "Fas"
+      },
+      {
+        "key": "C",
+        "text": "Bozcaada"
+      },
+      {
+        "key": "D",
+        "text": "İmroz"
+      },
+      {
+        "key": "E",
+        "text": "Tunus"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (On İki Ada)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1911–1912 Trablusgarp Savaşı'nda gönüllü Osmanlı subayları ve yerel halkın direnişi karşısında iç kesimlere ilerleyemeyen İtalya, Osmanlı Devleti'ni barış masasına oturtmak için 1912 baharında Çanakkale Boğazı'nı ablukaya almış, Beyrut'u bombalamış ve Rodos ile On İki Ada'yı işgal etmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) On İki Ada:</strong> İtalya, Osmanlı'yı barışa zorlamak amacıyla Nisan–Mayıs 1912'de Rodos ve On İki Ada'yı işgal etmiştir. Uşi Antlaşması (18 Ekim 1912) ile bu adalar Yunan işgaline karşı geçici olarak İtalya'ya bırakılmış, ancak bir daha geri alınamamıştır. (Doğru Cevap ✔️)<br>• <strong>B) Fas:</strong> Osmanlı toprağı olmayıp 1912'de Fransa ve İspanya himayesine girmiştir. ❌<br>• <strong>C) Bozcaada:</strong> Trablusgarp Savaşı'nda İtalya tarafından işgal edilmemiştir; Lozan Antlaşması ile Türkiye'de kalan iki Ege adasından biridir. ❌<br>• <strong>D) İmroz (Gökçeada):</strong> Trablusgarp Savaşı'nda İtalya'nın işgal ettiği yerlerden değildir; Lozan Antlaşması ile Türkiye'ye bırakılmıştır. ❌<br>• <strong>E) Tunus:</strong> 1881 yılında Fransa tarafından işgal edilmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İtalya'nın Trablusgarp Savaşı'nda Osmanlı'yı barışa zorlamak için yaptığı 3 hamleyi unutma: <strong>(1)</strong> Rodos ve On İki Ada'yı işgal etmesi, <strong>(2)</strong> Çanakkale Boğazı'nı ablukaya alması, <strong>(3)</strong> Beyrut Limanı'nı bombalaması."
+  },
+  {
+    "id": "inkilap_sk_1_q11",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 11,
+    "questionText": "II. Meşrutiyet Dönemi'nde yaşanan olaylar arasında aşağıdakilerden hangisi yer almaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bulgaristan'ın bağımsız olması"
+      },
+      {
+        "key": "B",
+        "text": "31 Mart Olayı'nın çıkması"
+      },
+      {
+        "key": "C",
+        "text": "Girit'in Yunanistan'a bağlanması"
+      },
+      {
+        "key": "D",
+        "text": "Bosna-Hersek'in Avusturya-Macaristan tarafından ilhakı"
+      },
+      {
+        "key": "E",
+        "text": "Duyun-u Umumiyenin kurulması"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Duyun-u Umumiyenin kurulması)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>II. Meşrutiyet Dönemi, 23 Temmuz 1908'de başlayıp 1918'e (Mondros Ateşkesi ve Meclis-i Mebusan'ın feshine) kadar sürer. Düyun-u Umumiye İdaresi ise bu dönemden 27 yıl önce, İstibdat Dönemi'nde (1881) kurulmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Bulgaristan'ın bağımsız olması:</strong> 5 Ekim 1908'de, II. Meşrutiyet'in ilanından hemen sonraki karışıklık döneminde gerçekleşmiştir. ❌<br>• <strong>B) 31 Mart Olayı'nın çıkması:</strong> 13 Nisan 1909'da II. Meşrutiyet rejimine karşı çıkarılan gerici isyandır; II. Meşrutiyet Dönemi olayıdır. ❌<br>• <strong>C) Girit'in Yunanistan'a bağlanması:</strong> Ekim 1908'de Girit Meclisi'nin Yunanistan'a katılma kararı almasıyla II. Meşrutiyet Dönemi'nde yaşanmıştır. ❌<br>• <strong>D) Bosna-Hersek'in Avusturya-Macaristan tarafından ilhakı:</strong> 5 Ekim 1908'de II. Meşrutiyet'in ilanının yarattığı otorite boşluğunda gerçekleşmiştir. ❌<br>• <strong>E) Duyun-u Umumiyenin kurulması:</strong> Osmanlı Devleti'nin dış borçlarını ödeyememesi üzerine 20 Aralık 1881'de Muharrem Kararnamesi ile II. Abdülhamit'in <strong>İstibdat Dönemi</strong>'nde kurulmuştur; II. Meşrutiyet Dönemi'nde yer almaz. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Düyun-u Umumiye (1881)</strong> = Muharrem Kararnamesi = II. Abdülhamit (İstibdat Dönemi). II. Meşrutiyet (1908) ile arasındaki 27 yıllık kronolojik farkı asla karıştırma!"
+  },
+  {
+    "id": "inkilap_sk_1_q12",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 12,
+    "questionText": "I. Balkan Savaşı sırasında Osmanlı Devleti'nin içinde bulunduğu durumdan yararlanarak bağımsızlığını ilan eden son Balkan devleti aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yunanistan"
+      },
+      {
+        "key": "B",
+        "text": "Bulgaristan"
+      },
+      {
+        "key": "C",
+        "text": "Sırbistan"
+      },
+      {
+        "key": "D",
+        "text": "Karadağ"
+      },
+      {
+        "key": "E",
+        "text": "Arnavutluk"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Arnavutluk)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Balkan Savaşı (1912–1913) sırasında Osmanlı Devleti'nin Balkan ordularına karşı ağır yenilgiler alması ve Arnavutluk ile kara bağlantısının kopması üzerine, Arnavutluk 28 Kasım 1912'de bağımsızlığını ilan etmiştir. Böylece Osmanlı'dan ayrılan son Balkan ulusu Arnavutlar olmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Yunanistan:</strong> Osmanlı Devleti'nden bağımsızlığını kazanan <strong>ilk</strong> Balkan devletidir (1829 Edirne Antlaşması). ❌<br>• <strong>B) Bulgaristan:</strong> 5 Ekim 1908'de II. Meşrutiyet'in ilanı sırasındaki karışıklıktan yararlanarak bağımsızlığını ilan etmiştir. ❌<br>• <strong>C) Sırbistan:</strong> 1878 Berlin Antlaşması ile bağımsızlığını kazanmıştır. ❌<br>• <strong>D) Karadağ:</strong> 1878 Berlin Antlaşması ile bağımsızlığını kazanmıştır (I. Balkan Savaşı'nı başlatan devlettir). ❌<br>• <strong>E) Arnavutluk:</strong> I. Balkan Savaşı sırasında (28 Kasım 1912) Osmanlı Devleti'nden ayrılarak bağımsızlığını ilan eden <strong>son</strong> Balkan devletidir; bu ayrılış Osmanlıcılık fikir akımının kesin olarak iflas ettiğini göstermiştir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Osmanlı'dan ayrılan Balkan devletlerinin kronolojisi: <strong>İlk → Yunanistan (1829)</strong>; <strong>Sırbistan–Karadağ–Romanya (1878 Berlin)</strong>; <strong>Bulgaristan (1908)</strong>; <strong>Son → Arnavutluk (1912, I. Balkan Savaşı)</strong>. Arnavutluk'un ayrılması <strong>Osmanlıcılık</strong> akımının çöküşünün sembolüdür!"
+  },
+  {
+    "id": "inkilap_sk_1_q13",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 13,
+    "questionText": "1916'da İngiltere ile Hicaz Emiri Şerif Hüseyin arasında imzalanan ve Arap halkının Osmanlı Devleti'ne karşı ayaklanmasına karşın İngiltere'nin de Arapların bağımsızlığını tanımasını öngören gizli antlaşma aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sykes-Picot"
+      },
+      {
+        "key": "B",
+        "text": "Petrograt Protokolü"
+      },
+      {
+        "key": "C",
+        "text": "Mac Mahon"
+      },
+      {
+        "key": "D",
+        "text": "İstanbul"
+      },
+      {
+        "key": "E",
+        "text": "Saint Jean de Maurienne"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Mac Mahon)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı sırasında İtilaf Devletleri, Osmanlı topraklarını kendi aralarında paylaşmak üzere bir dizi gizli antlaşma yapmıştır. İngiltere'nin Mısır Yüksek Komiseri Sir Henry McMahon ile Hicaz Emiri Şerif Hüseyin arasında 1915–1916 yıllarında yürütülen gizli yazışmalar ve anlaşma (Mac Mahon Antlaşması), Arap İsyanı'nı tetiklemiş ve Osmanlı'nın Hicaz-Yemen cephesini sarsarak Ümmetçilik (İslamcılık) akımına ağır darbe vurmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Sykes-Picot:</strong> 1916'da İngiltere ile Fransa arasında imzalanmış; Orta Doğu'daki Arap topraklarının (Irak, Suriye, Lübnan, Ürdün) iki devlet arasında paylaşımını öngörmüştür. ❌<br>• <strong>B) Petrograt Protokolü:</strong> 1916'da İngiltere, Fransa ve Çarlık Rusya arasında imzalanmış; Doğu Anadolu ve Trabzon'a kadar Karadeniz kıyıları Rusya'ya verilmiştir. ❌<br>• <strong>C) Mac Mahon:</strong> İngiltere (Mısır Valisi McMahon) ile Hicaz Emiri Şerif Hüseyin arasında yapılan, Arapların Osmanlı'ya isyan etmesi karşılığında bağımsız bir Arap devleti kurulmasını vadeden gizli antlaşmadır. (Doğru Cevap ✔️)<br>• <strong>D) İstanbul (Boğazlar) Antlaşması:</strong> 1915'te İngiltere, Fransa ve Rusya arasında imzalanmış; İstanbul ve Boğazlar Çarlık Rusya'ya vaat edilmiştir. ❌<br>• <strong>E) Saint Jean de Maurienne:</strong> 1917'de İngiltere, Fransa ve İtalya arasında imzalanmış; İzmir, Konya, Antalya ve Batı Anadolu İtalya'ya bırakılmıştır (Rusya'nın onayı olmadığı için geçersiz kalmıştır). ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Gizli antlaşmaları tek kelimelik anahtarlarla eşleştir: <strong>İstanbul → Boğazlar/Rusya</strong>, <strong>Sykes-Picot → Orta Doğu/İngiltere-Fransa</strong>, <strong>Petrograt → Doğu Anadolu/Rusya</strong>, <strong>Saint Jean de Maurienne → İzmir-Antalya/İtalya</strong>, <strong>Mac Mahon → Şerif Hüseyin/Arap İsyanı</strong>!"
+  },
+  {
+    "id": "inkilap_sk_1_q14",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 14,
+    "questionText": "Aşağıdakilerden hangisi, I. Dünya Savaşı'nın sonuçlarından biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Milletler Cemiyeti'nin kurulması"
+      },
+      {
+        "key": "B",
+        "text": "Manda ve himaye sisteminin ortaya çıkması"
+      },
+      {
+        "key": "C",
+        "text": "Osmanlı Devleti'nin Orta Doğu'daki topraklarını kaybetmesi"
+      },
+      {
+        "key": "D",
+        "text": "İtalya ve Almanya'nın siyasi birliklerini tamamlamaları"
+      },
+      {
+        "key": "E",
+        "text": "Yeni devletlerin kurulması"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (İtalya ve Almanya'nın siyasi birliklerini tamamlamaları)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı (1914–1918) dünya siyasi haritasını kökten değiştirmiş; çok uluslu imparatorluklar yıkılmış, yeni ulus-devletler kurulmuş ve sömürgecilik \"manda ve himaye\" adı altında devam etmiştir. İtalya (1870) ve Almanya'nın (1871) siyasi birliklerini tamamlaması ise savaşın sonucu değil, sömürgecilik yarışını hızlandıran temel <strong>nedenlerinden</strong> biridir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Milletler Cemiyeti'nin kurulması:</strong> Wilson İlkeleri doğrultusunda Paris Barış Konferansı'nda kararlaştırılan ve 1920'de kurulan Milletler Cemiyeti, I. Dünya Savaşı'nın sonucudur. ❌<br>• <strong>B) Manda ve himaye sisteminin ortaya çıkması:</strong> Sömürgeciliğin Wilson İlkeleri'ne uydurulmuş yeni biçimi olarak Paris Barış Konferansı'nda ortaya çıkmıştır; savaşın sonucudur. ❌<br>• <strong>C) Osmanlı Devleti'nin Orta Doğu'daki topraklarını kaybetmesi:</strong> Savaş sonunda Osmanlı İmparatorluğu parçalanmış; Suriye, Irak, Filistin, Hicaz ve Yemen gibi Orta Doğu toprakları kaybedilmiştir. ❌<br>• <strong>D) İtalya ve Almanya'nın siyasi birliklerini tamamlamaları:</strong> İtalya 1870'te, Almanya 1871'de siyasi birliğini tamamlamıştır. Bu gelişme I. Dünya Savaşı'nın sonucu değil, bloklaşmayı ve sömürge rekabetini tetikleyen <strong>nedenlerinden</strong> biridir. (Doğru Cevap ✔️)<br>• <strong>E) Yeni devletlerin kurulması:</strong> Avusturya-Macaristan, Rus ve Osmanlı imparatorluklarının dağılmasıyla Polonya, Çekoslovakya, Yugoslavya, Macaristan, Letonya, Litvanya, Estonya ve Türkiye gibi yeni devletler kurulmuştur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Savaşın <strong>nedenleri</strong> ile <strong>sonuçlarını</strong> ayır: <strong>Almanya (1871) ve İtalya'nın (1870) siyasi birliğini tamamlaması → NEDEN</strong>; <strong>Milletler Cemiyeti, manda-himaye, yeni devletler ve totaliter rejimlerin (Faşizm, Nazizm) doğması → SONUÇ</strong>!"
+  },
+  {
+    "id": "inkilap_sk_1_q15",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 15,
+    "questionText": "İttihat ve Terakki Cemiyeti 1918'de kapatıldıktan sonra, aşağıdaki isimlerden hangisiyle faaliyetlerini sürdürmüştür?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Teceddüt"
+      },
+      {
+        "key": "B",
+        "text": "İçtihat"
+      },
+      {
+        "key": "C",
+        "text": "İstiklal"
+      },
+      {
+        "key": "D",
+        "text": "Tesanüt"
+      },
+      {
+        "key": "E",
+        "text": "Mutedil"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Teceddüt)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı'nın yenilgiyle sonuçlanması ve Mondros Ateşkes Antlaşması'nın (30 Ekim 1918) imzalanmasının ardından İttihat ve Terakki liderleri (Talat, Enver ve Cemal Paşalar) yurt dışına çıkmış; cemiyet 1–5 Kasım 1918'de yapılan son kongresinde kendini feshederek <strong>Teceddüt Fırkası</strong> (Yenilenme Partisi) adıyla yeniden kurulmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Teceddüt:</strong> İttihat ve Terakki Cemiyeti'nin Kasım 1918'de kendini feshetmesinin ardından mal varlığını ve teşkilatını devrederek faaliyetlerini sürdürdüğü yeni partinin adı <strong>Teceddüt Fırkası</strong>'dır. (Doğru Cevap ✔️)<br>• <strong>B) İçtihat:</strong> Abdullah Cevdet tarafından çıkarılan Batıcı fikir dergisinin adıdır; İttihat ve Terakki'nin devamı olan parti değildir. ❌<br>• <strong>C) İstiklal:</strong> I. TBMM içinde yer alan siyasal gruplardan biridir; 1918'de İttihat ve Terakki yerine kurulan parti değildir. ❌<br>• <strong>D) Tesanüt:</strong> I. TBMM içinde eski İttihatçıların oluşturduğu gruplardan biri (Tesanüt Grubu) olup 1920 sonrasında ortaya çıkmıştır; 1918'de kurulan devam partisi değildir. ❌<br>• <strong>E) Mutedil:</strong> II. Meşrutiyet Dönemi'nde İttihat ve Terakki'ye muhalif olarak kurulan Mutedil Hürriyetperverân Fırkası'nı çağrıştıran çeldiricidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>\"Teceddüt\"</strong> kelimesi <strong>yenilenme</strong> anlamına gelir. İttihat ve Terakki 1918'de kendini feshedip <strong>\"Teceddüt Fırkası\"</strong> adıyla yenilenmiştir; bu bilgiyi I. TBMM'deki <strong>Tesanüt Grubu</strong> ile karıştırma!"
+  },
+  {
+    "id": "inkilap_sk_1_q16",
+    "testId": "inkilap_sk_1",
+    "testTitle": "🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp, Balkanlar ve I. Dünya Savaşı",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 16,
+    "questionText": "İtalya'nın Trablusgarp'ı işgal etmesi üzerine bölgeye \"gazeteci\" kimliğiyle gizlice giden Mustafa Kemal aşağıdaki takma adlardan hangisini kullanmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Şerif"
+      },
+      {
+        "key": "B",
+        "text": "Asım"
+      },
+      {
+        "key": "C",
+        "text": "Şevki"
+      },
+      {
+        "key": "D",
+        "text": "Eşref"
+      },
+      {
+        "key": "E",
+        "text": "Vasıf"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Şerif)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Eylül 1911'de İtalya'nın Trablusgarp'a saldırması üzerine Mısır İngiliz kontrolünde olduğu için bölgeye resmî subay kimliğiyle geçilememiş; Mustafa Kemal, Tanin gazetesi muhabiri <strong>\"Gazeteci Mustafa Şerif\"</strong> sahte kimliği ve pasaportuyla Mısır üzerinden gizlice Trablusgarp'a ulaşmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Şerif:</strong> Mustafa Kemal'in Trablusgarp'a giderken kullandığı resmî takma ad \"Gazeteci Mustafa Şerif\"tir. (Doğru Cevap ✔️)<br>• <strong>B) Asım:</strong> Mustafa Kemal'in Hatay meselesinde (1937) Kurun gazetesinde yazdığı imzasız/müstear yazılarda kullandığı takma ad <strong>Asım Us</strong>'tur; Trablusgarp'ta kullandığı ad değildir. ❌<br>• <strong>C) Şevki:</strong> Mustafa Kemal'in Trablusgarp'ta kullandığı takma ad değildir. ❌<br>• <strong>D) Eşref:</strong> Trablusgarp'ta görev alan Teşkilat-ı Mahsusa subaylarından Kuşçubaşı Eşref'i çağrıştıran çeldiricidir. ❌<br>• <strong>E) Vasıf:</strong> Mustafa Kemal'in Trablusgarp'ta kullandığı takma ad değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mustafa Kemal'in iki meşhur takma adını asla karıştırma: <strong>Trablusgarp'ta (1911) → Gazeteci Şerif</strong>; <strong>Hatay meselesinde (1937, Kurun gazetesi) → Asım Us</strong>! (Enver Bey ise Trablusgarp'ta <strong>Tüccar Hamdi</strong> adını kullanmıştır.)"
+  },
+  {
+    "id": "inkilap_sk_2_q1",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 1,
+    "questionText": "Aşağıdaki sahil kasabalarından hangisinin Mondros Ateşkesi’nden sonra İtalyan işgallerine uğradığı söylenemez?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bodrum"
+      },
+      {
+        "key": "B",
+        "text": "Marmaris"
+      },
+      {
+        "key": "C",
+        "text": "Fethiye"
+      },
+      {
+        "key": "D",
+        "text": "Kuşadası"
+      },
+      {
+        "key": "E",
+        "text": "Ayvalık"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Ayvalık)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>30 Ekim 1918 tarihli Mondros Ateşkes Antlaşması’nın 7. maddesine dayanarak başlayan işgaller sürecinde İtalya, 1919 baharında Güneybatı Anadolu kıyılarını (Antalya–Muğla–Kuşadası hattı) işgal ederken; Kuzey Ege’deki İzmir–Ayvalık hattı Yunanistan tarafından işgal edilmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İtalyanlar, Paris Barış Konferansı’nda İzmir’in Yunanistan’a verilmesine tepki olarak kendilerine gizli antlaşmalarla vaat edilen güneybatı kıyılarına hızla asker çıkarmıştır.<br><br>• <strong>A) Bodrum:</strong> 11 Mayıs 1919’da İtalyan birlikleri tarafından işgal edilen Muğla kıyı kasabalarındandır. ❌<br>• <strong>B) Marmaris:</strong> 11 Mayıs 1919’da İtalyan işgaline uğrayan Güneybatı Anadolu sahil kasabalarındandır. ❌<br>• <strong>C) Fethiye:</strong> Antalya’nın ardından İtalyanların 1919 Mayıs’ında asker çıkardığı kıyı yerleşimlerindendir. ❌<br>• <strong>D) Kuşadası:</strong> 14 Mayıs 1919’da İtalyanlar tarafından işgal edilen Ege kıyısındaki en kuzey İtalyan işgal noktalarındandır. ❌<br>• <strong>E) Ayvalık:</strong> 29 Mayıs 1919’da İtalyanlar değil, <strong>Yunanlılar</strong> tarafından işgal edilmiştir; burada Yarbay Ali (Çetinkaya) komutasındaki 172. Alay ilk düzenli askerî direnişi göstermiştir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İtalyan işgal sahasını harita üzerinde “Antalya – Fethiye – Marmaris – Bodrum – Kuşadası – Konya” yayı olarak kodlayın; Kuşadası’nın kuzeyindeki İzmir ve Ayvalık hattı ise Yunan işgal bölgesidir."
+  },
+  {
+    "id": "inkilap_sk_2_q2",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 2,
+    "questionText": "Ruslar I. Dünya Savaşı’ndan çekilince Ermeniler ve Gürcüler Azerbaycan Türkleri üzerine yürümüştür.\nBu doğrultuda İstanbul Hükümeti aşağıdakilerden hangisinin komutanlığında Azerbaycan Türkleri ve Dağıstanlı gönüllülerden oluşan “Kafkas İslam Ordusu”nu kurmuştur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Enver Paşa"
+      },
+      {
+        "key": "B",
+        "text": "Talat Paşa"
+      },
+      {
+        "key": "C",
+        "text": "Cemal Paşa"
+      },
+      {
+        "key": "D",
+        "text": "Ali Fuat Paşa"
+      },
+      {
+        "key": "E",
+        "text": "Nuri Paşa"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Nuri Paşa)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>3 Mart 1918 Brest-Litovsk Antlaşması ile Rusya’nın I. Dünya Savaşı’ndan çekilmesinin ardından Kafkasya’da oluşan otorite boşluğunda Azerbaycan Türklerine yönelik saldırılar artınca, 1918 baharında <strong>Kafkas İslam Ordusu</strong> kurulmuş ve 15 Eylül 1918’de Bakü kurtarılmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Harbiye Nazırı Enver Paşa’nın talimatıyla kurulan bu ordunun doğrudan saha komutanlığı kardeşi Nuri Paşa’ya verilmiştir.<br><br>• <strong>A) Enver Paşa:</strong> Harbiye Nazırı ve Başkomutan Vekili olup Kafkas İslam Ordusu’nun kurulma emrini vermiştir ancak ordunun komutanı değildir. ❌<br>• <strong>B) Talat Paşa:</strong> İttihat ve Terakki liderlerinden ve dönemin Sadrazamıdır; askerî cephe komutanı değildir. ❌<br>• <strong>C) Cemal Paşa:</strong> Bahriye Nazırı ve 4. Ordu (Suriye–Filistin / Kanal) Komutanıdır. ❌<br>• <strong>D) Ali Fuat Paşa:</strong> Ali Fuat Cebesoy, Millî Mücadele’de 20. Kolordu ve Batı Cephesi Komutanlığı ile Moskova Büyükelçiliği görevleriyle tanınır. ❌<br>• <strong>E) Nuri Paşa:</strong> Nuri (Killigil) Paşa, Kafkas İslam Ordusu Komutanı olarak Bakü’yü Ermeni-Bolşevik ve İngiliz kuvvetlerinden kurtarmış, “Bakü Fatihi” olarak anılmıştır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>“Kafkas İslam Ordusu” ve “Bakü’nün kurtuluşu (15 Eylül 1918)” ifadelerini gördüğünüzde Enver Paşa çeldiricisine düşmeden doğrudan kardeşi <strong>Nuri Paşa (Killigil)</strong> şıkkına gidin."
+  },
+  {
+    "id": "inkilap_sk_2_q3",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 3,
+    "questionText": "Birinci Dünya Savaşı’ndaki mücadelelerinden dolayı;\nI. Cevat Çobanlı Paşa “18 Mart Kahramanı”\nII. Halil Kut Paşa “Kut’ül Amare Kahramanı”\nIII. Fahrettin Paşa “Çöl Kaplanı veya Medine Müdafii”\nunvanlarıyla anılmaktadırlar.\nBu bilgiler dikkate alındığında yukarıdaki komutanların unvan almalarında etkili olan cepheler aşağıdakilerden hangisinde doğru olarak gruplandırılmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I: Suriye-Filistin | II: Hicaz-Yemen | III: Kafkas"
+      },
+      {
+        "key": "B",
+        "text": "I: Çanakkale | II: Irak-Basra | III: Hicaz-Yemen"
+      },
+      {
+        "key": "C",
+        "text": "I: Suriye-Filistin | II: Irak-Basra | III: Çanakkale"
+      },
+      {
+        "key": "D",
+        "text": "I: Çanakkale | II: Hicaz-Yemen | III: Irak-Basra"
+      },
+      {
+        "key": "E",
+        "text": "I: Irak-Basra | II: Suriye-Filistin | III: Hicaz-Yemen"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (I: Çanakkale | II: Irak-Basra | III: Hicaz-Yemen)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı’nda (1914–1918) Osmanlı Devleti’nin savunma cephelerinde olağanüstü başarı gösteren komutanlar, görev yaptıkları cephe ve muharebelerle özdeşleşen tarihî unvanlar kazanmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Her bir komutanın unvanını aldığı cephe aşağıda tek tek doğrulanmıştır:<br><br>• <strong>I. Öncül:</strong> Cevat Çobanlı Paşa, Çanakkale Müstahkem Mevki Komutanı olarak 18 Mart 1915 deniz zaferini yönetmiş ve “18 Mart Kahramanı” unvanını <strong>Çanakkale Cephesi</strong>’nde kazanmıştır. ✔️<br>• <strong>II. Öncül:</strong> Halil Kut Paşa, 6. Ordu Komutanı olarak Nisan 1916’da General Townshend komutasındaki İngiliz kuvvetlerini esir almış ve “Kut’ül Amare Kahramanı” unvanını <strong>Irak-Basra Cephesi</strong>’nde kazanmıştır. ✔️<br>• <strong>III. Öncül:</strong> Fahrettin (Türkkan) Paşa, İngiliz destekli Arap isyanına ve kuşatmaya rağmen Mondros’tan sonra dahi Medine’yi kahramanca savunarak “Çöl Kaplanı / Medine Müdafii” unvanını <strong>Hicaz-Yemen Cephesi</strong>’nde kazanmıştır. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bu üçlü eşleştirme EKYS’nin en sık tekrar eden cephe-komutan kalıbıdır: <strong>Cevat Çobanlı = Çanakkale</strong>, <strong>Halil Kut = Irak (Kut’ül Amare)</strong>, <strong>Fahrettin Paşa = Hicaz-Yemen (Medine)</strong>."
+  },
+  {
+    "id": "inkilap_sk_2_q4",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 4,
+    "questionText": "Mondros Ateşkesi’nden sonra İngilizlerin asker çıkardığı yerler arasında aşağıdakilerden hangisi gösterilemez?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kars"
+      },
+      {
+        "key": "B",
+        "text": "Samsun"
+      },
+      {
+        "key": "C",
+        "text": "Zonguldak"
+      },
+      {
+        "key": "D",
+        "text": "Batum"
+      },
+      {
+        "key": "E",
+        "text": "Merzifon"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Zonguldak)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Mondros Ateşkes Antlaşması (30 Ekim 1918) sonrasında İngiltere stratejik limanları, demir yolu kavşaklarını, petrol bölgelerini ve Kafkasya geçişlerini kontrol altına alırken; Fransa da güney bölgeleri ile Batı Karadeniz’deki kömür havzasına yönelmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Seçeneklerdeki şehirlerin hangi İtilaf devleti tarafından işgal edildiğini inceleyelim:<br><br>• <strong>A) Kars:</strong> İngilizler tarafından 1919’da işgal edilip Güneybatı Kafkas Hükümeti dağıtılmış, bölge Ermenilere bırakılmıştır. ❌<br>• <strong>B) Samsun:</strong> İngilizler tarafından 9 Mart 1919’da Karadeniz’den İç Anadolu’ya açılan kapı olarak asker çıkarılan merkezlerdendir. ❌<br>• <strong>C) Zonguldak:</strong> Taşkömürü madenlerinin stratejik önemi nedeniyle İngilizler değil, 8 Mart 1919’da <strong>Fransızlar</strong> tarafından işgal edilmiştir. (Doğru Cevap ✔️)<br>• <strong>D) Batum:</strong> Petrol nakil hattı ve Kafkasya çıkışı nedeniyle İngiliz işgaline uğramıştır. ❌<br>• <strong>E) Merzifon:</strong> İngilizlerin Samsun’un ardından iç kesimlerdeki güvenlik ve ulaşım kontrolü için asker çıkardığı noktalardandır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Karadeniz kıyısındaki işgallerde <strong>Samsun–Merzifon–Batum = İngiltere</strong>, taşkömürü merkezi <strong>Zonguldak = Fransa</strong> ayrımını mutlaka zihninizde net tutun."
+  },
+  {
+    "id": "inkilap_sk_2_q5",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 5,
+    "questionText": "• Savaşa en son katılan İtilaf Devleti\n• Savaştan ilk çekilen İtilaf Devleti\n• Savaşa girince savaşın süresini kısaltan devlet\n• Savaş sırasında rejim değişikliği yaşayan devlet\nI. Dünya Savaşı ile ilgili bu bilgiler aşağıdaki devletlerle eşleştirildiğinde hangisi dışarıda kalır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "ABD"
+      },
+      {
+        "key": "B",
+        "text": "Yunanistan"
+      },
+      {
+        "key": "C",
+        "text": "Japonya"
+      },
+      {
+        "key": "D",
+        "text": "Fransa"
+      },
+      {
+        "key": "E",
+        "text": "Rusya"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Fransa)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1914–1918 yılları arasında süren I. Dünya Savaşı’nda İtilaf (Anlaşma) Devletleri bloğuna yeni katılımlar ve bloktan ayrılmalar savaşın seyrini ve süresini doğrudan belirlemiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Verilen dört bilginin devletlerle birebir eşleştirmesi şu şekildedir:<br><br>• <strong>A) ABD:</strong> Nisan 1917’de İtilaf bloğunda savaşa girerek ekonomik ve askerî üstünlüğü kesinleştirmiş, <strong>savaşın süresini kısaltan devlet</strong> olmuştur. ❌<br>• <strong>B) Yunanistan:</strong> Temmuz 1917’de İtilaf bloğuna katılarak <strong>savaşa en son katılan İtilaf Devleti</strong> olmuştur. ❌<br>• <strong>C) Japonya:</strong> Uzak Doğu’daki Alman sömürgelerini ele geçirdikten sonra aktif çatışmadan ayrılan ve <strong>savaştan ilk çekilen İtilaf Devleti</strong> olarak kabul edilen ülkedir. ❌<br>• <strong>D) Fransa:</strong> I. Dünya Savaşı’nın başından sonuna kadar İtilaf bloğunun kurucu ve ana savaşan devletlerinden biridir; yukarıdaki dört özellikten hiçbiriyle eşleşmez. (Doğru Cevap ✔️)<br>• <strong>E) Rusya:</strong> 1917 Bolşevik İhtilali ile Çarlık rejimi yıkılıp Sovyet yönetimine geçildiği için <strong>savaş sırasında rejim değişikliği yaşayan devlet</strong>tir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>I. Dünya Savaşı’nda “enler” tablosunu ezberleyin: <strong>İlk çekilen İtilaf = Japonya</strong>, <strong>En son katılan İtilaf = Yunanistan</strong>, <strong>Süreyi kısaltan = ABD</strong>, <strong>Süreyi uzatan = Osmanlı Devleti</strong>, <strong>Taraf değiştiren = İtalya</strong>."
+  },
+  {
+    "id": "inkilap_sk_2_q6",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 6,
+    "questionText": "Yunanlıların İzmir’i işgali sırasında “Yaşasın (Zito) Venizelos” demediği için öldürülen subay aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Fahrettin Altay Bey"
+      },
+      {
+        "key": "B",
+        "text": "Süleyman Fethi Bey"
+      },
+      {
+        "key": "C",
+        "text": "Hasan Tahsin Bey"
+      },
+      {
+        "key": "D",
+        "text": "Cevat Abbas Bey"
+      },
+      {
+        "key": "E",
+        "text": "İzzettin Bey"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Süleyman Fethi Bey)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>15 Mayıs 1919’da Yunan birliklerinin İzmir’e çıkmasıyla başlayan işgal günü, Osmanlı subay ve sivil halkına yönelik ağır katliamlar yaşanmış; bu olaylar Anadolu’da ulusal bilincin hızla uyanmasına ve mitinglerin düzenlenmesine yol açmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İzmir’in işgali sırasında yaşanan bu simgesel olayın kahramanı ve diğer şıklardaki isimler:<br><br>• <strong>A) Fahrettin Altay Bey:</strong> Millî Mücadele’de 5. Süvari Kolordusu Komutanı olup Büyük Taarruz’da İzmir’e ilk giren komutanlardandır. ❌<br>• <strong>B) Süleyman Fethi Bey:</strong> İzmir Askerlik Şubesi Başkanı (Albay) olup, işgal sırasında Yunan askerlerinin “Zito (Yaşasın) Venizelos” diye bağırma baskısını onuruyla reddettiği için süngülenerek şehit edilmiştir. (Doğru Cevap ✔️)<br>• <strong>C) Hasan Tahsin Bey:</strong> Asıl adı Osman Nevres olan gazeteci; İzmir’in işgalinde Yunan bayraktarına ilk kurşunu atarak şehit olmuştur. ❌<br>• <strong>D) Cevat Abbas Bey:</strong> Mustafa Kemal Paşa’nın başyaveridir (Amasya Genelgesi’ni kaleme alan yaver). ❌<br>• <strong>E) İzzettin Bey:</strong> İzzettin Çalışlar, Kurtuluş Savaşı’nda Batı Cephesi’nde önemli kolordu görevleri üstlenmiş komutanlardandır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İzmir’in işgalinde (15 Mayıs 1919) iki ismi birbirine karıştırmayın: <strong>İlk kurşunu atan gazeteci = Hasan Tahsin (Osman Nevres)</strong>; <strong>“Zito Venizelos” demediği için şehit edilen subay = Albay Süleyman Fethi Bey</strong>."
+  },
+  {
+    "id": "inkilap_sk_2_q7",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 7,
+    "questionText": "Mustafa Kemal I. Dünya Savaşı’nda Çanakkale Cephesi’nde görevliyken askerlerine “Ben size savaşmayı değil, ölmeyi emrediyorum” demiştir.\nMustafa Kemal bu sözünü aşağıdaki mevzilerden hangisindeki mücadeleler sırasında söylemiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Anafartalar"
+      },
+      {
+        "key": "B",
+        "text": "Arıburnu"
+      },
+      {
+        "key": "C",
+        "text": "Conkbayırı"
+      },
+      {
+        "key": "D",
+        "text": "Kireçtepe"
+      },
+      {
+        "key": "E",
+        "text": "Seddülbahir"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Conkbayırı)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Çanakkale Kara Savaşları’nın başladığı 25 Nisan 1915 sabahı, 19. Tümen Komutanı Yarbay Mustafa Kemal, inisiyatif alarak 57. Alay ile Kocaçimen–Conkbayırı hattına intikal etmiş ve düşmanın ilerleyişini durdurmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Çanakkale kara muharebelerindeki mevziler ve Mustafa Kemal’in görev alanları:<br><br>• <strong>A) Anafartalar:</strong> Ağustos 1915’te Mustafa Kemal’in Anafartalar Grup Komutanı olarak büyük zafer kazandığı bölgedir; bu söz Nisan 1915’te söylenmiştir. ❌<br>• <strong>B) Arıburnu:</strong> Anzak çıkarmasının yapıldığı kıyı bölgesi olup, Mustafa Kemal’in 57. Alay’a tarihî emri verdiği nokta Conkbayırı sırtlarıdır. ❌<br>• <strong>C) Conkbayırı:</strong> Mustafa Kemal, 25 Nisan 1915’te 57. Alay’a “Ben size taarruz emretmiyorum, ölmeyi emrediyorum!” tarihî emrini <strong>Conkbayırı</strong> mevzilerindeki kritik savunma sırasında vermiştir. (Doğru Cevap ✔️)<br>• <strong>D) Kireçtepe:</strong> Ağustos 1915’te Anafartalar bölgesinin kuzey kanadında gerçekleşen muharebe alanıdır. ❌<br>• <strong>E) Seddülbahir:</strong> Gelibolu Yarımadası’nın güney ucundaki İngiliz-Fransız çıkarma bölgesidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>EKYS ve KPSS sorularında “Ben size savaşmayı/taarruzu değil, ölmeyi emrediyorum” sözünün mekânı sorulduğunda hem Arıburnu hem Conkbayırı şıklarda varsa kesin cevap daima <strong>Conkbayırı</strong>’dır."
+  },
+  {
+    "id": "inkilap_sk_2_q8",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 8,
+    "questionText": "Çanakkale Deniz Savaşlarında gösterdiği başarıdan dolayı 18 Mart Kahramanı unvanını alan komutan aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Enver Paşa"
+      },
+      {
+        "key": "B",
+        "text": "Mustafa Kemal"
+      },
+      {
+        "key": "C",
+        "text": "Cevat Paşa"
+      },
+      {
+        "key": "D",
+        "text": "Fethi Bey"
+      },
+      {
+        "key": "E",
+        "text": "Rauf Bey"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Cevat Paşa)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>18 Mart 1915’te İngiliz ve Fransız birleşik donanmasının Çanakkale Boğazı’nı denizden geçme girişimi, Nusret Mayın Gemisi’nin döşediği mayınlar ve kıyı tabyalarının ateşiyle ağır yenilgiye uğratılmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Seçeneklerdeki tarihî şahsiyetlerin görev ve unvanları:<br><br>• <strong>A) Enver Paşa:</strong> Harbiye Nazırı ve Başkomutan Vekilidir; “18 Mart Kahramanı” unvanı ona ait değildir. ❌<br>• <strong>B) Mustafa Kemal:</strong> Çanakkale Kara Savaşlarında (Arıburnu, Conkbayırı, Anafartalar) gösterdiği başarıyla “Anafartalar Kahramanı” olarak anılmıştır. ❌<br>• <strong>C) Cevat Paşa:</strong> Çanakkale Müstahkem Mevki Komutanı Cevat (Çobanlı) Paşa, 18 Mart 1915 deniz zaferindeki sevk ve idaresi nedeniyle <strong>18 Mart Kahramanı</strong> unvanını almıştır. (Doğru Cevap ✔️)<br>• <strong>D) Fethi Bey:</strong> Ali Fethi Okyar, Sofya Elçiliği ve Millî Mücadele sonrası TBMM Başkanlığı/Başbakanlık görevleriyle tanınır. ❌<br>• <strong>E) Rauf Bey:</strong> Rauf Orbay, Balkan Savaşlarında “Hamidiye Kahramanı” olarak anılmış, Mondros Ateşkes Antlaşması’nı imzalamıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Çanakkale’de deniz ve kara kahramanlarını ayırın: <strong>Deniz = 18 Mart Kahramanı (Cevat Çobanlı Paşa)</strong>; <strong>Kara = Anafartalar Kahramanı (Mustafa Kemal)</strong>."
+  },
+  {
+    "id": "inkilap_sk_2_q9",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 9,
+    "questionText": "Aşağıdakilerden hangisi Mustafa Kemal’in, I. Dünya Savaşı’nda aldığı görevlerden biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Çanakkale 19. Tümen Komutanlığı"
+      },
+      {
+        "key": "B",
+        "text": "Diyarbakır 16. Kolordu Komutanlığı"
+      },
+      {
+        "key": "C",
+        "text": "Suriye 7. Ordu Komutanlığı"
+      },
+      {
+        "key": "D",
+        "text": "Suriye Yıldırım Orduları Grup Komutanlığı"
+      },
+      {
+        "key": "E",
+        "text": "Kafkas 15. Kolordu Komutanlığı"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Kafkas 15. Kolordu Komutanlığı)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Mustafa Kemal, I. Dünya Savaşı boyunca sırasıyla <strong>Çanakkale</strong> (1915), <strong>Kafkas</strong> (1916–1917) ve <strong>Suriye–Filistin</strong> (1917–1918) cephelerinde (kısa kodlama: <strong>ÇKS</strong>) üst düzey komutanlık görevleri yürütmüştür.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Seçeneklerdeki askerî birliklerin Mustafa Kemal ile ilişkisi:<br><br>• <strong>A) Çanakkale 19. Tümen Komutanlığı:</strong> 1915’te Tekirdağ’da kurup Gelibolu’ya götürdüğü ve kara savaşlarında destan yazdığı görevidir. ❌<br>• <strong>B) Diyarbakır 16. Kolordu Komutanlığı:</strong> 1916’da Kafkas Cephesi’nde üstlendiği görev olup Muş ve Bitlis’i Rus işgalinden kurtarmıştır. ❌<br>• <strong>C) Suriye 7. Ordu Komutanlığı:</strong> 1917 ve 1918 yıllarında Suriye–Filistin Cephesi’nde yürüttüğü görevdir. ❌<br>• <strong>D) Suriye Yıldırım Orduları Grup Komutanlığı:</strong> 31 Ekim 1918’de Liman von Sanders’ten devraldığı ve I. Dünya Savaşı’ndaki son askerî görevidir. ❌<br>• <strong>E) Kafkas 15. Kolordu Komutanlığı:</strong> Erzurum merkezli 15. Kolordu’nun komutanı Mustafa Kemal değil, <strong>Kâzım Karabekir Paşa</strong>’dır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Kolordu numaraları EKYS’de sık sorulur: <strong>16. Kolordu (Diyarbakır / Muş-Bitlis) = Mustafa Kemal</strong>, <strong>15. Kolordu (Erzurum) = Kâzım Karabekir</strong>, <strong>20. Kolordu (Ankara) = Ali Fuat Cebesoy</strong>."
+  },
+  {
+    "id": "inkilap_sk_2_q10",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 10,
+    "questionText": "Aşağıdakilerden hangisi İttihat Terakki Dönemi’nde yapılan ıslahatlardan birisi değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İnas Darülfünun’un açılması"
+      },
+      {
+        "key": "B",
+        "text": "İnas Rüştiyesi’nin açılması"
+      },
+      {
+        "key": "C",
+        "text": "Takvim-i Garbi’nin kullanılması"
+      },
+      {
+        "key": "D",
+        "text": "İnas İdadisi’nin açılması"
+      },
+      {
+        "key": "E",
+        "text": "Türk Ocağı’nın açılması"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (İnas Rüştiyesi’nin açılması)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>II. Meşrutiyet ve İttihat ve Terakki iktidarı dönemi (1908–1918), kadınların yükseköğretime erişimi, millî kültür kurumlarının açılması ve Batı takvimine uyum gibi önemli modernleşme adımlarının atıldığı bir süreçtir; buna karşılık ilk kız ortaokulları çok daha erken bir dönemde, Tanzimat yıllarında açılmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Seçeneklerdeki gelişmelerin dönemlerini karşılaştıralım:<br><br>• <strong>A) İnas Darülfünun’un açılması:</strong> Osmanlı’nın ilk kız üniversitesi olan İnas Darülfünunu 1914 yılında İttihat ve Terakki döneminde açılmıştır. ❌<br>• <strong>B) İnas Rüştiyesi’nin açılması:</strong> İlk kız ortaokulu (Cevri Kalfa İnas Rüştiyesi), <strong>Tanzimat Dönemi’nde</strong> Sultan Abdülmecid zamanında (1858–1859) açılmıştır; İttihat ve Terakki dönemine ait değildir. (Doğru Cevap ✔️)<br>• <strong>C) Takvim-i Garbi’nin kullanılması:</strong> 1917 yılında Rumi takvimdeki 13 günlük fark kaldırılarak Batı (Gregoryen/Miladi) takviminin gün ve aylarına uyum sağlanmıştır. ❌<br>• <strong>D) İnas İdadisi’nin açılması:</strong> Kız lisesi/idadisi (İstanbul İnas İdadisi/Sultanisi) 1911–1913 yıllarında II. Meşrutiyet / İttihat ve Terakki döneminde açılmıştır. ❌<br>• <strong>E) Türk Ocağı’nın açılması:</strong> Türkçülük düşüncesini yaymak amacıyla 1912 yılında İttihat ve Terakki döneminde kurulmuştur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Osmanlı’da kız okullarının kronolojisi çok nettir: <strong>İnas Rüştiyesi = Tanzimat (1858/59)</strong>; <strong>İnas İdadisi (1911)</strong> ve <strong>İnas Darülfünunu (1914) = II. Meşrutiyet / İttihat ve Terakki</strong>."
+  },
+  {
+    "id": "inkilap_sk_2_q11",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 11,
+    "questionText": "Aşağıdakilerden hangisi Çanakkale Savaşı’nın kaderini etkileyen gelişmelerden birisi değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Nusret Mayın Gemisi"
+      },
+      {
+        "key": "B",
+        "text": "Kirte Muharebeleri"
+      },
+      {
+        "key": "C",
+        "text": "Anafartalar Muharebeleri"
+      },
+      {
+        "key": "D",
+        "text": "Selman-ı Pak Muharebesi"
+      },
+      {
+        "key": "E",
+        "text": "57. Alay"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Selman-ı Pak Muharebesi)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1915 yılında Osmanlı Devleti aynı anda hem Çanakkale’de hem de Irak Cephesi’nde İngiliz kuvvetlerine karşı büyük savunma muharebeleri yürütmüştür.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Seçeneklerin hangi cepheye ait olduğunu inceleyelim:<br><br>• <strong>A) Nusret Mayın Gemisi:</strong> 8 Mart 1915 gecesi Karanlık Liman’a döşediği mayınlarla 18 Mart Çanakkale Deniz Zaferi’nin kazanılmasında belirleyici olmuştur. ❌<br>• <strong>B) Kirte Muharebeleri:</strong> Nisan–Haziran 1915 tarihlerinde Çanakkale Kara Savaşlarının Seddülbahir kesiminde yaşanan üç büyük muharebedir. ❌<br>• <strong>C) Anafartalar Muharebeleri:</strong> Ağustos 1915’te Mustafa Kemal komutasındaki birliklerin Çanakkale’de düşmanı durdurduğu belirleyici muharebelerdir. ❌<br>• <strong>D) Selman-ı Pak Muharebesi:</strong> 22–25 Kasım 1915’te <strong>Irak Cephesi</strong>’nde (Bağdat yakınlarında) Albay Nurettin Bey komutasında İngilizlere karşı kazanılan ve Kut’ül Amare kuşatmasına giden yolu açan zaferdir; Çanakkale ile ilgisi yoktur. (Doğru Cevap ✔️)<br>• <strong>E) 57. Alay:</strong> 25 Nisan 1915’te Arıburnu–Conkbayırı hattında Mustafa Kemal’in emriyle karşı taarruza geçerek Çanakkale’nin kaderini değiştiren kahraman alaydır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Selman-ı Pak</strong> ve <strong>Kut’ül Amare</strong> muharebelerini gördüğünüzde tek adres <strong>Irak Cephesi</strong>’dir; <strong>Kirte, Kerevizdere, Zığındere, Arıburnu, Conkbayırı, Anafartalar</strong> ise <strong>Çanakkale Cephesi</strong>’ne aittir."
+  },
+  {
+    "id": "inkilap_sk_2_q12",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 12,
+    "questionText": "26 Nisan 1916’da Kut’ül Ammere Zaferi’ni kazanan Osmanlı komutanı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Nuri Paşa"
+      },
+      {
+        "key": "B",
+        "text": "Halil Paşa"
+      },
+      {
+        "key": "C",
+        "text": "Mersinli Cemal Paşa"
+      },
+      {
+        "key": "D",
+        "text": "Esad Paşa"
+      },
+      {
+        "key": "E",
+        "text": "Fevzi Paşa"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Halil Paşa)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Irak Cephesi’nde Selman-ı Pak yenilgisinin ardından Kut kasabasına çekilen General Townshend komutasındaki İngiliz tümeni, 6. Ordu tarafından kuşatılmış ve Nisan 1916 sonunda (resmî teslim 29 Nisan 1916) yaklaşık 13 bin İngiliz askeriyle birlikte esir alınmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Seçeneklerdeki Osmanlı komutanlarının I. Dünya Savaşı’ndaki görevleri:<br><br>• <strong>A) Nuri Paşa:</strong> Nuri (Killigil) Paşa, 1918’de Kafkas İslam Ordusu Komutanı olarak Bakü’yü kurtarmıştır. ❌<br>• <strong>B) Halil Paşa:</strong> 6. Ordu Komutanı <strong>Halil (Kut) Paşa</strong>, Kut’ül Amare Zaferi’ni kazanmış ve Soyadı Kanunu ile bizzat Atatürk tarafından “Kut” soyadını almıştır. (Doğru Cevap ✔️)<br>• <strong>C) Mersinli Cemal Paşa:</strong> Suriye–Filistin Cephesi’nde 4. Ordu Komutanlığı ve sonraki dönemde Harbiye Nazırlığı yapmıştır. ❌<br>• <strong>D) Esad Paşa:</strong> Mehmed Esad (Bülkat) Paşa, Balkan Savaşlarında “Yanya Müdafii”, Çanakkale’de ise 3. Kolordu Komutanı olarak görev yapmıştır. ❌<br>• <strong>E) Fevzi Paşa:</strong> Fevzi Çakmak, Çanakkale, Kafkas ve Filistin cephelerinde görev yapmış, Millî Mücadele’de Genelkurmay Başkanı ve Mareşal olmuştur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Kut’ül Amare</strong> zaferinin komutanı <strong>Halil Kut Paşa</strong>’dır; soyadı doğrudan zaferin adından (“Kut”) geldiği için asla karışmaz."
+  },
+  {
+    "id": "inkilap_sk_2_q13",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 13,
+    "questionText": "I. Sykes-Picot\nII. Balfour Deklerasyonu\nIII. Mac Mahon\nYukarıdakilerden hangilerinde Orta Doğu’yu ilgilendiren kararlar yer almaktadır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "I ve III"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı yıllarında (1915–1917) İtilaf Devletleri, özellikle İngiltere ve Fransa, Osmanlı Devleti’nin Orta Doğu’daki petrol ve stratejik geçiş topraklarını paylaşmak amacıyla bir dizi gizli antlaşma ve resmî bildiri yayımlamıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Her bir öncülü Orta Doğu ile ilişkisi bakımından inceleyelim:<br><br>• <strong>I. Öncül (Sykes-Picot):</strong> 1916’da İngiltere ile Fransa arasında imzalanan bu gizli antlaşma ile Osmanlı’nın Orta Doğu toprakları (Suriye, Lübnan, Irak, Ürdün ve Filistin) iki devlet arasında nüfuz bölgelerine ayrılmıştır. Doğrudan Orta Doğu’yu ilgilendirir. ✔️<br>• <strong>II. Öncül (Balfour Deklarasyonu):</strong> 2 Kasım 1917’de İngiltere Dışişleri Bakanı Arthur Balfour tarafından yayımlanan bu bildiri ile Filistin topraklarında bir Yahudi ulusal yurdu kurulmasına destek verilmiştir. Doğrudan Orta Doğu’yu ilgilendirir. ✔️<br>• <strong>III. Öncül (Mac Mahon):</strong> 1915–1916’da İngiltere’nin Mısır Yüksek Komiseri Henry McMahon ile Hicaz Emiri Şerif Hüseyin arasında yapılan gizli antlaşma olup, Arapların Osmanlı’ya isyan etmesi karşılığında Orta Doğu’da bağımsız bir Arap devleti kurulması vaat edilmiştir. Doğrudan Orta Doğu’yu ilgilendirir. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Osmanlı’yı paylaşan belgeleri coğrafyaya göre ayırın: <strong>Sykes-Picot, Mac Mahon ve Balfour Deklarasyonu</strong> tamamen <strong>Orta Doğu</strong> odaklıdır; <strong>Boğazlar (İstanbul), Petrograd, Londra ve Saint Jean de Maurienne</strong> ise Anadolu ve Boğazlar odaklıdır."
+  },
+  {
+    "id": "inkilap_sk_2_q14",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 14,
+    "questionText": "İzmir’in Yunanlılar tarafından işgal edilmesi kararı aşağıdakilerden hangisinde alınmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mondros Ateşkes Antlaşmasında"
+      },
+      {
+        "key": "B",
+        "text": "Paris Barış Konferansında"
+      },
+      {
+        "key": "C",
+        "text": "Wilson İlkelerinde"
+      },
+      {
+        "key": "D",
+        "text": "Sevr Barış Antlaşmasında"
+      },
+      {
+        "key": "E",
+        "text": "Londra Konferansında"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Paris Barış Konferansında)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı’nın ardından yenilen devletlerle yapılacak barış antlaşmalarının esaslarını belirlemek üzere 18 Ocak 1919’da toplanan <strong>Paris Barış Konferansı</strong>, Batı Anadolu’nun kaderini değiştiren kararın alındığı yerdir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İngiltere, Akdeniz’de güçlü bir İtalya yerine kendi kontrolündeki zayıf bir Yunanistan’ı tercih ettiği için gizli antlaşmalarda İtalya’ya vaat edilen İzmir’in Yunanistan’a verilmesini sağlamıştır:<br><br>• <strong>A) Mondros Ateşkes Antlaşmasında:</strong> Ateşkes metninde İzmir’in Yunanlılara verilmesine dair bir madde yoktur; işgalin hukuki bahanesi 7. madde olsa da kararı burada alınmamıştır. ❌<br>• <strong>B) Paris Barış Konferansında:</strong> Yunanistan’ın sahte nüfus raporları ve İngiltere’nin desteğiyle İzmir ve çevresinin Yunanlılar tarafından işgal edilmesi kararı burada alınmış, bu durum İtilaf Devletleri arasındaki ilk görüş ayrılığını doğurmuştur. (Doğru Cevap ✔️)<br>• <strong>C) Wilson İlkelerinde:</strong> Türklerin çoğunlukta olduğu bölgelerde egemenlik hakkı tanınması savunulmuş, İzmir’in işgali kararı alınmamıştır. ❌<br>• <strong>D) Sevr Barış Antlaşmasında:</strong> 10 Ağustos 1920 tarihlidir; İzmir bu tarihten bir yıldan fazla süre önce (15 Mayıs 1919) zaten işgal edilmiştir. ❌<br>• <strong>E) Londra Konferansında:</strong> 1921’de TBMM’ye Sevr’i yumuşatarak kabul ettirmek için toplanmıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Paris Barış Konferansı (18 Ocak 1919)</strong> = İzmir’in İtalya’dan alınıp Yunanistan’a verilmesi = İtilaf Devletleri arasında <strong>ilk görüş ayrılığı</strong>. Bu üçlü zinciri tek blok hâlinde hatırlayın."
+  },
+  {
+    "id": "inkilap_sk_2_q15",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 15,
+    "questionText": "• Askerlik mesleğinden istifa ettiği şehir.\n• Askeri okuldan mezun olduktan sonra ilk görev yaptığı şehir.\n• Katıldığı ilk savaşta başarı kazandığı yer.\n• Bir süre yurtdışında Ateşemiliterlik yaptığı şehir.\nMustafa Kemal ile ilgili yukarıda verilen bilgiler aşağıdaki şehirlerle eşleştirildiğinde hangi şehir dışarıda kalır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Şam"
+      },
+      {
+        "key": "B",
+        "text": "Tobruk"
+      },
+      {
+        "key": "C",
+        "text": "Amasya"
+      },
+      {
+        "key": "D",
+        "text": "Erzurum"
+      },
+      {
+        "key": "E",
+        "text": "Sofya"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Amasya)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Mustafa Kemal’in 1905 yılında Harp Akademisi’nden Kurmay Yüzbaşı olarak mezun olmasından 1919’da Millî Mücadele liderliğine geçişine kadar geçen askerî ve diplomatik hayatı belirli şehirlerle özdeşleşmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Verilen bilgilerin şehirlerle tek tek eşleştirilmesi:<br><br>• <strong>A) Şam:</strong> 1905’te Harp Akademisi’nden mezun olduktan sonra 5. Ordu emrinde <strong>ilk görev yaptığı şehir</strong>dir (burada Vatan ve Hürriyet Cemiyeti’ni kurmuştur). ❌<br>• <strong>B) Tobruk:</strong> 1911–1912 Trablusgarp Savaşı’nda (emperyalizme karşı <strong>katıldığı ilk savaşta</strong>) Derne ile birlikte İtalyanlara karşı başarı kazandığı yerdir. ❌<br>• <strong>C) Amasya:</strong> Mustafa Kemal burada Amasya Genelgesi’ni (22 Haziran 1919) yayımlamış ve Amasya Görüşmeleri’ne katılmıştır; verilen dört maddeden hiçbiriyle eşleşmez. (Doğru Cevap ✔️)<br>• <strong>D) Erzurum:</strong> 8–9 Temmuz 1919 gecesi çok sevdiği <strong>askerlik mesleğinden istifa ettiği</strong> (“sine-i millete” döndüğü) şehirdir. ❌<br>• <strong>E) Sofya:</strong> 1913–1915 yılları arasında <strong>yurt dışında ataşemiliterlik (askerî ateşelik) yaptığı şehir</strong>dir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mustafa Kemal’in kritik şehir kodlaması: <strong>İlk görev = Şam</strong>, <strong>İlk savaş başarısı = Derne/Tobruk</strong>, <strong>Ataşemiliterlik = Sofya</strong>, <strong>Askerlikten istifa = Erzurum</strong>."
+  },
+  {
+    "id": "inkilap_sk_2_q16",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 16,
+    "questionText": "• I. Dünya Savaşı sırasında Osmanlı topraklarında ilk açılan cephe\n• I. Dünya Savaşı’nda Osmanlı topraklarında ilk kapanan cephe\n• I. Dünya Savaşı’nda İngiltere’nin sömürgeleriyle olan bağlantısını koparmak amacıyla açılan cephe\n• I. Dünya Savaşı’nda İtilaf Devletleri’nin kara yoluyla Rusya’ya yardım ulaştırmayı amaçladıkları cephe\nYukarıdaki bilgilerle aşağıdaki cepheler eşleştirildiğinde hangisi eşleştirme dışı kalır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kanal"
+      },
+      {
+        "key": "B",
+        "text": "Çanakkale"
+      },
+      {
+        "key": "C",
+        "text": "Irak"
+      },
+      {
+        "key": "D",
+        "text": "Kafkas"
+      },
+      {
+        "key": "E",
+        "text": "Hicaz-Yemen"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Hicaz-Yemen)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Osmanlı Devleti I. Dünya Savaşı’nda taarruz (Kafkas, Kanal), savunma (Çanakkale, Irak, Hicaz-Yemen, Suriye-Filistin) ve müttefiklere yardım (Galiçya, Makedonya, Romanya) cephelerinde savaşmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Verilen dört bilginin cephelerle eşleştirilmesi:<br><br>• <strong>A) Kanal:</strong> Osmanlı’nın Almanya’nın isteğiyle Mısır’ı geri almak ve <strong>İngiltere’nin sömürgeleriyle (Hindistan) bağlantısını koparmak amacıyla açtığı taarruz cephesi</strong>dir. ❌<br>• <strong>B) Çanakkale:</strong> İtilaf Devletlerinin Ocak 1916’da Gelibolu’yu tamamen tahliye etmesiyle Osmanlı’nın zafer kazandığı ve <strong>ilk kapanan cephe</strong>dir. ❌<br>• <strong>C) Irak:</strong> İngiltere’nin Musul-Abadan petrollerini ele geçirmek ve <strong>kara yoluyla Kafkaslar üzerinden Rusya’ya yardım ulaştırmak amacıyla açtığı cephe</strong>dir. ❌<br>• <strong>D) Kafkas:</strong> Kasım 1914’te Rusların sınırı geçmesi ve Osmanlı’nın taarruzuyla <strong>Osmanlı topraklarında ilk açılan cephe</strong>dir. ❌<br>• <strong>E) Hicaz-Yemen:</strong> Kutsal toprakları (Mekke-Medine) İngilizlere ve Şerif Hüseyin isyanına karşı savunmak için savaşılan cephedir; yukarıdaki dört özellikten hiçbiriyle eşleşmez. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Rusya’ya yardım amaçlı iki cepheyi ayırın: <strong>Denizden yardım = Çanakkale</strong>, <strong>Karadan yardım = Irak</strong>. Ayrıca <strong>ilk açılan = Kafkas</strong>, <strong>ilk kapanan = Çanakkale</strong>."
+  },
+  {
+    "id": "inkilap_sk_2_q17",
+    "testId": "inkilap_sk_2",
+    "testTitle": "🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 17,
+    "questionText": "• İzmir’in işgali sırasında \"Yaşa Venizelos\" diye bağırmadığı için öldürülen komutan\n• İzmir Müdafaa-i Hukuk-u Osmaniye Cemiyeti’nin kurulmasına katkısı olan komutan\n• San Remo Konferansı’na kendi başına bir muhtıra sunan diplomat\n• 18 Mart Kahramanı diye anılan komutan\nYukarıdaki açıklamalar aşağıdaki şahıslarla eşleştirildiğinde hangisi dışarıda kalır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Galip Kemal Söylemezoğlu"
+      },
+      {
+        "key": "B",
+        "text": "Süleyman Fethi Bey"
+      },
+      {
+        "key": "C",
+        "text": "Nurettin Paşa"
+      },
+      {
+        "key": "D",
+        "text": "Cevat Çobanlı"
+      },
+      {
+        "key": "E",
+        "text": "Cafer Tayyar Eğilmez"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Cafer Tayyar Eğilmez)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı sonu ve Mondros Mütarekesi sonrası işgal günlerinde (1915–1920) askerî ve diplomatik alanda öne çıkan isimler, bölgesel direniş ve diplomasi tarihimizde önemli izler bırakmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Verilen açıklamaların şahıslarla eşleştirilmesi:<br><br>• <strong>A) Galip Kemal Söylemezoğlu:</strong> Eski Osmanlı elçisi olup Nisan 1920’de toplanan <strong>San Remo Konferansı’na kendi başına bir muhtıra sunan diplomat</strong>tır. ❌<br>• <strong>B) Süleyman Fethi Bey:</strong> 15 Mayıs 1919’da <strong>İzmir’in işgali sırasında “Yaşa Venizelos” diye bağırmadığı için öldürülen komutan</strong>dır (İzmir Askerlik Şubesi Başkanı). ❌<br>• <strong>C) Nurettin Paşa:</strong> 1919 başında İzmir Valisi ve 17. Kolordu Komutanı olarak <strong>İzmir Müdafaa-i Hukuk-u Osmaniye Cemiyeti’nin kurulmasına ve örgütlenmesine katkısı olan komutan</strong>dır. ❌<br>• <strong>D) Cevat Çobanlı:</strong> Çanakkale Deniz Zaferi nedeniyle <strong>18 Mart Kahramanı diye anılan komutan</strong>dır. ❌<br>• <strong>E) Cafer Tayyar Eğilmez:</strong> Edirne 1. Kolordu Komutanı olup <strong>Trakya-Paşaeli Müdafaa-i Hukuk Cemiyeti</strong> ile Doğu Trakya’da Yunan işgaline karşı yürütülen direnişin öncüsüdür; yukarıdaki dört açıklamada yer almaz. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bölgesel direniş komutanlarını net ayırın: <strong>İzmir / Batı Anadolu = Nurettin Paşa</strong>, <strong>Doğu Trakya / Edirne = Cafer Tayyar Eğilmez</strong>, <strong>Doğu Anadolu / Erzurum = Kâzım Karabekir</strong>."
+  },
+  {
+    "id": "inkilap_sk_3_q1",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 1,
+    "questionText": "• Mustafa Kemal'in Türk milletinin beklediği ses dediği, vatan sevgisi ve hürriyet fikirlerinden etkilendiği yazar\n• Ankara'da Savaş Rüzgarları - Bir Düello Bir Suikast - Paşaların Hesaplaşması - İstiklal Harbimiz adlı eserleri yazan\n• Milli Mücadele Hatıratı - Moskova Hatıraları - Mektep Arkadaşım Atatürk eserlerini yazan\n• Türkleşmek - İslamlaşmak, Muasırlaşmak ve Türkçülüğün Esasları isimli eserleri yazan\nYukarıdaki bilgiler aşağıdaki şahıslarla eşleştirildiğinde hangisi dışarıda kalır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ziya Gökalp"
+      },
+      {
+        "key": "B",
+        "text": "Namık Kemal"
+      },
+      {
+        "key": "C",
+        "text": "Kazım Karabekir"
+      },
+      {
+        "key": "D",
+        "text": "Ali Fuat Cebesoy"
+      },
+      {
+        "key": "E",
+        "text": "Mehmet Emin Yurdakul"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Mehmet Emin Yurdakul)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Mustafa Kemal'in fikir hayatını şekillendiren aydınlar ve Millî Mücadele komutanlarının kaleme aldığı hatırat/düşünce eserleri, XIX. yüzyıl sonu ile XX. yüzyıl başı Türk düşünce ve yakın siyasi tarihinin temel kaynaklarıdır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Verilen dört bilginin tamamı ilk dört seçenekteki isimlerle birebir eşleşmekte, Mehmet Emin Yurdakul dışarıda kalmaktadır:<br><br>• <strong>A) Ziya Gökalp:</strong> <em>Türkleşmek, İslamlaşmak, Muasırlaşmak</em> ve <em>Türkçülüğün Esasları</em> eserlerinin yazarıdır; 4. madde ile eşleşir. ❌<br>• <strong>B) Namık Kemal:</strong> Mustafa Kemal'in \"Türk milletinin yüzyıllardan beri beklediği ses\" olarak nitelendirdiği, vatan sevgisi ve hürriyet düşüncesinden etkilendiği \"Vatan Şairi\"dir; 1. madde ile eşleşir. ❌<br>• <strong>C) Kazım Karabekir:</strong> <em>İstiklal Harbimiz</em>, <em>Paşaların Hesaplaşması</em>, <em>Ankara'da Savaş Rüzgarları</em> ve <em>Bir Düello Bir Suikast</em> eserlerinin yazarıdır; 2. madde ile eşleşir. ❌<br>• <strong>D) Ali Fuat Cebesoy:</strong> <em>Millî Mücadele Hatıraları</em>, <em>Moskova Hatıraları</em> ve <em>Sınıf Arkadaşım (Mektep Arkadaşım) Atatürk</em> eserlerinin yazarıdır; 3. madde ile eşleşir. ❌<br>• <strong>E) Mehmet Emin Yurdakul:</strong> \"Millî Şair\" olarak bilinir; <em>Cenge Giderken</em>, <em>Türk Sazı</em> ve <em>Ey Türk Uyan</em> gibi eserlerin sahibidir. Verilen maddelerde kendisine ait bir bilgi yer almadığından dışarıda kalır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Hatırat-yazar eşleştirmelerinde üç komutanı kodla: Kazım Karabekir → <em>İstiklal Harbimiz</em>, Ali Fuat Cebesoy → <em>Moskova Hatıraları / Sınıf Arkadaşım Atatürk</em>, Rauf Orbay → <em>Cehennem Değirmeni</em>."
+  },
+  {
+    "id": "inkilap_sk_3_q2",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 2,
+    "questionText": "• Hareket Ordusu\n• Kanal Harekatı\n• Kut'ul Amare Zaferi\n• Gelibolu Savaşları\nYukarıdaki bilgiler aşağıdaki şahıslarla ilişkilendirildiğinde hangisi dışarıda kalır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Halil Paşa"
+      },
+      {
+        "key": "B",
+        "text": "Edremitli Seyit"
+      },
+      {
+        "key": "C",
+        "text": "Fahrettin Paşa"
+      },
+      {
+        "key": "D",
+        "text": "Cemal Paşa"
+      },
+      {
+        "key": "E",
+        "text": "Mahmut Şevket Paşa"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Fahrettin Paşa)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Soruda 31 Mart Olayı'nın bastırılması (1909) ile I. Dünya Savaşı'nın (1914–1918) Kanal, Irak ve Çanakkale cephelerindeki öne çıkan komutan ve kahramanlar eşleştirilmektedir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Her bir tarihsel olay ilgili şahısla eşleştirildiğinde Fahrettin Paşa'nın görev yaptığı cephe (Hicaz-Yemen / Medine) listede yer almamaktadır:<br><br>• <strong>A) Halil Paşa:</strong> Irak Cephesi'nde 29 Nisan 1916'da kazanılan <em>Kut'ül Amare Zaferi</em>'nin komutanıdır (Halil Kut Paşa); 3. madde ile eşleşir. ❌<br>• <strong>B) Edremitli Seyit:</strong> Çanakkale/<em>Gelibolu Savaşları</em> sırasında 18 Mart 1915'te Rumeli Mecidiye Tabyası'nda ağır top mermisini sırtlayarak Ocean zırhlısını vuran kahraman Seyit Onbaşı'dır; 4. madde ile eşleşir. ❌<br>• <strong>C) Fahrettin Paşa:</strong> I. Dünya Savaşı'nda Hicaz-Yemen Cephesi'nde <em>Medine Müdafii</em> (\"Çöl Kaplanı\") olarak tanınır; verilen listede Hicaz-Yemen veya Medine savunması bulunmadığından dışarıda kalır. (Doğru Cevap ✔️)<br>• <strong>D) Cemal Paşa:</strong> I. Dünya Savaşı'nda 4. Ordu Komutanı olarak <em>Kanal Harekâtı</em>'nı yönetmiştir; 2. madde ile eşleşir. ❌<br>• <strong>E) Mahmut Şevket Paşa:</strong> 31 Mart İsyanı'nı bastırmak üzere Selanik'ten İstanbul'a gelen <em>Hareket Ordusu</em>'nun komutanıdır; 1. madde ile eşleşir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>I. Dünya Savaşı cephe-komutan dörtlüsünü ezberle: Kanal → Cemal Paşa, Kut'ül Amare (Irak) → Halil (Kut) Paşa, Medine (Hicaz-Yemen) → Fahrettin Paşa, Kafkas (Sarıkamış) → Enver Paşa."
+  },
+  {
+    "id": "inkilap_sk_3_q3",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 3,
+    "questionText": "Türk tarihinde \"Aydınlar-Centilmenler Savaşı\" olarak da geçen ve Osmanlı Devleti'nde kültürel hayatın yavaşlamasında etkili olan savaş aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Trablusgarp Savaşı"
+      },
+      {
+        "key": "B",
+        "text": "I. Balkan Savaşı"
+      },
+      {
+        "key": "C",
+        "text": "Sakarya Savaşı"
+      },
+      {
+        "key": "D",
+        "text": "Çanakkale savaşı"
+      },
+      {
+        "key": "E",
+        "text": "I. İnönü Savaşı"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Çanakkale savaşı)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı içinde 1915–1916 yıllarında gerçekleşen Çanakkale Muharebeleri, Osmanlı Devleti'nin kazandığı en büyük savunma zaferi olmasının yanında çok ağır bir insan ve eğitimli gençlik kaybına yol açmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Çanakkale Cephesi'nde Darülfünun, Tıbbiye, Galatasaray, İstanbul Erkek Lisesi ve öğretmen okullarından binlerce öğrenci gönüllü olarak cepheye koşup şehit düşmüştür:<br><br>• <strong>A) Trablusgarp Savaşı:</strong> 1911–1912'de İtalya'ya karşı gönüllü subayların yürüttüğü yerel direniş savaşıdır; \"Aydınlar Savaşı\" adıyla anılmaz. ❌<br>• <strong>B) I. Balkan Savaşı:</strong> 1912–1913'te Balkan devletlerine karşı verilen ve Osmanlı'nın ağır yenilgisiyle sonuçlanan savaştır. ❌<br>• <strong>C) Sakarya Savaşı:</strong> 1921'de yapılan bu savaş çok sayıda subayın şehit düşmesi nedeniyle <em>\"Subaylar Savaşı\"</em> ve <em>\"Melhame-i Kübra\"</em> olarak anılır; \"Aydınlar-Centilmenler Savaşı\" ile karıştırılmamalıdır. ❌<br>• <strong>D) Çanakkale savaşı:</strong> Pek çok lise ve üniversitenin mezun veremediği, yetişmiş aydın kuşağın şehit olduğu ve siperler arası insani tavırlar nedeniyle <em>\"Aydınlar / Darülfünunlular / Centilmenler Savaşı\"</em> olarak anılan savaştır. (Doğru Cevap ✔️)<br>• <strong>E) I. İnönü Savaşı:</strong> Ocak 1921'de düzenli ordunun Batı Cephesi'ndeki ilk zaferidir; bu unvanla anılmaz. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İki unvanı asla karıştırma: <strong>Aydınlar / Centilmenler / Yedek Subaylar Savaşı</strong> = Çanakkale Savaşı (1915); <strong>Subaylar Savaşı / Melhame-i Kübra</strong> = Sakarya Meydan Muharebesi (1921)."
+  },
+  {
+    "id": "inkilap_sk_3_q4",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 4,
+    "questionText": "I. Dünya Savaşı sırasında General Townshend komutasındaki 13.300 İngiliz askerinin esir alındığı cephe aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kafkas Cephesi"
+      },
+      {
+        "key": "B",
+        "text": "Suriye - Filistin Cephesi"
+      },
+      {
+        "key": "C",
+        "text": "Irak Cephesi"
+      },
+      {
+        "key": "D",
+        "text": "Çanakkale Cephesi"
+      },
+      {
+        "key": "E",
+        "text": "Hicaz - Yemen Cephesi"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Irak Cephesi)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı'nın savunma cephelerinden Irak Cephesi'nde, İngilizlerin Basra üzerinden Bağdat'a ilerleyişi Selman-ı Pak ve ardından 29 Nisan 1916'da Kut'ül Amare'de durdurulmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İngiliz 6. Tümen Komutanı General Charles Townshend ve emrindeki yaklaşık 13.300 İngiliz-Hint askeri, Halil (Kut) Paşa komutasındaki Osmanlı 6. Ordusu tarafından kuşatılarak esir alınmıştır:<br><br>• <strong>A) Kafkas Cephesi:</strong> Rusya'ya karşı açılan taarruz cephesidir; İngilizlerle değil Ruslarla savaşılmıştır. ❌<br>• <strong>B) Suriye - Filistin Cephesi:</strong> Kanal Harekâtı sonrasında İngilizlere karşı savunma yapılan ve Mustafa Kemal'in Yıldırım Orduları Grup Komutanlığı yaptığı cephedir; Kut'ül Amare burada değildir. ❌<br>• <strong>C) Irak Cephesi:</strong> Selman-ı Pak ve <em>Kut'ül Amare Zaferi</em> (29 Nisan 1916) bu cephede kazanılmış, General Townshend ve 13.300 askeri burada esir alınmıştır. (Doğru Cevap ✔️)<br>• <strong>D) Çanakkale Cephesi:</strong> İngiliz ve Fransız donanmaları ile Anzak birliklerine karşı kazanılan savunma cephesidir; General Townshend burada görev almamıştır. ❌<br>• <strong>E) Hicaz - Yemen Cephesi:</strong> Kutsal toprakları savunmak için Fahrettin Paşa'nın Medine müdafaasını yürüttüğü cephedir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>\"General Townshend + 13.300 esir + Halil (Kut) Paşa + 29 Nisan 1916\" anahtar kelimelerini gördüğünde doğrudan <strong>Irak Cephesi (Kut'ül Amare)</strong> seçeneğine git."
+  },
+  {
+    "id": "inkilap_sk_3_q5",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 5,
+    "questionText": "Balkan Savaşları sırasında Hamidiye Kruvazörü komutanlığına atanan, bu görevde kazandığı başarılardan dolayı \"Hamidiye Kahramanı\" olarak adlandırılan ve Mondros Ateşkes Antlaşması'nı imzalayanlar arasında yer alan devlet adamı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Refet Bele"
+      },
+      {
+        "key": "B",
+        "text": "Kâzım Karabekir"
+      },
+      {
+        "key": "C",
+        "text": "Ali Fuat Cebesoy"
+      },
+      {
+        "key": "D",
+        "text": "Rauf Orbay"
+      },
+      {
+        "key": "E",
+        "text": "Mahmut Esat Bozkurt"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Rauf Orbay)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Balkan Savaşı (1912–1913) sırasında Ege ve Akdeniz'de Yunan donanmasına karşı gerçekleştirdiği başarılı akınlarla ün kazanan Hüseyin Rauf (Orbay), 30 Ekim 1918'de Bahriye Nazırı sıfatıyla Mondros Ateşkes Antlaşması'nı imzalayan Osmanlı heyetine başkanlık etmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Soruda verilen iki ayırt edici bilgi de (\"Hamidiye Kahramanı\" ve \"Mondros'u imzalayan devlet adamı\") Rauf Orbay'ı işaret etmektedir:<br><br>• <strong>A) Refet Bele:</strong> Millî Mücadele'de Güney Cephesi/Batı Cephesi güney kesimi komutanlığı ve Doğu Trakya'nın teslim alınması (TBMM temsilcisi) görevleriyle bilinir. ❌<br>• <strong>B) Kâzım Karabekir:</strong> 15. Kolordu Komutanı, Doğu Cephesi komutanı ve \"Şark Fatihi\" olarak bilinir; denizci değildir ve Mondros heyetinde yer almamıştır. ❌<br>• <strong>C) Ali Fuat Cebesoy:</strong> 20. Kolordu Komutanı, Sivas Kongresi sonrası Batı Cephesi Umum Kuvayımilliye Komutanı ve ilk Moskova Büyükelçisidir. ❌<br>• <strong>D) Rauf Orbay:</strong> Balkan Savaşları'nda <em>Hamidiye Kruvazörü</em> ile yaptığı akınlarla \"Hamidiye Kahramanı\" unvanını almış, 30 Ekim 1918'de Limni Adası'nın Mondros Limanı'nda Agamemnon zırhlısında <em>Mondros Ateşkes Antlaşması</em>'nı Osmanlı adına imzalamıştır. (Doğru Cevap ✔️)<br>• <strong>E) Mahmut Esat Bozkurt:</strong> Cumhuriyet döneminin ilk dönem Adalet Bakanıdır; Türk Medeni Kanunu'nun kabulü ve Bozkurt-Lotus Davası'nda Türkiye'yi savunmasıyla tanınır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Rauf Orbay'ın sınavda en sık gelen 4 kimliği: <strong>1)</strong> Hamidiye Kahramanı, <strong>2)</strong> Mondros'u imzalayan Bahriye Nazırı, <strong>3)</strong> Son Osmanlı Mebusan Meclisi'nde Felah-ı Vatan grubu lideri, <strong>4)</strong> Terakkiperver Cumhuriyet Fırkası kurucularından."
+  },
+  {
+    "id": "inkilap_sk_3_q6",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 6,
+    "questionText": "\"Vatan ne Türkiye'dir Türklere ne Türkistan.\nVatan büyük ve müebbet bir ülkedir, Turan.\"\nYukarıdaki dizelerin sahibi ve Türkçülük akımının önde gelen isimlerinden olan düşünür aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yusuf Akçura"
+      },
+      {
+        "key": "B",
+        "text": "Zeki Velidi Togan"
+      },
+      {
+        "key": "C",
+        "text": "Nihal Atsız"
+      },
+      {
+        "key": "D",
+        "text": "İsmail Gaspıralı"
+      },
+      {
+        "key": "E",
+        "text": "Ziya Gökalp"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Ziya Gökalp)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>II. Meşrutiyet döneminde (1908 sonrası) Osmanlıcılık ve İslamcılık akımlarının zayıflamasıyla yükselen Türkçülük ve Turancılık düşüncesi, Ziya Gökalp'in 1911'de Selanik'te yayımlanan <em>Turan</em> şiiriyle simgesel ifadesini bulmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Mustafa Kemal'in \"Fikirlerimin babası\" dediği Ziya Gökalp, Türkçülük akımını sosyolojik olarak sistemleştiren başat düşünürdür:<br><br>• <strong>A) Yusuf Akçura:</strong> 1904'te <em>Üç Tarz-ı Siyaset</em> makalesiyle siyasi Türkçülüğün manifestosunu yazmıştır; ancak verilen dizelerin sahibi değildir. ❌<br>• <strong>B) Zeki Velidi Togan:</strong> Başkurt asıllı tarihçi ve siyasetçidir; <em>Umumi Türk Tarihine Giriş</em> eseriyle tanınır. ❌<br>• <strong>C) Nihal Atsız:</strong> Cumhuriyet dönemi edebiyatçı, tarihçi ve Türkçü yazarıdır (<em>Bozkurtların Ölümü</em>); bu dizeler ona ait değildir. ❌<br>• <strong>D) İsmail Gaspıralı:</strong> Kırımlı eğitimci ve fikir adamıdır; <em>\"Dilde, fikirde, işte birlik\"</em> sloganı ve <em>Tercüman</em> gazetesiyle tanınır. ❌<br>• <strong>E) Ziya Gökalp:</strong> Verilen dizeler Ziya Gökalp'in 1911'de kaleme aldığı meşhur <em>Turan</em> şiirinin son beytidir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Türkçülük önderlerinin imzalarını ayırt et: <strong>Ziya Gökalp</strong> → \"Turan\" şiiri & <em>Türkçülüğün Esasları</em>, <strong>Yusuf Akçura</strong> → <em>Üç Tarz-ı Siyaset</em>, <strong>İsmail Gaspıralı</strong> → \"Dilde, fikirde, işte birlik\"."
+  },
+  {
+    "id": "inkilap_sk_3_q7",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 7,
+    "questionText": "Mustafa Kemal'in \"Türk milletinin yıllardan beri beklettiği ses\" olarak bahsettiği ve \"Vatan Yahut Silistre\" ve \"İntibah\" gibi eserleri kaleme alan Tanzimat Dönemi aydını aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ziya Paşa"
+      },
+      {
+        "key": "B",
+        "text": "Namık Kemal"
+      },
+      {
+        "key": "C",
+        "text": "Ali Suavi"
+      },
+      {
+        "key": "D",
+        "text": "Şinasi"
+      },
+      {
+        "key": "E",
+        "text": "Ahmet Mithat"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Namık Kemal)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Tanzimat Dönemi (1839–1876) Genç Osmanlılar (Yeni Osmanlılar) hareketinin en etkili ismi olan Namık Kemal, vatan, millet ve hürriyet kavramlarını Türk edebiyatına ve siyasal düşüncesine yerleştirmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Mustafa Kemal, askerî öğrencilik yıllarından itibaren Namık Kemal'in şiir ve piyeslerini okumuş; ondan vatan sevgisi ve hürriyet bilinci kazanmıştır:<br><br>• <strong>A) Ziya Paşa:</strong> Tanzimat dönemi şair ve devlet adamıdır (<em>Terkib-i Bend</em>, <em>Harabat</em>); verilen eserlerin yazarı değildir. ❌<br>• <strong>B) Namık Kemal:</strong> \"Vatan Şairi\" unvanıyla bilinir; Türk tiyatrosunda sahnelenen ilk yerli oyunlardan <em>Vatan Yahut Silistre</em> (1873) ile Türk edebiyatının ilk edebî romanı <em>İntibah</em> (1876) eserlerinin yazarıdır. Mustafa Kemal ondan \"Türk milletinin yıllardan beri beklediği ses\" diye söz etmiştir. (Doğru Cevap ✔️)<br>• <strong>C) Ali Suavi:</strong> Genç Osmanlılar arasında yer alan, <em>Muhbir</em> gazetesini çıkaran ve 1878 Çırağan Baskını ile bilinen gazeteci-yazardır. ❌<br>• <strong>D) Şinasi:</strong> İlk özel Türkçe gazete <em>Tercüman-ı Ahval</em>'i çıkaran ve ilk yerli tiyatro <em>Şair Evlenmesi</em>'ni yazan Tanzimat aydınıdır. ❌<br>• <strong>E) Ahmet Mithat:</strong> \"Hace-i Evvel\" (İlk Öğretmen) unvanlı, halkı bilgilendirmeyi amaçlayan çok üretken Tanzimat romancısıdır (<em>Felatun Bey ile Rakım Efendi</em>). ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mustafa Kemal'in sözlerini eşleştir: <strong>Namık Kemal</strong> → \"Türk milletinin beklediği ses\" (vatan-hürriyet); <strong>Ziya Gökalp</strong> → \"Fikirlerimin babası\"; <strong>Tevfik Fikret</strong> → \"Ben inkılap ruhunu ondan aldım\"."
+  },
+  {
+    "id": "inkilap_sk_3_q8",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 8,
+    "questionText": "Mustafa Kemal, Mondros Ateşkes Anlaşması'nın maddelerini görünce İstanbul Hükümeti'ne telgraf çekerek anlaşmada ülkeyi işgale açık bırakan maddeler olduğuna dikkat çekerek ordunun terhis edilmemesi gerektiğini belirtmiştir.\nMustafa Kemal bu telgrafı çektiğinde Osmanlı hükümetinin başında aşağıdakilerden hangisi bulunmaktadır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tevfik Paşa"
+      },
+      {
+        "key": "B",
+        "text": "Ahmet İzzet Paşa"
+      },
+      {
+        "key": "C",
+        "text": "Damat Ferit Paşa"
+      },
+      {
+        "key": "D",
+        "text": "Ali Rıza Paşa"
+      },
+      {
+        "key": "E",
+        "text": "Talat Paşa"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Ahmet İzzet Paşa)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı'nın kaybedilmesinin ardından İttihat ve Terakki lideri Talat Paşa Hükümeti 8 Ekim 1918'de istifa etmiş; 14 Ekim 1918'de kurulan <strong>Ahmet İzzet Paşa Hükümeti</strong> döneminde, 30 Ekim 1918'de Mondros Ateşkes Antlaşması imzalanmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>31 Ekim 1918'de Adana'da Yıldırım Orduları Grup Komutanlığı görevini devralan Mustafa Kemal, ateşkes metnindeki muğlak ve işgale açık hükümleri (özellikle Toros tünelleri, İskenderun ve 7. madde) görünce doğrudan dönemin sadrazamı Ahmet İzzet Paşa'ya uyarı telgrafları çekmiştir:<br><br>• <strong>A) Tevfik Paşa:</strong> Ahmet İzzet Paşa'nın 8 Kasım 1918'de istifasından sonra (11 Kasım 1918'de) sadrazam olmuştur; ateşkesin imzalandığı ve ilk telgrafların çekildiği sırada görevde değildi. ❌<br>• <strong>B) Ahmet İzzet Paşa:</strong> 14 Ekim – 8 Kasım 1918 tarihleri arasında sadrazamdı. Mondros Ateşkesi onun hükümeti döneminde imzalandı ve Mustafa Kemal ordunun terhis edilmemesi uyarısını onun kabinesine iletti. (Doğru Cevap ✔️)<br>• <strong>C) Damat Ferit Paşa:</strong> İlk kez 4 Mart 1919'da sadrazam oldu; İzmir'in işgali ve Millî Mücadele karşıtı politikalarıyla tanınır. ❌<br>• <strong>D) Ali Rıza Paşa:</strong> Sivas Kongresi sonrasında (2 Ekim 1919) Damat Ferit'in düşmesiyle sadrazam olmuş ve Amasya Görüşmeleri'ni kabul etmiştir. ❌<br>• <strong>E) Talat Paşa:</strong> I. Dünya Savaşı boyunca sadrazamlık yapmış ancak ateşkes öncesi (Ekim 1918 başında) istifa ederek görevden ayrılmıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mondros dönemindeki hükümet sırasını kronolojik tut: <strong>Talat Paşa</strong> (savaştan çekilme öncesi istifa) → <strong>Ahmet İzzet Paşa</strong> (Mondros'un imzalanması) → <strong>Tevfik Paşa</strong> (Mustafa Kemal'in İstanbul'a gelişi) → <strong>Damat Ferit Paşa</strong> (İzmir'in işgali ve Samsun'a çıkış)."
+  },
+  {
+    "id": "inkilap_sk_3_q9",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 9,
+    "questionText": "Mustafa Kemal, Manastır Askerî İdadisi yıllarında \"Gençlik hayatımın en heyecanlı günleriydi. Yaşımın küçük olmasına rağmen bu savaşa katılmayı çok istemiştim.\" demiştir.\nMustafa Kemal'i bu kadar etkileyen savaş aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Dömeke Meydan Savaşı"
+      },
+      {
+        "key": "B",
+        "text": "93 Harbi"
+      },
+      {
+        "key": "C",
+        "text": "Kırım Harbi"
+      },
+      {
+        "key": "D",
+        "text": "Balkan Savaşları"
+      },
+      {
+        "key": "E",
+        "text": "Trablusgarp Savaşı"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Dömeke Meydan Savaşı)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Mustafa Kemal, 1896–1898 yılları arasında Manastır Askerî İdadisi'nde (lise) öğrenim görmüştür. Tam bu dönemde, 1897 yılında Osmanlı Devleti ile Yunanistan arasında Türk-Yunan Savaşı (Dömeke Meydan Muharebesi) patlak vermiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>1897 Türk-Yunan Savaşı Osmanlı ordusunun sahada kesin zaferiyle sonuçlanmasına rağmen diplomatik masada (İstanbul Antlaşması) beklenen kazanım elde edilememiştir. 16 yaşındaki Mustafa Kemal okuldan kaçarak bu savaşa gönüllü katılmak istemiştir:<br><br>• <strong>A) Dömeke Meydan Savaşı:</strong> 1897 Osmanlı-Yunan Savaşı'nın en büyük muharebesidir. Mustafa Kemal'in Manastır Askerî İdadisi'nde öğrenciyken katılmak için okuldan kaçmaya teşebbüs ettiği savaştır. (Doğru Cevap ✔️)<br>• <strong>B) 93 Harbi:</strong> 1877–1878 Osmanlı-Rus Savaşı'dır; Mustafa Kemal'in doğumundan (1881) önce yaşanmıştır. ❌<br>• <strong>C) Kırım Harbi:</strong> 1853–1856 yıllarında gerçekleşmiştir; Mustafa Kemal henüz doğmamıştı. ❌<br>• <strong>D) Balkan Savaşları:</strong> 1912–1913 yıllarında yaşanmıştır; Mustafa Kemal bu dönemde kurmay subay olarak görev yapmaktaydı. ❌<br>• <strong>E) Trablusgarp Savaşı:</strong> 1911–1912 yıllarında İtalya'ya karşı yapılmış, Mustafa Kemal gazeteci \"Şerif Bey\" kimliğiyle gönüllü olarak bizzat katılmıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mustafa Kemal'in okul kronolojisini tarihlerle eşle: <strong>Manastır Askerî İdadisi (1896–1898)</strong> = <strong>1897 Dömeke Meydan Savaşı</strong>. Bu savaştan sonra \"savaş meydanında kazanıp masada kaybetme\" gerçeği onda derin bir millî şuur uyandırmıştır."
+  },
+  {
+    "id": "inkilap_sk_3_q10",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 10,
+    "questionText": "I. Reval Görüşmeleri\nII. 31 Mart Olayı\nIII. Resneli Niyazi'nin Resne'de, Enver Bey'in Selanik'te ve Eyüb Sabri Bey'in Manastır'da ayaklanması\nYukarıdaki gelişmelerden hangileri II. Meşrutiyet'in ilanında etkilidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (I ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>II. Meşrutiyet, 23 Temmuz 1908'de II. Abdülhamid tarafından Kanun-i Esasi'nin yeniden yürürlüğe konmasıyla ilan edilmiştir. Bu süreçte hem dış baskılar (Reval Görüşmeleri) hem de Makedonya'daki İttihatçı subayların ayaklanmaları doğrudan belirleyici olmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Öncüller II. Meşrutiyet'in ilan tarihi olan <strong>23 Temmuz 1908</strong> esas alınarak kronolojik ve nedensel açıdan değerlendirilmelidir:<br><br>• <strong>I. Öncül:</strong> <em>Reval Görüşmeleri</em> (9–10 Haziran 1908), İngiltere Kralı VII. Edward ile Rus Çarı II. Nikolay arasında Makedonya'da ıslahat ve Osmanlı topraklarının paylaşımı gündemiyle yapılmıştır. Bu dış müdahale tehlikesi İttihat ve Terakki'yi harekete geçirerek II. Meşrutiyet'in ilanını hızlandıran temel dış etken olmuştur. ✔️<br>• <strong>II. Öncül:</strong> <em>31 Mart Olayı</em> (13 Nisan 1909), II. Meşrutiyet'in ilanından yaklaşık dokuz ay <strong>sonra</strong> meşrutiyet rejimini yıkmaya yönelik olarak İstanbul'da çıkan gerici ayaklanmadır. Dolayısıyla ilanın sebebi değil, sonrasındaki bir gelişmedir. ❌<br>• <strong>III. Öncül:</strong> <em>Resneli Niyazi, Enver Bey ve Eyüb Sabri Bey</em>'in Temmuz 1908'de Makedonya'da (Resne, Selanik, Manastır) dağa çıkarak başlattıkları hürriyet ayaklanmaları, II. Abdülhamid'in meşrutiyeti yeniden ilan etmesinde doğrudan etkili iç gelişmedir. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Sebep-sonuç kronolojisine dikkat et: <strong>Reval Görüşmeleri (Haziran 1908) + Hürriyet Taburları ayaklanması (Temmuz 1908)</strong> → <strong>II. Meşrutiyet'in İlanı (23 Temmuz 1908)</strong> → <strong>31 Mart Olayı (13 Nisan 1909)</strong>."
+  },
+  {
+    "id": "inkilap_sk_3_q11",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 11,
+    "questionText": "Trabzon merkez olmak üzere Karadeniz'de bir Rum Devleti'nin kurulmasını sağlamak amacıyla Paris Barış Konferansı'na sunulan rapor aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Milne Raporu"
+      },
+      {
+        "key": "B",
+        "text": "Hrisantos Raporu"
+      },
+      {
+        "key": "C",
+        "text": "King-Crene Raporu"
+      },
+      {
+        "key": "D",
+        "text": "General Harbord Raporu"
+      },
+      {
+        "key": "E",
+        "text": "Amiral Bristol Raporu"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Hrisantos Raporu)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı sonrasında 18 Ocak 1919'da toplanan Paris Barış Konferansı'nda azınlık temsilcileri Wilson İlkeleri'nden yararlanmak için nüfus ve toprak iddialarını içeren çeşitli raporlar sunmuşlardır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Millî Mücadele hazırlık dönemindeki yabancı raporların her biri farklı bir bölge ve amaçla hazırlanmıştır:<br><br>• <strong>A) Milne Raporu:</strong> İngiliz General Milne tarafından Kasım 1919'da hazırlanarak Batı Anadolu'da Türk kuvvetleri ile Yunan işgal güçleri arasında bir sınır hattı (<em>Milne Hattı</em>) belirlemeyi amaçlamıştır. ❌<br>• <strong>B) Hrisantos Raporu:</strong> Trabzon Metropoliti Hrisantos tarafından 1919'da Paris Barış Konferansı'na sunulan bu rapor, Doğu Karadeniz'de Rumların çoğunlukta olduğunu iddia ederek Trabzon merkezli bir <em>Pontus Rum Devleti</em> kurulmasını savunmuştur. (Doğru Cevap ✔️)<br>• <strong>C) King-Crene Raporu:</strong> ABD'li King-Crane Komisyonu tarafından 1919'da hazırlanan, Orta Doğu (Suriye, Filistin, Lübnan) ve Anadolu'daki manda eğilimlerini inceleyen rapordur. ❌<br>• <strong>D) General Harbord Raporu:</strong> ABD'li General Harbord'un 1919'da Doğu Anadolu'da yaptığı inceleme sonucu Ermeni iddialarının asılsız olduğunu ve Türklerin bölgede çoğunlukta bulunduğunu ortaya koyan rapordur. ❌<br>• <strong>E) Amiral Bristol Raporu:</strong> Ekim 1919'da İzmir'in Yunanistan tarafından işgalinin haksız olduğunu ve Batı Anadolu'da Türklerin çoğunlukta bulunduğunu belgeleyen, Türk haklılığını ortaya koyan ilk uluslararası rapordur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Raporları Türk lehine / aleyhine olarak ayır: <strong>Lehimize olanlar</strong> → Amiral Bristol (Batı Anadolu), General Harbord (Doğu Anadolu). <strong>Aleyhimize olanlar</strong> → Hrisantos (Karadeniz/Pontus), Milne (Batı Anadolu'da Yunan lehine hat), Sandler (Hatay)."
+  },
+  {
+    "id": "inkilap_sk_3_q12",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 12,
+    "questionText": "Millî Mücadele Dönemi'nde düşmana Hatay Dörtyol'da ilk tepkiyi gösteren kişi aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Hasan Tahsin"
+      },
+      {
+        "key": "B",
+        "text": "Albay Süleyman Fethi Bey"
+      },
+      {
+        "key": "C",
+        "text": "Manastırlı Hamdi Bey"
+      },
+      {
+        "key": "D",
+        "text": "Süleyman Askeri Bey"
+      },
+      {
+        "key": "E",
+        "text": "Kara Mehmet Çavuş"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Kara Mehmet Çavuş)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Mondros Ateşkes Antlaşması'nın (30 Ekim 1918) ardından başlayan işgallere karşı ilk silahlı direniş, <strong>19 Aralık 1918</strong>'de Hatay'ın Dörtyol ilçesine bağlı Karakese köyünde Fransız birliklerine karşı başlamıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Millî Mücadele'nin sembol isimleri ve görev alanları karşılaştırıldığında Hatay Dörtyol direnişi Kara Mehmet Çavuş'a aittir:<br><br>• <strong>A) Hasan Tahsin:</strong> Gerçek adı Osman Nevres olan gazetecidir; 15 Mayıs 1919'da <em>İzmir'in işgali</em> sırasında Yunan ordusuna karşı Batı Anadolu'da ilk kurşunu sıkmıştır. ❌<br>• <strong>B) Albay Süleyman Fethi Bey:</strong> 15 Mayıs 1919'da İzmir'in işgali günü Yunan askerlerinin \"Zito Venizelos\" diye bağırması yönündeki baskısını reddettiği için süngülenerek şehit edilen kahraman subaydır. ❌<br>• <strong>C) Manastırlı Hamdi Bey:</strong> 16 Mart 1920'de <em>İstanbul'un resmen işgalini</em> telgrafla Ankara'ya, Mustafa Kemal'e bildiren telgraf memurudur. ❌<br>• <strong>D) Süleyman Askeri Bey:</strong> Teşkilat-ı Mahsusa'nın ilk başkanı ve I. Dünya Savaşı'nda Irak Cephesi (Şuaybiye) komutanıdır. ❌<br>• <strong>E) Kara Mehmet Çavuş:</strong> 19 Aralık 1918'de Hatay Dörtyol (Karakese)'da Fransız işgalcilerine karşı <em>Millî Mücadele'nin ilk kurşununu</em> sıkarak ilk silahlı tepkiyi gösteren kahramandır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>\"İlk kurşun\" ikilisini yer ve düşmana göre ayır: <strong>Hatay Dörtyol / Fransızlara karşı (19 Aralık 1918)</strong> = <strong>Kara Mehmet Çavuş</strong>; <strong>İzmir / Yunanlara karşı (15 Mayıs 1919)</strong> = <strong>Hasan Tahsin</strong>."
+  },
+  {
+    "id": "inkilap_sk_3_q13",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 13,
+    "questionText": "1914 ile 1918 yılları arasında Filistin'de bulunan 4. Ordu Karargâhında Cemal Paşa'nın özel kâtipliğini yaptığı dönemde Sina ve Filistin Cephesi, Kanal Harekâtı olaylarını ve anılarını derleyen Falih Rıfkı Atay'ın eserinin adı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ateş ve Güneş"
+      },
+      {
+        "key": "B",
+        "text": "Batış Yılları"
+      },
+      {
+        "key": "C",
+        "text": "Çankaya"
+      },
+      {
+        "key": "D",
+        "text": "Kurtuluş"
+      },
+      {
+        "key": "E",
+        "text": "Atatürk Ne İdi?"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Ateş ve Güneş)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Yazar ve gazeteci Falih Rıfkı Atay, I. Dünya Savaşı yıllarında (1914–1918) 4. Ordu Komutanı Cemal Paşa'nın özel kâtipliğini yapmış; Suriye, Filistin ve Sina-Kanal cephelerindeki gözlemlerini <em>Ateş ve Güneş</em> (1918) ve daha sonra <em>Zeytindağı</em> (1932) adlı eserlerinde ölümsüzleştirmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Seçeneklerdeki eserlerin tamamı Falih Rıfkı Atay'a aittir ancak yalnızca <em>Ateş ve Güneş</em> doğrudan Kanal Harekâtı ve Sina-Filistin Cephesi anılarını konu edinir:<br><br>• <strong>A) Ateş ve Güneş:</strong> Falih Rıfkı Atay'ın 1918'de yayımlanan ilk kitabı olup doğrudan 4. Ordu Karargâhı'nda şahit olduğu Kanal Harekâtı ile Sina-Filistin Cephesi anılarını derler. (Doğru Cevap ✔️)<br>• <strong>B) Batış Yılları:</strong> Yazarın Osmanlı Devleti'nin son yıllarındaki toplumsal ve siyasal çöküş atmosferini, çocukluk ve gençlik döneminden hareketle anlattığı anı kitabıdır. ❌<br>• <strong>C) Çankaya:</strong> Atatürk'ün hayatını, Millî Mücadele ve Cumhuriyet dönemindeki inkılaplarını anlatan en kapsamlı anı-biyografi eseridir. ❌<br>• <strong>D) Kurtuluş:</strong> Millî Mücadele yıllarını ve Kurtuluş Savaşı sürecini ele alan eseridir. ❌<br>• <strong>E) Atatürk Ne İdi?:</strong> Atatürk'ün düşünce dünyasını, kişiliğini ve inkılap ilkelerini yorumladığı eseridir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Falih Rıfkı Atay'ın Suriye-Filistin/Kanal Cephesi ve Cemal Paşa dönemini anlatan iki başyapıtını birlikte hatırla: <strong><em>Ateş ve Güneş</em></strong> ve <strong><em>Zeytindağı</em></strong>."
+  },
+  {
+    "id": "inkilap_sk_3_q14",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 14,
+    "questionText": "Mondros Ateşkesi'nden sonra Türk halkının işgallere karşı ilk tepkisi aşağıdakilerden hangisi olmuştur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yerel direniş cemiyetleri kurmak"
+      },
+      {
+        "key": "B",
+        "text": "Düzenli orduyu kurmak"
+      },
+      {
+        "key": "C",
+        "text": "TBMM'yi açmak"
+      },
+      {
+        "key": "D",
+        "text": "Kongreler düzenlemek"
+      },
+      {
+        "key": "E",
+        "text": "Kuvayımilliye'yi oluşturmak"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Yerel direniş cemiyetleri kurmak)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>30 Ekim 1918'de Mondros Ateşkes Antlaşması'nın imzalanması ve İstanbul Hükümeti'nin işgallere karşı teslimiyetçi tutum izlemesi üzerine Türk halkı, Kasım 1918'den itibaren kendi bölgelerini savunmak amacıyla <strong>Müdafaa-i Hukuk (yerel direniş) cemiyetlerini</strong> kurmaya başlamıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Millî Mücadele örgütlenme aşamalarının kronolojik sırası dikkate alındığında halkın ilk örgütlü tepkisi yerel cemiyetlerin kurulmasıdır:<br><br>• <strong>A) Yerel direniş cemiyetleri kurmak:</strong> İşgaller başlar başlamaz (Kasım 1918'de Kars İslam Şurası, 2 Aralık 1918'de Trakya-Paşaeli Müdafaa-i Hukuk Cemiyeti vb.) basın-yayın ve hukuki yollarla millî hakları savunmak için ilk olarak yerel direniş cemiyetleri kurulmuştur. (Doğru Cevap ✔️)<br>• <strong>B) Düzenli orduyu kurmak:</strong> TBMM açıldıktan sonra, Kasım 1920'de (Gediz Taarruzu sonrası) Kuvayımilliye'nin kaldırılmasıyla gerçekleştirilmiştir. ❌<br>• <strong>C) TBMM'yi açmak:</strong> 23 Nisan 1920'de gerçekleşmiştir; çok daha ileri bir aşamadır. ❌<br>• <strong>D) Kongreler düzenlemek:</strong> Yerel cemiyetlerin kurulmasından sonra, 1919 yazından itibaren (Erzurum, Balıkesir, Alaşehir, Sivas) düzenlenmiştir. ❌<br>• <strong>E) Kuvayımilliye'yi oluşturmak:</strong> İlk silahlı direniş Aralık 1918'de Dörtyol'da başlasa da Kuvayımilliye'nin yaygınlaşması özellikle 15 Mayıs 1919 İzmir'in işgalinden sonradır; yerel cemiyetlerin kurulması daha önce başlamıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Millî Mücadele'nin halktan merkeze örgütlenme merdivenini sırayla bil: <strong>1) Yerel Cemiyetler</strong> → <strong>2) Kuvayımilliye</strong> → <strong>3) Kongreler</strong> → <strong>4) TBMM</strong> → <strong>5) Düzenli Ordu</strong>."
+  },
+  {
+    "id": "inkilap_sk_3_q15",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 15,
+    "questionText": "Mustafa Kemal'e \"Altın Kılıç\" madalyası hangi cephedeki başarısından dolayı verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Çanakkale Cephesi"
+      },
+      {
+        "key": "B",
+        "text": "Suriye Cephesi"
+      },
+      {
+        "key": "C",
+        "text": "Sakarya Savaşı"
+      },
+      {
+        "key": "D",
+        "text": "Irak Cephesi"
+      },
+      {
+        "key": "E",
+        "text": "Kafkas Cephesi"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Kafkas Cephesi)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Çanakkale Cephesi'ndeki başarılarının ardından 1916 yılında 16. Kolordu Komutanı olarak Kafkas (Doğu) Cephesi'ne atanan Mustafa Kemal, Ağustos 1916'da <strong>Muş ve Bitlis'i</strong> Rus işgalinden kurtarmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Mustafa Kemal'in I. Dünya Savaşı'nda savaştığı cepheler (Çanakkale, Kafkas, Suriye-Filistin) ve aldığı rütbe/madalyalar sınavlarda sıkça karşılaştırılır:<br><br>• <strong>A) Çanakkale Cephesi:</strong> Buradaki başarıları (Anafartalar, Conkbayırı, Arıburnu) sonucunda \"Albay\" (Miralay) rütbesine yükselmiş ve \"Anafartalar Kahramanı\" olarak tanınmıştır. ❌<br>• <strong>B) Suriye Cephesi:</strong> 7. Ordu ve ardından Yıldırım Orduları Grup Komutanı olarak görev yapmış, İngiliz ilerleyişini Halep'in kuzeyinde durdurmuştur. ❌<br>• <strong>C) Sakarya Savaşı:</strong> Millî Mücadele dönemindedir (1921); bu zafer sonrası TBMM tarafından kendisine <em>\"Gazi\"</em> unvanı ve <em>\"Mareşal\"</em> rütbesi verilmiştir. ❌<br>• <strong>D) Irak Cephesi:</strong> Mustafa Kemal I. Dünya Savaşı boyunca Irak Cephesi'nde görev yapmamıştır. ❌<br>• <strong>E) Kafkas Cephesi:</strong> 16. Kolordu Komutanı olarak Muş ve Bitlis'i Ruslardan geri alması üzerine kendisine <em>\"Altın Kılıçlı İmtiyaz Madalyası\"</em> verilmiştir (Ayrıca bu cephede generalliğe/tuğgeneralliğe terfi etmiştir). (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mustafa Kemal'in I. Dünya Savaşı cephelerini <strong>\"ÇıKaS\"</strong> (Çanakkale → Kafkas → Suriye) sırasıyla kodla: Çanakkale'de <strong>Albay</strong>, Kafkas'ta (Muş & Bitlis) <strong>General + Altın Kılıç Madalyası</strong>, Suriye'de <strong>Yıldırım Orduları Grup Komutanı</strong>."
+  },
+  {
+    "id": "inkilap_sk_3_q16",
+    "testId": "inkilap_sk_3",
+    "testTitle": "🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İşgaller",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 16,
+    "questionText": "Aşağıdakilerden hangisi Mustafa Kemal'in Osmanlı Devleti'ndeki başarılarından biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Anafartalar Grup Komutanlığı"
+      },
+      {
+        "key": "B",
+        "text": "Yıldırım ordularına bağlı olarak Arap ve İngilizlere karşı konulması"
+      },
+      {
+        "key": "C",
+        "text": "Muş ve Bitlis'in Ruslardan geri alınması"
+      },
+      {
+        "key": "D",
+        "text": "Kuzey Afrika'da Derne ve Tobruk'ta İtalyanlara karşı savaşılması"
+      },
+      {
+        "key": "E",
+        "text": "Başkumandanlık Meydan Muharebesi"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Başkumandanlık Meydan Muharebesi)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Mustafa Kemal, 8–9 Temmuz 1919 gecesi Erzurum'da Osmanlı Devleti'ndeki tüm resmî askerlik görevlerinden (9. Ordu Müfettişliği dâhil) istifa ederek \"sine-i millete\" dönmüştür. Bu tarihten sonraki tüm askerî zaferleri Osmanlı ordusu adına değil, <strong>TBMM Hükümeti</strong> ve Türk milleti adına kazanılmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Seçenekler Mustafa Kemal'in Osmanlı subayı olduğu dönem (1905–1919) ile TBMM dönemi (1920–1922) ayrımına göre incelendiğinde:<br><br>• <strong>A) Anafartalar Grup Komutanlığı:</strong> 1915 Çanakkale Cephesi'nde Osmanlı subayı olarak elde ettiği büyük başarıdır. ❌<br>• <strong>B) Yıldırım ordularına bağlı olarak Arap ve İngilizlere karşı konulması:</strong> 1917–1918 Suriye-Filistin Cephesi'nde Osmanlı 7. Ordu ve Yıldırım Orduları Grup Komutanı olarak yürüttüğü savunmadır. ❌<br>• <strong>C) Muş ve Bitlis'in Ruslardan geri alınması:</strong> 1916 Kafkas Cephesi'nde Osmanlı 16. Kolordu Komutanı olarak kazandığı zaferdir. ❌<br>• <strong>D) Kuzey Afrika'da Derne ve Tobruk'ta İtalyanlara karşı savaşılması:</strong> 1911–1912 Trablusgarp Savaşı'nda Osmanlı subayı olarak gönüllü katılıp kazandığı ilk sömürgecilik karşıtı başarıdır. ❌<br>• <strong>E) Başkumandanlık Meydan Muharebesi:</strong> 30 Ağustos 1922'de TBMM ordularının Başkomutanı sıfatıyla Yunan işgal ordusuna karşı kazandığı Millî Mücadele zaferidir; Osmanlı Devleti dönemindeki bir başarısı değildir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mustafa Kemal'in Osmanlı dönemindeki askerî görevleri <strong>8–9 Temmuz 1919 (Amasya Genelgesi sonrası, Erzurum Kongresi öncesi)</strong> sona erer. Sakarya ve Büyük Taarruz (Başkumandanlık Meydan Muharebesi) ise TBMM dönemi zaferleridir."
   }
 ];

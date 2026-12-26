@@ -518,7 +518,7 @@ class EKYSApp {
             desc: 'Mustafa Kemal\'in Hayatı, Fikir Dünyası, II. Meşrutiyet, Trablusgarp ve Balkan Savaşları mini testleri (Test 1.1–1.5).',
             filterKey: 'inkilap_tarihi_all',
             targetSubtopic: 'inkilap-subtopics',
-            badge: '🔥 5 Test • 75 Soru'
+            badge: '🔥 8 Test • 124 Soru'
           },
           {
             id: 'tarih_cikmis_folder',
@@ -730,11 +730,51 @@ class EKYSApp {
           }
         ]
       },
+      'inkilap-soru-kampi': {
+        parentKey: 'inkilap-subtopics',
+        title: '🔥 Soru Kampı',
+        desc: '2027 EKYS İnkılap Tarihi Soru Kampı mini testleri (II. Meşrutiyet, I. Dünya Savaşı, Cepheler ve Mondros):',
+        items: [
+          {
+            id: 'inkilap_sk_1_card',
+            name: '🔥 Soru Kampı 1: II. Meşrutiyet, Trablusgarp ve Balkanlar',
+            icon: '🔥',
+            desc: 'II. Meşrutiyet, 31 Mart Olayı, Ahrar Fırkası, Trablusgarp, Balkan Savaşları ve Gizli Antlaşmalar (16 Soru).',
+            filterKey: 'inkilap_sk_1',
+            badge: '🔥 YENİ • 16 Soru'
+          },
+          {
+            id: 'inkilap_sk_2_card',
+            name: '🔥 Soru Kampı 2: I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar',
+            icon: '🔥',
+            desc: 'Çanakkale, Kut\'ül Amare, Kafkas İslam Ordusu, Hicaz-Yemen, Sykes-Picot, Balfour ve İşgaller (17 Soru).',
+            filterKey: 'inkilap_sk_2',
+            badge: '🔥 YENİ • 17 Soru'
+          },
+          {
+            id: 'inkilap_sk_3_card',
+            name: '🔥 Soru Kampı 3: Wilson İlkeleri, Mondros ve İlk Direniş',
+            icon: '🔥',
+            desc: 'Mustafa Kemal\'in Fikir Hayatı, Altın Kılıç, Mondros Ateşkesi, Hrisantos Raporu ve Dörtyol İlk Kurşun (16 Soru).',
+            filterKey: 'inkilap_sk_3',
+            badge: '🔥 YENİ • 16 Soru'
+          }
+        ]
+      },
       'inkilap-subtopics': {
         parentKey: 'inkilap',
         title: '🇹🇷 İnkılap Tarihi ve Atatürkçülük',
-        desc: 'Atatürk İlkeleri ve İnkılap Tarihi mini konu testleri (Test 1.1–1.5):',
+        desc: 'Atatürk İlkeleri ve İnkılap Tarihi Soru Kampı ve konu testleri:',
         items: [
+          {
+            id: 'inkilap_soru_kampi_cat',
+            name: '🔥 Soru Kampı',
+            icon: '🔥',
+            desc: '2027 EKYS İnkılap Tarihi Soru Kampı mini testleri (3 Test • 49 Soru).',
+            filterKey: 'inkilap_sk_1',
+            targetSubtopic: 'inkilap-soru-kampi',
+            badge: '🔥 3 Test • 49 Soru'
+          },
           {
             id: 'inkilap_bolum1_t1_card',
             name: '🇹🇷 İnkılap Tarihi Test 1.1: Mustafa Kemal\'in Hayatı ve Fikir Dünyası',
@@ -4611,6 +4651,7 @@ class EKYSApp {
       if (filterKey === 'tarih14') return (q.testId && q.testId.startsWith('tarih14_'));
       if (filterKey === 'tarih15') return (q.testId === 'tarih15');
       if (filterKey === 'tarih16') return (q.testId === 'tarih16');
+      if (filterKey.startsWith('inkilap_sk_')) return (q.testId === filterKey);
       if (filterKey === 'inkilap_bolum1_t4') return (q.testId === 'inkilap_bolum1_t4');
       if (filterKey === 'inkilap_bolum1_t5') return (q.testId === 'inkilap_bolum1_t5');
       if (filterKey === 'inkilap_bolum1_t1') return (q.testId === 'inkilap_bolum1_t1');
