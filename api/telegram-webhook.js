@@ -296,6 +296,88 @@ async function sendQuiz(token, chatId) {
   });
 }
 
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function handlePaketCommand(token, ownerId, msg, chatId, text) {
+  const adminChatId = String(ownerId || '1127831335');
+  const senderId = String((msg.from && msg.from.id) || '');
+  if (senderId !== adminChatId) {
+    await tgCall(token, 'sendMessage', {
+      chat_id: chatId,
+      text: '🔒 Bu komut sadece yönetici içindir. Kişisel 10 soruluk quiz için /quiz yazabilirsiniz!'
+    });
+    return;
+  }
+
+  const args = text.replace(/^\/paket(@\w+)?\s*/i, '').trim().split(/\s+/).filter(Boolean);
+  let catKey = 'all';
+  let count = 20;
+  for (const a of args) {
+    if (/^\d+$/.test(a)) {
+      const n = parseInt(a, 10);
+      if (n >= 5 && n <= 30) count = n;
+    } else {
+      const low = a.toLowerCase();
+      if (low === 'karma' || low === 'all') catKey = 'all';
+      else if (DM_QUIZ_CATS[low]) catKey = low;
+    }
+  }
+
+  const cat = DM_QUIZ_CATS[catKey] || DM_QUIZ_CATS.all;
+  const { quizzes } = getPool();
+  // @QuizBot'a doğrudan iletilebilmesi için görselsiz ve 300 karakter sınırına uyan temiz soruları seç
+  const eligible = [];
+  for (let i = 0; i < quizzes.length; i++) {
+    const q = quizzes[i];
+    if (q.img || q.mapImg) continue;
+    const cleanQ = cleanDmQuestion(q.q);
+    if (!cleanQ || cleanQ.length > 295) continue;
+    const tags = Array.isArray(q.t) ? q.t : [];
+    if (cat.match(tags)) eligible.push(i);
+  }
+
+  const picked = pickRandomIndices(eligible, count);
+  if (!picked.length) {
+    await tgCall(token, 'sendMessage', { chat_id: chatId, text: '⚠️ Bu kategoride uygun soru bulunamadı.' });
+    return;
+  }
+
+  await tgCall(token, 'sendMessage', {
+    chat_id: chatId,
+    text: `📦 <b>@QuizBot Aktarım Paketi Hazırlanıyor...</b>\n📚 ${cat.label} • <b>${picked.length} Soru</b> (iletilebilir, @ekysrota filigranlı)`,
+    parse_mode: 'HTML'
+  });
+
+  let sent = 0;
+  for (let i = 0; i < picked.length; i++) {
+    const item = quizzes[picked[i]];
+    if (i > 0) await sleep(280);
+    const r = await tgCall(token, 'sendPoll', {
+      chat_id: chatId,
+      question: cleanDmQuestion(item.q).slice(0, 300),
+      options: item.o.map((t) => ({ text: String(t).slice(0, 100) })),
+      is_anonymous: true,
+      type: 'quiz',
+      correct_option_id: item.a,
+      explanation: addWatermark(item.e),
+      protect_content: false,
+      disable_notification: true
+    });
+    if (r && r.ok) sent += 1;
+  }
+
+  await tgCall(token, 'sendMessage', {
+    chat_id: chatId,
+    text:
+      `✅ <b>${sent}/${picked.length} soru hazır!</b>\n\n` +
+      `👉 <b>@QuizBot'a 10 saniyede aktarmak için:</b>\n` +
+      `1) @QuizBot'ta <code>/newquiz</code> yazıp başlık ve açıklama gir\n` +
+      `2) Buradaki <b>${sent} anketi toplu seç → İlet (Forward) → @QuizBot</b>\n` +
+      `3) @QuizBot'ta <code>/done</code> yazıp süreyi (ör. 30 sn) seç! 🚀`,
+    parse_mode: 'HTML'
+  });
+}
+
 async function handleCanliCommand(token, ownerId, msg, chatId, text) {
   const adminChatId = String(ownerId || '1127831335');
   const senderId = String((msg.from && msg.from.id) || '');
@@ -521,6 +603,10 @@ module.exports = async function handler(req, res) {
           parse_mode: 'HTML',
           disable_web_page_preview: true
         });
+        return res.status(200).json({ ok: true });
+      }
+      if (/^\/paket(@\w+)?(\s+|$)/i.test(text)) {
+        await handlePaketCommand(token, ownerId, msg, chatId, text);
         return res.status(200).json({ ok: true });
       }
       if (/^\/canli(@\w+)?(\s+|$)/i.test(text)) {
