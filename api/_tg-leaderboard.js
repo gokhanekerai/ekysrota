@@ -49,6 +49,33 @@ async function getDoc(col, id) {
   return res.json();
 }
 
+async function queryDocsByField(col, fieldPath, stringValue) {
+  try {
+    const res = await fetch(`${FS_BASE}:runQuery`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        structuredQuery: {
+          from: [{ collectionId: col }],
+          where: {
+            fieldFilter: {
+              field: { fieldPath },
+              op: 'EQUAL',
+              value: { stringValue: String(stringValue) }
+            }
+          }
+        }
+      })
+    });
+    if (!res.ok) return [];
+    const arr = await res.json();
+    return Array.isArray(arr) ? arr.map((x) => x.document).filter(Boolean) : [];
+  } catch (e) {
+    console.error(`queryDocsByField ${col}.${fieldPath} err:`, e);
+    return [];
+  }
+}
+
 async function listAllDocs(col) {
   const all = [];
   let pageToken = '';
@@ -106,8 +133,8 @@ async function recordPollAnswer(pollAnswer) {
 
 async function fetchLeaderboardRows(dateKey = todayTrtKey()) {
   const [scoreDocs, pollDocs] = await Promise.all([
-    listAllDocs('tg_scores'),
-    listAllDocs('tg_polls')
+    queryDocsByField('tg_scores', 'dateKey', dateKey),
+    queryDocsByField('tg_polls', 'dateKey', dateKey)
   ]);
 
   let askedCount = 0;
@@ -193,8 +220,8 @@ async function buildLeaderboardMessage(dateKey = todayTrtKey(), title = 'GÜNÜN
 
 async function buildRoundAndOverallMessage(dateKey = todayTrtKey(), prevRoundNum = 3, nextRoundNum = 4, roundSize = 10) {
   const [scoreDocs, pollDocs] = await Promise.all([
-    listAllDocs('tg_scores'),
-    listAllDocs('tg_polls')
+    queryDocsByField('tg_scores', 'dateKey', dateKey),
+    queryDocsByField('tg_polls', 'dateKey', dateKey)
   ]);
 
   const todayPolls = [];
@@ -357,19 +384,31 @@ async function saveAskedSet(askedSet) {
 
 async function buildWeeklyLeaderboardMessage() {
   const nowTrt = new Date(Date.now() + 3 * 3600 * 1000);
-  const validDays = new Set();
+  const days = [];
   for (let i = 0; i < 7; i++) {
     const d = new Date(nowTrt.getTime() - i * 86400000);
-    const key = `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}-${String(d.getUTCDate()).padStart(2, '0')}`;
-    validDays.add(key);
+    days.push(`${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}-${String(d.getUTCDate()).padStart(2, '0')}`);
   }
-  const scoreDocs = await listAllDocs('tg_scores');
+  const perDay = await Promise.all(
+    days.flatMap((dk) => [
+      queryDocsByField('tg_scores', 'dateKey', dk),
+      queryDocsByField('tg_scores', 'liveDateKey', dk)
+    ])
+  );
+  const seenDocNames = new Set();
+  const scoreDocs = [];
+  for (const batch of perDay) {
+    for (const doc of batch) {
+      if (doc && doc.name && !seenDocNames.has(doc.name)) {
+        seenDocNames.add(doc.name);
+        scoreDocs.push(doc);
+      }
+    }
+  }
   const byUser = new Map();
   let totalAnswers = 0;
   for (const doc of scoreDocs) {
     const f = doc.fields || {};
-    const dk = f.dateKey && f.dateKey.stringValue;
-    if (!validDays.has(dk)) continue;
     const uid = f.userId && f.userId.stringValue;
     if (!uid) continue;
     const name = DISPLAY_NAME_OVERRIDES[uid] || (f.name && f.name.stringValue) || 'Aday';
@@ -669,12 +708,11 @@ function formatDurationMs(ms) {
 }
 
 async function buildLiveLeaderboardMessage(sid, catLabel, totalQuestions) {
-  const scoreDocs = await listAllDocs('tg_scores');
+  const scoreDocs = await queryDocsByField('tg_scores', 'sid', sid);
   const byUser = new Map();
   for (const d of scoreDocs) {
     const f = d.fields || {};
     if ((f.kind && f.kind.stringValue) !== 'live_ans') continue;
-    if ((f.sid && f.sid.stringValue) !== sid) continue;
     const uid = (f.userId && f.userId.stringValue) || '';
     if (!uid) continue;
     const name = DISPLAY_NAME_OVERRIDES[uid] || (f.name && f.name.stringValue) || 'Aday';
@@ -710,14 +748,13 @@ async function buildLiveLeaderboardMessage(sid, catLabel, totalQuestions) {
 }
 
 async function buildDailyLiveGeneralLeaderboard(dateKey = todayTrtKey()) {
-  const scoreDocs = await listAllDocs('tg_scores');
+  const scoreDocs = await queryDocsByField('tg_scores', 'liveDateKey', dateKey);
   const byUser = new Map();
   const seenPolls = new Set();
 
   for (const d of scoreDocs) {
     const f = d.fields || {};
     if ((f.kind && f.kind.stringValue) !== 'live_ans') continue;
-    if ((f.liveDateKey && f.liveDateKey.stringValue) !== dateKey) continue;
     const uid = (f.userId && f.userId.stringValue) || '';
     const pid = (f.pollId && f.pollId.stringValue) || '';
     if (!uid) continue;

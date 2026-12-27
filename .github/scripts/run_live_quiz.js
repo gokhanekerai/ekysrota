@@ -52,20 +52,35 @@ function isCleanLiveQuestion(item) {
 
 function splitPremiseQuestion(rawText) {
   const txt = cleanQuestionText(rawText);
-  if (txt.length <= 285) return null;
   const hasPremise = /(^|\s|\n)I\.\s/.test(txt) && /(^|\s|\n)II\.\s/.test(txt);
   if (!hasPremise) return null;
-  const lines = txt.split('\n').map((l) => l.trim()).filter(Boolean);
-  if (lines.length >= 2) {
-    const stem = lines[lines.length - 1];
-    const body = lines.slice(0, -1).join('\n');
-    if (stem.length <= 285 && body.length > 10) {
-      return { body, stem };
-    }
+
+  // Satır içi " • II. " veya " II. " öncüllerini her biri ayrı satıra gelecek şekilde düzenle
+  const formatted = txt
+    .replace(/\s*[•·|]\s*(?=(?:I|II|III|IV|V)\.\s)/g, '\n')
+    .replace(/(?<!\n)\s+(?=(?:II|III|IV|V)\.\s)/g, '\n')
+    .replace(/(?<!^|\n)\s+(?=I\.\s)/, '\n');
+
+  const lines = formatted.split('\n').map((l) => l.trim()).filter(Boolean);
+  // Son satırın içinde son öncül ile soru kökü yapışık olabilir (ör. "IV. 3. maddesindeki hükümler 1982 Anayasası'nın...")
+  const lastLine = lines[lines.length - 1] || '';
+  const stemSplitRegex = /^((?:I|II|III|IV|V)\.\s+.+?)\s+((?:Yukarıda|Buna göre|Bu bilgilere|Verilenlerden|Verilen|Hangileri|Aşağıdakilerden|1982 Anayasası|657 sayılı|5018 sayılı|4688 sayılı|1739 sayılı|222 sayılı|4483 sayılı|3071 sayılı|1 Sayılı|Milli Eğitim|Türkiye)[\s\S]*\?)$/i;
+  const mLast = lastLine.match(stemSplitRegex);
+  if (mLast && mLast[2].trim().length <= 285) {
+    lines[lines.length - 1] = mLast[1].trim();
+    const stem = mLast[2].trim();
+    const body = lines.join('\n');
+    if (body.length > 5) return { body, stem };
   }
-  const m = txt.match(/([\s\S]+?)\s+((?:Yukarıda|Buna göre|Bu bilgilere|Verilenlerden|Hangileri|Aşağıdakilerden)[\s\S]+)$/i);
-  if (m && m[2].trim().length <= 285) {
-    return { body: m[1].trim(), stem: m[2].trim() };
+
+  if (lines.length >= 2 && !/^(?:I|II|III|IV|V)\.\s/.test(lastLine) && lastLine.length <= 285) {
+    return { body: lines.slice(0, -1).join('\n'), stem: lastLine };
+  }
+
+  // Fallback: soru cümlesini son nokta/soru işareti kalıbından ayır
+  const mGen = formatted.match(/([\s\S]+?)\s+((?:Yukarıda|Buna göre|Bu |Verilen|Hangileri|Aşağıdakilerden)[\s\S]{10,280})$/i);
+  if (mGen && mGen[2].trim().length <= 285) {
+    return { body: mGen[1].trim(), stem: mGen[2].trim() };
   }
   return null;
 }
