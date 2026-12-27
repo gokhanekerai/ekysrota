@@ -355,6 +355,78 @@ async function saveAskedSet(askedSet) {
   }
 }
 
+async function buildWeeklyLeaderboardMessage() {
+  const nowTrt = new Date(Date.now() + 3 * 3600 * 1000);
+  const validDays = new Set();
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(nowTrt.getTime() - i * 86400000);
+    const key = `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}-${String(d.getUTCDate()).padStart(2, '0')}`;
+    validDays.add(key);
+  }
+  const scoreDocs = await listAllDocs('tg_scores');
+  const byUser = new Map();
+  let totalAnswers = 0;
+  for (const doc of scoreDocs) {
+    const f = doc.fields || {};
+    const dk = f.dateKey && f.dateKey.stringValue;
+    if (!validDays.has(dk)) continue;
+    const uid = f.userId && f.userId.stringValue;
+    if (!uid) continue;
+    const name = DISPLAY_NAME_OVERRIDES[uid] || (f.name && f.name.stringValue) || 'Aday';
+    if (isIgnoredVoter(uid, name, false)) continue;
+    totalAnswers += 1;
+    if (uid === '1127831335') continue; // Kurucuyu haftalık kürsüden hariç tut
+    const ok = Boolean(f.isCorrect && f.isCorrect.booleanValue);
+    const cur = byUser.get(uid) || { name, total: 0, correct: 0 };
+    cur.name = name;
+    cur.total += 1;
+    if (ok) cur.correct += 1;
+    byUser.set(uid, cur);
+  }
+  const rows = Array.from(byUser.values())
+    .sort((a, b) => (b.correct - a.correct) || (b.total - a.total))
+    .slice(0, 6);
+  if (!rows.length) return null;
+
+  const medals = ['🥇', '🥈', '🥉', '4️⃣', '5️⃣', '6️⃣'];
+  const lines = [
+    '🏆 <b>HAFTANIN EKYS 2027 ŞAMPİYONLARI (SON 7 GÜN)</b> 🏆\n',
+    `Bu hafta canlı testlerimizde toplam <b>${totalAnswers} soru</b> yanıtlandı! İstikrarıyla zirvede yer alan kıymetli hocalarımızı yürekten tebrik ediyoruz: 👏\n`
+  ];
+  rows.forEach((r, idx) => {
+    const pct = r.total ? Math.round((100 * r.correct) / r.total) : 0;
+    lines.push(`${medals[idx] || `${idx + 1}.`} <b>${escapeHtml(r.name)}</b> — ${r.correct}/${r.total} doğru (%${pct})`);
+  });
+  lines.push('\n🔥 Yeni haftada da her gün <b>10:30 • 15:00</b> (2×10) ve <b>20:00–21:20</b> (4×10) canlı quizlerde görüşmek üzere!');
+  lines.push('📸 Günlük sınav şifreleri: Instagram <b>@ekysrota</b> | 🌐 https://ekysrota.web.app');
+  return lines.join('\n');
+}
+
+async function checkAndMarkMilestone(milestoneKey) {
+  const docId = `_milestone_${milestoneKey}`;
+  try {
+    const existing = await getDoc('tg_polls', docId);
+    if (existing && existing.fields && existing.fields.sent && existing.fields.sent.booleanValue) {
+      return false;
+    }
+    await fetch(`${FS_BASE}/tg_polls/${encodeURIComponent(docId)}`, {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        fields: {
+          kind: { stringValue: 'milestone' },
+          sent: { booleanValue: true },
+          sentAt: { integerValue: String(Date.now()) }
+        }
+      })
+    });
+    return true;
+  } catch (e) {
+    console.error('checkAndMarkMilestone err:', e);
+    return false;
+  }
+}
+
 module.exports = {
   todayTrtKey,
   savePollMeta,
@@ -362,6 +434,8 @@ module.exports = {
   fetchLeaderboardRows,
   buildLeaderboardMessage,
   buildRoundAndOverallMessage,
+  buildWeeklyLeaderboardMessage,
+  checkAndMarkMilestone,
   hashQuestion,
   loadAskedSet,
   saveAskedSet

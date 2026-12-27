@@ -1,6 +1,51 @@
 const fs = require('fs');
 const path = require('path');
-const { savePollMeta, buildLeaderboardMessage, buildRoundAndOverallMessage, todayTrtKey, hashQuestion, loadAskedSet, saveAskedSet } = require('./_tg-leaderboard');
+const { savePollMeta, buildLeaderboardMessage, buildRoundAndOverallMessage, buildWeeklyLeaderboardMessage, checkAndMarkMilestone, todayTrtKey, hashQuestion, loadAskedSet, saveAskedSet } = require('./_tg-leaderboard');
+
+const MILESTONE_50_PDFS = [
+  { url: 'https://ekysrota.web.app/pdfs/EKYSrota_2027_01_657_DMK_Ozet.pdf', caption: '📘 <b>1/5 — 657 Sayılı Devlet Memurları Kanunu</b> (Tek Bakışta Renkli Özet)' },
+  { url: 'https://ekysrota.web.app/pdfs/EKYSrota_2027_02_4688_Sendikalar_Ozet.pdf', caption: '🤝 <b>2/5 — 4688 Sayılı Sendikalar Kanunu</b> (Tek Bakışta Renkli Özet)' },
+  { url: 'https://ekysrota.web.app/pdfs/EKYSrota_2027_03_Inkilap_1_Bolum_Ozet.pdf', caption: '🇹🇷 <b>3/5 — İnkılap Tarihi 1. Bölüm</b> (Tek Bakışta Renkli Özet)' },
+  { url: 'https://ekysrota.web.app/pdfs/EKYSrota_2027_04_Inkilap_2_Bolum_Ozet.pdf', caption: '⚔️ <b>4/5 — İnkılap Tarihi 2. Bölüm (Balkan &amp; I. Dünya Savaşı)</b> (Tek Bakışta Renkli Özet)' },
+  { url: 'https://ekysrota.web.app/pdfs/EKYSrota_2027_05_Cografya_1_Bolum_Ozet.pdf', caption: '🗺️ <b>5/5 — Türkiye Coğrafyası 1. Bölüm (Konum, Sınır Kapıları &amp; Yer Şekilleri)</b> (Tek Bakışta Renkli Özet)' }
+];
+
+async function checkGroup50Milestone(token) {
+  try {
+    const group = '@ekysrota_sohbet';
+    const cntRes = await tgCall(token, 'getChatMemberCount', { chat_id: group });
+    const members = Number(cntRes && cntRes.result) || 0;
+    if (members < 50) return { triggered: false, members };
+    const shouldSend = await checkAndMarkMilestone('group_50_pdfs');
+    if (!shouldSend) return { triggered: false, members, alreadySent: true };
+
+    await tgCall(token, 'sendMessage', {
+      chat_id: group,
+      text: `🎉 <b>TEBRİKLER! GRUBUMUZ ${members} ÜYEYE ULAŞTI!</b> 🎉\n\nSöz verdiğimiz <b>5'li EKYS 2027 Tek Bakışta Renkli Özet PDF Paketi</b> hemen aşağıda tüm hocalarımıza ücretsiz olarak paylaşılıyor! 👇\n\n📌 İndirip çıktı alabilir, sınava hazırlanan meslektaşlarınızla paylaşabilirsiniz.\n🌐 3.897+ çözümlü soru: https://ekysrota.web.app | 📸 Instagram: <b>@ekysrota</b>`,
+      parse_mode: 'HTML',
+      disable_web_page_preview: true
+    });
+    for (const item of MILESTONE_50_PDFS) {
+      await sleep(500);
+      await tgCall(token, 'sendDocument', {
+        chat_id: group,
+        document: item.url,
+        caption: item.caption,
+        parse_mode: 'HTML'
+      });
+    }
+    const ownerId = process.env.OWNER_CHAT_ID || '1127831335';
+    await tgCall(token, 'sendMessage', {
+      chat_id: ownerId,
+      text: `🎉 <b>50 ÜYE ÖDÜLÜ OTOMATİK PAYLAŞILDI!</b>\n@ekysrota_sohbet <b>${members}</b> üyeye ulaştı; 5'li Renkli Özet PDF Paketi gruba otomatik gönderildi.`,
+      parse_mode: 'HTML'
+    });
+    return { triggered: true, members };
+  } catch (e) {
+    console.error('checkGroup50Milestone err:', e);
+    return { triggered: false, error: e.message };
+  }
+}
 
 let POOL = null;
 function getPool() {
@@ -557,6 +602,26 @@ module.exports = async function handler(req, res) {
             });
           } catch (_) {}
         }
+        // Pazar akşamı kapanışında (21:20) otomatik Haftanın Şampiyonları tablosu (27.12.2026 manuel gönderildiği için hariç)
+        if (nowTrt.getUTCDay() === 0 && todayTrtKey() !== '2026-12-27') {
+          try {
+            const weeklyMsg = await buildWeeklyLeaderboardMessage();
+            if (weeklyMsg) {
+              await sleep(1200);
+              await tgCall(token, 'sendMessage', {
+                chat_id: '@ekysrota_sohbet',
+                text: weeklyMsg,
+                parse_mode: 'HTML',
+                disable_web_page_preview: true,
+                reply_markup: buttons()
+              });
+            }
+          } catch (wErr) {
+            console.error('Weekly leaderboard error:', wErr);
+          }
+        }
+        // 50 Üye Hedefi otomatik kontrolü (ulaşıldığı an 5'li PDF paketi tek seferlik otomatik paylaşılır)
+        await checkGroup50Milestone(token);
         // 67 Günlük Kamp afişi artık kanal/grupta sabitli (pin); her gece tekrar gönderilmez.
       }
       return res.status(200).json({ ok: true, type, slot, subs, leaderboardSent, kamp67Sent });
