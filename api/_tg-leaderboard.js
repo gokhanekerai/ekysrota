@@ -547,6 +547,162 @@ async function getDmPollMeta(pollId) {
   }
 }
 
+async function saveLiveSession(sid, session) {
+  if (!sid || !session) return;
+  await fetch(`${FS_BASE}/tg_polls/${encodeURIComponent(`_live_${sid}`)}`, {
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      fields: {
+        kind: { stringValue: 'live_session' },
+        dataJson: { stringValue: JSON.stringify(session) },
+        updatedAt: { integerValue: String(Date.now()) }
+      }
+    })
+  });
+}
+
+async function getLiveSession(sid) {
+  if (!sid) return null;
+  try {
+    const doc = await getDoc('tg_polls', `_live_${sid}`);
+    const raw = doc && doc.fields && doc.fields.dataJson && doc.fields.dataJson.stringValue;
+    return raw ? JSON.parse(raw) : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+async function setActiveLiveChat(chatId, sid) {
+  await fetch(`${FS_BASE}/tg_polls/${encodeURIComponent(`_livechat_${chatId}`)}`, {
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      fields: {
+        kind: { stringValue: 'live_chat_ptr' },
+        sid: { stringValue: String(sid || '') },
+        updatedAt: { integerValue: String(Date.now()) }
+      }
+    })
+  });
+}
+
+async function getActiveLiveChat(chatId) {
+  try {
+    const doc = await getDoc('tg_polls', `_livechat_${chatId}`);
+    return (doc && doc.fields && doc.fields.sid && doc.fields.sid.stringValue) || '';
+  } catch (_) {
+    return '';
+  }
+}
+
+async function saveLivePollMeta(pollId, sid, correctOptionId, sentAt, secPerQ) {
+  if (!pollId) return;
+  await fetch(`${FS_BASE}/tg_polls/${encodeURIComponent(`_lvp_${pollId}`)}`, {
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      fields: {
+        kind: { stringValue: 'live_poll' },
+        sid: { stringValue: String(sid) },
+        correctOptionId: { integerValue: String(correctOptionId) },
+        sentAt: { integerValue: String(sentAt || Date.now()) },
+        secPerQ: { integerValue: String(secPerQ || 35) }
+      }
+    })
+  });
+}
+
+async function recordLivePollAnswer(pollAnswer) {
+  if (!pollAnswer || !pollAnswer.poll_id || !pollAnswer.user) return false;
+  const pollId = String(pollAnswer.poll_id);
+  const doc = await getDoc('tg_polls', `_lvp_${pollId}`);
+  if (!doc || !doc.fields) return false;
+
+  const optionIds = Array.isArray(pollAnswer.option_ids) ? pollAnswer.option_ids : [];
+  if (!optionIds.length) return true;
+
+  const f = doc.fields;
+  const sid = (f.sid && f.sid.stringValue) || '';
+  const correctOptionId = parseInt(f.correctOptionId && f.correctOptionId.integerValue, 10);
+  const sentAt = parseInt((f.sentAt && f.sentAt.integerValue) || '0', 10);
+  const secPerQ = parseInt((f.secPerQ && f.secPerQ.integerValue) || '35', 10);
+  const elapsedMs = Math.max(500, Math.min(secPerQ * 1000, Date.now() - sentAt));
+  const isCorrect = optionIds[0] === correctOptionId;
+
+  const u = pollAnswer.user;
+  const userId = String(u.id);
+  const fullName = DISPLAY_NAME_OVERRIDES[userId] || [u.first_name, u.last_name].filter(Boolean).join(' ').trim() || (u.username ? `@${u.username}` : 'Aday');
+  if (isIgnoredVoter(userId, fullName, Boolean(u.is_bot))) return true;
+
+  const ansDocId = `lv_${sid}_${userId}_${pollId}`;
+  await fetch(`${FS_BASE}/tg_scores/${encodeURIComponent(ansDocId)}`, {
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      fields: {
+        kind: { stringValue: 'live_ans' },
+        sid: { stringValue: sid },
+        userId: { stringValue: userId },
+        pollId: { stringValue: pollId },
+        name: { stringValue: fullName },
+        isCorrect: { booleanValue: isCorrect },
+        elapsedMs: { integerValue: String(elapsedMs) },
+        updatedAt: { integerValue: String(Date.now()) }
+      }
+    })
+  });
+  return true;
+}
+
+function formatDurationMs(ms) {
+  const totalSec = Math.max(1, Math.round(ms / 1000));
+  const m = Math.floor(totalSec / 60);
+  const s = totalSec % 60;
+  return m > 0 ? `${m} dk ${s} sn` : `${s} sn`;
+}
+
+async function buildLiveLeaderboardMessage(sid, catLabel, totalQuestions) {
+  const scoreDocs = await listAllDocs('tg_scores');
+  const byUser = new Map();
+  for (const d of scoreDocs) {
+    const f = d.fields || {};
+    if ((f.kind && f.kind.stringValue) !== 'live_ans') continue;
+    if ((f.sid && f.sid.stringValue) !== sid) continue;
+    const uid = (f.userId && f.userId.stringValue) || '';
+    if (!uid) continue;
+    const name = DISPLAY_NAME_OVERRIDES[uid] || (f.name && f.name.stringValue) || 'Aday';
+    const ok = Boolean(f.isCorrect && f.isCorrect.booleanValue);
+    const ms = parseInt((f.elapsedMs && f.elapsedMs.integerValue) || '15000', 10);
+    const cur = byUser.get(uid) || { name, correct: 0, total: 0, totalMs: 0 };
+    cur.name = name;
+    cur.total += 1;
+    if (ok) cur.correct += 1;
+    cur.totalMs += ms;
+    byUser.set(uid, cur);
+  }
+  const rows = Array.from(byUser.values()).sort(
+    (a, b) => (b.correct - a.correct) || (a.totalMs - b.totalMs)
+  );
+  const medals = ['🥇', '🥈', '🥉'];
+  const lines = [
+    `🏆 <b>CANLI YARIŞMA SONUÇLARI — ${escapeHtml(catLabel)}</b>`,
+    `📊 <i>${totalQuestions} Soru • ${rows.length} Katılımcı • Doğru + Hız Sıralaması</i>\n`
+  ];
+  if (!rows.length) {
+    lines.push('Bu turda henüz yanıt kaydedilmedi. Bir sonraki canlı yarışmada görüşmek üzere! 🚀');
+  } else {
+    rows.slice(0, 15).forEach((r, idx) => {
+      const badge = medals[idx] || `${idx + 1}.`;
+      const pct = Math.round((r.correct / Math.max(totalQuestions, 1)) * 100);
+      lines.push(`${badge} <b>${escapeHtml(r.name)}</b> — <b>${r.correct}/${totalQuestions}</b> (%${pct}) • ⏱️ ${formatDurationMs(r.totalMs)}`);
+    });
+  }
+  lines.push('\n🧹 <i>Bu turun soruları 1 dakika içinde otomatik temizlenecektir.</i>');
+  lines.push('🎯 Kaçırdıysan özel botta dilediğin an 10 soruluk quiz çözebilirsin 👇');
+  return lines.join('\n');
+}
+
 module.exports = {
   todayTrtKey,
   savePollMeta,
@@ -563,6 +719,13 @@ module.exports = {
   getDmQuizSession,
   saveDmPollMeta,
   getDmPollMeta,
+  saveLiveSession,
+  getLiveSession,
+  setActiveLiveChat,
+  getActiveLiveChat,
+  saveLivePollMeta,
+  recordLivePollAnswer,
+  buildLiveLeaderboardMessage,
   hashQuestion,
   loadAskedSet,
   saveAskedSet

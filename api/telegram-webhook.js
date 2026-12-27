@@ -9,7 +9,12 @@ const {
   saveDmQuizSession,
   getDmQuizSession,
   saveDmPollMeta,
-  getDmPollMeta
+  getDmPollMeta,
+  getActiveLiveChat,
+  getLiveSession,
+  saveLiveSession,
+  setActiveLiveChat,
+  recordLivePollAnswer
 } = require('./_tg-leaderboard');
 
 function makeProCode(token, rawId) {
@@ -291,6 +296,79 @@ async function sendQuiz(token, chatId) {
   });
 }
 
+async function handleCanliCommand(token, ownerId, msg, chatId, text) {
+  const adminChatId = String(ownerId || '1127831335');
+  const senderId = String((msg.from && msg.from.id) || '');
+  if (senderId !== adminChatId) {
+    await tgCall(token, 'sendMessage', {
+      chat_id: chatId,
+      text: '🔒 Canlı süreli yarışma sadece yönetici tarafından başlatılabilir. Kendi başınıza çözmek için /quiz yazabilirsiniz!'
+    });
+    return;
+  }
+
+  const args = text.replace(/^\/canli(@\w+)?\s*/i, '').trim().split(/\s+/).filter(Boolean);
+  if (args[0] && /^(dur|stop|iptal|bitir)$/i.test(args[0])) {
+    const activeSid = await getActiveLiveChat(chatId);
+    if (activeSid) {
+      const sess = await getLiveSession(activeSid);
+      if (sess) {
+        sess.active = false;
+        await saveLiveSession(activeSid, sess);
+      }
+      await setActiveLiveChat(chatId, '');
+      await tgCall(token, 'sendMessage', {
+        chat_id: chatId,
+        text: '🛑 Aktif canlı yarışma durduruldu (mevcut soru süresi bitince yeni soru gelmeyecektir).'
+      });
+    } else {
+      await tgCall(token, 'sendMessage', {
+        chat_id: chatId,
+        text: 'ℹ️ Bu sohbette şu an aktif canlı yarışma bulunmuyor.'
+      });
+    }
+    return;
+  }
+
+  let cat = 'karma';
+  let count = 10;
+  let sec = 35;
+  for (const a of args) {
+    if (/^\d+$/.test(a)) {
+      const n = parseInt(a, 10);
+      if (n >= 3 && n <= 40) count = n;
+    } else if (/^(\d+)s$/i.test(a)) {
+      const s = parseInt(a, 10);
+      if (s >= 15 && s <= 45) sec = s;
+    } else {
+      const low = a.toLowerCase();
+      if (['mevzuat', 'maarif', 'egitim', 'inkilap', 'cografya', 'karma', 'all'].includes(low)) {
+        cat = low;
+      }
+    }
+  }
+
+  const key = process.env.CRON_SECRET || token.slice(0, 16);
+  const qs = new URLSearchParams({
+    action: 'start',
+    chatId: String(chatId),
+    cat,
+    count: String(count),
+    sec: String(sec),
+    key
+  }).toString();
+  const url = `https://ekysrota.vercel.app/api/live-quiz?${qs}`;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 3000);
+  try {
+    await fetch(url, { method: 'GET', signal: controller.signal });
+  } catch (_) {
+    // 3s handoff; live-quiz function continues running asynchronously
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 async function sendHap(token, chatId) {
   const { haps } = getPool();
   const item = pickRandom(haps);
@@ -317,14 +395,20 @@ module.exports = async function handler(req, res) {
   try {
     const update = req.body || {};
 
-    // Anket yanıtlarını (poll_answer) önce kişisel DM quiz oturumu için kontrol et, değilse grup liderlik tablosuna kaydet
+    // Anket yanıtlarını (poll_answer) sırayla canlı süreli yarışma -> kişisel DM quiz -> grup liderlik tablosu olarak işle
     if (update.poll_answer) {
-      const handledDm = await handleDmPollAnswer(token, update.poll_answer).catch((e) => {
-        console.error('dm poll_answer err:', e);
+      const handledLive = await recordLivePollAnswer(update.poll_answer).catch((e) => {
+        console.error('live poll_answer err:', e);
         return false;
       });
-      if (!handledDm) {
-        await recordPollAnswer(update.poll_answer).catch((e) => console.error('poll_answer err:', e));
+      if (!handledLive) {
+        const handledDm = await handleDmPollAnswer(token, update.poll_answer).catch((e) => {
+          console.error('dm poll_answer err:', e);
+          return false;
+        });
+        if (!handledDm) {
+          await recordPollAnswer(update.poll_answer).catch((e) => console.error('poll_answer err:', e));
+        }
       }
       return res.status(200).json({ ok: true });
     }
@@ -439,6 +523,10 @@ module.exports = async function handler(req, res) {
         });
         return res.status(200).json({ ok: true });
       }
+      if (/^\/canli(@\w+)?(\s+|$)/i.test(text)) {
+        await handleCanliCommand(token, ownerId, msg, chatId, text);
+        return res.status(200).json({ ok: true });
+      }
       if (/^\/quiz(@\w+)?$/i.test(text)) {
         await sendDmQuizMenu(token, chatId);
         return res.status(200).json({ ok: true });
@@ -498,6 +586,10 @@ module.exports = async function handler(req, res) {
         reply_markup: menuKeyboard(),
       });
     } else if (chatType === 'group' || chatType === 'supergroup') {
+      if (/^\/canli(@\w+)?(\s+|$)/i.test(text)) {
+        await handleCanliCommand(token, ownerId, msg, chatId, text);
+        return res.status(200).json({ ok: true });
+      }
       if (/^\/siralama(@ekysrota_yayin_bot)?$/i.test(text)) {
         const lbMsg = await buildLeaderboardMessage(todayTrtKey(), 'ANLIK CANLI TEST SIRALAMASI');
         await tgCall(token, 'sendMessage', {

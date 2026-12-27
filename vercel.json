@@ -4,6 +4,10 @@
       "includeFiles": "api/quiz-hap-pool.json",
       "maxDuration": 60
     },
+    "api/live-quiz.js": {
+      "includeFiles": "api/quiz-hap-pool.json",
+      "maxDuration": 60
+    },
     "api/telegram-cron.js": {
       "includeFiles": "{api/quiz-hap-pool.json,api/reels/**,.github/infographics/**}",
       "maxDuration": 60
