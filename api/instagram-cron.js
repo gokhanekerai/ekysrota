@@ -259,7 +259,32 @@ module.exports = async function handler(req, res) {
   let publishedMediaId = null;
 
   try {
-    // 1. STORY MODU (Her akşam 20:00 — 14 Günlük Tek Soru / Tek Cevap Animasyonlu + Sesli Video Hikaye)
+    // 1A. STORY KART MODU (Her sabah 10:30 — 30 Günlük 1080×1920 9:16 Dikey Sınav Şifresi Hikaye Kartı)
+    if (type === 'story_card') {
+      const cardCount = 30;
+      const manualIdx = parseInt((req.query && req.query.idx) || '0', 10);
+      const cardNum = String((manualIdx >= 1 && manualIdx <= cardCount ? manualIdx : (dayIdx % cardCount) + 1)).padStart(2, '0');
+      currentFile = `card_${cardNum}.jpg`;
+      const imageUrl = `${PUBLIC_STORY_BASE}/${currentFile}`;
+      const created = await graphPost(`/${igUserId}/media`, {
+        media_type: 'STORIES',
+        image_url: imageUrl,
+        access_token: igToken
+      });
+      const statusCode = await waitForContainer(created.id, igToken, 8);
+      if (statusCode !== 'FINISHED') {
+        await notifyOwnerTelegram(`⚠️ EKYSrota IG Story Kart pending\nDosya: ${currentFile}\nDurum: ${statusCode}`);
+        return res.status(202).json({ ok: false, pending: true, type, file: currentFile, creationId: created.id, statusCode });
+      }
+      const published = await graphPost(`/${igUserId}/media_publish`, {
+        creation_id: created.id,
+        access_token: igToken
+      });
+      publishedMediaId = published.id;
+      return res.status(200).json({ ok: true, type, file: currentFile, imageUrl, mediaId: published.id });
+    }
+
+    // 1B. STORY VİDEO MODU (Her akşam 20:00 — 14 Günlük Tek Soru / Tek Cevap Animasyonlu + Sesli Video Hikaye)
     if (type === 'story') {
       const storyCount = 14;
       const manualIdx = parseInt((req.query && req.query.idx) || '0', 10);
