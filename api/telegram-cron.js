@@ -5,9 +5,9 @@ const { savePollMeta, buildLeaderboardMessage, buildRoundAndOverallMessage, buil
 const MILESTONE_50_PDFS = [
   { url: 'https://ekysrota.web.app/pdfs/EKYSrota_2027_01_657_DMK_Ozet.pdf', caption: '📘 <b>1/5 — 657 Sayılı Devlet Memurları Kanunu</b> (Tek Bakışta Renkli Özet)' },
   { url: 'https://ekysrota.web.app/pdfs/EKYSrota_2027_02_4688_Sendikalar_Ozet.pdf', caption: '🤝 <b>2/5 — 4688 Sayılı Sendikalar Kanunu</b> (Tek Bakışta Renkli Özet)' },
-  { url: 'https://ekysrota.web.app/pdfs/EKYSrota_2027_03_Inkilap_1_Bolum_Ozet.pdf', caption: '🇹🇷 <b>3/5 — İnkılap Tarihi 1. Bölüm</b> (Tek Bakışta Renkli Özet)' },
-  { url: 'https://ekysrota.web.app/pdfs/EKYSrota_2027_04_Inkilap_2_Bolum_Ozet.pdf', caption: '⚔️ <b>4/5 — İnkılap Tarihi 2. Bölüm (Balkan &amp; I. Dünya Savaşı)</b> (Tek Bakışta Renkli Özet)' },
-  { url: 'https://ekysrota.web.app/pdfs/EKYSrota_2027_05_Cografya_1_Bolum_Ozet.pdf', caption: '🗺️ <b>5/5 — Türkiye Coğrafyası 1. Bölüm (Konum, Sınır Kapıları &amp; Yer Şekilleri)</b> (Tek Bakışta Renkli Özet)' }
+  { url: 'https://ekysrota.web.app/pdfs/EKYSrota_2027_03_Ataturkun_Hayati_Trablusgarp_Ozet.pdf', caption: '🇹🇷 <b>3/5 — Atatürk\'ün Hayatı, Trablusgarp ve Balkan Savaşları</b> (Tek Bakışta Renkli Özet)' },
+  { url: 'https://ekysrota.web.app/pdfs/EKYSrota_2027_04_Balkan_Dunya_Savasi_Mondros_Ozet.pdf', caption: '⚔️ <b>4/5 — Balkan Savaşları, I. Dünya Savaşı ve Mondros</b> (Tek Bakışta Renkli Özet)' },
+  { url: 'https://ekysrota.web.app/pdfs/EKYSrota_2027_05_Cografi_Konum_Sinir_Kapilari_Yer_Sekilleri_Ozet.pdf', caption: '🗺️ <b>5/5 — Coğrafi Konum, Sınır Kapıları ve Yer Şekilleri</b> (Tek Bakışta Renkli Özet)' }
 ];
 
 async function checkGroup50Milestone(token) {
