@@ -457,6 +457,47 @@ async function handleCanliCommand(token, ownerId, msg, chatId, text) {
   }
 }
 
+async function sendWelcomeAndNotify(token, ownerId, chatId, user) {
+  if (!user || user.is_bot) return;
+  const firstName = String(user.first_name || 'Hocam').replace(/[<>&]/g, '');
+  const fullName = [user.first_name, user.last_name].filter(Boolean).join(' ').trim() || firstName;
+  const uname = user.username ? ` (@${user.username})` : '';
+
+  await tgCall(token, 'sendMessage', {
+    chat_id: chatId,
+    text:
+      `👋 Hoş geldiniz <b>${firstName}</b>!\n\n` +
+      `<b>EKYSrota 2027 Canlı Yarışma Grubuna Katıldınız (3 maddede):</b>\n` +
+      `• ☀️ <b>Gündüz 10:30 &amp; 15:30:</b> 2×20 soruluk canlı süreli test (40 sn)\n` +
+      `• 🔥 <b>Akşam 19:30 &amp; 20:00:</b> 2×40 = 80 soruluk gerçek EKYS canlı denemesi &amp; 20:28 genel sıralama\n` +
+      `• 🎯 <b>7/24 Kişisel Quiz Botu:</b> @ekysrota_yayin_bot sohbetine <code>/quiz</code> yazıp istediğiniz an 10 soru çözebilirsiniz\n\n` +
+      `👇 Hemen başlamak için <b>ücretsiz 657 DMK Renkli Özet PDF</b> ve <b>20 soruluk deneme</b>:`,
+    parse_mode: 'HTML',
+    disable_web_page_preview: true,
+    reply_markup: {
+      inline_keyboard: [
+        [{ text: '📘 Ücretsiz 657 DMK Renkli Özet PDF', url: 'https://ekysrota.web.app/pdfs/EKYSrota_2027_01_657_DMK_Ozet.pdf' }],
+        [
+          { text: '🎯 7/24 Kişisel Quiz (/quiz)', url: 'https://t.me/ekysrota_yayin_bot' },
+          { text: '🎁 20 Soru Ücretsiz Deneme', url: 'https://ekysrota.web.app' }
+        ]
+      ]
+    }
+  });
+
+  // Yöneticinin özel sohbetine anlık yeni üye bildirimi
+  try {
+    const adminId = String(ownerId || '1127831335');
+    const cntRes = await tgCall(token, 'getChatMemberCount', { chat_id: chatId });
+    const cnt = (cntRes && cntRes.result) ? cntRes.result : '?';
+    await tgCall(token, 'sendMessage', {
+      chat_id: adminId,
+      text: `👋 <b>Gruba Yeni Üye Katıldı!</b>\n👤 ${fullName.replace(/[<>&]/g, '')}${uname}\n👥 Grup: <b>${cnt}/50</b>`,
+      parse_mode: 'HTML'
+    });
+  } catch (_) {}
+}
+
 async function sendHap(token, chatId) {
   const { haps } = getPool();
   const item = pickRandom(haps);
@@ -516,6 +557,21 @@ module.exports = async function handler(req, res) {
       return res.status(200).json({ ok: true });
     }
 
+    // Gruba yeni üye katıldığında (sessiz/kanal üzerinden katılanlar dahil) chat_member olayıyla karşıla ve yöneticiye bildir
+    if (update.chat_member && update.chat_member.chat) {
+      const cm = update.chat_member;
+      const cType = cm.chat.type;
+      if (cType === 'group' || cType === 'supergroup') {
+        const oldStatus = cm.old_chat_member && cm.old_chat_member.status;
+        const newStatus = cm.new_chat_member && cm.new_chat_member.status;
+        const user = cm.new_chat_member && cm.new_chat_member.user;
+        if ((oldStatus === 'left' || oldStatus === 'kicked') && newStatus === 'member' && user && !user.is_bot) {
+          await sendWelcomeAndNotify(token, ownerId, cm.chat.id, user).catch((e) => console.error('welcome err:', e));
+        }
+      }
+      return res.status(200).json({ ok: true });
+    }
+
     const msg = update.message;
     if (!msg || !msg.chat) {
       return res.status(200).json({ ok: true });
@@ -531,34 +587,8 @@ module.exports = async function handler(req, res) {
       return res.status(200).json({ ok: true, unpinned: msg.message_id });
     }
 
-    // Gruba yeni üye katıldığında otomatik sıcak karşılama
+    // new_chat_members olayı artık yukarıdaki chat_member olayından tek seferlik (çift mesaj olmadan) karşılanıyor
     if ((msg.chat.type === 'group' || msg.chat.type === 'supergroup') && Array.isArray(msg.new_chat_members) && msg.new_chat_members.length) {
-      const humans = msg.new_chat_members.filter((m) => m && !m.is_bot);
-      if (humans.length) {
-        const names = humans.map((m) => m.first_name || 'Hocam').join(', ');
-        await tgCall(token, 'sendMessage', {
-          chat_id: msg.chat.id,
-          text:
-            `👋 Hoş geldiniz <b>${names}</b>!\n\n` +
-            `<b>Bu grup ne işe yarar? (3 maddede)</b>\n` +
-            `• 📚 <b>Gündüz:</b> Hap bilgi kartları, infografikler ve Pzt/Çar/Cum 6 slaytlık özetler\n` +
-            `• 🏆 <b>Her Akşam 20:00–21:20:</b> 40 soruluk canlı EKYS 2027 denemesi ve sıralama\n` +
-            `• 🎁 <b>Her Pazar:</b> Ücretsiz tek sayfa A4 özet PDF hediyesi\n\n` +
-            `💬 Takıldığınız soruyu veya çalıştığınız konuyu çekinmeden yazabilirsiniz!\n` +
-            `👇 Hemen başlamak için <b>ücretsiz 657 DMK özet PDF</b> ve <b>20 soruluk deneme</b>:`,
-          parse_mode: 'HTML',
-          disable_web_page_preview: true,
-          reply_markup: {
-            inline_keyboard: [
-              [{ text: '📘 Ücretsiz 657 DMK Özet PDF', url: 'https://ekysrota.web.app/pdfs/01_657_DMK_Ozet.pdf' }],
-              [
-                { text: '🎁 20 Soru Ücretsiz Deneme', url: 'https://ekysrota.web.app' },
-                { text: '🤖 7/24 AI Asistan', url: 'https://t.me/ekysrota_yayin_bot' }
-              ]
-            ]
-          }
-        });
-      }
       return res.status(200).json({ ok: true });
     }
 
