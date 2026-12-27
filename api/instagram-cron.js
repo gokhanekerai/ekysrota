@@ -127,6 +127,54 @@ const CAROUSELS = [
   {
     id: 'c06',
     caption: '💰 5018 Sayılı Kanun: Cetvel ve Bütçe 2 Altın Soru! (Sağa Kaydır →)\n\n👇 2\'de kaç yaptın? Yoruma yaz + 5018 PDF özeti için "5018" ekle!\n📌 Meslektaşına DM\'den gönder + KAYDET • @ekysrota\n🌐 ekysrota.web.app\n\n#ekys2027 #5018 #mevzuat #mebekys #ekysrota'
+  },
+  {
+    id: 'c07',
+    caption: '⚖️ 1 Sayılı CBK: 2025 Güncel 2 Sınav Tuzağı! (Sağa Kaydır →)\n\n👇 2\'de kaç yaptın? Skorunu yoruma yaz! (2/2 yapanları sabitleyeceğim)\n📌 Sınav öncesi tekrar için KAYDET + meslektaşına gönder • @ekysrota\n🌐 3.897+ çözümlü soru biyografide: ekysrota.web.app\n\n#ekys2027 #mevzuat #mebekys #ekysrota'
+  },
+  {
+    id: 'c08',
+    caption: '🏛️ 1 Sayılı CBK: Birim Ayrım Tuzakları (Memleket vs. Hükümet)! (Sağa Kaydır →)\n\n👇 2 soruda kendini test et, skorunu yoruma yaz!\n📌 KAYDET + 1 arkadaşına gönder • her gün yeni soru için @ekysrota takip et!\n🌐 ekysrota.web.app\n\n#ekys2027 #mevzuat #mebekys #ekysrota'
+  },
+  {
+    id: 'c09',
+    caption: '📚 Türkiye Yüzyılı Maarif Modeli: Programın 4 Öğesi! (Sağa Kaydır →)\n\n👇 2\'de 2 yaptın mı? Skorunu yoruma yaz!\n📌 %30 ağırlıklı Maarif Modeli için KAYDET + @ekysrota takip et!\n🌐 3.897+ çözümlü soru: ekysrota.web.app\n\n#ekys2027 #maarifmodeli #egitimbilimleri #mebekys #ekysrota'
+  },
+  {
+    id: 'c10',
+    caption: '🎯 Posner\'ın 5 Program Türü: Ekstra vs. Örtük Program! (Sağa Kaydır →)\n\n👇 2 soruda kaç doğru yaptın? Yoruma yaz!\n📌 Meslektaşına DM\'den gönder + KAYDET • @ekysrota\n🌐 ekysrota.web.app\n\n#ekys2027 #egitimbilimleri #programokuryazarligi #mebekys #ekysrota'
+  },
+  {
+    id: 'c11',
+    caption: '📐 İçerik Düzenleme Yaklaşımları: Piramitsel vs. Çekirdek! (Sağa Kaydır →)\n\n👇 Her yıl çıkan bu konudan 2\'de kaç yaptın? Yoruma yaz!\n📌 KAYDET + arkadaşına gönder • takip et: @ekysrota\n🌐 3.897+ çözümlü soru: ekysrota.web.app\n\n#ekys2027 #egitimbilimleri #mebekys #ekysrota'
+  },
+  {
+    id: 'c12',
+    caption: '🧠 Eğitim Türleri & İhtiyaç Belirleme: Delphi vs. Progel! (Sağa Kaydır →)\n\n👇 2 soruyu kaydırarak çöz, sonucunu yoruma yaz!\n📌 KAYDET + meslektaşına gönder • @ekysrota\n🌐 ekysrota.web.app\n\n#ekys2027 #egitimbilimleri #mebekys #ekysrota'
+  },
+  {
+    id: 'c13',
+    caption: '🇹🇷 Atatürk\'ün 7 Okulu: 1897 Dömeke & İlk Görev Tuzağı! (Sağa Kaydır →)\n\n👇 2\'de kaç yaptın? İnkılap özet PDF için yoruma "İNKILAP" yaz!\n📌 KAYDET + arkadaşına gönder • @ekysrota\n🌐 3.897+ çözümlü soru: ekysrota.web.app\n\n#ekys2027 #inkilaptarihi #ataturk #mebekys #ekysrota'
+  },
+  {
+    id: 'c14',
+    caption: '🔥 Balkan Savaşları: Arnavutluk & YGS (Atina Antlaşması) Tuzakları! (Sağa Kaydır →)\n\n👇 2 soruda kendini sına, skorunu yoruma yaz!\n📌 Son tekrar için KAYDET + meslektaşına gönder • @ekysrota\n🌐 ekysrota.web.app\n\n#ekys2027 #inkilaptarihi #balkansavaslari #mebekys #ekysrota'
+  },
+  {
+    id: 'c15',
+    caption: '⚔️ I. Dünya Savaşı: Cepheler & ÇIKIŞ Kodlaması! (Sağa Kaydır →)\n\n👇 2\'de 2 yaptın mı? Yoruma yaz + özet PDF için "ÖZET" ekle!\n📌 KAYDET + arkadaşına gönder • @ekysrota\n🌐 3.897+ çözümlü soru: ekysrota.web.app\n\n#ekys2027 #inkilaptarihi #mebekys #ekysrota'
+  },
+  {
+    id: 'c16',
+    caption: '🗺️ Türkiye Coğrafi Konumu: Enlem & Boylam 2 Altın Tuzak! (Sağa Kaydır →)\n\n👇 2 soruda kaç doğru yaptın? Yoruma yaz!\n📌 Meslektaşına gönder + KAYDET • her gün yeni soru için @ekysrota takip et!\n🌐 ekysrota.web.app\n\n#ekys2027 #cografya #genelkultur #mebekys #ekysrota'
+  },
+  {
+    id: 'c17',
+    caption: '🚂 Türkiye Sınır Kapıları: Demir Yolu Olanlar (ÇIN Şifresi)! (Sağa Kaydır →)\n\n👇 EKYS\'de 2 kez sorulan sınır kapılarından 2\'de kaç yaptın? Yoruma yaz!\n📌 KAYDET + arkadaşına gönder • @ekysrota\n🌐 3.897+ çözümlü soru: ekysrota.web.app\n\n#ekys2027 #cografya #sinirkapilari #mebekys #ekysrota'
+  },
+  {
+    id: 'c18',
+    caption: '🌊 Akarsular & Göller: Aras-Kura & Menderes Tuzağı! (Sağa Kaydır →)\n\n👇 2 soruyu kaydırarak çöz, skorunu yoruma yaz!\n📌 Son tekrar için KAYDET + meslektaşına gönder • @ekysrota\n🌐 ekysrota.web.app\n\n#ekys2027 #cografya #genelkultur #mebekys #ekysrota'
   }
 ];
 
@@ -284,9 +332,9 @@ module.exports = async function handler(req, res) {
       return res.status(200).json({ ok: true, type, file: currentFile, imageUrl, mediaId: published.id });
     }
 
-    // 1B. STORY VİDEO MODU (Her akşam 20:00 — 14 Günlük Tek Soru / Tek Cevap Animasyonlu + Sesli Video Hikaye)
+    // 1B. STORY VİDEO MODU (Her akşam 20:00 — 30 Günlük Tek Soru / Tek Cevap Animasyonlu + Sesli Video Hikaye)
     if (type === 'story') {
-      const storyCount = 14;
+      const storyCount = 30;
       const manualIdx = parseInt((req.query && req.query.idx) || '0', 10);
       const storyNum = String((manualIdx >= 1 && manualIdx <= storyCount ? manualIdx : (dayIdx % storyCount) + 1)).padStart(2, '0');
       currentFile = `story_${storyNum}.mp4`;
