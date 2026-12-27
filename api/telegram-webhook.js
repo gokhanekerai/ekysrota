@@ -1,7 +1,16 @@
 const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
-const { recordPollAnswer, buildLeaderboardMessage, todayTrtKey } = require('./_tg-leaderboard');
+const {
+  recordPollAnswer,
+  buildLeaderboardMessage,
+  todayTrtKey,
+  addWatermark,
+  saveDmQuizSession,
+  getDmQuizSession,
+  saveDmPollMeta,
+  getDmPollMeta
+} = require('./_tg-leaderboard');
 
 function makeProCode(token, rawId) {
   const norm = String(rawId || '').trim().toLowerCase();
@@ -64,15 +73,203 @@ function menuKeyboard() {
   return {
     inline_keyboard: [
       [
-        { text: '🌐 EKYSrota Uygulaması', url: 'https://ekysrota.web.app' },
+        { text: '🎯 10 Soruluk Kişisel Quiz Başlat', callback_data: 'dmq_menu' }
+      ],
+      [
+        { text: '🌐 EKYSrota (3.897+ Soru)', url: 'https://ekysrota.web.app' },
         { text: '📢 Soru Kanalı', url: 'https://t.me/ekysrota' }
       ],
       [
-        { text: '🎯 Hemen 1 Quiz Gönder', callback_data: 'quiz_1' },
+        { text: '⚡ Hızlı 1 Soru', callback_data: 'quiz_1' },
         { text: '💊 Günün Hap Bilgisi', callback_data: 'hap_1' }
       ]
     ]
   };
+}
+
+function dmQuizCategoryKeyboard() {
+  return {
+    inline_keyboard: [
+      [
+        { text: '⚖️ Mevzuat (10 Soru)', callback_data: 'dmq_start_mevzuat' },
+        { text: '🌟 Maarif Modeli (10 Soru)', callback_data: 'dmq_start_maarif' }
+      ],
+      [
+        { text: '📚 Eğitim Bilimleri (10 Soru)', callback_data: 'dmq_start_egitim' },
+        { text: '🇹🇷 İnkılap & Tarih (10 Soru)', callback_data: 'dmq_start_inkilap' }
+      ],
+      [
+        { text: '🗺️ Coğrafya & GK (10 Soru)', callback_data: 'dmq_start_cografya' },
+        { text: '🎲 Karma Deneme (10 Soru)', callback_data: 'dmq_start_all' }
+      ]
+    ]
+  };
+}
+
+const DM_QUIZ_CATS = {
+  mevzuat: { label: '⚖️ Mevzuat', match: (t) => t.includes('mevzuat') },
+  maarif: { label: '🌟 Maarif Modeli', match: (t) => t.includes('maarif') },
+  egitim: { label: '📚 Eğitim Bilimleri', match: (t) => t.includes('egitim_only') || t.includes('egitim') },
+  inkilap: { label: '🇹🇷 İnkılap & Tarih', match: (t) => t.includes('inkilap') || t.includes('gk_tarih') },
+  cografya: { label: '🗺️ Coğrafya & GK', match: (t) => t.includes('gk_cografya') || t.includes('gk_yurttaslik') || t.includes('gk') },
+  all: { label: '🎲 Karma Deneme', match: () => true }
+};
+
+function cleanDmQuestion(q) {
+  return String(q || '')
+    .replace(/<br\s*\/?>/gi, ' ')
+    .replace(/<[^>]+>/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function pickRandomIndices(indices, n) {
+  const arr = indices.slice();
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr.slice(0, Math.min(n, arr.length));
+}
+
+async function sendDmQuizMenu(token, chatId) {
+  await tgCall(token, 'sendMessage', {
+    chat_id: chatId,
+    text:
+      '🎯 <b>EKYSrota 2027 Kişisel Quiz Botu</b>\n\n' +
+      'Seçtiğiniz dersten <b>10 soruluk özel mini deneme</b> anında başlar!\n' +
+      '• Her soruyu işaretlediğinizde <b>anında açıklama</b> ve <b>sonraki soru</b> otomatik gelir.\n' +
+      '• 10. soruda <b>kişisel başarı karneniz</b> hesaplanır.\n\n' +
+      '👇 Aşağıdan bir kategori seçin:',
+    parse_mode: 'HTML',
+    reply_markup: dmQuizCategoryKeyboard()
+  });
+}
+
+async function sendDmQuizQuestion(token, chatId, userId, session) {
+  const { quizzes } = getPool();
+  const qIdx = session.indices[session.idx];
+  const item = quizzes[qIdx];
+  if (!item) return;
+
+  const num = session.idx + 1;
+  const total = session.total;
+  let qText;
+
+  if (item.img) {
+    await tgCall(token, 'sendPhoto', {
+      chat_id: chatId,
+      photo: `https://ekysrota.web.app/q_cards/${item.img}`,
+      protect_content: true
+    });
+    qText = `📌 [${num}/${total}] Yukarıdaki sorunun doğru cevabı hangisidir?`;
+  } else {
+    if (item.mapImg) {
+      await tgCall(token, 'sendPhoto', {
+        chat_id: chatId,
+        photo: `https://ekysrota.web.app/${String(item.mapImg).replace(/^\/+/, '')}`,
+        protect_content: true
+      });
+    }
+    const cleanQ = cleanDmQuestion(item.q);
+    const prefix = `[${num}/${total}] `;
+    qText = (prefix + cleanQ).length <= 300 ? prefix + cleanQ : cleanQ.slice(0, 300);
+  }
+
+  const pollRes = await tgCall(token, 'sendPoll', {
+    chat_id: chatId,
+    question: qText,
+    options: item.o.map((t) => ({ text: t })),
+    is_anonymous: false,
+    type: 'quiz',
+    correct_option_id: item.a,
+    explanation: addWatermark(item.e),
+    protect_content: true
+  });
+  const pollId = pollRes && pollRes.result && pollRes.result.poll && pollRes.result.poll.id;
+  if (pollId) {
+    await saveDmPollMeta(pollId, userId, item.a);
+  }
+}
+
+async function startDmQuiz(token, chatId, userId, catKey) {
+  const cat = DM_QUIZ_CATS[catKey] || DM_QUIZ_CATS.all;
+  const { quizzes } = getPool();
+  const matched = [];
+  for (let i = 0; i < quizzes.length; i++) {
+    const tags = Array.isArray(quizzes[i].t) ? quizzes[i].t : [];
+    if (cat.match(tags)) matched.push(i);
+  }
+  const source = matched.length >= 10 ? matched : quizzes.map((_, i) => i);
+  const picked = pickRandomIndices(source, 10);
+  const session = {
+    cat: catKey,
+    catLabel: cat.label,
+    indices: picked,
+    idx: 0,
+    correct: 0,
+    total: picked.length,
+    lastPollId: '',
+    startedAt: Date.now()
+  };
+  await saveDmQuizSession(userId, session);
+  await tgCall(token, 'sendMessage', {
+    chat_id: chatId,
+    text: `🚀 <b>${cat.label} — ${picked.length} Soruluk Kişisel Quiz Başladı!</b>\n<i>Soruyu işaretlediğinizde bir sonraki soru otomatik gelir. Başarılar hocam!</i>`,
+    parse_mode: 'HTML'
+  });
+  await sendDmQuizQuestion(token, chatId, userId, session);
+}
+
+async function handleDmPollAnswer(token, pollAnswer) {
+  const pollId = String(pollAnswer.poll_id || '');
+  if (!pollId) return false;
+  const dmMeta = await getDmPollMeta(pollId);
+  if (!dmMeta) return false;
+
+  const optionIds = Array.isArray(pollAnswer.option_ids) ? pollAnswer.option_ids : [];
+  if (!optionIds.length) return true;
+
+  const userId = dmMeta.userId;
+  const session = await getDmQuizSession(userId);
+  if (!session || session.lastPollId === pollId || session.idx >= session.total) {
+    return true;
+  }
+
+  const isCorrect = optionIds[0] === dmMeta.correctOptionId;
+  session.idx += 1;
+  if (isCorrect) session.correct += 1;
+  session.lastPollId = pollId;
+  await saveDmQuizSession(userId, session);
+
+  if (session.idx < session.total) {
+    await sendDmQuizQuestion(token, userId, userId, session);
+  } else {
+    const pct = Math.round((session.correct / Math.max(session.total, 1)) * 100);
+    const badge = pct >= 90 ? '🏆 Şampiyon Performans!' : pct >= 70 ? '🔥 Çok İyi Gidiyorsunuz!' : pct >= 50 ? '💪 Güzel Başlangıç, Devam!' : '📚 Tekrarla Hızla Yükselir!';
+    await tgCall(token, 'sendMessage', {
+      chat_id: userId,
+      text:
+        `🎯 <b>KİŞİSEL QUİZ KARNESİ — ${session.catLabel}</b>\n\n` +
+        `✅ <b>Doğru:</b> ${session.correct} / ${session.total}\n` +
+        `❌ <b>Yanlış:</b> ${session.total - session.correct}\n` +
+        `📊 <b>Başarı Oranı:</b> %${pct}\n\n` +
+        `${badge}\n\n` +
+        `🌐 Tüm <b>3.897+</b> sorunun 4 parçalı çözümlü soru bankası için uygulamamızı deneyin!`,
+      parse_mode: 'HTML',
+      disable_web_page_preview: true,
+      reply_markup: {
+        inline_keyboard: [
+          [{ text: '🔄 Yeni 10 Soruluk Quiz Başlat', callback_data: 'dmq_menu' }],
+          [
+            { text: '🌐 3.897+ Soru Bankası', url: 'https://ekysrota.web.app' },
+            { text: '💬 Canlı Grup (20:00)', url: 'https://t.me/ekysrota_sohbet' }
+          ]
+        ]
+      }
+    });
+  }
+  return true;
 }
 
 function pickRandom(arr) {
@@ -84,12 +281,12 @@ async function sendQuiz(token, chatId) {
   const item = pickRandom(quizzes);
   await tgCall(token, 'sendPoll', {
     chat_id: chatId,
-    question: item.q,
+    question: cleanDmQuestion(item.q).slice(0, 300),
     options: item.o.map((t) => ({ text: t })),
     is_anonymous: true,
     type: 'quiz',
     correct_option_id: item.a,
-    explanation: item.e,
+    explanation: addWatermark(item.e),
     protect_content: true,
   });
 }
@@ -120,19 +317,28 @@ module.exports = async function handler(req, res) {
   try {
     const update = req.body || {};
 
-    // Canlı test anket yanıtlarını (poll_answer) otomatik puanla ve Firestore'a kaydet
+    // Anket yanıtlarını (poll_answer) önce kişisel DM quiz oturumu için kontrol et, değilse grup liderlik tablosuna kaydet
     if (update.poll_answer) {
-      await recordPollAnswer(update.poll_answer).catch((e) => console.error('poll_answer err:', e));
+      const handledDm = await handleDmPollAnswer(token, update.poll_answer).catch((e) => {
+        console.error('dm poll_answer err:', e);
+        return false;
+      });
+      if (!handledDm) {
+        await recordPollAnswer(update.poll_answer).catch((e) => console.error('poll_answer err:', e));
+      }
       return res.status(200).json({ ok: true });
     }
 
     if (update.callback_query) {
       const cq = update.callback_query;
       const chatId = cq.message && cq.message.chat && cq.message.chat.id;
+      const userId = cq.from && cq.from.id ? String(cq.from.id) : String(chatId || '');
       const data = cq.data || '';
       await tgCall(token, 'answerCallbackQuery', { callback_query_id: cq.id });
       if (chatId) {
-        if (data === 'quiz_1') await sendQuiz(token, chatId);
+        if (data === 'dmq_menu') await sendDmQuizMenu(token, chatId);
+        else if (data.startsWith('dmq_start_')) await startDmQuiz(token, chatId, userId, data.replace('dmq_start_', ''));
+        else if (data === 'quiz_1') await sendQuiz(token, chatId);
         else if (data === 'hap_1') await sendHap(token, chatId);
       }
       return res.status(200).json({ ok: true });
@@ -233,8 +439,8 @@ module.exports = async function handler(req, res) {
         });
         return res.status(200).json({ ok: true });
       }
-      if (text === '/quiz') {
-        await sendQuiz(token, chatId);
+      if (/^\/quiz(@\w+)?$/i.test(text)) {
+        await sendDmQuizMenu(token, chatId);
         return res.status(200).json({ ok: true });
       }
       if (text === '/hap') {

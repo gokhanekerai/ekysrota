@@ -427,6 +427,126 @@ async function checkAndMarkMilestone(milestoneKey) {
   }
 }
 
+function addWatermark(explanation, wm = ' • @ekysrota') {
+  const raw = String(explanation || '').trim();
+  if (!raw) return wm.trim();
+  if (raw.includes('@ekysrota')) return raw.slice(0, 200);
+  if (raw.length + wm.length <= 200) return raw + wm;
+  return raw.slice(0, 200 - wm.length - 1).trimEnd() + '…' + wm;
+}
+
+async function appendQuizMsgIds(dateKey, msgIds) {
+  const clean = (Array.isArray(msgIds) ? msgIds : [])
+    .map((x) => Number(x))
+    .filter((n) => Number.isFinite(n) && n > 0);
+  if (!clean.length) return;
+  const docId = `_del_${dateKey}`;
+  try {
+    const existing = await getDoc('tg_polls', docId);
+    const prevCsv = (existing && existing.fields && existing.fields.msgIdsCsv && existing.fields.msgIdsCsv.stringValue) || '';
+    const merged = new Set(prevCsv.split(',').filter(Boolean).map((s) => Number(s)).filter((n) => Number.isFinite(n) && n > 0));
+    clean.forEach((n) => merged.add(n));
+    await fetch(`${FS_BASE}/tg_polls/${encodeURIComponent(docId)}`, {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        fields: {
+          kind: { stringValue: 'del_queue' },
+          delDateKey: { stringValue: String(dateKey) },
+          msgIdsCsv: { stringValue: Array.from(merged).join(',') },
+          updatedAt: { integerValue: String(Date.now()) }
+        }
+      })
+    });
+  } catch (e) {
+    console.error('appendQuizMsgIds err:', e);
+  }
+}
+
+async function popQuizMsgIds(dateKey) {
+  const docId = `_del_${dateKey}`;
+  try {
+    const existing = await getDoc('tg_polls', docId);
+    const csv = (existing && existing.fields && existing.fields.msgIdsCsv && existing.fields.msgIdsCsv.stringValue) || '';
+    const ids = csv.split(',').filter(Boolean).map((s) => Number(s)).filter((n) => Number.isFinite(n) && n > 0);
+    if (!ids.length) return [];
+    await fetch(`${FS_BASE}/tg_polls/${encodeURIComponent(docId)}`, {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        fields: {
+          kind: { stringValue: 'del_queue' },
+          delDateKey: { stringValue: String(dateKey) },
+          msgIdsCsv: { stringValue: '' },
+          clearedAt: { integerValue: String(Date.now()) }
+        }
+      })
+    });
+    return ids;
+  } catch (e) {
+    console.error('popQuizMsgIds err:', e);
+    return [];
+  }
+}
+
+async function saveDmQuizSession(userId, session) {
+  if (!userId || !session) return;
+  const docId = `_dmq_${userId}`;
+  await fetch(`${FS_BASE}/tg_polls/${encodeURIComponent(docId)}`, {
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      fields: {
+        kind: { stringValue: 'dm_quiz_session' },
+        dataJson: { stringValue: JSON.stringify(session) },
+        updatedAt: { integerValue: String(Date.now()) }
+      }
+    })
+  });
+}
+
+async function getDmQuizSession(userId) {
+  if (!userId) return null;
+  try {
+    const doc = await getDoc('tg_polls', `_dmq_${userId}`);
+    const raw = doc && doc.fields && doc.fields.dataJson && doc.fields.dataJson.stringValue;
+    return raw ? JSON.parse(raw) : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+async function saveDmPollMeta(pollId, userId, correctOptionId) {
+  if (!pollId) return;
+  const docId = `_dmp_${pollId}`;
+  await fetch(`${FS_BASE}/tg_polls/${encodeURIComponent(docId)}`, {
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      fields: {
+        kind: { stringValue: 'dm_poll' },
+        userId: { stringValue: String(userId) },
+        correctOptionId: { integerValue: String(correctOptionId) },
+        createdAt: { integerValue: String(Date.now()) }
+      }
+    })
+  });
+}
+
+async function getDmPollMeta(pollId) {
+  if (!pollId) return null;
+  try {
+    const doc = await getDoc('tg_polls', `_dmp_${pollId}`);
+    if (!doc || !doc.fields) return null;
+    const userId = doc.fields.userId && doc.fields.userId.stringValue;
+    const correctOptionId = parseInt(doc.fields.correctOptionId && doc.fields.correctOptionId.integerValue, 10);
+    if (!userId || Number.isNaN(correctOptionId)) return null;
+    return { userId, correctOptionId };
+  } catch (_) {
+    return null;
+  }
+}
+
 module.exports = {
   todayTrtKey,
   savePollMeta,
@@ -436,6 +556,13 @@ module.exports = {
   buildRoundAndOverallMessage,
   buildWeeklyLeaderboardMessage,
   checkAndMarkMilestone,
+  addWatermark,
+  appendQuizMsgIds,
+  popQuizMsgIds,
+  saveDmQuizSession,
+  getDmQuizSession,
+  saveDmPollMeta,
+  getDmPollMeta,
   hashQuestion,
   loadAskedSet,
   saveAskedSet

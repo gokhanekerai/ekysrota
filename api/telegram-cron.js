@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-const { savePollMeta, buildLeaderboardMessage, buildRoundAndOverallMessage, buildWeeklyLeaderboardMessage, checkAndMarkMilestone, todayTrtKey, hashQuestion, loadAskedSet, saveAskedSet } = require('./_tg-leaderboard');
+const { savePollMeta, buildLeaderboardMessage, buildRoundAndOverallMessage, buildWeeklyLeaderboardMessage, checkAndMarkMilestone, addWatermark, appendQuizMsgIds, popQuizMsgIds, todayTrtKey, hashQuestion, loadAskedSet, saveAskedSet } = require('./_tg-leaderboard');
 
 const MILESTONE_50_PDFS = [
   { url: 'https://ekysrota.web.app/pdfs/EKYSrota_2027_01_657_DMK_Ozet.pdf', caption: '📘 <b>1/5 — 657 Sayılı Devlet Memurları Kanunu</b> (Tek Bakışta Renkli Özet)' },
@@ -622,7 +622,23 @@ module.exports = async function handler(req, res) {
         }
         // 50 Üye Hedefi otomatik kontrolü (ulaşıldığı an 5'li PDF paketi tek seferlik otomatik paylaşılır)
         await checkGroup50Milestone(token);
+        // 21:20 kapanışında gün boyunca gruba atılan quiz mesajlarını otomatik temizle (liderlik tablosu & duyurular kalır)
+        let deletedQuizMsgs = 0;
+        try {
+          const delIds = await popQuizMsgIds(todayTrtKey());
+          for (let i = 0; i < delIds.length; i += 8) {
+            const batch = delIds.slice(i, i + 8);
+            const results = await Promise.allSettled(
+              batch.map((mid) => tgCall(token, 'deleteMessage', { chat_id: '@ekysrota_sohbet', message_id: mid }, 1))
+            );
+            deletedQuizMsgs += results.filter((r) => r.status === 'fulfilled').length;
+            if (i + 8 < delIds.length) await sleep(120);
+          }
+        } catch (delErr) {
+          console.error('Quiz auto-delete error:', delErr);
+        }
         // 67 Günlük Kamp afişi artık kanal/grupta sabitli (pin); her gece tekrar gönderilmez.
+        return res.status(200).json({ ok: true, type, slot, subs, leaderboardSent, kamp67Sent, deletedQuizMsgs });
       }
       return res.status(200).json({ ok: true, type, slot, subs, leaderboardSent, kamp67Sent });
     }
@@ -785,10 +801,12 @@ module.exports = async function handler(req, res) {
       }
     }
 
-    await tgCall(token, 'sendMessage', {
+    const sentMsgIds = [];
+    const introMsg = await tgCall(token, 'sendMessage', {
       chat_id: group,
       text: `🎯 ${qTitle}\n💡 Cevabı seçince kısa açıklamayı anında görebilirsiniz. (40 soruluk liderlik tablosu 21:20'de!)`
     });
+    if (introMsg && introMsg.message_id) sentMsgIds.push(introMsg.message_id);
     const dateKey = todayTrtKey();
     const delayMs = chosen.length >= 8 ? 350 : 250;
     const metaPromises = [];
@@ -802,30 +820,33 @@ module.exports = async function handler(req, res) {
       try {
         let qText;
         if (item.img) {
-          await tgCall(token, 'sendPhoto', {
+          const photoMsg = await tgCall(token, 'sendPhoto', {
             chat_id: group,
             photo: `https://ekysrota.web.app/q_cards/${item.img}`,
             protect_content: true
           });
+          if (photoMsg && photoMsg.message_id) sentMsgIds.push(photoMsg.message_id);
           await sleep(300);
           qText = `📌 [${i + 1}/${chosen.length}] Yukarıdaki sorunun doğru cevabı hangisidir?`;
         } else {
           if (item.mapImg) {
-            await tgCall(token, 'sendPhoto', {
+            const mapMsg = await tgCall(token, 'sendPhoto', {
               chat_id: group,
               photo: `https://ekysrota.web.app/${String(item.mapImg).replace(/^\/+/, '')}`,
               protect_content: true
             });
+            if (mapMsg && mapMsg.message_id) sentMsgIds.push(mapMsg.message_id);
             await sleep(300);
           }
           if (parsed) {
-            await tgCall(token, 'sendMessage', {
+            const premiseMsg = await tgCall(token, 'sendMessage', {
               chat_id: group,
               text: buildPremiseMessageHtml(i + 1, chosen.length, parsed),
               parse_mode: 'HTML',
               disable_web_page_preview: true,
               protect_content: true
             });
+            if (premiseMsg && premiseMsg.message_id) sentMsgIds.push(premiseMsg.message_id);
             await sleep(300);
             qText = (prefix + parsed.stem).length <= 300 ? prefix + parsed.stem : parsed.stem.slice(0, 300);
           } else {
@@ -839,10 +860,11 @@ module.exports = async function handler(req, res) {
           is_anonymous: false,
           type: 'quiz',
           correct_option_id: item.a,
-          explanation: item.e,
+          explanation: addWatermark(item.e),
           protect_content: true
         });
         sentCount += 1;
+        if (pollMsg && pollMsg.message_id) sentMsgIds.push(pollMsg.message_id);
         if (pollMsg && pollMsg.poll && pollMsg.poll.id) {
           metaPromises.push(savePollMeta(pollMsg.poll.id, item.a, dateKey, roundNum || 0).catch((e) => console.error('savePollMeta err:', e)));
         }
@@ -852,6 +874,9 @@ module.exports = async function handler(req, res) {
     }
     if (sentCount === 0) {
       throw new Error(`No polls could be sent for ${qTitle}`);
+    }
+    if (sentMsgIds.length) {
+      metaPromises.push(appendQuizMsgIds(dateKey, sentMsgIds));
     }
     if (metaPromises.length) {
       await Promise.allSettled(metaPromises);
