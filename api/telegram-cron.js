@@ -219,6 +219,7 @@ const INFOGRAPHIC_CAPTIONS = {
   '09_insan_kaynaklari_ozet.png': '👥 <b>Eğitimde İnsan Kaynakları Yönetimi — İKY, Çatışma, İş Tasarımı, Bütçe &amp; OAB Özeti</b>',
   '10_anayasa_temel_haklar_ozet.png': '⚖️ <b>1982 Anayasası — Temel Hak ve Ödevler (Çekirdek Haklar &amp; ÇEVO) Özeti</b>',
   '11_ataturk_okudugu_okullar.png': '🇹🇷 <b>Mustafa Kemal Atatürk\'ün Okuduğu Okullar — Sırasıyla 7 Okul &amp; Sınav Tuzakları</b>',
+  '12_balkan_ww1_6_altin_kodlama.png': '🔥 <b>Balkan Savaşları &amp; I. Dünya Savaşı — 6 Altın Kodlama (KASABAYA • BADEM • SAKARYA • YGS • GRAM • ÇIKIŞ)</b>',
 };
 
 const TG_CAROUSELS = [
@@ -227,7 +228,19 @@ const TG_CAROUSELS = [
   { id: 'c03', title: '📚 <b>657 DMK: Adaylık ve İlave Derece Tuzakları!</b> (Sağa Kaydır →)' },
   { id: 'c04', title: '🏛️ <b>1982 Anayasası: AYM &amp; HSK\'da 2 Banko Tuzak!</b> (Sağa Kaydır →)' },
   { id: 'c05', title: '⚖️ <b>Temel Haklar: Savaşta Bile Dokunulamayan Haklar &amp; ÇEVO!</b> (Sağa Kaydır →)' },
-  { id: 'c06', title: '💰 <b>5018 Sayılı Kanun: Cetvel ve Bütçe 2 Altın Soru!</b> (Sağa Kaydır →)' }
+  { id: 'c06', title: '💰 <b>5018 Sayılı Kanun: Cetvel ve Bütçe 2 Altın Soru!</b> (Sağa Kaydır →)' },
+  { id: 'c07', title: '⚖️ <b>1 Sayılı CBK: 2025 Güncel 2 Sınav Tuzağı!</b> (Sağa Kaydır →)' },
+  { id: 'c08', title: '🏛️ <b>1 Sayılı CBK: Birim Ayrım Tuzakları (Memleket vs. Hükümet)!</b> (Sağa Kaydır →)' },
+  { id: 'c09', title: '📚 <b>Türkiye Yüzyılı Maarif Modeli: Programın 4 Öğesi!</b> (Sağa Kaydır →)' },
+  { id: 'c10', title: '🎯 <b>Posner\'ın 5 Program Türü: Ekstra vs. Örtük Program!</b> (Sağa Kaydır →)' },
+  { id: 'c11', title: '📐 <b>İçerik Düzenleme: Piramitsel vs. Çekirdek!</b> (Sağa Kaydır →)' },
+  { id: 'c12', title: '🧠 <b>Eğitim Türleri &amp; İhtiyaç Belirleme: Delphi vs. Progel!</b> (Sağa Kaydır →)' },
+  { id: 'c13', title: '🇹🇷 <b>Atatürk\'ün 7 Okulu: 1897 Dömeke &amp; İlk Görev Tuzağı!</b> (Sağa Kaydır →)' },
+  { id: 'c14', title: '🔥 <b>Balkan Savaşları: Arnavutluk &amp; YGS (Atina Antlaşması)!</b> (Sağa Kaydır →)' },
+  { id: 'c15', title: '⚔️ <b>I. Dünya Savaşı: Cepheler &amp; ÇIKIŞ Kodlaması!</b> (Sağa Kaydır →)' },
+  { id: 'c16', title: '🗺️ <b>Türkiye Coğrafi Konumu: Enlem &amp; Boylam 2 Altın Tuzak!</b> (Sağa Kaydır →)' },
+  { id: 'c17', title: '🚂 <b>Türkiye Sınır Kapıları: Demir Yolu Olanlar (ÇIN Şifresi)!</b> (Sağa Kaydır →)' },
+  { id: 'c18', title: '🌊 <b>Akarsular &amp; Göller: Aras-Kura &amp; Menderes Tuzağı!</b> (Sağa Kaydır →)' }
 ];
 
 const TG_PDF_SUMMARIES = [
@@ -553,17 +566,27 @@ module.exports = async function handler(req, res) {
     if (type === 'hap') {
       const dayIdx = Math.floor(Date.now() / 86400000);
       const validCats = ['mevzuat', 'egitim', 'gk'];
-      const catKey = validCats.includes(topic) ? topic : validCats[dayIdx % validCats.length];
-      const cardNum = String((validCats.includes(topic) ? (dayIdx % 10) : (Math.floor(dayIdx / 3) % 10)) + 1).padStart(2, '0');
-      const cardFile = `hap_${catKey}_${cardNum}.jpg`;
-      const cardUrl = `https://ekysrota.web.app/hap_cards/${cardFile}`;
-      const titles = {
-        mevzuat: 'Mevzuat — Günün 3 Altın Sınav Tuzağı',
-        egitim: 'Eğitim & Maarif — Günün 3 Altın Hap Notu',
-        gk: 'Tarih & Coğrafya — Günün 3 Altın Genel Kültür Notu',
-        all: 'Altın Sınav Tuzakları (Karma)'
-      };
-      const caption = `💊 <b>EKYS 2027 HAP BİLGİ KARTI #${cardNum}</b>\n📌 ${titles[catKey] || titles.all}\n\n💾 Kaydedip öğretmen arkadaşlarınızla paylaşabilirsiniz!\n📲 @ekysrota | 🌐 https://ekysrota.web.app`;
+      const useSifreCard = !validCats.includes(topic) && (dayIdx % 2 === 0);
+      let cardFile, cardUrl, caption, catKey;
+      if (useSifreCard) {
+        const sNum = String((Math.floor(dayIdx / 2) % 30) + 1).padStart(2, '0');
+        catKey = 'sifre';
+        cardFile = `card_${sNum}.jpg`;
+        cardUrl = `https://ekysrota.web.app/stories/${cardFile}`;
+        caption = `⚡ <b>EKYS 2027 GÜNÜN SINAV ŞİFRESİ (${sNum}/30)</b>\n\n💾 Kaydedip öğretmen arkadaşlarınızla paylaşabilirsiniz!\n📸 Instagram: @ekysrota | 📲 @ekysrota | 🌐 https://ekysrota.web.app`;
+      } else {
+        catKey = validCats.includes(topic) ? topic : validCats[dayIdx % validCats.length];
+        const cardNum = String((validCats.includes(topic) ? (dayIdx % 10) : (Math.floor(dayIdx / 3) % 10)) + 1).padStart(2, '0');
+        cardFile = `hap_${catKey}_${cardNum}.jpg`;
+        cardUrl = `https://ekysrota.web.app/hap_cards/${cardFile}`;
+        const titles = {
+          mevzuat: 'Mevzuat — Günün 3 Altın Sınav Tuzağı',
+          egitim: 'Eğitim & Maarif — Günün 3 Altın Hap Notu',
+          gk: 'Tarih & Coğrafya — Günün 3 Altın Genel Kültür Notu',
+          all: 'Altın Sınav Tuzakları (Karma)'
+        };
+        caption = `💊 <b>EKYS 2027 HAP BİLGİ KARTI #${cardNum}</b>\n📌 ${titles[catKey] || titles.all}\n\n💾 Kaydedip öğretmen arkadaşlarınızla paylaşabilirsiniz!\n📸 Instagram: @ekysrota | 📲 @ekysrota | 🌐 https://ekysrota.web.app`;
+      }
       try {
         await tgCall(token, 'sendPhoto', {
           chat_id: channel,
