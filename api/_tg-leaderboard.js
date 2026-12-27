@@ -596,20 +596,22 @@ async function getActiveLiveChat(chatId) {
   }
 }
 
-async function saveLivePollMeta(pollId, sid, correctOptionId, sentAt, secPerQ) {
+async function saveLivePollMeta(pollId, sid, correctOptionId, sentAt, secPerQ, liveDateKey = '') {
   if (!pollId) return;
+  const fields = {
+    kind: { stringValue: 'live_poll' },
+    sid: { stringValue: String(sid) },
+    correctOptionId: { integerValue: String(correctOptionId) },
+    sentAt: { integerValue: String(sentAt || Date.now()) },
+    secPerQ: { integerValue: String(secPerQ || 40) }
+  };
+  if (liveDateKey) {
+    fields.liveDateKey = { stringValue: String(liveDateKey) };
+  }
   await fetch(`${FS_BASE}/tg_polls/${encodeURIComponent(`_lvp_${pollId}`)}`, {
     method: 'PATCH',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      fields: {
-        kind: { stringValue: 'live_poll' },
-        sid: { stringValue: String(sid) },
-        correctOptionId: { integerValue: String(correctOptionId) },
-        sentAt: { integerValue: String(sentAt || Date.now()) },
-        secPerQ: { integerValue: String(secPerQ || 35) }
-      }
-    })
+    body: JSON.stringify({ fields })
   });
 }
 
@@ -624,9 +626,10 @@ async function recordLivePollAnswer(pollAnswer) {
 
   const f = doc.fields;
   const sid = (f.sid && f.sid.stringValue) || '';
+  const liveDateKey = (f.liveDateKey && f.liveDateKey.stringValue) || '';
   const correctOptionId = parseInt(f.correctOptionId && f.correctOptionId.integerValue, 10);
   const sentAt = parseInt((f.sentAt && f.sentAt.integerValue) || '0', 10);
-  const secPerQ = parseInt((f.secPerQ && f.secPerQ.integerValue) || '35', 10);
+  const secPerQ = parseInt((f.secPerQ && f.secPerQ.integerValue) || '40', 10);
   const elapsedMs = Math.max(500, Math.min(secPerQ * 1000, Date.now() - sentAt));
   const isCorrect = optionIds[0] === correctOptionId;
 
@@ -635,22 +638,25 @@ async function recordLivePollAnswer(pollAnswer) {
   const fullName = DISPLAY_NAME_OVERRIDES[userId] || [u.first_name, u.last_name].filter(Boolean).join(' ').trim() || (u.username ? `@${u.username}` : 'Aday');
   if (isIgnoredVoter(userId, fullName, Boolean(u.is_bot))) return true;
 
+  const fields = {
+    kind: { stringValue: 'live_ans' },
+    sid: { stringValue: sid },
+    userId: { stringValue: userId },
+    pollId: { stringValue: pollId },
+    name: { stringValue: fullName },
+    isCorrect: { booleanValue: isCorrect },
+    elapsedMs: { integerValue: String(elapsedMs) },
+    updatedAt: { integerValue: String(Date.now()) }
+  };
+  if (liveDateKey) {
+    fields.liveDateKey = { stringValue: liveDateKey };
+  }
+
   const ansDocId = `lv_${sid}_${userId}_${pollId}`;
   await fetch(`${FS_BASE}/tg_scores/${encodeURIComponent(ansDocId)}`, {
     method: 'PATCH',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      fields: {
-        kind: { stringValue: 'live_ans' },
-        sid: { stringValue: sid },
-        userId: { stringValue: userId },
-        pollId: { stringValue: pollId },
-        name: { stringValue: fullName },
-        isCorrect: { booleanValue: isCorrect },
-        elapsedMs: { integerValue: String(elapsedMs) },
-        updatedAt: { integerValue: String(Date.now()) }
-      }
-    })
+    body: JSON.stringify({ fields })
   });
   return true;
 }
@@ -703,6 +709,51 @@ async function buildLiveLeaderboardMessage(sid, catLabel, totalQuestions) {
   return lines.join('\n');
 }
 
+async function buildDailyLiveGeneralLeaderboard(dateKey = todayTrtKey()) {
+  const scoreDocs = await listAllDocs('tg_scores');
+  const byUser = new Map();
+  const seenPolls = new Set();
+
+  for (const d of scoreDocs) {
+    const f = d.fields || {};
+    if ((f.kind && f.kind.stringValue) !== 'live_ans') continue;
+    if ((f.liveDateKey && f.liveDateKey.stringValue) !== dateKey) continue;
+    const uid = (f.userId && f.userId.stringValue) || '';
+    const pid = (f.pollId && f.pollId.stringValue) || '';
+    if (!uid) continue;
+    if (pid) seenPolls.add(pid);
+    const name = DISPLAY_NAME_OVERRIDES[uid] || (f.name && f.name.stringValue) || 'Aday';
+    const ok = Boolean(f.isCorrect && f.isCorrect.booleanValue);
+    const ms = parseInt((f.elapsedMs && f.elapsedMs.integerValue) || '15000', 10);
+    const cur = byUser.get(uid) || { name, correct: 0, total: 0, totalMs: 0 };
+    cur.name = name;
+    cur.total += 1;
+    if (ok) cur.correct += 1;
+    cur.totalMs += ms;
+    byUser.set(uid, cur);
+  }
+
+  const rows = Array.from(byUser.values()).sort(
+    (a, b) => (b.correct - a.correct) || (a.totalMs - b.totalMs)
+  );
+  if (!rows.length) return null;
+
+  const totalAsked = Math.max(seenPolls.size, 1);
+  const medals = ['🥇', '🥈', '🥉'];
+  const lines = [
+    `🏆 <b>GÜNÜN GENEL CANLI YARIŞMA LİDERLİK TABLOSU</b> 🏆`,
+    `📅 <i>${dateKey.split('-').reverse().join('.')} • Gündüz (2×20) + Akşam (2×40) • ${rows.length} Katılımcı</i>\n`
+  ];
+  rows.slice(0, 15).forEach((r, idx) => {
+    const badge = medals[idx] || `${idx + 1}.`;
+    const pct = Math.round((r.correct / Math.max(r.total, 1)) * 100);
+    lines.push(`${badge} <b>${escapeHtml(r.name)}</b> — <b>${r.correct}/${r.total}</b> doğru (%${pct}) • ⏱️ ${formatDurationMs(r.totalMs)}`);
+  });
+  lines.push('\n👏 Tüm hocalarımızı tebrik ederiz! Yarın <b>10:30 • 15:30 • 19:30 • 20:00</b> canlı yarışmalarında görüşmek üzere 🚀');
+  lines.push('🌐 3.897+ çözümlü soru bankası: https://ekysrota.web.app');
+  return lines.join('\n');
+}
+
 module.exports = {
   todayTrtKey,
   savePollMeta,
@@ -726,6 +777,7 @@ module.exports = {
   saveLivePollMeta,
   recordLivePollAnswer,
   buildLiveLeaderboardMessage,
+  buildDailyLiveGeneralLeaderboard,
   hashQuestion,
   loadAskedSet,
   saveAskedSet

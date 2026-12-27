@@ -1,12 +1,17 @@
 const fs = require('fs');
 const path = require('path');
 const {
+  todayTrtKey,
   addWatermark,
   saveLiveSession,
   getLiveSession,
   setActiveLiveChat,
   saveLivePollMeta,
-  buildLiveLeaderboardMessage
+  buildLiveLeaderboardMessage,
+  buildDailyLiveGeneralLeaderboard,
+  hashQuestion,
+  loadAskedSet,
+  saveAskedSet
 } = require('../../api/_tg-leaderboard');
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -23,19 +28,92 @@ const LIVE_CATS = {
 
 function cleanQuestionText(q) {
   return String(q || '')
-    .replace(/<br\s*\/?>/gi, ' ')
+    .replace(/<br\s*\/?>/gi, '\n')
     .replace(/<[^>]+>/g, '')
-    .replace(/\s+/g, ' ')
+    .replace(/[ \t]+/g, ' ')
+    .replace(/\n{3,}/g, '\n\n')
     .trim();
 }
 
-function pickRandomIndices(indices, n) {
-  const arr = indices.slice();
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [arr[i], arr[j]] = [arr[j], arr[i]];
+// Siyah zeminli PNG kartları (item.img) ile grafik/tablo/şekil soruları tamamen elenir; sadece temiz metin + harita kalır
+function isCleanLiveQuestion(item) {
+  if (!item || !item.q || !Array.isArray(item.o) || item.o.length < 2) return false;
+  if (item.img) return false;
+  const txt = cleanQuestionText(item.q);
+  if (!txt) return false;
+  if (/grafik|tablo|şekil|diyagram|pasta|sütun|histogram|piramit/i.test(txt)) return false;
+  if (item.mapImg && /grafik|tablo|chart|table|sekil/i.test(String(item.mapImg))) return false;
+  if (item.o.some((o) => !o || String(o).trim().length > 100)) return false;
+  // Uzun öncülsüz sorular Telegram'ın 300 karakter sınırında kesilmesin diye elenir
+  const hasPremise = /(^|\s|\n)I\.\s/.test(txt) && /(^|\s|\n)II\.\s/.test(txt);
+  if (!hasPremise && txt.length > 290) return false;
+  return true;
+}
+
+function splitPremiseQuestion(rawText) {
+  const txt = cleanQuestionText(rawText);
+  if (txt.length <= 285) return null;
+  const hasPremise = /(^|\s|\n)I\.\s/.test(txt) && /(^|\s|\n)II\.\s/.test(txt);
+  if (!hasPremise) return null;
+  const lines = txt.split('\n').map((l) => l.trim()).filter(Boolean);
+  if (lines.length >= 2) {
+    const stem = lines[lines.length - 1];
+    const body = lines.slice(0, -1).join('\n');
+    if (stem.length <= 285 && body.length > 10) {
+      return { body, stem };
+    }
   }
-  return arr.slice(0, Math.min(n, arr.length));
+  const m = txt.match(/([\s\S]+?)\s+((?:Yukarıda|Buna göre|Bu bilgilere|Verilenlerden|Hangileri|Aşağıdakilerden)[\s\S]+)$/i);
+  if (m && m[2].trim().length <= 285) {
+    return { body: m[1].trim(), stem: m[2].trim() };
+  }
+  return null;
+}
+
+function escapeHtml(s) {
+  return String(s || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function sampleUnique(arr, n) {
+  const copy = arr.slice();
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy.slice(0, Math.min(n, copy.length));
+}
+
+function pickWithoutRepeat(candidates, n, askedSet, usedSet) {
+  const poolSub = candidates.filter((q) => !usedSet.has(q.q));
+  const fresh = poolSub.filter((q) => !askedSet.has(hashQuestion(q.q)));
+  if (fresh.length >= n) return sampleUnique(fresh, n);
+  const out = sampleUnique(fresh, fresh.length);
+  const outSet = new Set(out.map((x) => x.q));
+  poolSub.forEach((q) => askedSet.delete(hashQuestion(q.q)));
+  const refill = sampleUnique(poolSub.filter((q) => !outSet.has(q.q)), Math.max(0, n - out.length));
+  return out.concat(refill);
+}
+
+function getCampDayConfig(dateKey) {
+  if (dateKey >= '2026-12-16' && dateKey <= '2027-01-02') {
+    return { label: '⚖️ 67 Günlük Kamp — Mevzuat', tags: ['mevzuat'] };
+  }
+  if (dateKey >= '2027-01-03' && dateKey <= '2027-01-19') {
+    return { label: '📚 67 Günlük Kamp — Eğitim Bilimleri', tags: ['egitim_only'] };
+  }
+  if (dateKey >= '2027-01-20' && dateKey <= '2027-01-27') {
+    return { label: '🌟 67 Günlük Kamp — Maarif Modeli', tags: ['maarif'] };
+  }
+  if (dateKey >= '2027-01-28' && dateKey <= '2027-02-05') {
+    return { label: '🇹🇷 67 Günlük Kamp — İnkılap & Tarih', tags: ['inkilap', 'gk_tarih'] };
+  }
+  if (dateKey >= '2027-02-06' && dateKey <= '2027-02-12') {
+    return { label: '🗺️ 67 Günlük Kamp — Coğrafya & GK', tags: ['gk_cografya', 'gk_yurttaslik'] };
+  }
+  return { label: '🎲 EKYS 2027 Karma Deneme', tags: null };
 }
 
 async function tgCall(token, method, body) {
@@ -66,36 +144,68 @@ async function main() {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   if (!token) throw new Error('Missing TELEGRAM_BOT_TOKEN');
 
-  const chatId = String(process.env.CHAT_ID || '1127831335').trim();
-  const catKey = String(process.env.QUIZ_CAT || 'karma').toLowerCase();
-  const count = Math.max(3, Math.min(40, parseInt(process.env.QUIZ_COUNT || '10', 10) || 10));
-  const secPerQ = Math.max(15, Math.min(45, parseInt(process.env.SEC_PER_Q || '35', 10) || 35));
-  const deleteAfterSec = Math.max(15, Math.min(180, parseInt(process.env.DELETE_AFTER_SEC || '60', 10) || 60));
+  const mode = String(process.env.LIVE_MODE || 'custom').toLowerCase();
+  const chatId = String(process.env.CHAT_ID || (mode === 'custom' ? '1127831335' : '@ekysrota_sohbet')).trim();
+  const isGroup = chatId === '@ekysrota_sohbet' || chatId.startsWith('-100');
+  const dateKey = todayTrtKey();
 
   const poolPath = path.join(process.cwd(), 'api', 'quiz-hap-pool.json');
-  const { quizzes } = JSON.parse(fs.readFileSync(poolPath, 'utf8'));
+  const rawPool = JSON.parse(fs.readFileSync(poolPath, 'utf8')).quizzes || [];
+  const cleanPool = rawPool.filter(isCleanLiveQuestion);
+  console.log(`Loaded pool=${rawPool.length}, cleanTextAndMap=${cleanPool.length}, mode=${mode}, chat=${chatId}`);
 
-  const cat = LIVE_CATS[catKey] || LIVE_CATS.karma;
-  const matched = [];
-  for (let i = 0; i < quizzes.length; i++) {
-    const tags = Array.isArray(quizzes[i].t) ? quizzes[i].t : [];
-    if (cat.match(tags)) matched.push(i);
+  const askedSet = await loadAskedSet();
+  const usedSet = new Set();
+
+  let chosen = [];
+  let titleLabel = '';
+  let secPerQ = Math.max(15, Math.min(45, parseInt(process.env.SEC_PER_Q || '40', 10) || 40));
+  const deleteAfterSec = Math.max(15, Math.min(180, parseInt(process.env.DELETE_AFTER_SEC || '60', 10) || 60));
+
+  if (mode === 'day1' || mode === 'day2') {
+    const camp = getCampDayConfig(dateKey);
+    titleLabel = `${mode === 'day1' ? '☀️ Sabah 10:30' : '☀️ Öğleden Sonra 15:30'} • ${camp.label}`;
+    const cands = camp.tags
+      ? cleanPool.filter((q) => Array.isArray(q.t) && camp.tags.some((t) => q.t.includes(t)))
+      : cleanPool;
+    chosen = pickWithoutRepeat(cands.length >= 20 ? cands : cleanPool, 20, askedSet, usedSet);
+  } else if (mode === 'eve1') {
+    // 19:30 Akşam 1. Yarı (40 Soru): GK (16) + İnkılap (12) + Maarif (12)
+    titleLabel = '🔥 Akşam 1. Yarı (40 Soru) — GK + İnkılap + Maarif';
+    const mix = [['gk_tarih', 6], ['gk_cografya', 6], ['gk_yurttaslik', 4], ['inkilap', 12], ['maarif', 12]];
+    for (const [tag, n] of mix) {
+      const sub = cleanPool.filter((q) => Array.isArray(q.t) && q.t.includes(tag) && !usedSet.has(q.q));
+      const picked = pickWithoutRepeat(sub.length >= n ? sub : cleanPool, n, askedSet, usedSet);
+      picked.forEach((p) => { usedSet.add(p.q); chosen.push(p); });
+    }
+  } else if (mode === 'eve2') {
+    // 20:00 Akşam 2. Yarı (40 Soru): Maarif (12) + Eğitim (12) + Mevzuat (16) -> Toplam 80 Soru Tam EKYS!
+    titleLabel = '🔥 Akşam 2. Yarı Final (40 Soru) — Maarif + Eğitim + Mevzuat';
+    const mix = [['maarif', 12], ['egitim_only', 12], ['mevzuat', 16]];
+    for (const [tag, n] of mix) {
+      const sub = cleanPool.filter((q) => Array.isArray(q.t) && q.t.includes(tag) && !usedSet.has(q.q));
+      const picked = pickWithoutRepeat(sub.length >= n ? sub : cleanPool, n, askedSet, usedSet);
+      picked.forEach((p) => { usedSet.add(p.q); chosen.push(p); });
+    }
+  } else {
+    const catKey = String(process.env.QUIZ_CAT || 'karma').toLowerCase();
+    const count = Math.max(3, Math.min(40, parseInt(process.env.QUIZ_COUNT || '10', 10) || 10));
+    const cat = LIVE_CATS[catKey] || LIVE_CATS.karma;
+    titleLabel = cat.label;
+    const sub = cleanPool.filter((q) => cat.match(Array.isArray(q.t) ? q.t : []));
+    chosen = pickWithoutRepeat(sub.length >= count ? sub : cleanPool, count, askedSet, usedSet);
   }
-  const source = matched.length >= count ? matched : quizzes.map((_, i) => i);
-  const picked = pickRandomIndices(source, count);
 
   const sid = `gh_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`;
-  console.log(`Starting live quiz sid=${sid} chat=${chatId} cat=${catKey} count=${picked.length} sec=${secPerQ}`);
-
   const msgIds = [];
+
   const introRes = await tgCall(token, 'sendMessage', {
     chat_id: chatId,
     text:
       `🏁 <b>CANLI SÜRELİ YARIŞMA BAŞLIYOR!</b>\n\n` +
-      `📚 <b>Kategori:</b> ${cat.label}\n` +
-      `📝 <b>Soru Sayısı:</b> ${picked.length} Soru\n` +
-      `⏱️ <b>Soru Başı Süre:</b> ${secPerQ} saniye\n\n` +
-      `⚡ <i>En çok doğru + en hızlı cevap zirveye çıkar! Sorular sessiz gelir, sonuçlar bitince anında açıklanır ve 1 dk sonra sorular temizlenir.</i>\n\n` +
+      `📚 <b>${escapeHtml(titleLabel)}</b>\n` +
+      `📝 <b>Soru Sayısı:</b> ${chosen.length} Soru • ⏱️ <b>Süre:</b> ${secPerQ} sn/soru\n\n` +
+      `⚡ <i>En çok doğru + en hızlı cevap zirveye çıkar! Sorular sessiz gelir, sonuçlar bitince anında açıklanır ve 1 dk sonra sorular otomatik temizlenir.</i>\n\n` +
       `⏳ <b>10 saniye içinde 1. soru geliyor, hazır olun!</b>`,
     parse_mode: 'HTML'
   });
@@ -103,12 +213,28 @@ async function main() {
     msgIds.push(introRes.result.message_id);
   }
 
+  // Grup yarışmasıysa kanala tek tık katılım anonsu at
+  if (isGroup) {
+    await tgCall(token, 'sendMessage', {
+      chat_id: '@ekysrota',
+      text: `🏁 <b>${escapeHtml(titleLabel)} (${chosen.length} Soru • ${secPerQ} sn) Canlı Yarışması Başladı!</b>\n\n👇 Hemen gruba katılıp süre dolmadan yarış:`,
+      parse_mode: 'HTML',
+      disable_web_page_preview: true,
+      reply_markup: {
+        inline_keyboard: [
+          [{ text: `🏆 Canlı Yarışmaya Katıl (${chosen.length} Soru)`, url: 'https://t.me/ekysrota_sohbet' }],
+          [{ text: '🎯 Kişisel Quiz Botu (/quiz)', url: 'https://t.me/ekysrota_yayin_bot' }]
+        ]
+      }
+    });
+  }
+
   const session = {
     sid,
     chatId,
-    catKey,
-    catLabel: cat.label,
-    total: picked.length,
+    mode,
+    catLabel: titleLabel,
+    total: chosen.length,
     secPerQ,
     active: true,
     finished: false,
@@ -122,7 +248,7 @@ async function main() {
   let stoppedEarly = false;
   let askedCount = 0;
 
-  for (let i = 0; i < picked.length; i++) {
+  for (let i = 0; i < chosen.length; i++) {
     const cur = await getLiveSession(sid);
     if (cur && cur.active === false) {
       console.log(`Stopped early by /canli dur at i=${i}`);
@@ -130,31 +256,38 @@ async function main() {
       break;
     }
 
-    const item = quizzes[picked[i]];
+    const item = chosen[i];
     const num = i + 1;
-    let qText;
+    const cleanQ = cleanQuestionText(item.q);
 
-    if (item.img) {
-      const pRes = await tgCall(token, 'sendPhoto', {
+    // Sadece Coğrafya haritası varsa gönder (siyah PNG ve grafik/tablo zaten filtrelendi)
+    if (item.mapImg) {
+      const mRes = await tgCall(token, 'sendPhoto', {
         chat_id: chatId,
-        photo: `https://ekysrota.web.app/q_cards/${item.img}`,
+        photo: `https://ekysrota.web.app/${String(item.mapImg).replace(/^\/+/, '')}`,
         disable_notification: true,
         protect_content: true
       });
-      if (pRes && pRes.result && pRes.result.message_id) msgIds.push(pRes.result.message_id);
-      qText = `📌 [${num}/${picked.length}] Yukarıdaki sorunun doğru cevabı hangisidir?`;
+      if (mRes && mRes.result && mRes.result.message_id) msgIds.push(mRes.result.message_id);
+      await sleep(300);
+    }
+
+    let qText;
+    const split = splitPremiseQuestion(cleanQ);
+    if (split) {
+      const preRes = await tgCall(token, 'sendMessage', {
+        chat_id: chatId,
+        text: `📌 <b>Soru ${num}/${chosen.length}</b>\n\n${escapeHtml(split.body)}`,
+        parse_mode: 'HTML',
+        disable_notification: true,
+        protect_content: true
+      });
+      if (preRes && preRes.result && preRes.result.message_id) msgIds.push(preRes.result.message_id);
+      await sleep(250);
+      const prefix = `[${num}/${chosen.length}] `;
+      qText = (prefix + split.stem).length <= 300 ? prefix + split.stem : split.stem.slice(0, 300);
     } else {
-      if (item.mapImg) {
-        const mRes = await tgCall(token, 'sendPhoto', {
-          chat_id: chatId,
-          photo: `https://ekysrota.web.app/${String(item.mapImg).replace(/^\/+/, '')}`,
-          disable_notification: true,
-          protect_content: true
-        });
-        if (mRes && mRes.result && mRes.result.message_id) msgIds.push(mRes.result.message_id);
-      }
-      const cleanQ = cleanQuestionText(item.q);
-      const prefix = `[${num}/${picked.length}] `;
+      const prefix = `[${num}/${chosen.length}] `;
       qText = (prefix + cleanQ).length <= 300 ? prefix + cleanQ : cleanQ.slice(0, 300);
     }
 
@@ -177,24 +310,26 @@ async function main() {
     }
     const pollId = pollRes && pollRes.result && pollRes.result.poll && pollRes.result.poll.id;
     if (pollId) {
-      await saveLivePollMeta(pollId, sid, item.a, sentAt, secPerQ);
+      await saveLivePollMeta(pollId, sid, item.a, sentAt, secPerQ, isGroup ? dateKey : '');
     }
+    askedSet.add(hashQuestion(item.q));
     askedCount += 1;
-    console.log(`Sent Q ${num}/${picked.length} (pollId=${pollId || 'none'})`);
+    console.log(`Sent Q ${num}/${chosen.length} (pollId=${pollId || 'none'})`);
 
-    // Soru süresi + 3 sn geçiş bekle
-    await sleep((secPerQ + 3) * 1000);
+    // 40 sn geri sayım + 2 sn geçiş (eve1/eve2 tam 28 dk içinde biter!)
+    await sleep((secPerQ + 2) * 1000);
   }
 
   session.active = false;
   session.finished = true;
   await Promise.all([
     saveLiveSession(sid, session),
-    setActiveLiveChat(chatId, '')
+    setActiveLiveChat(chatId, ''),
+    saveAskedSet(askedSet)
   ]);
 
   if (!stoppedEarly || askedCount > 0) {
-    const lbText = await buildLiveLeaderboardMessage(sid, cat.label, askedCount || picked.length);
+    const lbText = await buildLiveLeaderboardMessage(sid, titleLabel, askedCount || chosen.length);
     await tgCall(token, 'sendMessage', {
       chat_id: chatId,
       text: lbText,
@@ -207,6 +342,26 @@ async function main() {
         ]
       }
     });
+
+    // Akşam 2. Yarı (20:00 -> 20:28) bitiminde Günün 120 Soruluk Genel Liderlik Tablosunu da hemen yayınla!
+    if (mode === 'eve2' && isGroup) {
+      await sleep(2500);
+      const dailyLb = await buildDailyLiveGeneralLeaderboard(dateKey);
+      if (dailyLb) {
+        await tgCall(token, 'sendMessage', {
+          chat_id: chatId,
+          text: dailyLb,
+          parse_mode: 'HTML',
+          disable_web_page_preview: true,
+          reply_markup: {
+            inline_keyboard: [
+              [{ text: '🎯 Özel Botta Ekstra /quiz Çöz', url: 'https://t.me/ekysrota_yayin_bot' }],
+              [{ text: '🌐 EKYSrota 2027 (3.897+ Soru)', url: 'https://ekysrota.web.app' }]
+            ]
+          }
+        });
+      }
+    }
   }
 
   console.log(`Waiting ${deleteAfterSec}s before deleting ${msgIds.length} quiz messages...`);

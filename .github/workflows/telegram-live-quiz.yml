@@ -1,8 +1,18 @@
 name: EKYSrota Live Timed Quiz
 
 on:
+  schedule:
+    # Plan B (TRT = UTC+3): 10:30 (20) | 15:30 (20) | 19:30 (40) | 20:00 (40 + Genel Final)
+    - cron: '30 7 * * *'
+    - cron: '30 12 * * *'
+    - cron: '30 16 * * *'
+    - cron: '0 17 * * *'
   workflow_dispatch:
     inputs:
+      mode:
+        description: 'Mod (custom, day1, day2, eve1, eve2)'
+        required: true
+        default: 'custom'
       chat_id:
         description: 'Hedef Chat ID (1127831335 = ozel test, @ekysrota_sohbet = grup)'
         required: true
@@ -12,13 +22,13 @@ on:
         required: true
         default: 'karma'
       count:
-        description: 'Soru sayisi (3-40)'
+        description: 'Soru sayisi (3-40, sadece custom modda)'
         required: true
         default: '10'
       sec:
         description: 'Soru basi sure (15-45 sn)'
         required: true
-        default: '35'
+        default: '40'
 
 jobs:
   live-quiz:
@@ -33,12 +43,30 @@ jobs:
         with:
           node-version: '20'
 
+      - name: Determine Live Mode
+        id: cfg
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            case "${{ github.event.schedule }}" in
+              "30 7 * * *")  echo "mode=day1" >> $GITHUB_OUTPUT ;;
+              "30 12 * * *") echo "mode=day2" >> $GITHUB_OUTPUT ;;
+              "30 16 * * *") echo "mode=eve1" >> $GITHUB_OUTPUT ;;
+              "0 17 * * *")  echo "mode=eve2" >> $GITHUB_OUTPUT ;;
+              *)             echo "mode=day1" >> $GITHUB_OUTPUT ;;
+            esac
+            echo "chat_id=@ekysrota_sohbet" >> $GITHUB_OUTPUT
+          else
+            echo "mode=${{ github.event.inputs.mode || 'custom' }}" >> $GITHUB_OUTPUT
+            echo "chat_id=${{ github.event.inputs.chat_id || '1127831335' }}" >> $GITHUB_OUTPUT
+          fi
+
       - name: Run Live Timed Quiz
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          CHAT_ID: ${{ github.event.inputs.chat_id || '1127831335' }}
+          LIVE_MODE: ${{ steps.cfg.outputs.mode }}
+          CHAT_ID: ${{ steps.cfg.outputs.chat_id }}
           QUIZ_CAT: ${{ github.event.inputs.cat || 'karma' }}
           QUIZ_COUNT: ${{ github.event.inputs.count || '10' }}
-          SEC_PER_Q: ${{ github.event.inputs.sec || '35' }}
+          SEC_PER_Q: ${{ github.event.inputs.sec || '40' }}
           DELETE_AFTER_SEC: '60'
         run: node .github/scripts/run_live_quiz.js

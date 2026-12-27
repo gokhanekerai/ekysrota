@@ -695,7 +695,11 @@ module.exports = async function handler(req, res) {
       }
     }
 
-    // Default: quiz -> doğrudan @ekysrota_sohbet canlı test grubuna (is_anonymous: false, isimli!) + kanala "Grupta Cevapla" duyurusu
+    // Default: quiz -> artık GitHub Actions Canlı Süreli Yarışma Motoru (10:30 • 15:30 • 19:30 • 20:00) yürütüyor;
+    // eski cron-job.org toplu quiz çağrıları çakışmasın diye sessizce pas geçilir (force=1 manuel test hariç).
+    if (!force) {
+      return res.status(200).json({ ok: true, type, skipped: 'migrated_to_github_live_quiz' });
+    }
     const group = '@ekysrota_sohbet';
     const ROUND_PLANS = {
       1: {
