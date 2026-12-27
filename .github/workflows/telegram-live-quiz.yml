@@ -1,0 +1,44 @@
+name: EKYSrota Live Timed Quiz
+
+on:
+  workflow_dispatch:
+    inputs:
+      chat_id:
+        description: 'Hedef Chat ID (1127831335 = ozel test, @ekysrota_sohbet = grup)'
+        required: true
+        default: '1127831335'
+      cat:
+        description: 'Kategori (karma, mevzuat, maarif, egitim, inkilap, cografya)'
+        required: true
+        default: 'karma'
+      count:
+        description: 'Soru sayisi (3-40)'
+        required: true
+        default: '10'
+      sec:
+        description: 'Soru basi sure (15-45 sn)'
+        required: true
+        default: '35'
+
+jobs:
+  live-quiz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run Live Timed Quiz
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT_ID: ${{ github.event.inputs.chat_id || '1127831335' }}
+          QUIZ_CAT: ${{ github.event.inputs.cat || 'karma' }}
+          QUIZ_COUNT: ${{ github.event.inputs.count || '10' }}
+          SEC_PER_Q: ${{ github.event.inputs.sec || '35' }}
+          DELETE_AFTER_SEC: '60'
+        run: node .github/scripts/run_live_quiz.js

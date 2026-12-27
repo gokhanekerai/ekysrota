@@ -348,6 +348,8 @@ async function handlePaketCommand(token, ownerId, msg, chatId, text) {
     parse_mode: 'HTML'
   });
 
+  const letters = ['A', 'B', 'C', 'D', 'E'];
+  const keyParts = [];
   let sent = 0;
   for (let i = 0; i < picked.length; i++) {
     const item = quizzes[picked[i]];
@@ -363,17 +365,21 @@ async function handlePaketCommand(token, ownerId, msg, chatId, text) {
       protect_content: false,
       disable_notification: true
     });
-    if (r && r.ok) sent += 1;
+    if (r && r.ok) {
+      sent += 1;
+      keyParts.push(`${sent})${letters[item.a] || (item.a + 1)}`);
+    }
   }
 
   await tgCall(token, 'sendMessage', {
     chat_id: chatId,
     text:
       `✅ <b>${sent}/${picked.length} soru hazır!</b>\n\n` +
-      `👉 <b>@QuizBot'a 10 saniyede aktarmak için:</b>\n` +
-      `1) @QuizBot'ta <code>/newquiz</code> yazıp başlık ve açıklama gir\n` +
-      `2) Buradaki <b>${sent} anketi toplu seç → İlet (Forward) → @QuizBot</b>\n` +
-      `3) @QuizBot'ta <code>/done</code> yazıp süreyi (ör. 30 sn) seç! 🚀`,
+      `🔑 <b>Hızlı Cevap Anahtarı:</b>\n<code>${keyParts.join(' • ')}</code>\n\n` +
+      `👉 <b>@QuizBot'a aktarmak için:</b>\n` +
+      `1) @QuizBot'ta <code>/newquiz</code> yazıp başlık/açıklama gir\n` +
+      `2) Yukarıdaki <b>${sent} anketi toplu seç → İlet (Forward) → @QuizBot</b>\n` +
+      `3) Yukarıdaki cevap anahtarına bakarak doğru şıkları hızlıca işaretle → <code>/done</code>! 🚀`,
     parse_mode: 'HTML'
   });
 }
