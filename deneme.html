@@ -205,7 +205,9 @@
           <a class="btn btn-tg" href="https://t.me/ekysrota_sohbet" target="_blank" rel="noopener" style="width:100%;">📢 Sonuç İlanı İçin Telegram Grubuna Katıl (@ekysrota_sohbet)</a>
         </div>
         <div id="lbUnlockedBox">
+          <h3 id="lbHeading" style="font-size:15px;color:#38bdf8;margin-top:8px;"></h3>
           <p id="lbSummary" style="color:var(--muted);font-size:13px;margin-top:4px;">Yükleniyor...</p>
+          <div id="myRankBanner" class="hidden" style="margin-top:10px;padding:11px 14px;border-radius:10px;background:rgba(56,189,248,.14);border:1px solid rgba(56,189,248,.35);font-size:13.5px;font-weight:700;color:#e0f2fe;"></div>
           <div style="overflow-x:auto;">
             <table>
               <thead><tr><th>#</th><th>Aday</th><th>İl</th><th>Doğru</th><th>Puan</th><th>Süre</th></tr></thead>
@@ -394,11 +396,36 @@
             })
             .sort((a, b) => (b.correct - a.correct) || (a.durationSec - b.durationSec));
 
-          document.getElementById('lbSummary').textContent = `Toplam ${rows.length} katılımcı • Eşit puanda daha hızlı bitiren üstte yer alır.`;
+          const avgScore = rows.length
+            ? (rows.reduce((s, r) => s + r.score, 0) / rows.length).toFixed(1)
+            : '0.0';
+          const isSmall = rows.length < 10;
+          const displayLimit = isSmall ? 3 : 20;
+          document.getElementById('lbHeading').textContent = isSmall
+            ? '🏆 Deneme #1 — Şampiyonlar Kürsüsü (İlk 3)'
+            : '🏆 Türkiye Geneli Derece Tablosu — Deneme #1 (İlk 20)';
+          document.getElementById('lbSummary').textContent = rows.length
+            ? `📊 Sınav Ortalaması: ${avgScore} Puan • 🎯 2027 EKYS Hedef Bandı: 85+ Puan • Eşit puanda daha hızlı bitiren üstte yer alır.`
+            : 'Henüz katılım yok — ilk çözen siz olun!';
+
+          const rankBanner = document.getElementById('myRankBanner');
+          const myIdx = mySubmissionId ? rows.findIndex((r) => r.id === mySubmissionId) : -1;
+          if (myIdx >= 0) {
+            const me = rows[myIdx];
+            const gap = Math.max(0, Math.ceil((85 - me.score) / (100 / EXAM.questions.length)));
+            const gapTxt = me.score >= 85
+              ? '🔥 85+ Hedef Bandındasınız, harika!'
+              : `85+ Hedef Bandına sadece ${gap} doğru kaldı!`;
+            rankBanner.textContent = `🎯 Sizin Sıralamanız: ${myIdx + 1}. sıra • ${me.correct}/${EXAM.questions.length} (${me.score.toFixed(1)} Puan) — ${gapTxt}`;
+            rankBanner.classList.remove('hidden');
+          } else {
+            rankBanner.classList.add('hidden');
+          }
+
           const tbody = document.getElementById('lbBody');
           tbody.innerHTML = '';
           const medals = ['🥇', '🥈', '🥉'];
-          rows.slice(0, 50).forEach((r, idx) => {
+          rows.slice(0, displayLimit).forEach((r, idx) => {
             const tr = document.createElement('tr');
             if (r.id === mySubmissionId) tr.className = 'me-row';
             const badge = medals[idx] || String(idx + 1);
