@@ -18,7 +18,36 @@
       --green: #22c55e;
       --red: #ef4444;
       --amber: #f59e0b;
+      --surface: #0f172a;
+      --qtext: #f8fafc;
+      --label: #cbd5e1;
+      --timer-color: #fbbf24;
     }
+    body.light {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --card2: #e2e8f0;
+      --border: #cbd5e1;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --accent2: #1d4ed8;
+      --surface: #f8fafc;
+      --qtext: #0f172a;
+      --label: #334155;
+      --timer-color: #b45309;
+    }
+    body.light .brand span { color: #334155; }
+    body.light .pill { background: #e0f2fe; color: #0369a1; border-color: #bae6fd; }
+    body.light .q-cat { background: #e0f2fe; color: #0369a1; }
+    body.light .dot.answered { background: #dcfce7; border-color: #16a34a; color: #166534; }
+    body.light .dot.current { color: #0f172a; }
+    body.light .opt.selected { background: #e0f2fe; }
+    body.light .opt.selected .opt-key { color: #ffffff; }
+    body.light #introCountdown, body.light #lbLockedBox { background: #f8fafc !important; border-color: #cbd5e1 !important; }
+    body.light #introCountdown { color: #0369a1 !important; }
+    body.light #myRankBanner { background: #e0f2fe !important; border-color: #7dd3fc !important; color: #0c4a6e !important; }
+    body.light .rev-exp { color: #334155; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -36,9 +65,13 @@
     .brand { font-weight: 800; font-size: 16px; color: var(--accent); letter-spacing: .2px; }
     .brand span { color: #fff; font-weight: 600; font-size: 13px; margin-left: 6px; opacity: .85; }
     .timer {
-      background: #1e293b; border: 1px solid #334155; padding: 6px 12px;
+      background: var(--card2); border: 1px solid var(--border); padding: 6px 12px;
       border-radius: 10px; font-weight: 800; font-variant-numeric: tabular-nums;
-      color: #fbbf24; font-size: 15px;
+      color: var(--timer-color); font-size: 15px;
+    }
+    .theme-btn {
+      background: var(--card2); border: 1px solid var(--border); color: var(--text);
+      padding: 6px 12px; border-radius: 10px; font-weight: 700; font-size: 13px; cursor: pointer;
     }
     .card {
       background: var(--card); border: 1px solid var(--border);
@@ -53,10 +86,10 @@
     }
     .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
     @media (max-width: 580px) { .grid2 { grid-template-columns: 1fr; } }
-    label { display: block; font-size: 13px; font-weight: 700; color: #cbd5e1; margin-bottom: 5px; }
+    label { display: block; font-size: 13px; font-weight: 700; color: var(--label); margin-bottom: 5px; }
     input, select {
       width: 100%; padding: 11px 12px; border-radius: 10px; border: 1px solid var(--border);
-      background: #0f172a; color: #fff; font-size: 14px; outline: none;
+      background: var(--surface); color: var(--text); font-size: 14px; outline: none;
     }
     input:focus, select:focus { border-color: var(--accent); }
     .btn {
@@ -75,11 +108,11 @@
       display: inline-block; font-size: 12px; font-weight: 700; color: #38bdf8;
       background: rgba(56,189,248,.12); padding: 4px 10px; border-radius: 999px; margin-bottom: 10px;
     }
-    .q-text { font-size: 16px; font-weight: 600; white-space: pre-line; margin-bottom: 16px; color: #f8fafc; }
+    .q-text { font-size: 16px; font-weight: 600; white-space: pre-line; margin-bottom: 16px; color: var(--qtext); }
     .opt {
       display: flex; align-items: flex-start; gap: 10px; width: 100%; text-align: left;
       padding: 12px 14px; margin-bottom: 9px; border-radius: 12px; cursor: pointer;
-      background: #0f172a; border: 1.5px solid var(--border); color: var(--text); font-size: 14.5px;
+      background: var(--surface); border: 1.5px solid var(--border); color: var(--text); font-size: 14.5px;
     }
     .opt:hover { border-color: #475569; }
     .opt.selected { border-color: var(--accent); background: rgba(56,189,248,.14); }
@@ -92,7 +125,7 @@
     .q-dots { display: grid; grid-template-columns: repeat(10, 1fr); gap: 6px; margin-top: 14px; }
     @media (max-width: 520px) { .q-dots { grid-template-columns: repeat(8, 1fr); } }
     .dot {
-      height: 32px; border-radius: 8px; border: 1px solid var(--border); background: #0f172a;
+      height: 32px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface);
       color: var(--muted); font-weight: 700; font-size: 12px; cursor: pointer;
     }
     .dot.answered { background: rgba(34,197,94,.2); border-color: #22c55e; color: #86efac; }
@@ -100,7 +133,7 @@
     .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 14px 0; }
     @media (max-width: 520px) { .stats { grid-template-columns: repeat(2, 1fr); } }
     .stat {
-      background: #0f172a; border: 1px solid var(--border); border-radius: 12px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
       padding: 12px; text-align: center;
     }
     .stat .val { font-size: 22px; font-weight: 900; }
@@ -111,7 +144,7 @@
     .me-row { background: rgba(56,189,248,.14); font-weight: 700; }
     .cta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
     @media (max-width: 560px) { .cta-grid { grid-template-columns: 1fr; } }
-    .rev-item { border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 10px; background: #0f172a; }
+    .rev-item { border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 10px; background: var(--surface); }
     .rev-ok { border-left: 4px solid var(--green); }
     .rev-bad { border-left: 4px solid var(--red); }
     .rev-exp { font-size: 13px; color: #cbd5e1; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border); }
@@ -122,7 +155,10 @@
   <div class="wrap">
     <div class="topbar">
       <div class="brand">🎯 EKYSrota 2027 <span>Türkiye Geneli Online Deneme</span></div>
-      <div id="timerBox" class="timer hidden">⏱️ 150:00</div>
+      <div style="display:flex;align-items:center;gap:8px;">
+        <button id="btnTheme" class="theme-btn" type="button">☀️ Açık Zemin</button>
+        <div id="timerBox" class="timer hidden">⏱️ 150:00</div>
+      </div>
     </div>
 
     <!-- INTRO SCREEN -->
@@ -258,6 +294,16 @@
       revealTimerInt = setInterval(updateRevealCountdown, 1000);
       const CITIES = ['Adana','Adıyaman','Afyonkarahisar','Ağrı','Aksaray','Amasya','Ankara','Antalya','Ardahan','Artvin','Aydın','Balıkesir','Bartın','Batman','Bayburt','Bilecik','Bingöl','Bitlis','Bolu','Burdur','Bursa','Çanakkale','Çankırı','Çorum','Denizli','Diyarbakır','Düzce','Edirne','Elazığ','Erzincan','Erzurum','Eskişehir','Gaziantep','Giresun','Gümüşhane','Hakkâri','Hatay','Iğdır','Isparta','İstanbul','İzmir','Kahramanmaraş','Karabük','Karaman','Kars','Kastamonu','Kayseri','Kırıkkale','Kırklareli','Kırşehir','Kilis','Kocaeli','Konya','Kütahya','Malatya','Manisa','Mardin','Mersin','Muğla','Muş','Nevşehir','Niğde','Ordu','Osmaniye','Rize','Sakarya','Samsun','Siirt','Sinop','Sivas','Şanlıurfa','Şırnak','Tekirdağ','Tokat','Trabzon','Tunceli','Uşak','Van','Yalova','Yozgat','Zonguldak'];
       const LETTERS = ['A', 'B', 'C', 'D', 'E'];
+
+      const btnTheme = document.getElementById('btnTheme');
+      function applyTheme(mode) {
+        const isLight = mode === 'light';
+        document.body.classList.toggle('light', isLight);
+        btnTheme.textContent = isLight ? '🌙 Koyu Zemin' : '☀️ Açık Zemin';
+        try { localStorage.setItem('ekys_deneme_theme', mode); } catch (_) {}
+      }
+      applyTheme((() => { try { return localStorage.getItem('ekys_deneme_theme') || 'dark'; } catch (_) { return 'dark'; } })());
+      btnTheme.onclick = () => applyTheme(document.body.classList.contains('light') ? 'dark' : 'light');
 
       const inpName = document.getElementById('inpName');
       const inpCity = document.getElementById('inpCity');
