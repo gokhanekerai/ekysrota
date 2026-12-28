@@ -162,6 +162,7 @@
     </div>
 
     <!-- INTRO SCREEN -->
+    <div id="adminIntroTraffic" class="hidden" style="margin-bottom:14px;padding:12px 16px;border-radius:12px;background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.4);font-size:13.5px;font-weight:700;color:#86efac;">📊 Yönetici Trafik Özeti yükleniyor...</div>
     <div id="introScreen" class="card hero">
       <h1>🏆 EKYS 2027 Türkiye Geneli Ücretsiz Online Deneme #1</h1>
       <p>Gerçek 2027 MEB EKYS sınav formatına %100 birebir uygun, şifresiz ve ücretsiz <b>80 soruluk</b> tam deneme sınavı. Bitirdiğiniz anda kendi puanınızı görürsünüz; <b>Türkiye Geneli Sıralama ve 80 Sorunun Çözümleri 3 Ocak Pazar 19:00'da</b> açıklanır!</p>
@@ -453,6 +454,20 @@
         });
         const arr = await res.json();
         return Array.isArray(arr) ? arr.filter((x) => x.document).length : 0;
+      }
+
+      if (IS_ADMIN) {
+        const introBar = document.getElementById('adminIntroTraffic');
+        if (introBar) {
+          introBar.classList.remove('hidden');
+          Promise.all([
+            countEventKind(`${EXAM.examId}_view`),
+            countEventKind(`${EXAM.examId}_start`),
+            countEventKind(EXAM.examId)
+          ]).then(([views, starts, done]) => {
+            introBar.textContent = `📊 Yönetici Trafik Özeti: 👁️ Sayfayı Açan: ${views} • 🚀 Sınava Başlayan: ${starts} • ✅ Bitiren: ${done}`;
+          }).catch(() => {});
+        }
       }
 
       async function saveResultToFirestore(rec) {
