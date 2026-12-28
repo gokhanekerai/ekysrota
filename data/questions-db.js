@@ -141957,5 +141957,2165 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     ],
     "correctAnswer": "E",
     "explanation": "✅ <strong>Doğru Cevap: E</strong> (Başkumandanlık Meydan Muharebesi)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Mustafa Kemal, 8–9 Temmuz 1919 gecesi Erzurum'da Osmanlı Devleti'ndeki tüm resmî askerlik görevlerinden (9. Ordu Müfettişliği dâhil) istifa ederek \"sine-i millete\" dönmüştür. Bu tarihten sonraki tüm askerî zaferleri Osmanlı ordusu adına değil, <strong>TBMM Hükümeti</strong> ve Türk milleti adına kazanılmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Seçenekler Mustafa Kemal'in Osmanlı subayı olduğu dönem (1905–1919) ile TBMM dönemi (1920–1922) ayrımına göre incelendiğinde:<br><br>• <strong>A) Anafartalar Grup Komutanlığı:</strong> 1915 Çanakkale Cephesi'nde Osmanlı subayı olarak elde ettiği büyük başarıdır. ❌<br>• <strong>B) Yıldırım ordularına bağlı olarak Arap ve İngilizlere karşı konulması:</strong> 1917–1918 Suriye-Filistin Cephesi'nde (en son kapanan cephe) Osmanlı 7. Ordu ve son görevi olan Yıldırım Orduları Grup Komutanı olarak yürüttüğü savunmadır. ❌<br>• <strong>C) Muş ve Bitlis'in Ruslardan geri alınması:</strong> 1916 Kafkas Cephesi'nde Osmanlı 16. Kolordu Komutanı olarak kazandığı zaferdir (Altın Kılıç Madalyası + Mirliva rütbesi). ❌<br>• <strong>D) Kuzey Afrika'da Derne ve Tobruk'ta İtalyanlara karşı savaşılması:</strong> 1911–1912 Trablusgarp Savaşı'nda Osmanlı subayı olarak gönüllü katılıp kazandığı ilk sömürgecilik karşıtı başarıdır. ❌<br>• <strong>E) Başkumandanlık Meydan Muharebesi:</strong> 30 Ağustos 1922'de TBMM ordularının Başkomutanı sıfatıyla Yunan işgal ordusuna karşı kazandığı Millî Mücadele zaferidir; Osmanlı Devleti dönemindeki bir başarısı değildir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mustafa Kemal'in Osmanlı dönemi savaşları <strong>Trablusgarp</strong> (Derne–Tobruk), <strong>II. Balkan</strong> (Bolayır / Edirne–Kırklareli) ve I. Dünya Savaşı'nda <strong>ÇIKIŞ</strong> (Çanakkale, Kafkas, Suriye–Filistin) cepheleridir; <strong>8–9 Temmuz 1919</strong> istifasıyla Osmanlı dönemi kapanır, Sakarya ve Başkumandanlık Meydan Muharebesi <strong>TBMM dönemi</strong> zaferleridir."
+  },
+  {
+    "id": "inkilap_d1_q1",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 1,
+    "questionText": "1911-1912 yıllarında gerçekleşen Trablusgarp Savaşı ile ilgili aşağıda verilen bilgilerden hangisi yanlıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Savaşın çıkmasındaki temel etken milliyetçilik akımıdır."
+      },
+      {
+        "key": "B",
+        "text": "Mustafa Kemal, Gazeteci Şerif Bey takma adıyla bölgeye geçerek Derne ve Tobruk'ta yerli halkı İtalyanlara karşı örgütlemiştir."
+      },
+      {
+        "key": "C",
+        "text": "Enver Bey, Hamdi Bey takma adıyla Trablusgarp'a ulaşmış ve Bingazi çevresinde direnişi yönetmiştir."
+      },
+      {
+        "key": "D",
+        "text": "Mustafa Kemal, sömürgecilik ve emperyalizme karşı ilk askerî mücadelesini bu savaşta vermiştir."
+      },
+      {
+        "key": "E",
+        "text": "Savaşın sonunda Osmanlı Devleti Kuzey Afrika'daki son toprak parçasını kaybetmiştir."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Savaşın çıkmasındaki temel etken milliyetçilik akımıdır.)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Trablusgarp Savaşı (1911-1912), siyasi birliğini 1870'te geç tamamlayan İtalya'nın gelişen sanayisi için ham madde ve pazar (sömürge) arayışı doğrultusunda Osmanlı toprağı olan Trablusgarp'a saldırmasıyla başlamıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Savaşın çıkmasındaki temel etken milliyetçilik akımıdır.</strong> Trablusgarp Savaşı bir ulus-devlet bağımsızlık hareketi değil, İtalya'nın sömürgecilik/emperyalizm politikasının sonucudur. Bu nedenle temel neden milliyetçilik değil, sömürge arayışıdır. (Doğru Cevap ✔️)<br>• <strong>B) Mustafa Kemal, Gazeteci Şerif Bey takma adıyla bölgeye geçerek Derne ve Tobruk'ta yerli halkı İtalyanlara karşı örgütlemiştir.</strong> Doğru bilgidir; Mustafa Kemal, Mısır üzerinden gizlice bölgeye giderek Derne ve Tobruk cephelerinde önemli başarılar kazanmış ve binbaşılığa yükselmiştir. ❌<br>• <strong>C) Enver Bey, Hamdi Bey takma adıyla Trablusgarp'a ulaşmış ve Bingazi çevresinde direnişi yönetmiştir.</strong> Doğru bilgidir; Enver Bey, Hamdi Bey kimliğiyle Bingazi'de yerli direnişi örgütlemiştir. ❌<br>• <strong>D) Mustafa Kemal, sömürgecilik ve emperyalizme karşı ilk askerî mücadelesini bu savaşta vermiştir.</strong> Doğru bilgidir; İtalyan sömürgeciliğine karşı yürütülen bu savunma Mustafa Kemal'in emperyalizme karşı ilk fiilî mücadelesidir. ❌<br>• <strong>E) Savaşın sonunda Osmanlı Devleti Kuzey Afrika'daki son toprak parçasını kaybetmiştir.</strong> Doğru bilgidir; 18 Ekim 1912 tarihli Uşi Antlaşması ile Trablusgarp ve Bingazi İtalya'ya bırakılarak Osmanlı'nın Kuzey Afrika'daki varlığı sona ermiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Balkan Savaşları'nda temel etken <strong>milliyetçilik</strong> iken, Trablusgarp Savaşı'nda temel etken <strong>sömürgecilik (ham madde ve pazar arayışı)</strong>tır. Bu ayrım sınavlarda sıkça yoklanır."
+  },
+  {
+    "id": "inkilap_d1_q2",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 2,
+    "questionText": "Trablusgarp Savaşı sırasında yerli halkın ve gönüllü Osmanlı subaylarının direnişini kıramayan İtalya, Osmanlı Devleti'ni barış masasına oturmaya zorlamak amacıyla;\nI. On İki Ada'yı işgal etme,\nII. Çanakkale Boğazı'nı topa tutma,\nIII. Habeşistan'ı işgal etme\ngirişimlerinden hangilerine başvurmuştur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "I ve II"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (I ve II)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1911-1912 Trablusgarp Savaşı'nda kıyı şeridinden iç kesimlere ilerleyemeyen İtalya, savaşı Doğu Akdeniz ve Ege'ye yayarak Osmanlı Devleti'ni doğrudan baskı altına alma stratejisi izlemiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> İtalya, Osmanlı Devleti'ni barışa zorlamak için 1912 baharında Rodos ve On İki Ada'yı işgal etmiştir. ✔️<br>• <strong>II. Öncül:</strong> İtalyan donanması Çanakkale Boğazı'nı ablukaya alıp topa tutmuş, ayrıca Beyrut limanındaki Osmanlı gemilerini batırarak baskıyı artırmıştır. ✔️<br>• <strong>III. Öncül:</strong> Habeşistan bir Osmanlı toprağı değildir; İtalya 1896'da Habeşistan'a yenilmiş, bölgeyi ancak 1935 yılında Mussolini döneminde işgal etmiştir. Bu nedenle Trablusgarp Savaşı'nda Osmanlı'yı barışa zorlama hamlesi değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İtalya'nın Trablusgarp Savaşı'nda Osmanlı'yı barışa zorlamak için attığı üç klasik adımı kodlayın: <strong>On İki Ada'nın işgali + Çanakkale Boğazı'nın ablukaya alınması/topa tutulması + Beyrut'un bombalanması</strong>."
+  },
+  {
+    "id": "inkilap_d1_q3",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 3,
+    "questionText": "Aşağıdakilerden hangisi Trablusgarp Savaşı'nın ortaya çıkardığı sonuçlardan biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "On İki Ada'nın İtalya'nın kontrolüne geçmesi"
+      },
+      {
+        "key": "B",
+        "text": "Osmanlı Devleti'nin Kuzey Afrika'daki son toprağını yitirmesi"
+      },
+      {
+        "key": "C",
+        "text": "Osmanlı sınırının Midye-Enez Hattı'nın doğusuna gerilemesi"
+      },
+      {
+        "key": "D",
+        "text": "Balkan devletlerinin cesaretlenerek Balkan Savaşları'nı başlatması"
+      },
+      {
+        "key": "E",
+        "text": "Osmanlı Devleti'nin askerî ve siyasi zayıflığının uluslararası alanda belirginleşmesi"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Osmanlı sınırının Midye-Enez Hattı'nın doğusuna gerilemesi)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Trablusgarp Savaşı 18 Ekim 1912'de imzalanan Uşi Antlaşması ile sona ermiş; hemen ardından yaşanan I. Balkan Savaşı ise 30 Mayıs 1913 tarihli Londra Antlaşması ile kapanmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) On İki Ada'nın İtalya'nın kontrolüne geçmesi:</strong> Uşi Antlaşması ile On İki Ada, Yunan işgaline karşı korunması gerekçesiyle geçici olarak İtalya'ya bırakılmış, ancak bir daha geri alınamamıştır. ❌<br>• <strong>B) Osmanlı Devleti'nin Kuzey Afrika'daki son toprağını yitirmesi:</strong> Trablusgarp ve Bingazi'nin kaybedilmesiyle Osmanlı'nın Kuzey Afrika kıtasındaki egemenliği tamamen sona ermiştir. ❌<br>• <strong>C) Osmanlı sınırının Midye-Enez Hattı'nın doğusuna gerilemesi:</strong> Bu gelişme Trablusgarp Savaşı'nın değil, I. Balkan Savaşı sonunda imzalanan <strong>1913 Londra Antlaşması</strong>'nın sonucudur. (Doğru Cevap ✔️)<br>• <strong>D) Balkan devletlerinin cesaretlenerek Balkan Savaşları'nı başlatması:</strong> Osmanlı'nın Trablusgarp'ta zor durumda kalması Balkan devletlerini harekete geçirerek I. Balkan Savaşı'nın çıkmasını hızlandırmıştır. ❌<br>• <strong>E) Osmanlı Devleti'nin askerî ve siyasi zayıflığının uluslararası alanda belirginleşmesi:</strong> Osmanlı'nın denizden ve karadan yardım gönderememesi devletin savunma zaafını açıkça göstermiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Midye-Enez Hattı</strong> ifadesini gördüğünüzde doğrudan <strong>I. Balkan Savaşı ve Londra Antlaşması (1913)</strong> bağlantısını kurun; Trablusgarp/Uşi ile karıştırmayın."
+  },
+  {
+    "id": "inkilap_d1_q4",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 4,
+    "questionText": "I. Balkan Savaşı sürerken Osmanlı Devleti ile kara bağlantısının kopması üzerine ayaklanarak bağımsızlığını ilan eden Balkan ulusu aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sırplar"
+      },
+      {
+        "key": "B",
+        "text": "Rumlar"
+      },
+      {
+        "key": "C",
+        "text": "Arnavutlar"
+      },
+      {
+        "key": "D",
+        "text": "Bulgarlar"
+      },
+      {
+        "key": "E",
+        "text": "Macarlar"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Arnavutlar)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Balkan Savaşı (1912-1913) sırasında Osmanlı ordusunun Balkan cephelerinde geri çekilmesi üzerine Arnavutluk, 28 Kasım 1912 tarihinde bağımsızlığını ilan etmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Sırplar:</strong> 1878 Berlin Antlaşması ile bağımsızlıklarını çok daha önce kazanmışlardır. ❌<br>• <strong>B) Rumlar:</strong> 1829 Edirne Antlaşması ile Osmanlı'dan bağımsızlığını kazanan ilk Balkan ulusudur. ❌<br>• <strong>C) Arnavutlar:</strong> I. Balkan Savaşı devam ederken 28 Kasım 1912'de bağımsızlıklarını ilan etmiş ve Osmanlı Devleti'nden ayrılan <strong>son Balkan ulusu</strong> olmuşlardır. (Doğru Cevap ✔️)<br>• <strong>D) Bulgarlar:</strong> 1908 yılında II. Meşrutiyet'in ilanı sırasındaki iç karışıklıktan yararlanarak bağımsızlıklarını ilan etmişlerdir. ❌<br>• <strong>E) Macarlar:</strong> I. Balkan Savaşı döneminde Osmanlı egemenliğinde değil, Avusturya-Macaristan İmparatorluğu bünyesindedir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Osmanlı'dan ayrılan <strong>ilk Balkan ulusu Yunanlar (Rumlar - 1829)</strong>, ayrılan <strong>son Balkan ulusu ise Arnavutlar (1912)</strong>'dır. Arnavutluk'un ayrılması <strong>Osmanlıcılık</strong> fikrinin de fiilen sona erdiğinin en güçlü kanıtıdır."
+  },
+  {
+    "id": "inkilap_d1_q5",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 5,
+    "questionText": "XX. yüzyılın başlarında Mısır'ın İngiliz işgali altında bulunması nedeniyle Osmanlı Devleti, aşağıdaki olayların hangisinde bölgeyle karadan askerî bağlantı kuramamıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Fransa'nın Tunus'u işgali"
+      },
+      {
+        "key": "B",
+        "text": "Fransa'nın Cezayir'i işgali"
+      },
+      {
+        "key": "C",
+        "text": "Trablusgarp Savaşı"
+      },
+      {
+        "key": "D",
+        "text": "I. Balkan Savaşı"
+      },
+      {
+        "key": "E",
+        "text": "II. Balkan Savaşı"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Trablusgarp Savaşı)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>İngiltere 1882 yılında Mısır'ı işgal etmiştir. 1911 yılında İtalya Trablusgarp'a saldırdığında, Osmanlı Devleti'nin Trablusgarp ile kara bağlantısı İngiliz işgalindeki Mısır üzerinden kesilmiş durumdaydı.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Fransa'nın Tunus'u işgali:</strong> 1881 yılında, yani XIX. yüzyılda ve Mısır'ın İngiltere tarafından işgalinden (1882) bir yıl önce gerçekleşmiştir. ❌<br>• <strong>B) Fransa'nın Cezayir'i işgali:</strong> 1830 yılında, XIX. yüzyılda gerçekleşmiştir; Mısır'ın İngiliz işgaliyle ilgisi yoktur. ❌<br>• <strong>C) Trablusgarp Savaşı:</strong> 1911'de (XX. yüzyıl başında) başlamıştır. İngiltere Mısır'dan Osmanlı ordusunun geçişine izin vermediği için karadan asker gönderilememiş, bu yüzden Mustafa Kemal ve Enver Bey gibi gönüllü subaylar gizlice bölgeye geçmiştir. (Doğru Cevap ✔️)<br>• <strong>D) I. Balkan Savaşı:</strong> Balkan coğrafyasında gerçekleştiği için Mısır üzerinden kara bağlantısı söz konusu değildir. ❌<br>• <strong>E) II. Balkan Savaşı:</strong> Balkanlar'da yaşanan bir savaştır; Mısır'ın işgaliyle coğrafi bir ilgisi bulunmaz. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Trablusgarp'a yardım gönderilememesinin iki temel sebebi vardır: <strong>1) Karadan</strong> Mısır'ın İngiliz işgalinde olması, <strong>2) Denizden</strong> Osmanlı donanmasının Haliç'te çürümüş/yetersiz olması."
+  },
+  {
+    "id": "inkilap_d1_q6",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 6,
+    "questionText": "I. Balkan Savaşı, aşağıdaki Balkan devletlerinden hangisinin Osmanlı Devleti'ne saldırmasıyla fiilen başlamıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bulgaristan"
+      },
+      {
+        "key": "B",
+        "text": "Yunanistan"
+      },
+      {
+        "key": "C",
+        "text": "Karadağ"
+      },
+      {
+        "key": "D",
+        "text": "Romanya"
+      },
+      {
+        "key": "E",
+        "text": "Sırbistan"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Karadağ)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Rusya'nın Panslavizm politikası çerçevesinde teşvik ettiği Balkan devletleri (Bulgaristan, Sırbistan, Yunanistan ve Karadağ) Osmanlı'ya karşı ittifak kurmuş; 8 Ekim 1912'de ilk saldırı başlamıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Bulgaristan:</strong> Balkan İttifakı'nın en güçlü askerî unsuru olmakla birlikte savaşı ilk başlatan devlet değildir; Karadağ'ın ardından savaşa girmiştir. ❌<br>• <strong>B) Yunanistan:</strong> İttifak üyesidir ve özellikle Ege ile Selanik cephelerinde savaşmıştır ancak ilk saldırıyı gerçekleştiren devlet değildir. ❌<br>• <strong>C) Karadağ:</strong> 8 Ekim 1912'de Osmanlı Devleti'ne savaş ilan edip saldırarak I. Balkan Savaşı'nı resmen başlatan devlettir. (Doğru Cevap ✔️)<br>• <strong>D) Romanya:</strong> I. Balkan Savaşı'nda hiç yer almamış, yalnızca II. Balkan Savaşı'nda Bulgaristan'a karşı savaşa katılmıştır. ❌<br>• <strong>E) Sırbistan:</strong> İttifak üyesi olarak Karadağ'ın saldırısının ardından Osmanlı'ya savaş ilan etmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>I. Balkan Savaşı'na katılan devletleri <strong>BÜYÜK Sırp</strong> / <strong>B-Y-S-K</strong> (Bulgaristan, Yunanistan, Sırbistan, Karadağ) şeklinde hatırlayın; savaşı başlatan en küçük ama ilk saldıran devlet <strong>Karadağ</strong>'dır. <strong>Romanya</strong> I. Balkan'da yoktur!"
+  },
+  {
+    "id": "inkilap_d1_q7",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 7,
+    "questionText": "II. Meşrutiyet'in ilan edilmesinde belirleyici rol oynayan İttihat ve Terakki Cemiyeti ile ilgili aşağıdakilerden hangisi doğru değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1889 yılında İstanbul'da Askerî Tıbbiye öğrencileri tarafından kurulmuştur."
+      },
+      {
+        "key": "B",
+        "text": "1907 yılında Mustafa Kemal'in kurduğu Vatan ve Hürriyet Cemiyeti'ne katılmıştır."
+      },
+      {
+        "key": "C",
+        "text": "Özellikle Balkan Savaşları sürecinde Turancılık düşüncesini benimsemiştir."
+      },
+      {
+        "key": "D",
+        "text": "Mizan ve Meşveret gazeteleri cemiyetin önde gelen yayın organları arasında yer almıştır."
+      },
+      {
+        "key": "E",
+        "text": "1918'de kendisini feshettikten sonra Teceddüt Fırkası adıyla siyasi yaşamını sürdürmüştür."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (1907 yılında Mustafa Kemal'in kurduğu Vatan ve Hürriyet Cemiyeti'ne katılmıştır.)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1889'da gizli bir cemiyet olarak kurulan İttihat ve Terakki, 1908'de II. Meşrutiyet'in ilanını sağlamış, 1913 Bâb-ı Âli Baskını ile tek parti iktidarını kurmuş ve 1918'de I. Dünya Savaşı yenilgisi sonrası kendini feshetmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) 1889 yılında İstanbul'da Askerî Tıbbiye öğrencileri tarafından kurulmuştur:</strong> Doğrudur; İbrahim Temo, İshak Sükuti, Abdullah Cevdet ve Mehmet Reşit tarafından ilk olarak İttihad-ı Osmanî adıyla kurulmuştur. ❌<br>• <strong>B) 1907 yılında Mustafa Kemal'in kurduğu Vatan ve Hürriyet Cemiyeti'ne katılmıştır:</strong> Yanlıştır; birleşme tam tersi yönde gerçekleşmiştir. 1907'de Vatan ve Hürriyet Cemiyeti (Selanik şubesi), daha geniş teşkilata sahip olan İttihat ve Terakki Cemiyeti'ne katılmıştır. (Doğru Cevap ✔️)<br>• <strong>C) Özellikle Balkan Savaşları sürecinde Turancılık düşüncesini benimsemiştir:</strong> Doğrudur; Osmanlıcılık akımının başarısız olmasıyla Türkçülük ve Turancılık çizgisi güçlenmiştir. ❌<br>• <strong>D) Mizan ve Meşveret gazeteleri cemiyetin önde gelen yayın organları arasında yer almıştır:</strong> Doğrudur; Ahmet Rıza'nın çıkardığı Meşveret ve Mizancı Murat'ın çıkardığı Mizan başlıca yayın organlarındandır. ❌<br>• <strong>E) 1918'de kendisini feshettikten sonra Teceddüt Fırkası adıyla siyasi yaşamını sürdürmüştür:</strong> Doğrudur; Kasım 1918'deki son kongrede fesih kararı alınmış ve Teceddüt Fırkası kurulmuştur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Özne-nesne ters çevirme tuzağına dikkat edin: <strong>Vatan ve Hürriyet → İttihat ve Terakki'ye</strong> katılmıştır; tersi değil!"
+  },
+  {
+    "id": "inkilap_d1_q8",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 8,
+    "questionText": "1908 seçimlerinde meclis çoğunluğunu elde eden İttihat ve Terakki'nin hükûmet işlerine müdahalesi birçok aydın arasında tepki yaratmış ve bunun sonucunda cemiyete karşı çeşitli muhalefet partileri kurulmuştur.\nAşağıdakilerden hangisi bu dönemde İttihat ve Terakki'ye muhalif olarak kurulan partilerden biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Millî Kalkınma Fırkası"
+      },
+      {
+        "key": "B",
+        "text": "Osmanlı Ahrar Fırkası"
+      },
+      {
+        "key": "C",
+        "text": "İttihad-ı Muhammediye Fırkası"
+      },
+      {
+        "key": "D",
+        "text": "Mutedil Hürriyetperveran Fırkası"
+      },
+      {
+        "key": "E",
+        "text": "Hürriyet ve İtilaf Fırkası"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Millî Kalkınma Fırkası)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>II. Meşrutiyet Dönemi (1908-1918), Türk tarihinde ilk kez çok partili siyasal hayatın başladığı ve İttihat ve Terakki karşısında çok sayıda muhalefet fırkasının kurulduğu dönemdir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Millî Kalkınma Fırkası:</strong> II. Meşrutiyet dönemine değil, <strong>Cumhuriyet Dönemi</strong>'ne aittir. 18 Temmuz 1945'te Nuri Demirağ tarafından kurulan ve II. Dünya Savaşı sonrası çok partili hayata geçişte kurulan ilk muhalefet partisidir. (Doğru Cevap ✔️)<br>• <strong>B) Osmanlı Ahrar Fırkası:</strong> 1908'de Prens Sabahattin'in liberal ve adem-i merkeziyetçi görüşleri doğrultusunda kurulan ilk muhalefet partisidir. ❌<br>• <strong>C) İttihad-ı Muhammediye Fırkası:</strong> 1909'da Derviş Vahdeti öncülüğünde kurulmuş, 31 Mart Olayı'nda etkili olmuştur. ❌<br>• <strong>D) Mutedil Hürriyetperveran Fırkası:</strong> 1909 yılında İttihat ve Terakki'ye muhalif olarak kurulan II. Meşrutiyet partilerindendir. ❌<br>• <strong>E) Hürriyet ve İtilaf Fırkası:</strong> 1911'de tüm muhalif grupların birleşmesiyle İttihat ve Terakki karşısında kurulan en güçlü muhalefet partisidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Millî Kalkınma Partisi (1945 - Nuri Demirağ)</strong>, Cumhuriyet dönemi çok partili hayatının ilk partisidir; sınavlarda sık sık II. Meşrutiyet fırkalarının içine çeldirici olarak yerleştirilir."
+  },
+  {
+    "id": "inkilap_d1_q9",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 9,
+    "questionText": "1909 yılında yaşanan 31 Mart Olayı'nın bastırılmasının ardından;\nI. padişahın tahttan indirilmesi,\nII. yenilik taraftarlarının yönetim üzerindeki etkisini artırması,\nIII. ordunun siyasete karışması\ngelişmelerinden hangilerinin ortaya çıktığı savunulabilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>13 Nisan 1909'da (Rumi 31 Mart 1325) II. Meşrutiyet rejimine karşı İstanbul'da çıkan ayaklanma, Selanik'ten gelen Mahmut Şevket Paşa komutasındaki (kurmay başkanı Mustafa Kemal) Hareket Ordusu tarafından bastırılmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> Ayaklanmanın bastırılmasının ardından Mebusan Meclisi kararıyla Sultan II. Abdülhamit tahttan indirilmiş, yerine V. Mehmet Reşat geçirilmiştir. ✔️<br>• <strong>II. Öncül:</strong> İsyanın bastırılmasıyla meşrutiyet rejimi korunmuş, 1909 Kanun-i Esasi değişiklikleriyle padişahın yetkileri kısıtlanmış ve yenilikçi İttihat ve Terakki kadrolarının yönetimdeki ağırlığı artmıştır. ✔️<br>• <strong>III. Öncül:</strong> Hareket Ordusu'nun başkente girerek rejimi kurtarması ve yönetim değişikliklerinde doğrudan belirleyici olması, ordunun siyasi hayata müdahalesini ve subayların siyasallaşmasını belirginleştirmiştir. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>31 Mart Olayı'nda <strong>Hareket Ordusu</strong>'nun yönetime ağırlığını koyması, ordunun siyasete karışmasının somut dönüm noktalarındandır. Mustafa Kemal'in 1909 İttihat ve Terakki Kongresi'nde <em>\"Ordu siyasetten ayrılmalıdır\"</em> uyarısını yapmasının temel nedeni de budur."
+  },
+  {
+    "id": "inkilap_d1_q10",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 10,
+    "questionText": "I. Dünya Savaşı'nın süresinin uzamasında ve savaşın kısa sürede sonuçlanmasında etkili olan devletler aşağıdakilerin hangisinde sırasıyla doğru verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rusya – Japonya"
+      },
+      {
+        "key": "B",
+        "text": "Yunanistan – Sırbistan"
+      },
+      {
+        "key": "C",
+        "text": "İngiltere – Almanya"
+      },
+      {
+        "key": "D",
+        "text": "Osmanlı Devleti – ABD"
+      },
+      {
+        "key": "E",
+        "text": "Fransa – İtalya"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Osmanlı Devleti – ABD)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1914-1918 yılları arasında süren I. Dünya Savaşı'nda Osmanlı Devleti 1914 sonbaharında İttifak bloğunda, ABD ise 1917 baharında İtilaf bloğunda savaşa dâhil olmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Rusya – Japonya:</strong> Rusya 1917 Bolşevik İhtilali sonrası Brest-Litovsk ile savaştan çekilmiş, Japonya ise Uzak Doğu'daki Alman sömürgelerini alarak savaştan erken ayrılmıştır. ❌<br>• <strong>B) Yunanistan – Sırbistan:</strong> Sırbistan savaşın başlangıcında yer alan devlettir; Yunanistan ise İtilaf Devletleri yanında savaşa en son katılan devletlerden biridir. ❌<br>• <strong>C) İngiltere – Almanya:</strong> Savaşın 1914'ten itibaren ana blok liderleridir; sonradan katılarak süreyi uzatan/kısaltan devletler değildir. ❌<br>• <strong>D) Osmanlı Devleti – ABD:</strong> Osmanlı'nın savaşa girmesiyle yeni cepheler açılmış, özellikle Çanakkale Zaferi ile Rusya'ya yardım gitmesi engellenerek savaş en az 2 yıl <strong>uzamıştır</strong>. ABD'nin 1917'de taze askerî ve ekonomik güçle İtilaf yanında savaşa girmesi ise dengeleri hızla bozarak savaşın kısa sürede <strong>sona ermesini</strong> sağlamıştır. (Doğru Cevap ✔️)<br>• <strong>E) Fransa – İtalya:</strong> Fransa savaşın başından beri İtilaf bloğundadır; İtalya 1915'te taraf değiştirerek İtilaf bloğuna geçmiştir ancak savaşı hızla bitiren belirleyici güç değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>I. Dünya Savaşı'nın üç klasik 'en' eşleştirmesi: <strong>Uzatan: Osmanlı</strong> | <strong>Kısaltan/Bitiren: ABD</strong> | <strong>Taraf Değiştiren: İtalya</strong>."
+  },
+  {
+    "id": "inkilap_d1_q11",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 11,
+    "questionText": "Türk siyasi tarihinde çok partili yaşama ilk kez aşağıdaki dönemlerin hangisinde geçilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tanzimat Dönemi"
+      },
+      {
+        "key": "B",
+        "text": "II. Meşrutiyet Dönemi"
+      },
+      {
+        "key": "C",
+        "text": "İstibdat Dönemi"
+      },
+      {
+        "key": "D",
+        "text": "I. Meşrutiyet Dönemi"
+      },
+      {
+        "key": "E",
+        "text": "Cumhuriyet Dönemi"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (II. Meşrutiyet Dönemi)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>23 Temmuz 1908'de II. Meşrutiyet'in ilanıyla birlikte anayasal özgürlük ortamı doğmuş ve Osmanlı tarihinde ilk kez yasal siyasi partiler (fırkalar) kurularak meclis seçimlerine katılmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Tanzimat Dönemi:</strong> 1839-1876 yılları arasında hukuk devleti ve ıslahat adımları atılmış ancak parlamento veya siyasi parti kurulmamıştır. ❌<br>• <strong>B) II. Meşrutiyet Dönemi:</strong> 1908 sonrasında İttihat ve Terakki, Osmanlı Ahrar Fırkası, Hürriyet ve İtilaf Fırkası gibi partilerin kurulmasıyla Türk tarihinde <strong>ilk kez</strong> çok partili hayata geçilmiştir. (Doğru Cevap ✔️)<br>• <strong>C) İstibdat Dönemi:</strong> 1878-1908 arasında Mebusan Meclisi kapalı tutulmuş, siyasi partilere ve örgütlenmelere izin verilmemiştir. ❌<br>• <strong>D) I. Meşrutiyet Dönemi:</strong> 1876'da ilk kez anayasa ve parlamento (Mebusan Meclisi) kurulmuş ancak bu dönemde siyasi partiler yer almamıştır. ❌<br>• <strong>E) Cumhuriyet Dönemi:</strong> Cumhuriyet döneminde 1924 ve 1930'da çok partili hayat denemeleri yapılmış, 1946'da kesintisiz geçilmiştir; ancak Türk tarihindeki ilk geçiş II. Meşrutiyet'tedir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>I. Meşrutiyet (1876)</strong> = İlk Anayasa ve İlk Parlamento (Parti YOK).<br><strong>II. Meşrutiyet (1908)</strong> = Türk tarihinde <strong>İLK Çok Partili Hayat</strong>."
+  },
+  {
+    "id": "inkilap_d1_q12",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 12,
+    "questionText": "I. Hükûmetin padişaha karşı değil, Mebusan Meclisine karşı sorumlu kılınması,\nII. Padişahın Mebusan Meclisini feshetme yetkisinin sınırlandırılması,\nIII. Padişahın sürgün ve sansür yetkilerinin kaldırılması\nYukarıdaki düzenlemelerden hangileri 1876 Kanun-i Esasisi'nde 1909 yılında yapılan anayasa değişiklikleri kapsamındadır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>31 Mart Olayı'nın bastırılmasının ardından Ağustos 1909'da 1876 Kanun-i Esasisi'nde köklü değişiklikler yapılarak padişahın mutlak yetkileri daraltılmış ve gerçek anlamda parlamenter meşrutiyet sistemine geçilmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> 1876 metninde padişaha karşı sorumlu olan hükûmet (Heyet-i Vükela), 1909 değişikliğiyle Mebusan Meclisine karşı sorumlu hâle getirilmiştir. ✔️<br>• <strong>II. Öncül:</strong> Padişahın meclisi tek başına kapatma yetkisi kaldırılmış; fesih kararı Ayan Meclisinin onayına ve üç ay içinde yeni seçim yapılması şartına bağlanarak sınırlandırılmıştır. ✔️<br>• <strong>III. Öncül:</strong> Padişahın 113. maddeye dayanan sürgün yetkisi ile basın üzerindeki sansür yetkisine son verilmiş, toplanma ve dernek kurma özgürlükleri güvence altına alınmıştır. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>1909 Kanun-i Esasi değişiklikleri</strong>nin temel mantığı şudur: <em>Padişahın yetkisi azalır, Meclisin yetkisi ve kişi hak/özgürlükleri artar</em>. Uluslararası antlaşmaların da meclis onayına bağlandığını unutmayın."
+  },
+  {
+    "id": "inkilap_d1_q13",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 13,
+    "questionText": "Aşağıdakilerden hangisi II. Meşrutiyet Dönemi'nde kurulan siyasi partilerden biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Hürriyet ve İtilaf Fırkası"
+      },
+      {
+        "key": "B",
+        "text": "Fedakâran-ı Millet Fırkası"
+      },
+      {
+        "key": "C",
+        "text": "Osmanlı Ahrar Fırkası"
+      },
+      {
+        "key": "D",
+        "text": "Vatan ve Hürriyet Cemiyeti"
+      },
+      {
+        "key": "E",
+        "text": "İttihat ve Terakki Cemiyeti"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Vatan ve Hürriyet Cemiyeti)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>II. Meşrutiyet'in ilan edildiği 1908 yılından itibaren Osmanlı Devleti'nde çok sayıda yasal siyasi parti kurulmuş; daha önce gizli cemiyet olarak faaliyet gösteren İttihat ve Terakki de siyasi partiye (fırkaya) dönüşmüştür.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Hürriyet ve İtilaf Fırkası:</strong> 1911 yılında II. Meşrutiyet Dönemi'nde kurulmuş en büyük muhalefet partisidir. ❌<br>• <strong>B) Fedakâran-ı Millet Fırkası:</strong> 1908 yılında II. Meşrutiyet Dönemi'nde kurulan siyasi partilerdendir. ❌<br>• <strong>C) Osmanlı Ahrar Fırkası:</strong> 1908 yılında II. Meşrutiyet Dönemi'nde kurulan ilk muhalefet partisidir. ❌<br>• <strong>D) Vatan ve Hürriyet Cemiyeti:</strong> Mustafa Kemal tarafından <strong>1906 yılında Şam'da</strong> (II. Meşrutiyet'ten önce, İstibdat Dönemi'nde) kurulmuş gizli bir cemiyettir; 1907'de İttihat ve Terakki'ye katılmış olup II. Meşrutiyet'te kurulan bir siyasi parti değildir. (Doğru Cevap ✔️)<br>• <strong>E) İttihat ve Terakki Cemiyeti:</strong> 1908'den itibaren açık siyasi parti olarak seçimlere katılmış ve 1913 kongresinde resmen fırka adını almıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Vatan ve Hürriyet Cemiyeti (1906 - Şam)</strong> hiçbir zaman yasal bir siyasi parti olmamıştır; Mustafa Kemal'in II. Meşrutiyet öncesinde kurduğu gizli teşkilatlanmadır."
+  },
+  {
+    "id": "inkilap_d1_q14",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 14,
+    "questionText": "Osmanlı Devleti'nin parçalanmasını engellemek amacıyla, ülke sınırları içerisinde yaşayan tüm toplulukları din, dil ve ırk ayrımı gözetmeksizin hak ve ödevler bakımından eşit kabul ederek ortak bir \"Osmanlı Toplumu\" oluşturmayı hedefleyen fikir akımı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İslamcılık"
+      },
+      {
+        "key": "B",
+        "text": "Türkçülük"
+      },
+      {
+        "key": "C",
+        "text": "Osmanlıcılık"
+      },
+      {
+        "key": "D",
+        "text": "Batıcılık"
+      },
+      {
+        "key": "E",
+        "text": "Adem-i Merkeziyetçilik"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Osmanlıcılık)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>XIX. yüzyılda Fransız İhtilali'nin yaydığı milliyetçilik akımına karşı Osmanlı aydınları devleti kurtarmak için çeşitli fikir akımları geliştirmiştir. Tanzimat, Islahat ve I. Meşrutiyet dönemlerinde devlet politikası hâline gelen temel akım Osmanlıcılıktır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) İslamcılık:</strong> Tüm Müslümanları halife çatısı altında birleştirmeyi savunan akımdır (II. Abdülhamit, Mehmet Akif Ersoy). ❌<br>• <strong>B) Türkçülük:</strong> Türk ulusunu dil, tarih ve kültür birliği temelinde birleştirmeyi amaçlayan akımdır (Ziya Gökalp, Yusuf Akçura). ❌<br>• <strong>C) Osmanlıcılık:</strong> Dil, din ve ırk farkı gözetmeden tüm vatandaşları hak ve sorumluluklarda eşit kılarak ortak bir Osmanlı kimliği yaratmayı ve devletin dağılmasını önlemeyi savunur (Genç Osmanlılar: Namık Kemal, Ziya Paşa, Mithat Paşa). (Doğru Cevap ✔️)<br>• <strong>D) Batıcılık:</strong> Devletin kurtuluşunu Batı'nın bilim, teknik ve kurumlarını benimsemekte gören akımdır (Tevfik Fikret, Abdullah Cevdet). ❌<br>• <strong>E) Adem-i Merkeziyetçilik:</strong> Yerel yönetimlerin güçlendirilmesini ve liberal ekonomiyi savunan akımdır (Prens Sabahattin). ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru kökünde <strong>\"din-dil-ırk ayrımı yapmadan eşit haklar\"</strong> veya <strong>\"Osmanlı Toplumu / Osmanlı vatandaşlığı\"</strong> vurgusu varsa cevap kesinlikle <strong>Osmanlıcılık</strong>tır. Bu akım <strong>Balkan Savaşları</strong> ile geçerliliğini yitirmiştir."
+  },
+  {
+    "id": "inkilap_d1_q15",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 15,
+    "questionText": "I. Reval Görüşmeleri\nII. 31 Mart Olayı\nIII. Resneli Niyazi Bey'in Resne'de, Enver Bey'in Selanik'te ve Eyüp Sabri Bey'in Manastır'da ayaklanması\nYukarıdaki gelişmelerden hangilerinin II. Meşrutiyet'in ilan edilmesinde etkili olduğu söylenebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (I ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>II. Meşrutiyet, 23 Temmuz 1908 tarihinde Sultan II. Abdülhamit'in 1876 Kanun-i Esasisi'ni yeniden yürürlüğe koymasıyla ilan edilmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> Haziran 1908'de İngiltere ve Rusya arasında yapılan Reval Görüşmeleri'nde Makedonya'da ıslahat ve Osmanlı topraklarının paylaşımı gündeme gelince İttihat ve Terakki, meşrutiyeti yeniden ilan ettirmek için hızla harekete geçmiştir. ✔️<br>• <strong>II. Öncül:</strong> 31 Mart Olayı, 13 Nisan 1909 tarihinde yani II. Meşrutiyet'in ilanından <strong>sonra</strong> meşrutiyet rejimine tepki olarak çıkmıştır; ilanında etkili değildir. ❌<br>• <strong>III. Öncül:</strong> Temmuz 1908'de Resneli Niyazi, Enver ve Eyüp Sabri beylerin Makedonya'da (Resne, Selanik, Manastır) Hürriyet Taburlarıyla dağa çıkıp ayaklanmaları II. Abdülhamit'i meşrutiyeti yeniden ilan etmeye zorlamıştır. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Kronoloji tuzağını yakalayın: <strong>Reval Görüşmeleri (Haziran 1908) → Makedonya Ayaklanmaları → II. Meşrutiyet'in İlanı (Temmuz 1908) → 31 Mart Olayı (Nisan 1909)</strong>."
+  },
+  {
+    "id": "inkilap_d1_q16",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 16,
+    "questionText": "Aşağıdaki olaylardan hangisi, Osmanlı Devleti'nde meşrutiyet rejimini ortadan kaldırmaya yönelik bir tepki hareketi niteliğindedir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "31 Mart Olayı"
+      },
+      {
+        "key": "B",
+        "text": "Bâb-ı Âli Baskını"
+      },
+      {
+        "key": "C",
+        "text": "Çırağan Vakası"
+      },
+      {
+        "key": "D",
+        "text": "Menemen Olayı"
+      },
+      {
+        "key": "E",
+        "text": "Kuleli Vakası"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (31 Mart Olayı)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>II. Meşrutiyet'in ilanından yaklaşık dokuz ay sonra, 13 Nisan 1909'da (Rumi 31 Mart 1325) İstanbul'da meşrutiyet yönetimine karşı gerici bir ayaklanma çıkmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) 31 Mart Olayı:</strong> Osmanlı Devleti'nde meşrutiyet rejimine karşı çıkan ve Türk tarihinde <strong>mevcut rejimi değiştirmeye yönelik ilk isyan</strong> olma özelliği taşıyan olaydır. (Doğru Cevap ✔️)<br>• <strong>B) Bâb-ı Âli Baskını:</strong> 23 Ocak 1913'te I. Balkan Savaşı sırasında İttihat ve Terakki'nin Kamil Paşa Hükûmetini devirdiği hükûmet darbesidir; rejime değil hükûmete yöneliktir. ❌<br>• <strong>C) Çırağan Vakası:</strong> 1878'de Ali Suavi'nin II. Abdülhamit'i indirip V. Murat'ı yeniden tahta çıkarma girişimidir; meşrutiyet rejimine karşı değildir. ❌<br>• <strong>D) Menemen Olayı:</strong> 23 Aralık 1930'da <strong>Cumhuriyet Dönemi</strong>'nde Cumhuriyet rejimine karşı çıkan gerici olaydır; Osmanlı Devleti'nde değildir. ❌<br>• <strong>E) Kuleli Vakası:</strong> 1859'da Sultan Abdülmecid'e karşı düzenlenen başarısız darbe girişimidir; meşrutiyet döneminden öncedir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>31 Mart Olayı (1909)</strong> = Osmanlı'da Meşrutiyet rejimine karşı isyan.<br><strong>Şeyh Sait (1925) ve Menemen (1930)</strong> = Cumhuriyet rejimine karşı isyan. İkisini dönem farkıyla ayırın!"
+  },
+  {
+    "id": "inkilap_d1_q17",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 17,
+    "questionText": "II. Meşrutiyet Dönemi'nde 1917 yılında kurulan ve Cumhuriyet Dönemi'nde İstanbul Belediyesi Konservatuvarı adını alan müzik kurumu aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Darülelhan"
+      },
+      {
+        "key": "B",
+        "text": "Darüleytam"
+      },
+      {
+        "key": "C",
+        "text": "Darülbedayi"
+      },
+      {
+        "key": "D",
+        "text": "Darülmuallimin"
+      },
+      {
+        "key": "E",
+        "text": "Darülaceze"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Darülelhan)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>II. Meşrutiyet Dönemi'nde (1908-1918) kültür ve sanat alanında kurumsallaşma adımları atılmış; 1914'te tiyatro için Darülbedayi, 1917'de ise müzik eğitimi için Darülelhan açılmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Darülelhan:</strong> \"Nağmeler Evi\" anlamına gelir; 1917'de Osmanlı'nın ilk resmî müzik okulu olarak kurulmuş, 1926'da İstanbul Belediyesi Konservatuvarı adını almıştır. (Doğru Cevap ✔️)<br>• <strong>B) Darüleytam:</strong> 1914'te I. Dünya Savaşı şehitlerinin yetim kalan çocuklarını korumak ve eğitmek amacıyla kurulan yetimhanelerdir. ❌<br>• <strong>C) Darülbedayi:</strong> 1914'te kurulan tiyatro okuludur; Cumhuriyet döneminde İstanbul Şehir Tiyatroları adını almıştır. ❌<br>• <strong>D) Darülmuallimin:</strong> 1848'de Tanzimat Dönemi'nde açılan ilk erkek öğretmen okuludur. ❌<br>• <strong>E) Darülaceze:</strong> 1895'te Sultan II. Abdülhamit döneminde kimsesiz, yaşlı ve düşkünler için kurulan bakım evidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Sınavda en sık karıştırılan ikiliyi kodlayın: <strong>Darülelhan</strong> = <em>Elhan (nağme/ezgi)</em> → <strong>Müzik / Konservatuvar</strong> | <strong>Darülbedayi</strong> = <em>Bedayi (güzellikler)</em> → <strong>Tiyatro / Şehir Tiyatroları</strong>."
+  },
+  {
+    "id": "inkilap_d1_q18",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 18,
+    "questionText": "• II. Meşrutiyet Dönemi'nde İttihat ve Terakki Cemiyeti'nin yönetimde söz sahibi olmasıyla birlikte güç kazanmıştır.\n• Yusuf Akçura, Mehmet Emin Yurdakul ve Ziya Gökalp gibi önde gelen aydınlar tarafından savunulmuştur.\nYukarıda verilen özellikler aşağıdaki düşünce akımlarından hangisine aittir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Osmanlıcılık"
+      },
+      {
+        "key": "B",
+        "text": "Adem-i Merkeziyetçilik"
+      },
+      {
+        "key": "C",
+        "text": "İslamcılık"
+      },
+      {
+        "key": "D",
+        "text": "Türkçülük"
+      },
+      {
+        "key": "E",
+        "text": "Batıcılık"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Türkçülük)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>II. Meşrutiyet Dönemi'nde ve özellikle Balkan Savaşları'ndan sonra Osmanlıcılık düşüncesinin zayıflamasıyla birlikte Türkçülük akımı yükselişe geçmiş, Millî Mücadele ve Türkiye Cumhuriyeti'nin kuruluşunda da belirleyici bir fikrî zemin oluşturmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Osmanlıcılık:</strong> Namık Kemal, Ziya Paşa ve Mithat Paşa gibi Genç Osmanlılar tarafından savunulmuştur. ❌<br>• <strong>B) Adem-i Merkeziyetçilik:</strong> Prens Sabahattin tarafından savunulan yerinden yönetim ve bireysel girişimcilik akımıdır. ❌<br>• <strong>C) İslamcılık:</strong> II. Abdülhamit, Sait Halim Paşa ve Mehmet Akif Ersoy gibi isimlerle özdeşleşmiştir. ❌<br>• <strong>D) Türkçülük:</strong> Yusuf Akçura (Üç Tarz-ı Siyaset), Mehmet Emin Yurdakul, Ziya Gökalp, Ömer Seyfettin ve İsmail Gaspıralı gibi aydınlarca savunulmuş; İttihat ve Terakki'nin iktidarında güçlenmiştir. (Doğru Cevap ✔️)<br>• <strong>E) Batıcılık:</strong> Tevfik Fikret, Abdullah Cevdet ve Celal Nuri gibi aydınlar tarafından temsil edilmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Yusuf Akçura + Ziya Gökalp + Mehmet Emin Yurdakul</strong> üçlüsünü gördüğünüzde tereddütsüz <strong>Türkçülük</strong> seçeneğine gidin."
+  },
+  {
+    "id": "inkilap_d1_q19",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 19,
+    "questionText": "Osmanlı Devleti iç ve dış meselelerle boğuşurken İngiltere ve Rusya'nın 1908 yılında Reval'de bir araya gelmesi, İttihat ve Terakki çevrelerince Osmanlı topraklarının paylaşılması konusunda uzlaşıldığı biçiminde değerlendirilmiştir.\nİttihat ve Terakki'nin bu değerlendirmesi aşağıdaki gelişmelerden hangisinin gerçekleşmesini hızlandırmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kıbrıs'ın yönetiminin İngiltere'ye devredilmesini"
+      },
+      {
+        "key": "B",
+        "text": "Osmanlı Devleti'nin I. Dünya Savaşı'na katılmasını"
+      },
+      {
+        "key": "C",
+        "text": "II. Meşrutiyet'in ilan edilmesini"
+      },
+      {
+        "key": "D",
+        "text": "Kanun-i Esasi'nin yürürlükten kaldırılmasını"
+      },
+      {
+        "key": "E",
+        "text": "Fransa'nın Cezayir'i işgal etmesini"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (II. Meşrutiyet'in ilan edilmesini)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>9-10 Haziran 1908 tarihli Reval Görüşmeleri'nde İngiltere Kralı VII. Edward ile Rus Çarı II. Nikolay bir araya gelmiş; bu buluşma Makedonya'daki İttihatçı subayları acil eyleme geçirerek 23 Temmuz 1908'de II. Meşrutiyet'in ilanına yol açmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Kıbrıs'ın yönetiminin İngiltere'ye devredilmesini:</strong> 1878 yılında (93 Harbi sonrası Berlin Antlaşması sürecinde) gerçekleşmiştir. ❌<br>• <strong>B) Osmanlı Devleti'nin I. Dünya Savaşı'na katılmasını:</strong> 1914 yılında gerçekleşmiştir; Reval Görüşmeleri'nin doğrudan ve acil sonucu değildir. ❌<br>• <strong>C) II. Meşrutiyet'in ilan edilmesini:</strong> İttihatçılar, dış müdahaleyi ve parçalanmayı önlemenin yolunun meşrutiyetin yeniden ilanından geçtiğini savunarak Makedonya'da ayaklanmış ve 23 Temmuz 1908'de II. Meşrutiyet'in ilanını hızlandırmıştır. (Doğru Cevap ✔️)<br>• <strong>D) Kanun-i Esasi'nin yürürlükten kaldırılmasını:</strong> Tam tersine, 1878'de askıya alınan Kanun-i Esasi'nin yeniden yürürlüğe konmasını sağlamıştır. ❌<br>• <strong>E) Fransa'nın Cezayir'i işgal etmesini:</strong> 1830 yılında yaşanmış olup 1908'deki gelişmelerle kronolojik bağı yoktur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Reval Görüşmeleri (1908)</strong> → dış etken olarak doğrudan <strong>II. Meşrutiyet'in ilanı</strong> ile eşleşir. (Tıpkı 1876 Tersane Konferansı'nın I. Meşrutiyet'in ilanını hızlandırması gibi!)"
+  },
+  {
+    "id": "inkilap_d1_q20",
+    "testId": "inkilap_deneme_1",
+    "testTitle": "İnkılap Tarihi Deneme 1",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 20,
+    "questionText": "I. Dünya Savaşı'nın ardından kendisini fesheden İttihat ve Terakki Cemiyeti'nin devamı niteliğinde kurulan siyasi parti aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Osmanlı Ahrar Fırkası"
+      },
+      {
+        "key": "B",
+        "text": "Teceddüt Fırkası"
+      },
+      {
+        "key": "C",
+        "text": "Osmanlı Demokrat Fırkası"
+      },
+      {
+        "key": "D",
+        "text": "Hürriyet ve İtilaf Fırkası"
+      },
+      {
+        "key": "E",
+        "text": "İttihad-ı Muhammediye Fırkası"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Teceddüt Fırkası)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>30 Ekim 1918'de Mondros Ateşkes Antlaşması'nın imzalanmasının ardından İttihat ve Terakki liderleri yurt dışına çıkmış; cemiyet 1-5 Kasım 1918'de topladığı son kongrede kendisini feshederek yeni bir parti kurma kararı almıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Osmanlı Ahrar Fırkası:</strong> 1908'de İttihat ve Terakki'ye muhalif olarak kurulan ilk partidir. ❌<br>• <strong>B) Teceddüt Fırkası:</strong> \"Yenilenme Partisi\" anlamına gelir; Kasım 1918'de kendini fesheden İttihat ve Terakki'nin kadro ve mal varlığını devralarak onun devamı niteliğinde kurulmuştur. (Doğru Cevap ✔️)<br>• <strong>C) Osmanlı Demokrat Fırkası:</strong> 1909'da İbrahim Temo öncülüğünde İttihat ve Terakki'ye muhalif olarak kurulmuş bir partidir. ❌<br>• <strong>D) Hürriyet ve İtilaf Fırkası:</strong> 1911'de İttihat ve Terakki'nin karşısında yer alan en büyük muhalefet bloğudur. ❌<br>• <strong>E) İttihad-ı Muhammediye Fırkası:</strong> 1909'da İttihat ve Terakki'ye karşı kurulmuş muhalif bir fırkadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İttihat ve Terakki'nin 1918'deki dönüşümünü unutmayın: <strong>İttihat ve Terakki → (fesih) → Teceddüt Fırkası</strong>. Diğer tüm seçenekler İttihat ve Terakki'ye <em>muhalif</em> partilerdir."
+  },
+  {
+    "id": "inkilap_d2_q1",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 1,
+    "questionText": "İtalya'nın 1911 yılında Trablusgarp'ı işgale başlaması üzerine Osmanlı Devleti bölgeye düzenli ordu sevkiyatı gerçekleştirememiştir.\nOsmanlı Devleti'nin bölgeye asker gönderememesinde;\nI. Mısır'ın İngiliz işgali altında bulunması,\nII. Osmanlı donanmasının deniz aşırı harekât yapamayacak durumda olması,\nIII. Trablusgarp halkının İtalyan işgalini desteklemesi\netkenlerinden hangileri rol oynamıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (I ve II)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Trablusgarp Savaşı (1911–1912), Osmanlı Devleti'nin Kuzey Afrika'daki son toprağını savunduğu, ancak coğrafi ve askerî kısıtlılıklar nedeniyle düzenli birlik sevk edemediği bir savaştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> Mısır 1882 yılından itibaren İngiliz işgali altında bulunduğu için Osmanlı Devleti'nin Trablusgarp ile kara bağlantısı kesilmiş, İngiltere kara geçişine izin vermemiştir. ✔️<br>• <strong>II. Öncül:</strong> Osmanlı donanması uzun yıllardır Haliç'te bakımsız ve çürümüş hâlde olduğundan, İtalyan deniz ablukasını kırıp deniz yoluyla asker sevk etme imkânı kalmamıştır. ✔️<br>• <strong>III. Öncül:</strong> Trablusgarp halkı İtalyanları desteklememiş; aksine gönüllü Osmanlı subayları ve Senusi Tarikatı önderliğinde sömürgeci İtalyan işgaline karşı güçlü bir direniş göstermiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Osmanlı'nın Trablusgarp'a düzenli ordu gönderememesinin iki temel sebebi vardır: <em>kara yolunun İngiliz işgalindeki Mısır yüzünden kapalı olması</em> ve <em>donanmanın yetersizliği</em>. Bu yüzden bölgeye Mustafa Kemal ve Enver Bey gibi gönüllü subaylar gizlice gitmiştir."
+  },
+  {
+    "id": "inkilap_d2_q2",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 2,
+    "questionText": "Mustafa Kemal'in Derne ve Tobruk cephelerinde yerel direnişi örgütleyerek sömürgeciliğe karşı yürüttüğü ilk askerî mücadele aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Trablusgarp Savaşı"
+      },
+      {
+        "key": "B",
+        "text": "Çanakkale Savaşı"
+      },
+      {
+        "key": "C",
+        "text": "Birinci Balkan Savaşı"
+      },
+      {
+        "key": "D",
+        "text": "İkinci Balkan Savaşı"
+      },
+      {
+        "key": "E",
+        "text": "Birinci Dünya Savaşı"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Trablusgarp Savaşı)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1911–1912 Trablusgarp Savaşı, Mustafa Kemal'in emperyalizme karşı sahada verdiği ilk savaş ve ilk askerî başarısıdır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Trablusgarp Savaşı:</strong> Mustafa Kemal bu savaşta bölgeye gönüllü olarak gitmiş; Derne ve Tobruk'ta yerli halkı teşkilatlandırarak İtalyanları kıyı şeridinde durdurmuştur. Bu başarılarından dolayı binbaşılığa terfi etmiştir. (Doğru Cevap ✔️)<br>• <strong>B) Çanakkale Savaşı:</strong> 1915 yılında I. Dünya Savaşı içinde yaşanmış olup Mustafa Kemal'in ulusal ve uluslararası çapta tanınmasını sağlamıştır; ancak sömürgeciliğe karşı ilk mücadelesi değildir. ❌<br>• <strong>C) Birinci Balkan Savaşı:</strong> 1912–1913 yıllarında Balkan devletlerine karşı yürütülmüş, Mustafa Kemal Gelibolu/Bolayır bölgesinde görev almıştır. ❌<br>• <strong>D) İkinci Balkan Savaşı:</strong> 1913 yılında Edirne ve Kırklareli'nin geri alındığı savaştır; Derne ve Tobruk bu savaşta değildir. ❌<br>• <strong>E) Birinci Dünya Savaşı:</strong> 1914–1918 yıllarında yaşanmış olup Trablusgarp Savaşı'ndan sonradır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soruda <strong>\"Derne ve Tobruk\"</strong>, <strong>\"sömürgeciliğe karşı ilk mücadele\"</strong> ve <strong>\"ilk askerî başarı\"</strong> anahtar kelimelerini gördüğünüzde cevap doğrudan <strong>Trablusgarp Savaşı</strong>'dır."
+  },
+  {
+    "id": "inkilap_d2_q3",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 3,
+    "questionText": "Osmanlı Devleti ile İtalya arasında 1911–1912 yıllarında gerçekleşen Trablusgarp Savaşı, aşağıdaki antlaşmalardan hangisinin imzalanmasıyla sona ermiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bükreş"
+      },
+      {
+        "key": "B",
+        "text": "Berlin"
+      },
+      {
+        "key": "C",
+        "text": "Atina"
+      },
+      {
+        "key": "D",
+        "text": "İstanbul"
+      },
+      {
+        "key": "E",
+        "text": "Ouchy (Uşi)"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Ouchy (Uşi))<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Balkan Savaşı'nın patlak vermesi üzerine iki ateş arasında kalan Osmanlı Devleti, 18 Ekim 1912'de İtalya ile İsviçre'nin Lozan kenti yakınlarındaki Uşi'de barış imzalamak zorunda kalmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Bükreş:</strong> 1913'te II. Balkan Savaşı sonrasında Balkan devletlerinin kendi aralarında imzaladığı antlaşmadır; Osmanlı taraf değildir. ❌<br>• <strong>B) Berlin:</strong> 1878'de 93 Harbi (1877–1878 Osmanlı-Rus Savaşı) sonrasında imzalanan antlaşmadır. ❌<br>• <strong>C) Atina:</strong> 1913'te II. Balkan Savaşı sonrasında Osmanlı Devleti ile Yunanistan arasında imzalanmıştır. ❌<br>• <strong>D) İstanbul:</strong> 1913'te II. Balkan Savaşı sonrasında Osmanlı Devleti ile Bulgaristan (ve 1914'te Sırbistan) arasında imzalanmıştır. ❌<br>• <strong>E) Ouchy (Uşi):</strong> Trablusgarp Savaşı'nı bitiren antlaşmadır. Bu antlaşmayla Trablusgarp ve Bingazi İtalya'ya bırakılmış, On İki Ada ise geçici olarak İtalya'nın denetimine verilmiştir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Uşi Antlaşması ile Osmanlı Devleti <strong>Kuzey Afrika'daki son toprağını</strong> kaybetmiş; ancak bölge halkının halifeye bağlı kalmasıyla Trablusgarp ile <strong>dinî ve kültürel bağlar</strong> korunmaya çalışılmıştır."
+  },
+  {
+    "id": "inkilap_d2_q4",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 4,
+    "questionText": "Dünya savaş tarihinde \"uçak\", askerî amaçla ilk kez hangi savaşta ve hangi devlet tarafından kullanılmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Trablusgarp Savaşı'nda, İtalya"
+      },
+      {
+        "key": "B",
+        "text": "Çanakkale Savaşı'nda, İngiltere"
+      },
+      {
+        "key": "C",
+        "text": "Birinci Dünya Savaşı'nda, İngiltere"
+      },
+      {
+        "key": "D",
+        "text": "Kurtuluş Savaşı'nda, Fransa"
+      },
+      {
+        "key": "E",
+        "text": "Birinci Dünya Savaşı'nda, Almanya"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Trablusgarp Savaşı'nda, İtalya)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1911–1912 Trablusgarp Savaşı, modern askerî havacılığın savaş meydanında ilk kez kullanıldığı tarihî dönüm noktasıdır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Trablusgarp Savaşı'nda, İtalya:</strong> İtalya, 1911 yılında Trablusgarp cephesinde Osmanlı mevzilerini keşfetmek ve havadan bomba bırakmak amacıyla dünya tarihinde ilk kez savaş uçağı kullanmıştır. (Doğru Cevap ✔️)<br>• <strong>B) Çanakkale Savaşı'nda, İngiltere:</strong> 1915'te uçaklar yaygın biçimde kullanılmış olsa da tarihteki ilk kullanım Trablusgarp Savaşı'ndadır. ❌<br>• <strong>C) Birinci Dünya Savaşı'nda, İngiltere:</strong> İngiltere I. Dünya Savaşı'nda tankı ilk kez kullanan devlettir; uçağın ilk kullanımı ise 1911'de İtalya'ya aittir. ❌<br>• <strong>D) Kurtuluş Savaşı'nda, Fransa:</strong> 1919–1922 yıllarını kapsayan çok daha sonraki bir dönemdir. ❌<br>• <strong>E) Birinci Dünya Savaşı'nda, Almanya:</strong> Almanya I. Dünya Savaşı'nda kimyasal gaz ve denizaltı kullanımında öne çıkmıştır; savaş uçağını ilk kullanan devlet değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Savaş teknolojisindeki \"ilkler\" sık sorulur: <strong>İlk savaş uçağı → Trablusgarp Savaşı (İtalya)</strong>; <strong>ilk tank ve kimyasal silahlar → I. Dünya Savaşı</strong>."
+  },
+  {
+    "id": "inkilap_d2_q5",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 5,
+    "questionText": "İtalya'nın Trablusgarp'ı işgali üzerine İngiliz denetimindeki Mısır üzerinden bölgeye \"gazeteci\" kimliğiyle gizlice geçen Mustafa Kemal'in kullandığı takma ad aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Şerif"
+      },
+      {
+        "key": "B",
+        "text": "Asım"
+      },
+      {
+        "key": "C",
+        "text": "Şevki"
+      },
+      {
+        "key": "D",
+        "text": "Eşref"
+      },
+      {
+        "key": "E",
+        "text": "Vasıf"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Şerif)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1911 yılında Osmanlı subaylarının İngiliz kontrolündeki Mısır'dan resmî üniformayla geçmesi mümkün olmadığından gönüllü subaylar farklı kimlik ve takma adlarla Trablusgarp'a ulaşmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Şerif:</strong> Mustafa Kemal, Tanin gazetesi muhabiri <strong>\"Gazeteci Mustafa Şerif Bey\"</strong> kimliğiyle İskenderiye üzerinden Trablusgarp'a geçmiştir. (Doğru Cevap ✔️)<br>• <strong>B) Asım:</strong> Mustafa Kemal'in 1937'de Hatay meselesi sırasında Kurun (Vakit) gazetesinde hükümeti eleştiren yazıları yayımlarken kullandığı müstear addır (Asım Us'un adı). Trablusgarp'ta kullanılmamıştır. ❌<br>• <strong>C) Şevki:</strong> Mustafa Kemal'in Trablusgarp'ta kullandığı takma ad değildir. ❌<br>• <strong>D) Eşref:</strong> Kuşçubaşı Eşref gibi Teşkilat-ı Mahsusa subaylarıyla karıştırılmaması gereken bir çeldiricidir. ❌<br>• <strong>E) Vasıf:</strong> Mustafa Kemal'in Trablusgarp'taki gizli kimliği değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Trablusgarp'a gizlice geçen iki önemli subayın takma adlarını eşleştirin: <strong>Mustafa Kemal → Gazeteci Şerif Bey</strong>, <strong>Enver Bey → Tüccar Hamdi Bey</strong>."
+  },
+  {
+    "id": "inkilap_d2_q6",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 6,
+    "questionText": "Osmanlı Devleti'nin Kars, Ardahan ve Batum'u kaybetmesine; Sırbistan, Karadağ ve Romanya'nın ise bağımsızlıklarını kazanmasına yol açan tarihî olay aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mora İsyanı"
+      },
+      {
+        "key": "B",
+        "text": "Kırım Savaşı"
+      },
+      {
+        "key": "C",
+        "text": "93 Harbi (Osmanlı-Rus Savaşı)"
+      },
+      {
+        "key": "D",
+        "text": "31 Mart Vakası"
+      },
+      {
+        "key": "E",
+        "text": "Mehmet Ali Paşa İsyanı"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (93 Harbi (Osmanlı-Rus Savaşı))<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Rumi 1293 yılına denk geldiği için <strong>93 Harbi</strong> olarak adlandırılan 1877–1878 Osmanlı-Rus Savaşı, 19. yüzyılda Osmanlı'nın en ağır toprak kayıplarından birine neden olmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Mora İsyanı:</strong> 1821'de başlamış ve 1829 Edirne Antlaşması ile yalnızca Yunanistan'ın bağımsızlığını kazanmasına yol açmıştır. ❌<br>• <strong>B) Kırım Savaşı:</strong> 1853–1856 yıllarında Rusya'ya karşı Batılı devletlerin desteğiyle kazanılmış, 1856 Paris Antlaşması ile sonuçlanmıştır. ❌<br>• <strong>C) 93 Harbi (Osmanlı-Rus Savaşı):</strong> Savaş sonunda imzalanan 1878 Berlin Antlaşması ile Sırbistan, Karadağ ve Romanya bağımsız olmuş; Kars, Ardahan ve Batum (Elviye-i Selase) Rusya'ya bırakılmıştır. (Doğru Cevap ✔️)<br>• <strong>D) 31 Mart Vakası:</strong> 1909 yılında II. Meşrutiyet rejimine karşı İstanbul'da çıkan gerici ayaklanmadır. ❌<br>• <strong>E) Mehmet Ali Paşa İsyanı:</strong> 1831–1841 yıllarında Mısır Valisi Kavalalı Mehmet Ali Paşa'nın çıkardığı isyandır; Balkan devletlerinin bağımsızlığıyla ilgili değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Sırbistan, Karadağ, Romanya'nın bağımsızlığı</strong> ve <strong>Elviye-i Selase'nin (Kars, Ardahan, Batum) kaybı</strong> denildiğinde akla hemen <strong>93 Harbi → 1878 Berlin Antlaşması</strong> gelmelidir."
+  },
+  {
+    "id": "inkilap_d2_q7",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 7,
+    "questionText": "Mustafa Kemal'in tarih sahnesine ilk kez çıktığı olay ile ilk askerî başarısını elde ettiği savaş aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Harekât Ordusu ve Trablusgarp Savaşı"
+      },
+      {
+        "key": "B",
+        "text": "Bab-ı Ali Baskını ve I. Balkan Savaşı"
+      },
+      {
+        "key": "C",
+        "text": "Trablusgarp Savaşı ve II. Balkan Savaşı"
+      },
+      {
+        "key": "D",
+        "text": "31 Mart Olayı ve I. Balkan Savaşı"
+      },
+      {
+        "key": "E",
+        "text": "Trablusgarp Savaşı ve I. Dünya Savaşı"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Harekât Ordusu ve Trablusgarp Savaşı)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Mustafa Kemal'in erken dönem askerî kariyerinde 1909 (31 Mart Olayı / Harekât Ordusu) tarih sahnesine çıkışı, 1911–1912 (Trablusgarp Savaşı) ise ilk cephe zaferini temsil eder.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Harekât Ordusu ve Trablusgarp Savaşı:</strong> 1909'da 31 Mart İsyanı'nı bastırmak üzere Selanik'ten İstanbul'a yürüyen Harekât Ordusu'nun kurmay başkanı olarak tarih sahnesine çıkmış; 1911–1912 Trablusgarp Savaşı'nda Derne ve Tobruk'ta ilk askerî başarısını kazanmıştır. (Doğru Cevap ✔️)<br>• <strong>B) Bab-ı Ali Baskını ve I. Balkan Savaşı:</strong> Mustafa Kemal Bab-ı Ali Baskını'nda yer almamıştır; I. Balkan Savaşı ise Osmanlı açısından yenilgiyle sonuçlanmıştır. ❌<br>• <strong>C) Trablusgarp Savaşı ve II. Balkan Savaşı:</strong> Tarih sahnesine çıkışı Trablusgarp'tan önce (1909), ilk askerî başarısı ise II. Balkan'dan önce (Trablusgarp) gerçekleşmiştir. ❌<br>• <strong>D) 31 Mart Olayı ve I. Balkan Savaşı:</strong> İkinci eşleştirme hatalıdır; ilk askerî başarısı I. Balkan Savaşı değil Trablusgarp Savaşı'dır. ❌<br>• <strong>E) Trablusgarp Savaşı ve I. Dünya Savaşı:</strong> Her iki aşama da kronolojik olarak bir dönem ileri kaydırılmıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mustafa Kemal'in dönüm noktalarını sırayla kodlayın: <strong>İlk görev yeri → Şam 5. Ordu (1905)</strong>; <strong>Tarih sahnesine çıkışı → Harekât Ordusu / 31 Mart (1909)</strong>; <strong>İlk askerî başarısı → Trablusgarp (1911)</strong>."
+  },
+  {
+    "id": "inkilap_d2_q8",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 8,
+    "questionText": "Trablusgarp Savaşı sırasında Mustafa Kemal ile yakın dostluk kurarak İtalyan işgaline karşı yerel güçler içinde Osmanlı Devleti'ne en büyük desteği sağlayan dinî önder aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ahmet Şerif Senusi"
+      },
+      {
+        "key": "B",
+        "text": "Medeni Mehmet Nuri Efendi"
+      },
+      {
+        "key": "C",
+        "text": "Cemalettin Afgani"
+      },
+      {
+        "key": "D",
+        "text": "Rıfat Börekçi"
+      },
+      {
+        "key": "E",
+        "text": "Elmalılı Hamdi Yazır"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Ahmet Şerif Senusi)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Trablusgarp Savaşı'nda (1911–1912) bölgede güçlü nüfuza sahip Senusi Tarikatı, Osmanlı subaylarıyla omuz omuza İtalyanlara karşı mücadele etmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Ahmet Şerif Senusi:</strong> Senusi Tarikatı'nın lideri olup Trablusgarp'ta Mustafa Kemal ile dostluk kurmuş, yerli aşiretleri Osmanlı saflarında direnişe seferber etmiş; sonraki yıllarda Millî Mücadele'ye de destek vermiştir. (Doğru Cevap ✔️)<br>• <strong>B) Medeni Mehmet Nuri Efendi:</strong> Osmanlı Devleti'nin son şeyhülislamıdır; Trablusgarp'taki yerel direniş önderi değildir. ❌<br>• <strong>C) Cemalettin Afgani:</strong> 19. yüzyılda İslamcılık (Panislamizm) akımının önde gelen düşünürlerindendir; 1897'de vefat etmiştir. ❌<br>• <strong>D) Rıfat Börekçi:</strong> Millî Mücadele döneminde Ankara Müftüsü olarak karşı fetva veren ve Türkiye Cumhuriyeti'nin ilk Diyanet İşleri Başkanı olan din âlimidir. ❌<br>• <strong>E) Elmalılı Hamdi Yazır:</strong> Cumhuriyet döneminde TBMM kararıyla Türkçe Kur'an tefsiri (Hak Dini Kur'an Dili) hazırlayan âlimdir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Şeyh Ahmet Şerif Senusi</strong> ismi hem <strong>Trablusgarp direnişi</strong> hem de <strong>Millî Mücadele'ye dış destek</strong> bağlamında sınavlarda karşınıza çıkabilir."
+  },
+  {
+    "id": "inkilap_d2_q9",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 9,
+    "questionText": "Osmanlı Devleti'nin I. Balkan Savaşı'nda ağır bir yenilgiye uğramasında;\nI. donanma gücünün yetersiz kalması,\nII. ordunun siyasete karışması,\nIII. İtalya'nın siyasî birliğini tamamlaması\ndurumlarından hangilerinin etkili olduğu söylenebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (I ve II)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Balkan Savaşı (1912–1913), Osmanlı Devleti'nin Bulgaristan, Yunanistan, Sırbistan ve Karadağ'dan oluşan Balkan İttifakı karşısında kısa sürede Balkan topraklarının tamamına yakınını kaybettiği savaştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> Donanmanın yetersiz olması nedeniyle Ege Denizi'nde üstünlük Yunanistan'a geçmiş, adaların savunulması ve Rumeli'ye denizden lojistik destek sağlanması mümkün olmamıştır. ✔️<br>• <strong>II. Öncül:</strong> Subaylar arasında İttihat ve Terakki ile Hürriyet ve İtilaf partilerine bölünme (ordunun siyasete karışması) emir-komuta zincirini ve askerî disiplini çökertmiştir. ✔️<br>• <strong>III. Öncül:</strong> İtalya'nın 1870'te siyasî birliğini kurması sömürge arayışını ve Trablusgarp Savaşı'nı doğuran etkendir; Osmanlı'nın I. Balkan Savaşı'ndaki askerî yenilgisinin doğrudan nedeni değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>I. Balkan Savaşı'ndaki yenilginin <strong>en temel iç sebebi</strong> ordunun siyasete karışması ve savaş öncesi bazı birliklerin terhis edilmesidir. Mustafa Kemal'in orduyu siyasetten ayırma ilkesi bu acı tecrübeye dayanır."
+  },
+  {
+    "id": "inkilap_d2_q10",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 10,
+    "questionText": "I. Balkan Savaşı sürecinde Osmanlı Devleti'nin yaşadığı askerî güçlüklerden yararlanarak bağımsızlığını ilan eden son Balkan devleti aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yunanistan"
+      },
+      {
+        "key": "B",
+        "text": "Bulgaristan"
+      },
+      {
+        "key": "C",
+        "text": "Sırbistan"
+      },
+      {
+        "key": "D",
+        "text": "Karadağ"
+      },
+      {
+        "key": "E",
+        "text": "Arnavutluk"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Arnavutluk)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>28 Kasım 1912 tarihinde bağımsızlığını ilan eden Arnavutluk, Osmanlı Devleti'nden ayrılan son Balkan devleti olmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Yunanistan:</strong> 1829 Edirne Antlaşması ile Osmanlı Devleti'nden bağımsızlığını kazanan <em>ilk</em> Balkan devletidir. ❌<br>• <strong>B) Bulgaristan:</strong> 1908 yılında II. Meşrutiyet'in ilanındaki otorite boşluğundan yararlanarak bağımsızlığını ilan etmiştir. ❌<br>• <strong>C) Sırbistan:</strong> 1878 Berlin Antlaşması ile bağımsızlığını kazanmıştır. ❌<br>• <strong>D) Karadağ:</strong> 1878 Berlin Antlaşması ile bağımsızlığını kazanmıştır. ❌<br>• <strong>E) Arnavutluk:</strong> I. Balkan Savaşı sırasında Osmanlı ile kara bağlantısının kesilmesi ve Balkan devletlerinin topraklarını paylaşma tehdidi üzerine 28 Kasım 1912'de bağımsızlığını ilan ederek ayrılan <em>son</em> Balkan ulusu olmuştur. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İlk ve sonu mutlaka birlikte ezberleyin: Osmanlı'dan ayrılan <strong>ilk Balkan devleti → Yunanistan (1829)</strong>; <strong>son Balkan devleti → Arnavutluk (1912)</strong>. Çoğunluğu Müslüman olan Arnavutluk'un ayrılması <strong>Osmanlıcılık</strong> fikrine ağır darbe vurmuştur."
+  },
+  {
+    "id": "inkilap_d2_q11",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 11,
+    "questionText": "I. Balkan Savaşı'nda Osmanlı Devleti'ne savaş açarak ilk saldırıyı başlatan Balkan devleti aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Karadağ"
+      },
+      {
+        "key": "B",
+        "text": "Sırbistan"
+      },
+      {
+        "key": "C",
+        "text": "Arnavutluk"
+      },
+      {
+        "key": "D",
+        "text": "Yunanistan"
+      },
+      {
+        "key": "E",
+        "text": "Bulgaristan"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Karadağ)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Rusya'nın Panslavizm politikasıyla desteklediği Balkan İttifakı içinde Osmanlı'ya ilk saldırı 8 Ekim 1912'de gerçekleşmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Karadağ:</strong> 8 Ekim 1912'de Osmanlı Devleti'ne saldırarak I. Balkan Savaşı'nı fiilen başlatan ilk Balkan devletidir. (Doğru Cevap ✔️)<br>• <strong>B) Sırbistan:</strong> Karadağ'ın ardından savaşa katılan Balkan İttifakı üyelerindendir. ❌<br>• <strong>C) Arnavutluk:</strong> I. Balkan Savaşı'na saldıran tarafta yer almamış, savaş sırasında Osmanlı'dan ayrılarak bağımsızlığını ilan etmiştir. ❌<br>• <strong>D) Yunanistan:</strong> Karadağ'dan sonra savaşa dâhil olmuş, özellikle Selanik ve Ege Adaları cephesinde etkili olmuştur. ❌<br>• <strong>E) Bulgaristan:</strong> Savaşta en büyük toprak kazancını elde eden devlet olmasına karşın ilk saldırıyı başlatan devlet değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>I. Balkan Savaşı'na katılan 4 devleti <strong>\"BÜYÜK SEKA\" / \"B-Y-S-K\"</strong> (Bulgaristan, Yunanistan, Sırbistan, Karadağ) şeklinde kodlayın ve savaşı başlatan ilk kıvılcımın en küçük üye olan <strong>Karadağ</strong> olduğunu unutmayın."
+  },
+  {
+    "id": "inkilap_d2_q12",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 12,
+    "questionText": "Osmanlı Devleti, Midye-Enez Hattı'nın batısında kalan Balkan topraklarını aşağıdaki antlaşmalardan hangisiyle kaybetmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bükreş"
+      },
+      {
+        "key": "B",
+        "text": "Londra"
+      },
+      {
+        "key": "C",
+        "text": "Atina"
+      },
+      {
+        "key": "D",
+        "text": "İstanbul"
+      },
+      {
+        "key": "E",
+        "text": "Uşi (Ouchy)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Londra)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>30 Mayıs 1913'te imzalanan Londra Antlaşması, I. Balkan Savaşı'nı resmen sona erdirerek Osmanlı Devleti'nin batı sınırını Midye-Enez çizgisine çekmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Bükreş:</strong> II. Balkan Savaşı sonrasında Balkan devletlerinin kendi aralarında imzaladığı antlaşmadır. ❌<br>• <strong>B) Londra:</strong> I. Balkan Savaşı'nı bitiren bu antlaşmayla Osmanlı Devleti, Edirne ve Kırklareli dâhil Midye-Enez Hattı'nın batısındaki tüm toprakları kaybetmiştir. (Doğru Cevap ✔️)<br>• <strong>C) Atina:</strong> II. Balkan Savaşı sonrasında Osmanlı ile Yunanistan arasında imzalanmıştır. ❌<br>• <strong>D) İstanbul:</strong> II. Balkan Savaşı sonrasında Osmanlı ile Bulgaristan arasında imzalanmış, sınır Meriç Nehri olarak belirlenmiştir. ❌<br>• <strong>E) Uşi (Ouchy):</strong> 1912'de Trablusgarp Savaşı'nı sona erdiren Osmanlı-İtalya antlaşmasıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Sınır çizgisi eşleştirmesi çok net bir sınav sorusudur: <strong>I. Balkan Savaşı (Londra) → Midye-Enez Hattı</strong>; <strong>II. Balkan Savaşı (İstanbul) → Meriç Nehri</strong> (Edirne ve Kırklareli geri alındı)."
+  },
+  {
+    "id": "inkilap_d2_q13",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 13,
+    "questionText": "I. Selanik,\nII. Makedonya,\nIII. Ege Adaları\nYukarıda verilen yerlerden hangileri I. Balkan Savaşı'nın sonucunda Osmanlı Devleti'nin elinden çıkmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "I ve II"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1912–1913 I. Balkan Savaşı ve ardından imzalanan 30 Mayıs 1913 Londra Antlaşması ile Osmanlı Devleti Balkanlardaki varlığını büyük ölçüde yitirmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> Selanik, savaş sırasında Yunan kuvvetleri tarafından işgal edilerek Osmanlı hâkimiyetinden çıkmıştır. ✔️<br>• <strong>II. Öncül:</strong> Makedonya toprakları Balkan devletleri tarafından paylaşılmış ve Osmanlı'nın elinden çıkmıştır. ✔️<br>• <strong>III. Öncül:</strong> Gökçeada ve Bozcaada dışındaki Ege Adaları Yunanistan'ın işgaline uğramış, Londra Antlaşması ile adaların geleceği büyük devletlerin kararına bırakılarak fiilen kaybedilmiştir. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>I. Balkan Savaşı'nda kaybedilen yerleri topluca hatırlayın: <strong>Makedonya, Batı ve Doğu Trakya, Arnavutluk, Selanik, Girit ve Ege Adaları</strong>. Doğu Trakya (Edirne-Kırklareli) ise II. Balkan Savaşı'nda geri alınacaktır."
+  },
+  {
+    "id": "inkilap_d2_q14",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 14,
+    "questionText": "I. Balkan Savaşı'na katılmayıp II. Balkan Savaşı'nda Bulgaristan'a karşı mücadelede yer alan Balkan devleti aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yunanistan"
+      },
+      {
+        "key": "B",
+        "text": "Romanya"
+      },
+      {
+        "key": "C",
+        "text": "Sırbistan"
+      },
+      {
+        "key": "D",
+        "text": "Karadağ"
+      },
+      {
+        "key": "E",
+        "text": "Arnavutluk"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Romanya)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1913 yazında Bulgaristan'ın aşırı genişlemesine karşı başlayan II. Balkan Savaşı'na, I. Balkan Savaşı'nda tarafsız kalan Romanya da dâhil olmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Yunanistan:</strong> Hem I. hem II. Balkan Savaşı'nda yer almıştır. ❌<br>• <strong>B) Romanya:</strong> I. Balkan Savaşı'na katılmamış; ancak Bulgaristan'dan Dobruca bölgesini almak amacıyla II. Balkan Savaşı'na katılmıştır. (Doğru Cevap ✔️)<br>• <strong>C) Sırbistan:</strong> Hem I. hem II. Balkan Savaşı'nda yer almıştır. ❌<br>• <strong>D) Karadağ:</strong> Hem I. hem II. Balkan Savaşı'nda yer almıştır. ❌<br>• <strong>E) Arnavutluk:</strong> I. Balkan Savaşı sırasında bağımsızlığını ilan etmiş olup II. Balkan Savaşı'nda savaşan taraflardan biri değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>\"I. Balkan'da yok, II. Balkan'da var → Romanya\"</strong> kalıbı İnkılap Tarihi'nin en klasik soru tiplerindendir; Romanya'nın hedefi <strong>Dobruca</strong> bölgesidir."
+  },
+  {
+    "id": "inkilap_d2_q15",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 15,
+    "questionText": "Aşağıdakilerden hangisi II. Balkan Savaşı'nın çıkmasına neden olan temel gelişmedir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Arnavutluk'un bağımsız olması"
+      },
+      {
+        "key": "B",
+        "text": "Osmanlı Devleti'nin Edirne ve Kırklareli'yi geri alması"
+      },
+      {
+        "key": "C",
+        "text": "Bulgaristan'ın genişlemesinden diğer Balkan devletlerinin huzursuz olması"
+      },
+      {
+        "key": "D",
+        "text": "Kanun-i Esâsi'nin ilan edilmesi"
+      },
+      {
+        "key": "E",
+        "text": "Bâb-ı Âli Baskını'nın gerçekleşmesi"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Bulgaristan'ın genişlemesinden diğer Balkan devletlerinin huzursuz olması)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Balkan Savaşı sonunda Osmanlı'dan alınan toprakların paylaşımında ortaya çıkan dengesizlik, 1913'te Balkan devletlerini kendi aralarında savaşa sürüklemiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Arnavutluk'un bağımsız olması:</strong> I. Balkan Savaşı'nın bir sonucudur; II. Balkan Savaşı'nın temel nedeni değildir. ❌<br>• <strong>B) Osmanlı Devleti'nin Edirne ve Kırklareli'yi geri alması:</strong> II. Balkan Savaşı'nın <em>nedeni</em> değil, Osmanlı'nın bu savaştan yararlanarak elde ettiği <em>sonucudur</em>. ❌<br>• <strong>C) Bulgaristan'ın genişlemesinden diğer Balkan devletlerinin huzursuz olması:</strong> Londra Antlaşması ile en büyük toprak payını alarak Ege Denizi'ne ulaşan Bulgaristan'a karşı Yunanistan, Sırbistan, Karadağ ve Romanya birleşerek II. Balkan Savaşı'nı başlatmıştır. (Doğru Cevap ✔️)<br>• <strong>D) Kanun-i Esâsi'nin ilan edilmesi:</strong> 1876'da (I. Meşrutiyet) gerçekleşmiş olup Balkan Savaşları ile ilgisi yoktur. ❌<br>• <strong>E) Bâb-ı Âli Baskını'nın gerçekleşmesi:</strong> 23 Ocak 1913'te I. Balkan Savaşı sırasındaki yenilgiler üzerine İttihat ve Terakki'nin yaptığı hükümet darbesidir; II. Balkan Savaşı'nın sebebi değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Neden–sonuç ayrımına dikkat edin: <strong>Bulgaristan'ın fazla toprak alması → II. Balkan Savaşı'nın NEDENİ</strong>; <strong>Osmanlı'nın Edirne ve Kırklareli'yi geri alması → II. Balkan Savaşı'nın SONUCU</strong>dur."
+  },
+  {
+    "id": "inkilap_d2_q16",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 16,
+    "questionText": "Aşağıdakilerden hangisi I. Balkan Savaşı'na bağlı olarak ortaya çıkan sonuç ve gelişmelerden biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Arnavutluk'un bağımsızlığını ilan etmesi"
+      },
+      {
+        "key": "B",
+        "text": "Londra Antlaşması'nın imzalanması"
+      },
+      {
+        "key": "C",
+        "text": "Babıali Baskını'nın yaşanması"
+      },
+      {
+        "key": "D",
+        "text": "Edirne ve Kırklareli'nin Osmanlı sınırlarının dışında kalması"
+      },
+      {
+        "key": "E",
+        "text": "Osmanlıcılık fikrinin önem kazanması"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Osmanlıcılık fikrinin önem kazanması)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Balkan Savaşı (1912–1913), Osmanlı Devleti'nde yalnızca büyük toprak kayıplarına değil, aynı zamanda iç siyasette rejim değişikliğine (Babıali Baskını) ve fikir akımlarında köklü dönüşüme yol açmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Arnavutluk'un bağımsızlığını ilan etmesi:</strong> Savaş sırasında 28 Kasım 1912'de gerçekleşen doğrudan bir sonuçtur. ❌<br>• <strong>B) Londra Antlaşması'nın imzalanması:</strong> 30 Mayıs 1913'te I. Balkan Savaşı'nı sonlandıran antlaşmadır. ❌<br>• <strong>C) Babıali Baskını'nın yaşanması:</strong> 23 Ocak 1913'te I. Balkan Savaşı'ndaki yenilgi ve Edirne'nin elden çıkması gerekçesiyle İttihat ve Terakki yönetimi ele geçirmiştir. ❌<br>• <strong>D) Edirne ve Kırklareli'nin Osmanlı sınırlarının dışında kalması:</strong> Midye-Enez Hattı sınır kabul edildiği için Edirne ve Kırklareli I. Balkan Savaşı sonunda kaybedilmiştir. ❌<br>• <strong>E) Osmanlıcılık fikrinin önem kazanması:</strong> Tam tersine Balkan uluslarının ve Müslüman Arnavutluk'un ayrılmasıyla <strong>Osmanlıcılık fikri iflas etmiş / önemini yitirmiş</strong>, yerine <strong>Türkçülük</strong> akımı güç kazanmıştır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Fikir akımlarının dönüm noktalarını karıştırmayın: <strong>Balkan Savaşları → Osmanlıcılık bitti, Türkçülük güçlendi</strong>; <strong>I. Dünya Savaşı (Arap isyanları) → İslamcılık (Ümmetçilik) bitti</strong>."
+  },
+  {
+    "id": "inkilap_d2_q17",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 17,
+    "questionText": "• Bulgaristan'ın sınırları Ege Denizi'ne ulaştı.\n• Batı ve Doğu Trakya Bulgaristan'a bırakıldı.\n• Midye-Enez Hattı'nın batısındaki topraklar Balkan devletlerine verildi.\n• Arnavutluk'un bağımsızlığı tanındı.\nYukarıda sıralanan gelişmeler aşağıdaki antlaşmalardan hangisinin sonucunda ortaya çıkmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Londra Antlaşması"
+      },
+      {
+        "key": "B",
+        "text": "İstanbul Antlaşması"
+      },
+      {
+        "key": "C",
+        "text": "Atina Antlaşması"
+      },
+      {
+        "key": "D",
+        "text": "Bükreş Antlaşması"
+      },
+      {
+        "key": "E",
+        "text": "Selanik Antlaşması"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Londra Antlaşması)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>30 Mayıs 1913 tarihli Londra Antlaşması, I. Balkan Savaşı'nın ardından Balkan haritasını yeniden çizen ve Osmanlı Devleti'ni Midye-Enez çizgisinin doğusuna iten antlaşmadır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Londra Antlaşması:</strong> Verilen dört maddenin tamamı (Midye-Enez Hattı, Doğu ve Batı Trakya'nın Bulgaristan'a geçmesi, Bulgaristan'ın Ege'ye açılması, Arnavutluk'un bağımsızlığının tanınması) Londra Antlaşması'nın sonuçlarıdır. (Doğru Cevap ✔️)<br>• <strong>B) İstanbul Antlaşması:</strong> II. Balkan Savaşı sonunda Osmanlı ile Bulgaristan arasında imzalanmış; Doğu Trakya (Edirne-Kırklareli) Osmanlı'ya geri dönmüştür. ❌<br>• <strong>C) Atina Antlaşması:</strong> II. Balkan Savaşı sonunda Osmanlı ile Yunanistan arasında imzalanmıştır. ❌<br>• <strong>D) Bükreş Antlaşması:</strong> II. Balkan Savaşı sonunda Balkan devletlerinin kendi aralarında imzaladığı ve Bulgaristan'ın küçüldüğü antlaşmadır. ❌<br>• <strong>E) Selanik Antlaşması:</strong> Balkan Savaşları'nı sonlandıran bir antlaşma değildir (Selanik Ateşkesi 1918'de Bulgaristan'ın I. Dünya Savaşı'ndan çekildiği ateşkestir). ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bir soruda <strong>\"Midye-Enez Hattı\"</strong> ve <strong>\"Doğu Trakya'nın Bulgaristan'a verilmesi\"</strong> ifadeleri birlikte geçiyorsa tereddütsüz <strong>Londra Antlaşması</strong>'nı işaretleyin."
+  },
+  {
+    "id": "inkilap_d2_q18",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 18,
+    "questionText": "I. Balkan Savaşı'nda gösterdiği denizcilik başarıları nedeniyle \"Hamidiye Kahramanı\" unvanıyla anılan, \"Cehennem Değirmeni\" adlı anı eserini kaleme alan ve Mondros Ateşkes Antlaşması'nı Osmanlı Devleti adına imzalayan devlet adamı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Refet Bele"
+      },
+      {
+        "key": "B",
+        "text": "İsmet İnönü"
+      },
+      {
+        "key": "C",
+        "text": "Celal Bayar"
+      },
+      {
+        "key": "D",
+        "text": "Kazım Karabekir"
+      },
+      {
+        "key": "E",
+        "text": "Rauf Orbay"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Rauf Orbay)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Hüseyin Rauf Orbay, I. Balkan Savaşı'ndan Millî Mücadele'ye ve Cumhuriyet'in ilk yıllarına kadar önemli askerî ve siyasî görevler üstlenmiş bir deniz subayı ve devlet adamıdır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Refet Bele:</strong> Millî Mücadele'nin önde gelen komutanlarındandır; ancak Hamidiye Kahramanı veya Mondros'u imzalayan kişi değildir. ❌<br>• <strong>B) İsmet İnönü:</strong> Batı Cephesi komutanı, Mudanya ve Lozan başdelegesi, Cumhuriyet'in ilk başbakanı ve ikinci cumhurbaşkanıdır. ❌<br>• <strong>C) Celal Bayar:</strong> \"Galip Hoca\" takma adıyla Batı Anadolu direnişinde yer almış, \"Ben de Yazdım\" adlı eseri kaleme almıştır. ❌<br>• <strong>D) Kazım Karabekir:</strong> Doğu Cephesi komutanı ve \"Şark Fatihi\" olarak bilinir; \"İstiklal Harbimiz\" adlı eserin yazarıdır. ❌<br>• <strong>E) Rauf Orbay:</strong> I. Balkan Savaşı'nda Hamidiye kruvazörü ile yaptığı akınlar nedeniyle \"Hamidiye Kahramanı\" unvanını almış, Bahriye Nazırı olarak 30 Ekim 1918'de Mondros Mütarekesi'ni imzalamış ve anılarını \"Cehennem Değirmeni\" adıyla yayımlamıştır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Üçlü ipucu kombinasyonunu ezberleyin: <strong>Hamidiye Kahramanı + Mondros'un imzacısı + Cehennem Değirmeni = Rauf Orbay</strong>."
+  },
+  {
+    "id": "inkilap_d2_q19",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 19,
+    "questionText": "Osmanlı Devleti'nde I. Balkan Savaşı devam ederken gerçekleştirilen Bab-ı Ali Baskını ile Mehmet Kamil Paşa hükümeti düşürülmüştür.\nBab-ı Ali Baskını'nın hemen ardından yeni hükümeti kurmakla görevlendirilen devlet adamı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mahmut Şevket Paşa"
+      },
+      {
+        "key": "B",
+        "text": "Sait Halim Paşa"
+      },
+      {
+        "key": "C",
+        "text": "Enver Paşa"
+      },
+      {
+        "key": "D",
+        "text": "Talat Paşa"
+      },
+      {
+        "key": "E",
+        "text": "Cemal Paşa"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Mahmut Şevket Paşa)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>23 Ocak 1913 tarihli Bab-ı Ali Baskını, İttihat ve Terakki Cemiyeti'nin hükümeti devirerek devlet yönetiminde tam kontrolü ele geçirdiği askerî-siyasî darbedir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Mahmut Şevket Paşa:</strong> 31 Mart Olayı'nı bastıran Harekât Ordusu'nun da komutanı olan Mahmut Şevket Paşa, Bab-ı Ali Baskını sonrasında Mehmet Kamil Paşa'nın yerine sadrazamlığa getirilerek hükümeti kurmuştur. (Doğru Cevap ✔️)<br>• <strong>B) Sait Halim Paşa:</strong> Mahmut Şevket Paşa'nın Haziran 1913'te bir suikast sonucu öldürülmesinin ardından sadrazam olmuştur; baskından hemen sonra hükümeti kuran kişi değildir. ❌<br>• <strong>C) Enver Paşa:</strong> Bab-ı Ali Baskını'nın öncülerindendir ve sonrasında Harbiye Nazırı olmuştur; sadrazamlık yapmamıştır. ❌<br>• <strong>D) Talat Paşa:</strong> İttihat ve Terakki liderlerindendir; Dahiliye Nazırlığı yapmış, ancak 1917 yılında sadrazam olmuştur. ❌<br>• <strong>E) Cemal Paşa:</strong> Üç Paşalar yönetiminde Bahriye Nazırı olarak görev yapmıştır; sadrazam olmamıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bab-ı Ali Baskını (1913) sadrazam değişimini sırayla hatırlayın: <strong>Düşürülen → Mehmet Kamil Paşa</strong>; <strong>Hemen yerine gelen → Mahmut Şevket Paşa</strong>; <strong>Suikast sonrası gelen → Sait Halim Paşa</strong>."
+  },
+  {
+    "id": "inkilap_d2_q20",
+    "testId": "inkilap_deneme_2",
+    "testTitle": "İnkılap Tarihi Deneme 2",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 20,
+    "questionText": "II. Balkan Savaşı sonrasında;\nI. Osmanlı Devleti ile Yunanistan arasında imzalanan,\nII. Balkan devletlerinin kendi aralarında imzaladıkları,\nIII. Osmanlı Devleti ile Bulgaristan arasında imzalanan\nantlaşmalar aşağıdakilerin hangisinde sırasıyla doğru verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I: Bükreş — II: Atina — III: İstanbul"
+      },
+      {
+        "key": "B",
+        "text": "I: Atina — II: Bükreş — III: İstanbul"
+      },
+      {
+        "key": "C",
+        "text": "I: İstanbul — II: Atina — III: Bükreş"
+      },
+      {
+        "key": "D",
+        "text": "I: Bükreş — II: İstanbul — III: Atina"
+      },
+      {
+        "key": "E",
+        "text": "I: Atina — II: İstanbul — III: Bükreş"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (I: Atina — II: Bükreş — III: İstanbul)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1913 yılında II. Balkan Savaşı'nın ardından Balkanlardaki sınırlar ve azınlık hakları hem Balkan devletlerinin kendi aralarında hem de Osmanlı Devleti ile ayrı ayrı imzaladığı antlaşmalarla düzenlenmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül (Atina Antlaşması — 14 Kasım 1913):</strong> Osmanlı Devleti ile Yunanistan arasında imzalanmış; Yanya, Selanik ve Girit'in Yunanistan'a ait olduğu kabul edilmiş, Yunanistan'daki Türklerin hakları güvence altına alınmıştır. ✔️<br>• <strong>II. Öncül (Bükreş Antlaşması — 10 Ağustos 1913):</strong> Balkan devletlerinin (Bulgaristan ile Yunanistan, Sırbistan, Karadağ ve Romanya) kendi aralarında imzaladığı barış antlaşmasıdır; Osmanlı bu antlaşmada yer almaz. ✔️<br>• <strong>III. Öncül (İstanbul Antlaşması — 29 Eylül 1913):</strong> Osmanlı Devleti ile Bulgaristan arasında imzalanmış; Edirne, Kırklareli ve Dimetoka Osmanlı'da kalırken Meriç Nehri sınır kabul edilmiştir. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>II. Balkan Savaşı antlaşmalarını pratik eşleştirin: <strong>Balkan devletleri kendi arasında → Bükreş</strong>; <strong>Osmanlı–Yunanistan → Atina</strong>; <strong>Osmanlı–Bulgaristan (ve 1914'te Sırbistan) → İstanbul</strong>."
+  },
+  {
+    "id": "inkilap_d3_q1",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 1,
+    "questionText": "Birinci Dünya Savaşı'nın patlak vermesinde etkili olan aşağıdaki gelişmelerden hangisi savaşın genel nedenleri kapsamında değerlendirilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İtalya'nın siyasî birliğini kurması"
+      },
+      {
+        "key": "B",
+        "text": "Fransa'nın Alsas-Loren'i kaybetmesi"
+      },
+      {
+        "key": "C",
+        "text": "Sömürgecilik arayışlarının artması"
+      },
+      {
+        "key": "D",
+        "text": "Almanya ve İngiltere arasındaki ekonomik rekabet"
+      },
+      {
+        "key": "E",
+        "text": "Rusya'nın Balkanlarda izlediği Panslavizm politikası"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Sömürgecilik arayışlarının artması)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Birinci Dünya Savaşı'nın (1914–1918) nedenleri tarih metodolojisinde <strong>genel nedenler</strong> (tüm büyük devletleri etkileyen küresel süreçler) ve <strong>özel nedenler</strong> (belirli devletler arasındaki ikili çıkar çatışmaları) olmak üzere ikiye ayrılır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) İtalya'nın siyasî birliğini kurması:</strong> İtalya'nın 1870'te siyasi birliğini tamamlamasıyla Akdeniz ve Afrika'da yeni güç dengesi araması, doğrudan İtalya'ya özgü bir <em>özel nedendir</em>. ❌<br>• <strong>B) Fransa'nın Alsas-Loren'i kaybetmesi:</strong> 1871 Sedan Savaşı sonrası kömür zengini Alsas-Loren bölgesinin Almanya'ya geçmesi yalnızca Fransa ile Almanya arasındaki <em>özel nedendir</em>. ❌<br>• <strong>C) Sömürgecilik arayışlarının artması:</strong> Sanayi İnkılabı sonrasında ham madde ve pazar ihtiyacının doğurduğu sömürgecilik yarışı, milliyetçilik, silahlanma ve bloklaşma ile birlikte tüm büyük devletleri ilgilendiren <em>genel nedenler</em> arasındadır. (Doğru Cevap ✔️)<br>• <strong>D) Almanya ve İngiltere arasındaki ekonomik rekabet:</strong> İki devlet arasındaki doğrudan ticari ve deniz gücü rekabeti olduğu için <em>özel neden</em> kapsamındadır. ❌<br>• <strong>E) Rusya'nın Balkanlarda izlediği Panslavizm politikası:</strong> Rusya ile Avusturya-Macaristan İmparatorluğu'nu Balkanlarda karşı karşıya getiren <em>özel nedendir</em>. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bir seçenek içinde belirli bir <strong>devlet adı</strong> (Almanya, Fransa, Rusya, İtalya vb.) geçiyorsa o ifade neredeyse her zaman <strong>özel neden</strong>dir; devlet adı geçmeden küresel akımları (sömürgecilik, milliyetçilik, ham madde-pazar yarışı, silahlanma, bloklaşma) anlatan şık ise <strong>genel neden</strong>dir."
+  },
+  {
+    "id": "inkilap_d3_q2",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 2,
+    "questionText": "Birinci Dünya Savaşı'nı fiilen başlatan ilk resmî savaş ilanı hangi iki devlet arasında yapılmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Almanya ile İngiltere"
+      },
+      {
+        "key": "B",
+        "text": "Avusturya-Macaristan ile Sırbistan"
+      },
+      {
+        "key": "C",
+        "text": "Avusturya-Macaristan ile Rusya"
+      },
+      {
+        "key": "D",
+        "text": "İngiltere ile İtalya"
+      },
+      {
+        "key": "E",
+        "text": "Almanya ile Fransa"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Avusturya-Macaristan ile Sırbistan)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>28 Haziran 1914'te Avusturya-Macaristan Veliahdı Arşidük Franz Ferdinand'ın Saraybosna'da Sırp milliyetçisi Gavrilo Princip tarafından öldürülmesi savaşın kıvılcımı olmuş; tam bir ay sonra <strong>28 Temmuz 1914</strong>'te ilk savaş ilanı gerçekleşmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Almanya ile İngiltere:</strong> İngiltere, Almanya'nın tarafsız Belçika'yı işgal etmesi üzerine 4 Ağustos 1914'te Almanya'ya savaş ilan etmiştir. ❌<br>• <strong>B) Avusturya-Macaristan ile Sırbistan:</strong> Saraybosna suikastı sonrası verdiği ültimatomun tam olarak kabul edilmemesi üzerine Avusturya-Macaristan, 28 Temmuz 1914'te Sırbistan'a savaş ilan ederek I. Dünya Savaşı'nı fiilen başlatmıştır. (Doğru Cevap ✔️)<br>• <strong>C) Avusturya-Macaristan ile Rusya:</strong> Rusya'nın Sırbistan'ı korumak için seferberlik ilan etmesinin ardından Avusturya-Macaristan 6 Ağustos 1914'te Rusya'ya savaş açmıştır. ❌<br>• <strong>D) İngiltere ile İtalya:</strong> Savaş başlangıcında tarafsız kalan İtalya, 1915 Londra Gizli Antlaşması ile İngiltere'nin yer aldığı İtilaf Bloğu'na katılmıştır; birbirlerine savaş ilan etmemişlerdir. ❌<br>• <strong>E) Almanya ile Fransa:</strong> Almanya, Rusya'nın ardından 3 Ağustos 1914'te Fransa'ya savaş ilan etmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Saraybosna Suikastı (28 Haziran 1914) → İlk savaş ilanı: <strong>Avusturya-Macaristan'ın Sırbistan'a savaş açması</strong> (28 Temmuz 1914). Ardından ittifaklar zincirleme biçimde devreye girerek Avrupa savaşını dünya savaşına dönüştürmüştür."
+  },
+  {
+    "id": "inkilap_d3_q3",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 3,
+    "questionText": "Osmanlı Devleti'nin Birinci Dünya Savaşı'na fiilen girmesine sebep olan Yavuz ve Midilli zırhlıları, Karadeniz'de hangi devletin limanlarını top ateşine tutmuştur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İtalya"
+      },
+      {
+        "key": "B",
+        "text": "İngiltere"
+      },
+      {
+        "key": "C",
+        "text": "Fransa"
+      },
+      {
+        "key": "D",
+        "text": "Rusya"
+      },
+      {
+        "key": "E",
+        "text": "Yunanistan"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Rusya)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Akdeniz'de İngiliz donanmasından kaçıp Osmanlı'ya sığınan Alman savaş gemileri <strong>Goeben</strong> ve <strong>Breslau</strong>, satın alındıkları açıklanarak <strong>Yavuz</strong> ve <strong>Midilli</strong> adlarıyla Osmanlı donanmasına katıldı. <strong>29 Ekim 1914</strong>'te Amiral Souchon komutasındaki bu gemilerin gerçekleştirdiği Karadeniz Baskını Osmanlı'yı resmen savaşa soktu.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) İtalya:</strong> Akdeniz devleti olan İtalya'nın Karadeniz'de limanı bulunmamakta olup Ekim 1914'te henüz tarafsız konumdadır. ❌<br>• <strong>B) İngiltere:</strong> İngiltere bu olay sonrasında 5 Kasım 1914'te Osmanlı'ya savaş ilan etmiştir; bombalanan limanlar İngiltere'ye ait değildir. ❌<br>• <strong>C) Fransa:</strong> Fransa da İngiltere ile birlikte 5 Kasım 1914'te Osmanlı'ya savaş açmıştır; Karadeniz'de bombalanan limanların sahibi değildir. ❌<br>• <strong>D) Rusya:</strong> Yavuz ve Midilli gemileri 29 Ekim 1914'te Karadeniz'deki Rus limanlarını (Sivastopol, Odesa, Novorossisk ve Kefe) bombalamış; bunun üzerine Rusya 2 Kasım 1914'te Osmanlı Devleti'ne savaş ilan etmiştir. (Doğru Cevap ✔️)<br>• <strong>E) Yunanistan:</strong> Yunanistan 1914'te tarafsızdır ve 1917'de İtilaf Devletleri safında savaşa katılmıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Eşleştirmeyi zihinde sabitleyin: <strong>Goeben → Yavuz</strong>, <strong>Breslau → Midilli</strong> → <strong>29 Ekim 1914 Karadeniz Baskını</strong> → <strong>Rus limanları (Sivastopol, Odesa)</strong>. Osmanlı'nın savaşa fiilen girişi bu olayla kesinleşmiştir."
+  },
+  {
+    "id": "inkilap_d3_q4",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 4,
+    "questionText": "Osmanlı Devleti'nin Birinci Dünya Savaşı'na katılma kararında;\nI. yakın dönemde kaybettiği toprakları yeniden kazanma,\nII. uluslararası alandaki siyasî saygınlığını tazeleme,\nIII. Turancılık düşüncesini hayata geçirme\namaçlarından hangilerinin etkili olduğu söylenebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>İttihat ve Terakki yönetimi, I. Dünya Savaşı öncesinde İtilaf Devletleri'nden ittifak yanıtı alamayınca siyasi yalnızlıktan kurtulmak amacıyla <strong>2 Ağustos 1914</strong>'te Almanya ile gizli ittifak antlaşması imzaladı ve çeşitli stratejik hedeflerle savaşa girdi.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> Osmanlı Devleti; Trablusgarp Savaşı, Balkan Savaşları, Mısır ve 93 Harbi (Elviye-i Selâse) gibi süreçlerde kaybettiği toprakları savaşın kazanılması hâlinde geri almayı hedeflemiştir. ✔️<br>• <strong>II. Öncül:</strong> Balkan yenilgilerinin ardından sarsılan devlet otoritesini ve uluslararası alandaki siyasi itibarını yeniden kazanmak, aynı zamanda kapitülasyonlardan ve Düyun-ı Umumiye baskısından kurtulmak temel amaçlardandır. ✔️<br>• <strong>III. Öncül:</strong> Özellikle Harbiye Nazırı Enver Paşa ve İttihatçı kadro, Kafkas Cephesi üzerinden Orta Asya Türkleriyle birleşerek Turancılık (Pantürkizm) idealini gerçekleştirmeyi amaçlamıştır. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Osmanlı'nın savaşa girme amaçlarını <strong>4 ana başlıkta</strong> özetleyebilirsiniz: <em>Kaybedilen toprakları geri alma + Siyasi yalnızlıktan kurtulup itibar kazanma + Kapitülasyonları kaldırma + Turancılık ideali</em>."
+  },
+  {
+    "id": "inkilap_d3_q5",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 5,
+    "questionText": "Almanya'nın Birinci Dünya Savaşı'nda Osmanlı Devleti'ni kendi yanında savaşa çekmek istemesinin nedenleri arasında aşağıdakilerden hangisi yer almaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yeni cepheler açarak savaşı geniş bir alana yaymak"
+      },
+      {
+        "key": "B",
+        "text": "Osmanlı'nın insan gücü ve ham madde kaynaklarından yararlanmak"
+      },
+      {
+        "key": "C",
+        "text": "Osmanlı'nın jeopolitik konumundan yararlanmak"
+      },
+      {
+        "key": "D",
+        "text": "Halifenin dinî nüfuzundan yararlanmak"
+      },
+      {
+        "key": "E",
+        "text": "Osmanlı'nın askerî teknolojisinden yararlanmak"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Osmanlı'nın askerî teknolojisinden yararlanmak)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Avrupa'da Batı ve Doğu cephelerinde iki ateş arasında kalan Almanya, savaş yükünü hafifletmek ve İtilaf güçlerini dağıtmak amacıyla Osmanlı Devleti ile ittifak kurmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Yeni cepheler açarak savaşı geniş bir alana yaymak:</strong> Almanya'nın temel askeri stratejisi, Avrupa cephelerindeki baskıyı azaltmak için İtilaf ordularını Orta Doğu ve Boğazlar'a bölmektir. ❌<br>• <strong>B) Osmanlı'nın insan gücü ve ham madde kaynaklarından yararlanmak:</strong> Osmanlı'nın geniş nüfus potansiyelinden (asker gücü) ve özellikle Musul-Kerkük petrolleri gibi ham madde kaynaklarından faydalanmak istenmiştir. ❌<br>• <strong>C) Osmanlı'nın jeopolitik konumundan yararlanmak:</strong> Boğazlar üzerinden Rusya'ya gidecek İtilaf yardımını kesmek ve Süveyş Kanalı üzerinden İngiltere'nin sömürge yollarını tehdit etmek amaçlanmıştır. ❌<br>• <strong>D) Halifenin dinî nüfuzundan yararlanmak:</strong> Padişahın halifelik sıfatıyla ilan edeceği \"Cihad-ı Ekber\" çağrısı aracılığıyla İngiliz ve Fransız sömürgelerindeki Müslümanları ayaklandırmak hedeflenmiştir. ❌<br>• <strong>E) Osmanlı'nın askerî teknolojisinden yararlanmak:</strong> Osmanlı Devleti'nin sanayisi ve askerî teknolojisi dönemin büyük güçlerine göre oldukça geriydi; aksine silah, mühimmat ve askerî uzmanlık desteğini Almanya Osmanlı'ya sağlamak zorunda kalmıştır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Sınavlarda Almanya'nın Osmanlı'yı isteme nedenleri sorulduğunda <strong>\"ekonomik güç\", \"sanayi\" veya \"askerî teknoloji\"</strong> ifadeleri her zaman yanlış (çeldirici/doğru cevap) seçenektir; Almanya Osmanlı'nın teknolojisini değil, <strong>jeopolitiğini, nüfusunu ve halifelik nüfuzunu</strong> istemiştir."
+  },
+  {
+    "id": "inkilap_d3_q6",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 6,
+    "questionText": "Osmanlı Devleti'nin Birinci Dünya Savaşı'na Almanya safında katılma sürecini yöneten ve bu kararda başrol oynayan Osmanlı devlet adamı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tevfik Paşa"
+      },
+      {
+        "key": "B",
+        "text": "Ahmet İzzet Paşa"
+      },
+      {
+        "key": "C",
+        "text": "Enver Paşa"
+      },
+      {
+        "key": "D",
+        "text": "Salih Paşa"
+      },
+      {
+        "key": "E",
+        "text": "Damat Ferit Paşa"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Enver Paşa)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1913 Babıâli Baskını sonrası iktidarı tamamen eline alan İttihat ve Terakki yönetimi içinde Harbiye Nazırı ve Başkomutan Vekili <strong>Enver Paşa</strong>, Alman hayranlığı ve Almanya'nın savaşı kısa sürede kazanacağı inancıyla 2 Ağustos 1914 ittifakının mimarı olmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Tevfik Paşa:</strong> Osmanlı Devleti'nin son sadrazamıdır; Mütareke ve Millî Mücadele dönemlerinde (Londra Konferansı'nda sözü TBMM temsilcisi Bekir Sami Bey'e bırakmasıyla bilinir) görev yapmıştır. ❌<br>• <strong>B) Ahmet İzzet Paşa:</strong> Mondros Ateşkes Antlaşması'nın (30 Ekim 1918) imzalandığı dönemde sadrazamlık görevini yürütmüştür. ❌<br>• <strong>C) Enver Paşa:</strong> Harbiye Nazırı ve Başkomutan Vekili sıfatıyla 2 Ağustos 1914 Türk-Alman Gizli İttifakı'nın imzalanmasında ve Yavuz-Midilli gemilerinin Karadeniz'e açılarak Osmanlı'yı savaşa sokmasında belirleyici rol oynamıştır. (Doğru Cevap ✔️)<br>• <strong>D) Salih Paşa:</strong> Mütareke döneminde sadrazamlık yapmış, ayrıca Bahriye Nazırı olarak 1919 Amasya Görüşmeleri'nde İstanbul Hükûmeti'ni temsil etmiştir. ❌<br>• <strong>E) Damat Ferit Paşa:</strong> Millî Mücadele karşıtı tutumuyla tanınan, Sevr Antlaşması sürecinde (1920) sadrazamlık yapan devlet adamıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Savaşın girişinde <strong>Enver Paşa</strong> (İttihat ve Terakki), savaşın bitişindeki Mondros Ateşkesi'nde <strong>Ahmet İzzet Paşa</strong>, Sevr sürecinde <strong>Damat Ferit Paşa</strong>, Osmanlı'nın son sadrazamı olarak ise <strong>Tevfik Paşa</strong> adlarını kronolojik sırayla eşleştirin."
+  },
+  {
+    "id": "inkilap_d3_q7",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 7,
+    "questionText": "Osmanlı Devleti'nin Birinci Dünya Savaşı'nda savaştığı;\nI. Kafkas,\nII. Çanakkale,\nIII. Kanal\ncephelerinden hangileri Osmanlı'nın saldırı (taarruz) stratejisiyle açtığı cephelerdendir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (I ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Osmanlı Devleti'nin I. Dünya Savaşı'ndaki cepheleri üç grupta incelenir: <strong>Taarruz Cepheleri</strong> (Kafkas, Kanal), <strong>Savunma Cepheleri</strong> (Çanakkale, Irak, Suriye-Filistin, Hicaz-Yemen) ve <strong>Yardım Cepheleri</strong> (Galiçya, Romanya, Makedonya).<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül (Kafkas):</strong> Rusya'ya karşı 93 Harbi'nde kaybedilen toprakları geri almak, Bakü petrollerine ulaşmak ve Turancılık idealini gerçekleştirmek amacıyla Osmanlı tarafından açılan ilk <em>taarruz cephesidir</em>. ✔️<br>• <strong>II. Öncül (Çanakkale):</strong> İtilaf Devletleri'nin İstanbul'u ele geçirip Rusya'ya yardım ulaştırmak için saldırması üzerine açılan bir <em>savunma cephesidir</em>. ❌<br>• <strong>III. Öncül (Kanal):</strong> Almanya'nın isteğiyle İngiltere'nin sömürgeleriyle bağlantısını kesmek ve Mısır'ı geri almak amacıyla Osmanlı'nın açtığı <em>taarruz cephesidir</em>. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Taarruz cephelerini <strong>\"2K\"</strong> (<strong>K</strong>afkas ve <strong>K</strong>anal) şeklinde, sınır dışı yardım cephelerini ise sonu <strong>\"-ya\"</strong> ile bitenler (Galiç<strong>ya</strong>, Roman<strong>ya</strong>, Makedon<strong>ya</strong>) şeklinde kodlayarak saniyeler içinde doğru cevaba ulaşabilirsiniz."
+  },
+  {
+    "id": "inkilap_d3_q8",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 8,
+    "questionText": "Osmanlı Devleti, Birinci Dünya Savaşı'nda mücadele ettiği cepheler arasında yalnızca hangisinin sonucunda toprak kazanımı elde etmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Çanakkale"
+      },
+      {
+        "key": "B",
+        "text": "Kafkas"
+      },
+      {
+        "key": "C",
+        "text": "Kanal"
+      },
+      {
+        "key": "D",
+        "text": "Irak-Musul"
+      },
+      {
+        "key": "E",
+        "text": "Makedonya"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Kafkas)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Kafkas Cephesi'nde Sarıkamış Harekâtı sonrası Rus orduları Doğu Anadolu'ya ilerlemişse de 1917 Bolşevik İhtilali'nin ardından Sovyet Rusya savaştan çekilmiş ve <strong>3 Mart 1918 Brest-Litovsk Antlaşması</strong> ile Osmanlı'ya toprak iadesi yapılmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Çanakkale:</strong> Osmanlı Devleti'nin kesin askerî zafer kazandığı tek cephedir; ancak savunma savaşı olduğundan yeni toprak kazanımı sağlamamış, mevcut vatan topraklarını korumuştur. ❌<br>• <strong>B) Kafkas:</strong> Askerî açıdan zorlu geçmesine rağmen Rusya'daki rejim değişikliği sonucu imzalanan Brest-Litovsk Antlaşması ile Kars, Ardahan ve Batum (Elviye-i Selâse) geri alınmış; böylece Osmanlı'nın toprak kazandığı tek cephe olmuştur. (Doğru Cevap ✔️)<br>• <strong>C) Kanal:</strong> Başarısız olan taarruz harekâtı sonrası Osmanlı ordusu Sina Yarımadası'ndan geri çekilmek zorunda kalmıştır. ❌<br>• <strong>D) Irak-Musul:</strong> Kut'ül Amare Zaferi'ne rağmen savaş sonunda Bağdat ve Irak toprakları İngilizlerin eline geçmiştir. ❌<br>• <strong>E) Makedonya:</strong> Müttefiklere (Bulgaristan ve Avusturya-Macaristan) destek için sınır dışında açılan yardım cephesidir; toprak kazanımı yoktur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İki temel ayrımı asla karıştırmayın: Osmanlı'nın <strong>kesin askerî zafer kazandığı tek cephe = Çanakkale</strong>; <strong>yenilmesine rağmen toprak kazandığı tek cephe = Kafkas</strong>."
+  },
+  {
+    "id": "inkilap_d3_q9",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 9,
+    "questionText": "Birinci Dünya Savaşı sırasında İtilaf Devletleri safında savaşan Rusya, 1917 Bolşevik İhtilâli'nin ardından hangi antlaşmayı imzalayarak savaştan çekilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Moskova"
+      },
+      {
+        "key": "B",
+        "text": "Brest-Litowsk"
+      },
+      {
+        "key": "C",
+        "text": "Versay"
+      },
+      {
+        "key": "D",
+        "text": "Nöyyi"
+      },
+      {
+        "key": "E",
+        "text": "Saint-Germain"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Brest-Litowsk)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Çanakkale Boğazı'nın geçilememesi üzerine müttefiklerinden yardım alamayan Çarlık Rusyası'nda 1917 yılında Bolşevik İhtilali gerçekleşti. Yeni kurulan Sovyet yönetimi, İttifak Devletleri ile <strong>3 Mart 1918</strong>'de Brest-Litovsk (Brest-Litowsk) Barış Antlaşması'nı imzalayarak I. Dünya Savaşı'ndan çekildi.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Moskova:</strong> 16 Mart 1921'de TBMM Hükûmeti ile Sovyet Rusya arasında imzalanan dostluk ve sınır antlaşmasıdır; I. Dünya Savaşı'ndan çekilme antlaşması değildir. ❌<br>• <strong>B) Brest-Litowsk:</strong> Sovyet Rusya'nın Almanya, Avusturya-Macaristan, Bulgaristan ve Osmanlı Devleti ile imzalayarak I. Dünya Savaşı'ndan çekildiği ve Osmanlı'ya Kars, Ardahan, Batum'u iade ettiği antlaşmadır. (Doğru Cevap ✔️)<br>• <strong>C) Versay:</strong> I. Dünya Savaşı sonunda 28 Haziran 1919'da İtilaf Devletleri ile <em>Almanya</em> arasında imzalanan barış antlaşmasıdır. ❌<br>• <strong>D) Nöyyi:</strong> I. Dünya Savaşı sonunda 27 Kasım 1919'da İtilaf Devletleri ile <em>Bulgaristan</em> arasında imzalanan barış antlaşmasıdır. ❌<br>• <strong>E) Saint-Germain:</strong> I. Dünya Savaşı sonunda 10 Eylül 1919'da İtilaf Devletleri ile <em>Avusturya</em> arasında imzalanan barış antlaşmasıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>I. Dünya Savaşı sonundaki barış antlaşmalarını <strong>\"V-S-N-T-S\"</strong> kodlamasıyla ayırın: <strong>V</strong>ersay (Almanya), <strong>S</strong>aint-Germain (Avusturya), <strong>N</strong>öyyi (Bulgaristan), <strong>T</strong>riyanon (Macaristan), <strong>S</strong>evr (Osmanlı). <strong>Brest-Litovsk</strong> ise savaş devam ederken Rusya'yı savaştan çıkaran antlaşmadır."
+  },
+  {
+    "id": "inkilap_d3_q10",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 10,
+    "questionText": "Mustafa Kemal, Kafkas Cephesi'nde 16. Kolordu Komutanı olarak görev yaptığı sırada;\nI. Van,\nII. Muş,\nIII. Bitlis\nillerinden hangilerini Rus işgalinden kurtarmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "I ve II"
+      },
+      {
+        "key": "E",
+        "text": "II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (II ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Çanakkale Cephesi'ndeki üstün başarılarının ardından Diyarbakır merkezli <strong>16. Kolordu Komutanlığı</strong>'na atanan Mustafa Kemal, 1916 yılında <strong>Tuğgeneral (Mirliva)</strong> rütbesine yükseltilmiş ve Doğu Cephesi'ndeki dağınık birlikleri toparlayarak karşı taarruz başlatmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül (Van):</strong> Van, 1915'ten itibaren Rus ve Ermeni işgali altında kalmış olup Mustafa Kemal'in 16. Kolordu ile 1916'da kurtardığı şehirler arasında yer almaz; Van 2 Nisan 1918'de kurtarılmıştır. ❌<br>• <strong>II. Öncül (Muş):</strong> Mustafa Kemal komutasındaki 16. Kolordu, Ağustos 1916'da gerçekleştirdiği başarılı harekâtla Muş'u Rus işgalinden kurtarmıştır. ✔️<br>• <strong>III. Öncül (Bitlis):</strong> Aynı harekât kapsamında Ağustos 1916'da Bitlis de Mustafa Kemal'in birlikleri tarafından Rus işgalinden kurtarılmıştır. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mustafa Kemal'in Kafkas Cephesi'ndeki iki kilit başarısını paket hâlinde hatırlayın: <strong>16. Kolordu Komutanı + Tuğgeneral (Paşa) rütbesi + Muş ve Bitlis'in kurtarılması + Altın Kılıçlı İmtiyaz Madalyası</strong>."
+  },
+  {
+    "id": "inkilap_d3_q11",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 11,
+    "questionText": "I. Kars\nII. Ardahan\nIII. Artvin\nYukarıdaki yerlerden hangileri 3 Mart 1918 tarihli Brest-Litowsk Antlaşması sonucunda Rusya'dan geri alınmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1877–1878 Osmanlı-Rus Savaşı (93 Harbi) sonrasında imzalanan Berlin Antlaşması ile Rusya'ya bırakılan <strong>Elviye-i Selâse</strong> (Üç Sancak: Kars, Ardahan ve Batum), <strong>3 Mart 1918 Brest-Litovsk Antlaşması</strong> ile Osmanlı Devleti'ne geri verilmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül (Kars):</strong> Elviye-i Selâse sancaklarından biri olan Kars, Brest-Litovsk Antlaşması ile 40 yıllık Rus işgalinin ardından Osmanlı Devleti'ne iade edilmiştir. ✔️<br>• <strong>II. Öncül (Ardahan):</strong> Elviye-i Selâse kapsamında yer alan Ardahan da bu antlaşmayla Rusya'dan geri alınmıştır. ✔️<br>• <strong>III. Öncül (Artvin):</strong> Artvin, 1878 Berlin Antlaşması ile kaybedilen Batum Sancağı'na (Batum Oblastı) bağlı bir idari birim olduğundan, Brest-Litovsk Antlaşması ile Batum'un iadesiyle birlikte Artvin de Rus hâkimiyetinden çıkıp Osmanlı topraklarına katılmıştır. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Brest-Litovsk Antlaşması'nda <strong>Kars, Ardahan ve Batum (Artvin dâhil)</strong> geri alınmıştır. Batum'un Gürcistan'a bırakılıp Artvin, Kars ve Ardahan'ın Türkiye'de kalması ise daha sonra <strong>16 Mart 1921 Moskova Antlaşması</strong> ile gerçekleşmiştir."
+  },
+  {
+    "id": "inkilap_d3_q12",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 12,
+    "questionText": "Osmanlı Devleti'nin Birinci Dünya Savaşı'nda Almanya'nın talebi doğrultusunda Kanal Cephesi'ni açmasında;\nI. Mısır'ı İngiliz işgalinden kurtarmak,\nII. Kafkaslardaki bağımsızlık hareketlerini desteklemek,\nIII. İngiltere'nin Uzak Doğu sömürgeleriyle irtibatını kesmek\namaçlarından hangilerinin belirleyici olduğu söylenebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (I ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1915 ve 1916 yıllarında Bahriye Nazırı ve 4. Ordu Komutanı <strong>Cemal Paşa</strong> komutasında Süveyş Kanalı'na yönelik düzenlenen Kanal Harekâtları, Osmanlı'nın ikinci taarruz cephesini oluşturmuştur.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> 1882'de İngiltere tarafından işgal edilen Mısır'ı yeniden Osmanlı egemenliğine katmak, Kanal Cephesi'nin temel Osmanlı hedefidir. ✔️<br>• <strong>II. Öncül:</strong> Kafkasya bölgesindeki halkları ve Türk-Müslüman unsurları Rusya'ya karşı desteklemek, Kanal Cephesi'nin değil <em>Kafkas Cephesi'nin</em> amaçları arasındadır. ❌<br>• <strong>III. Öncül:</strong> Süveyş Kanalı'nı ele geçirerek İngiltere'nin Hindistan ve Uzak Doğu sömürgelerinden Avrupa'ya asker ve ham madde taşımasını engellemek, Almanya'nın bu cepheyi açtırmadaki en büyük stratejik hedefidir. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Taarruz cephelerinin hedeflerini karıştırmayın: <strong>Kafkas → Rusya, Bakü petrolleri, Turancılık</strong>; <strong>Kanal → İngiltere, Mısır, Süveyş ve sömürge yolları</strong>."
+  },
+  {
+    "id": "inkilap_d3_q13",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 13,
+    "questionText": "Mustafa Kemal'in askerî ve siyasî yaşamına ilişkin aşağıdaki olaylardan hangisi kronolojik olarak diğerlerinden daha önce gerçekleşmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Muş ve Bitlis'i Ruslardan geri alması"
+      },
+      {
+        "key": "B",
+        "text": "Derne ve Tobruk'ta İtalyanlarla mücadele etmesi"
+      },
+      {
+        "key": "C",
+        "text": "Halep'te başarılı savunma mücadelesi vermesi"
+      },
+      {
+        "key": "D",
+        "text": "Şam'da Vatan ve Hürriyet Cemiyetini kurması"
+      },
+      {
+        "key": "E",
+        "text": "19. Tümen Komutanlığı yapması"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Şam'da Vatan ve Hürriyet Cemiyetini kurması)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Mustafa Kemal, 1905 yılında Harp Akademisi'nden <strong>Kurmay Yüzbaşı</strong> olarak mezun olduktan sonra ilk görev yeri olan <strong>Şam'daki 5. Ordu</strong>'ya atanmış ve burada ilk siyasi teşkilatlanma faaliyetini başlatmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Muş ve Bitlis'i Ruslardan geri alması:</strong> Ağustos <strong>1916</strong> (I. Dünya Savaşı – Kafkas Cephesi). ❌<br>• <strong>B) Derne ve Tobruk'ta İtalyanlarla mücadele etmesi:</strong> <strong>1911–1912</strong> (Trablusgarp Savaşı; gönüllü olarak \"Gazeteci Şerif\" takma adıyla gitmiştir). ❌<br>• <strong>C) Halep'te başarılı savunma mücadelesi vermesi:</strong> Ekim <strong>1918</strong> (I. Dünya Savaşı – Suriye-Filistin Cephesi, Katma Muharebesi). ❌<br>• <strong>D) Şam'da Vatan ve Hürriyet Cemiyetini kurması:</strong> Ekim <strong>1906</strong> (İlk görev yeri olan Şam'da kurduğu bu gizli cemiyet, listedeki tüm gelişmelerden daha öncedir). (Doğru Cevap ✔️)<br>• <strong>E) 19. Tümen Komutanlığı yapması:</strong> <strong>1915</strong> (I. Dünya Savaşı – Çanakkale Cephesi, Arıburnu-Anafartalar). ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mustafa Kemal kronolojisinin altın sırası: <strong>Şam / Vatan ve Hürriyet (1906) → 31 Mart Vakası / Hareket Ordusu (1909) → Trablusgarp / Derne-Tobruk (1911) → Çanakkale / 19. Tümen (1915) → Kafkas / Muş-Bitlis (1916) → Suriye-Filistin / Halep (1918)</strong>."
+  },
+  {
+    "id": "inkilap_d3_q14",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 14,
+    "questionText": "Aşağıdaki devletlerden hangisi Birinci Dünya Savaşı'nda İttifak (Bağlaşma) Bloğu içinde yer almamıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Almanya"
+      },
+      {
+        "key": "B",
+        "text": "Avusturya-Macaristan"
+      },
+      {
+        "key": "C",
+        "text": "Yunanistan"
+      },
+      {
+        "key": "D",
+        "text": "Bulgaristan"
+      },
+      {
+        "key": "E",
+        "text": "Osmanlı"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Yunanistan)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Birinci Dünya Savaşı'nda devletler <strong>İttifak (Bağlaşma) Devletleri</strong> ve <strong>İtilaf (Anlaşma) Devletleri</strong> olmak üzere iki ana blokta toplanmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Almanya:</strong> İttifak Devletleri bloğunun lider kurucu devletidir. ❌<br>• <strong>B) Avusturya-Macaristan:</strong> İttifak Devletleri'nin kurucu üyelerindendir ve savaşı başlatan devlettir. ❌<br>• <strong>C) Yunanistan:</strong> İttifak Bloğu'nda değil, <strong>İtilaf Devletleri</strong> safında yer almıştır; 1917 yılında İtilaf Bloğu'na katılan son Avrupa devletidir. (Doğru Cevap ✔️)<br>• <strong>D) Bulgaristan:</strong> 1915 yılında (Çanakkale zaferinin etkisiyle) İttifak Devletleri safında savaşa katılarak Osmanlı ile Almanya arasında kara bağlantısını sağlamıştır. ❌<br>• <strong>E) Osmanlı:</strong> 1914 yılında İttifak Devletleri yanında savaşa girmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İttifak Devletleri sadece <strong>4 devlettir</strong> (İtalya saf değiştirdikten sonra): <strong>Almanya, Avusturya-Macaristan, Osmanlı Devleti, Bulgaristan</strong>. Bu dördü dışındaki neredeyse tüm savaşan devletler (İngiltere, Fransa, Rusya, İtalya, ABD, Japonya, Yunanistan, Sırbistan, Romanya) İtilaf Bloğu'ndadır."
+  },
+  {
+    "id": "inkilap_d3_q15",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 15,
+    "questionText": "Birinci Dünya Savaşı sırasında Kafkas Cephesi'nde bazı Ermeni komitelerinin Rus ordusuyla iş birliği yapması ve sivil halka yönelik saldırılar düzenlemesi üzerine Osmanlı Devleti, güvenliği sağlamak ve bu iş birliğini engellemek amacıyla;\nI. Hınçak ve Taşnak Cemiyetlerini kapatma,\nII. Tehcir (Sevk ve İskân) Kanunu'nu çıkarma,\nIII. Brest-Litowsk Antlaşması'nı imzalama\nuygulamalarından hangilerine başvurmuştur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "I ve II"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (I ve II)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1915 baharında Kafkas Cephesi'nin gerisinde Ruslarla ortak hareket eden silahlı Ermeni çetelerinin ikmal hatlarını kesmesi ve Van başta olmak üzere Doğu Anadolu'da isyanlar çıkarması üzerine Osmanlı Hükûmeti bir dizi güvenlik tedbiri almıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> 24 Nisan 1915 tarihli genelge ile isyanları organize eden Hınçak ve Taşnak komite merkezleri kapatılmış, elebaşları tutuklanmıştır. ✔️<br>• <strong>II. Öncül:</strong> 27 Mayıs 1915'te çıkarılan Sevk ve İskân (Tehcir) Kanunu ile savaş bölgesindeki Ermeni nüfusun cephe gerisi güvenliğini sağlamak amacıyla Osmanlı toprağı olan Suriye ve Lübnan gibi daha güvenli bölgelere nakledilmesi kararlaştırılmıştır. ✔️<br>• <strong>III. Öncül:</strong> 3 Mart 1918'de imzalanan Brest-Litovsk Antlaşması, Sovyet Rusya'nın I. Dünya Savaşı'ndan çekilmesini düzenleyen uluslararası bir barış antlaşmasıdır; 1915'teki Ermeni olaylarına karşı alınan bir iç güvenlik tedbiri değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>1915 Ermeni olaylarına karşı Osmanlı'nın aldığı iki hukuki/idari tedbiri tarihleriyle eşleştirin: <strong>24 Nisan 1915</strong> (Hınçak-Taşnak komitelerinin kapatılması) ve <strong>27 Mayıs 1915</strong> (Tehcir / Sevk ve İskân Kanunu)."
+  },
+  {
+    "id": "inkilap_d3_q16",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 16,
+    "questionText": "Yirminci yüzyılın başlarında Osmanlı Devleti'ni destekleme ve ekonomik olarak kalkındırma görünümü altında, Osmanlı üzerindeki siyasî ve askerî nüfuzunu giderek artıran devlet aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İngiltere"
+      },
+      {
+        "key": "B",
+        "text": "İtalya"
+      },
+      {
+        "key": "C",
+        "text": "Almanya"
+      },
+      {
+        "key": "D",
+        "text": "Rusya"
+      },
+      {
+        "key": "E",
+        "text": "Fransa"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Almanya)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1871'de siyasi birliğini kurduktan sonra sömürge arayışına giren <strong>Almanya</strong>, İngiltere ve Fransa'nın Osmanlı toprak bütünlüğünü koruma politikasından vazgeçtiği bir dönemde Osmanlı'ya yaklaşmış; <em>Berlin–Bağdat Demiryolu</em> projesi ve askerî ıslah heyetleriyle (Goltz Paşa, Liman von Sanders) Osmanlı üzerindeki etkisini hızla artırmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) İngiltere:</strong> 1878 Berlin Antlaşması'ndan sonra Osmanlı'nın toprak bütünlüğünü koruma politikasını terk etmiş, Kıbrıs ve Mısır'ı işgal ederek Osmanlı'yı paylaşım politikasına yönelmiştir. ❌<br>• <strong>B) İtalya:</strong> Osmanlı'yı desteklemek yerine 1911'de Trablusgarp'a saldırarak doğrudan işgal politikası izlemiştir. ❌<br>• <strong>C) Almanya:</strong> \"Doğu'ya Açılım\" (Drang nach Osten) siyaseti gereği Osmanlı'yı kalkındırma, ordusunu modernize etme ve demiryolları inşa etme görünümü altında siyasî, ekonomik ve askerî nüfuzunu en üst düzeye çıkarmıştır. (Doğru Cevap ✔️)<br>• <strong>D) Rusya:</strong> Tarihsel olarak sıcak denizlere inme ve Panslavizm politikalarıyla Osmanlı'yı parçalamayı hedeflemiştir. ❌<br>• <strong>E) Fransa:</strong> 1881'de Tunus'u işgal etmiş ve XX. yüzyıl başlarında İngiltere-Rusya bloğunda (Üçlü İtilaf) yer almıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>II. Abdülhamit döneminin sonlarından I. Dünya Savaşı'na kadar Osmanlı'da <strong>\"Bağdat Demiryolu + Askerî Islah Heyetleri + Denge Politikası\"</strong> denildiğinde akla gelen tek devlet <strong>Almanya</strong>'dır."
+  },
+  {
+    "id": "inkilap_d3_q17",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 17,
+    "questionText": "Mustafa Kemal, Birinci Dünya Savaşı süresince;\nI. Çanakkale,\nII. Kafkas,\nIII. Hicaz-Yemen\ncephelerinden hangilerinde aktif görev alarak mücadele etmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "I ve II"
+      },
+      {
+        "key": "E",
+        "text": "II ve III"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (I ve II)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Mustafa Kemal, Birinci Dünya Savaşı boyunca toplam <strong>üç cephede</strong> sırasıyla görev yapmıştır: <strong>Çanakkale (1915)</strong>, <strong>Kafkas (1916–1917)</strong> ve <strong>Suriye-Filistin (1917–1918)</strong>.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül (Çanakkale):</strong> 19. Tümen Komutanı ve Anafartalar Grup Komutanı olarak Arıburnu, Conkbayırı ve Anafartalar'da üstün başarılar kazanmış, Albaylığa yükselmiştir. ✔️<br>• <strong>II. Öncül (Kafkas):</strong> 16. Kolordu Komutanı olarak görev yapmış, Muş ve Bitlis'i Rus işgalinden kurtarmış ve Tuğgeneralliğe yükselmiştir. ✔️<br>• <strong>III. Öncül (Hicaz-Yemen):</strong> Mustafa Kemal bu cephede görev yapmamıştır; Hicaz-Yemen Cephesi'nde Medine Müdafaası'nı gerçekleştiren komutan <strong>\"Çöl Kaplanı\" Fahrettin Paşa</strong>'dır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mustafa Kemal'in I. Dünya Savaşı cephelerini kronolojik olarak <strong>\"ÇİKS\"</strong> veya <strong>\"ÇKS\"</strong> (<strong>Ç</strong>anakkale – <strong>K</strong>afkas – <strong>S</strong>uriye-Filistin) biçiminde kodlayın. Irak, Kanal ve Hicaz-Yemen cephelerinde hiç görev yapmamıştır."
+  },
+  {
+    "id": "inkilap_d3_q18",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 18,
+    "questionText": "Birinci Dünya Savaşı'nda Osmanlı ordularının savaştığı;\nI. Makedonya,\nII. Galiçya,\nIII. Suriye-Filistin\ncephelerinden hangileri, Osmanlı Devleti'nin kendi sınırları dışında müttefiklerine destek amacıyla savaştığı cephelerdendir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (I ve II)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Osmanlı Devleti, Çanakkale zaferi ve Bulgaristan'ın savaşa girmesiyle Avrupa ile kara bağlantısı kurulunca müttefikleri Almanya, Avusturya-Macaristan ve Bulgaristan'a yardım etmek üzere sınırları dışına asker göndermiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül (Makedonya):</strong> Balkan Savaşları sonrası Osmanlı sınırları dışında kalan Makedonya'da, Bulgaristan ve Avusturya-Macaristan'a destek vermek amacıyla açılan <em>sınır dışı yardım cephesidir</em>. ✔️<br>• <strong>II. Öncül (Galiçya):</strong> Avusturya-Macaristan'a Rusya karşısında destek olmak üzere Osmanlı 15. Kolordusu'nun gönderildiği <em>sınır dışı yardım cephesidir</em>. ✔️<br>• <strong>III. Öncül (Suriye-Filistin):</strong> I. Dünya Savaşı döneminde Osmanlı Devleti'nin kendi sınırları içinde yer alan bir <em>savunma cephesidir</em>. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Osmanlı'nın sınır dışı yardım cephelerinin tamamı <strong>\"-ya\"</strong> ekiyle biter: <strong>Galiçya, Romanya, Makedonya</strong>. Bu üçlü dışında kalan cepheler Osmanlı toprakları içinde veya sınırında gerçekleşmiştir."
+  },
+  {
+    "id": "inkilap_d3_q19",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 19,
+    "questionText": "• Mustafa Kemal'in Birinci Dünya Savaşı boyunca görev aldığı son cephedir.\n• Kanal Harekâtı'nın ardından savunmaya geçilmesiyle devamı niteliğinde açılmış ve İngilizlere karşı savaşılmıştır.\nYukarıda temel özellikleri verilen cephe aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Çanakkale"
+      },
+      {
+        "key": "B",
+        "text": "Makedonya"
+      },
+      {
+        "key": "C",
+        "text": "Hicaz-Yemen"
+      },
+      {
+        "key": "D",
+        "text": "Kafkas"
+      },
+      {
+        "key": "E",
+        "text": "Suriye-Filistin"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Suriye-Filistin)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Kanal Harekâtlarının başarısız olmasının ardından karşı taarruza geçen İngiliz orduları Gazze, Kudüs ve Şam hattına ilerlemiş; bu süreçte <strong>Suriye-Filistin Savunma Cephesi</strong> oluşmuştur. Mustafa Kemal burada <strong>7. Ordu Komutanı</strong> ve Mondros sonrasında <strong>Yıldırım Orduları Grup Komutanı</strong> olarak görev yapmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Çanakkale:</strong> Mustafa Kemal'in I. Dünya Savaşı'nda görev yaptığı <em>ilk</em> cephedir (1915). ❌<br>• <strong>B) Makedonya:</strong> Osmanlı'nın sınır dışı yardım cephesidir; Mustafa Kemal bu cephede savaşmamıştır. ❌<br>• <strong>C) Hicaz-Yemen:</strong> Kutsal toprakları savunmak için açılan ve Fahrettin Paşa'nın öne çıktığı cephedir; Mustafa Kemal burada görev yapmamıştır. ❌<br>• <strong>D) Kafkas:</strong> Mustafa Kemal'in I. Dünya Savaşı'nda görev yaptığı <em>ikinci</em> cephedir (1916–1917) ve burada Ruslarla savaşılmıştır. ❌<br>• <strong>E) Suriye-Filistin:</strong> Kanal Cephesi'nin devamı olarak İngilizlere karşı savunma yapılan ve Mustafa Kemal'in Halep'in kuzeyinde (Katma) İngiliz ilerleyişini durdurduğu, I. Dünya Savaşı'ndaki <em>son</em> görev cephesidir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mustafa Kemal'in I. Dünya Savaşı'ndaki ilk cephesi <strong>Çanakkale</strong>, son cephesi ise <strong>Suriye-Filistin</strong>'dir. Mondros Ateşkesi imzalandığında Mustafa Kemal bu cephede (Yıldırım Orduları Grup Komutanı) bulunuyordu."
+  },
+  {
+    "id": "inkilap_d3_q20",
+    "testId": "inkilap_deneme_3",
+    "testTitle": "İnkılap Tarihi Deneme 3",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 20,
+    "questionText": "XIX. ve XX. yüzyıllarda Osmanlı Devleti'nde yaşanan aşağıdaki siyasî gelişmelerden hangisi, I. Balkan Savaşı'nın doğrudan iç politikaya yansıması olarak değerlendirilebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Parlamenter sisteme geçilmesi"
+      },
+      {
+        "key": "B",
+        "text": "Bab-ı Ali Baskını'nın gerçekleşmesi"
+      },
+      {
+        "key": "C",
+        "text": "Fikir akımlarının ortaya çıkması"
+      },
+      {
+        "key": "D",
+        "text": "Çok partili yaşamın başlaması"
+      },
+      {
+        "key": "E",
+        "text": "Meşrutiyet rejimine geçilmesi"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Bab-ı Ali Baskını'nın gerçekleşmesi)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br><strong>I. Balkan Savaşı (1912–1913)</strong> sırasında Osmanlı ordusunun ağır yenilgiler alması ve Edirne'nin elden çıkma tehlikesi üzerine İttihat ve Terakki Cemiyeti, <strong>23 Ocak 1913</strong>'te hükûmet merkezi olan Babıâli'yi basarak Kâmil Paşa Hükûmeti'ni devirmiş ve yönetimi tamamen ele geçirmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Parlamenter sisteme geçilmesi:</strong> 1876'da Kanun-ı Esasi'nin ilanı ve Mebusan Meclisi'nin açılmasıyla (I. Meşrutiyet) gerçekleşmiştir; I. Balkan Savaşı'ndan çok öncedir. ❌<br>• <strong>B) Bab-ı Ali Baskını'nın gerçekleşmesi:</strong> I. Balkan Savaşı yenilgisini ve Edirne'nin terk edilmek istenmesini gerekçe gösteren İttihat ve Terakki'nin 23 Ocak 1913'te gerçekleştirdiği bu hükûmet darbesi, savaşın Osmanlı iç politikasına en doğrudan sonucudur. (Doğru Cevap ✔️)<br>• <strong>C) Fikir akımlarının ortaya çıkması:</strong> Osmanlıcılık, İslamcılık, Batıcılık ve Türkçülük akımları XIX. yüzyıldaki Tanzimat ve Meşrutiyet süreçlerinde devleti dağılmaktan kurtarmak için doğmuştur. ❌<br>• <strong>D) Çok partili yaşamın başlaması:</strong> 1908'de II. Meşrutiyet'in ilanıyla birlikte (İttihat ve Terakki, Ahrar Fırkası, Hürriyet ve İtilaf Fırkası vb.) başlamıştır. ❌<br>• <strong>E) Meşrutiyet rejimine geçilmesi:</strong> 23 Aralık 1876'da I. Meşrutiyet'in ilanıyla gerçekleşmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Babıâli Baskını (23 Ocak 1913)</strong> bir <em>rejim değişikliği değil, hükûmet darbesidir</em>: Kâmil Paşa Hükûmeti devrilmiş, yerine Mahmut Şevket Paşa Hükûmeti kurulmuş ve 1918'e kadar sürecek olan İttihat ve Terakki tek parti/üç paşalar (Enver-Talat-Cemal) dönemi başlamıştır."
   }
 ];

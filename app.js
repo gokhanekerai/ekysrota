@@ -730,6 +730,37 @@ class EKYSApp {
           }
         ]
       },
+      'inkilap-denemeler': {
+        parentKey: 'inkilap-subtopics',
+        title: '📝 İnkılap Tarihi Denemeleri',
+        desc: '2027 EKYS İnkılap Tarihi 20\'şer soruluk özgün deneme testleri (3 Deneme • 60 Soru):',
+        items: [
+          {
+            id: 'inkilap_deneme_1_card',
+            name: '📝 İnkılap Tarihi Deneme 1',
+            icon: '📝',
+            desc: 'Atatürk İlkeleri ve İnkılap Tarihi 20 soruluk tam kapsamlı özgün deneme testi (20 Soru).',
+            filterKey: 'inkilap_deneme_1',
+            badge: '🔥 YENİ • 20 Soru'
+          },
+          {
+            id: 'inkilap_deneme_2_card',
+            name: '📝 İnkılap Tarihi Deneme 2',
+            icon: '📝',
+            desc: 'Millî Mücadele, Kongreler, Cepheler, İnkılaplar ve İlkeler karma denemesi (20 Soru).',
+            filterKey: 'inkilap_deneme_2',
+            badge: '🔥 YENİ • 20 Soru'
+          },
+          {
+            id: 'inkilap_deneme_3_card',
+            name: '📝 İnkılap Tarihi Deneme 3',
+            icon: '📝',
+            desc: 'Atatürk Dönemi Dış Politika, Cumhuriyet İnkılapları ve Kurtuluş Savaşı karma denemesi (20 Soru).',
+            filterKey: 'inkilap_deneme_3',
+            badge: '🔥 YENİ • 20 Soru'
+          }
+        ]
+      },
       'inkilap-soru-kampi': {
         parentKey: 'inkilap-subtopics',
         title: '🔥 Soru Kampı',
@@ -774,6 +805,15 @@ class EKYSApp {
             filterKey: 'inkilap_sk_1',
             targetSubtopic: 'inkilap-soru-kampi',
             badge: '🔥 3 Test • 49 Soru'
+          },
+          {
+            id: 'inkilap_denemeler_hub_card',
+            name: '📝 İnkılap Tarihi Denemeleri',
+            icon: '📝',
+            desc: '2027 EKYS İnkılap Tarihi 20\'şer soruluk özgün deneme serisi (3 Deneme • 60 Soru).',
+            filterKey: 'inkilap_deneme_1',
+            targetSubtopic: 'inkilap-denemeler',
+            badge: '🔥 YENİ • 3 Deneme • 60 Soru'
           },
           {
             id: 'inkilap_bolum1_t1_card',
@@ -4652,6 +4692,7 @@ class EKYSApp {
       if (filterKey === 'tarih15') return (q.testId === 'tarih15');
       if (filterKey === 'tarih16') return (q.testId === 'tarih16');
       if (filterKey.startsWith('inkilap_sk_')) return (q.testId === filterKey);
+      if (filterKey.startsWith('inkilap_deneme_')) return (q.testId === filterKey);
       if (filterKey === 'inkilap_bolum1_t4') return (q.testId === 'inkilap_bolum1_t4');
       if (filterKey === 'inkilap_bolum1_t5') return (q.testId === 'inkilap_bolum1_t5');
       if (filterKey === 'inkilap_bolum1_t1') return (q.testId === 'inkilap_bolum1_t1');
