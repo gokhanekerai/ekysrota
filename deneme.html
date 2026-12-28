@@ -210,7 +210,7 @@
           <div id="myRankBanner" class="hidden" style="margin-top:10px;padding:11px 14px;border-radius:10px;background:rgba(56,189,248,.14);border:1px solid rgba(56,189,248,.35);font-size:13.5px;font-weight:700;color:#e0f2fe;"></div>
           <div style="overflow-x:auto;">
             <table>
-              <thead><tr><th>#</th><th>Aday</th><th>İl</th><th>Doğru</th><th>Puan</th><th>Süre</th></tr></thead>
+              <thead><tr id="lbHeadRow"><th>#</th><th>Aday</th><th>İl</th><th>Doğru</th><th>Puan</th><th>Süre</th></tr></thead>
               <tbody id="lbBody"></tbody>
             </table>
           </div>
@@ -273,6 +273,59 @@
       let startTs = 0;
       let timerInt = null;
       let mySubmissionId = '';
+
+      const BAD_WORDS = [
+        'amk','aq','amq','amina','amcik','sik','siktir','sikerim','sikeyim','orospu','oc','oç','piç','pic',
+        'yarrak','yarak','tasak','tassak','got','göt','kahpe','ibne','puşt','pust','pezevenk','gerizekali',
+        'salak','aptal','mal','angut','dangalak','haysiyetsiz','serefsiz','şerefsiz','bok','boktan','anan',
+        'bacini','yavsak','yavşak','kaltak','fahise','fahişe','surtuk','sürtük','fuck','shit','bitch','asshole',
+        'porn','sex','seks','http','www','tme','telegram','reklam'
+      ];
+
+      function validateDisplayName(raw) {
+        const s = String(raw || '').replace(/\s+/g, ' ').trim();
+        if (s.length < 3) return { ok: false, msg: 'Lütfen en az 3 harften oluşan geçerli bir Ad Soyad veya Rumuz yazın.' };
+        if (!/^[A-Za-zÇĞİÖŞÜçğıöşü\s]+$/.test(s)) {
+          return { ok: false, msg: 'Ad Soyad alanında yalnızca harf ve boşluk kullanılabilir (rakam, sembol veya link yasaktır).' };
+        }
+        const norm = s
+          .toLocaleLowerCase('tr-TR')
+          .replace(/ç/g, 'c').replace(/ğ/g, 'g').replace(/ı/g, 'i').replace(/ö/g, 'o').replace(/ş/g, 's').replace(/ü/g, 'u')
+          .replace(/[^a-z]/g, '');
+        const collapsed = norm.replace(/(.)\1{2,}/g, '$1$1');
+        if (norm.length < 3) return { ok: false, msg: 'Lütfen geçerli bir Ad Soyad yazın.' };
+        for (const w of BAD_WORDS) {
+          const wn = w.replace(/ç/g, 'c').replace(/ğ/g, 'g').replace(/ı/g, 'i').replace(/ö/g, 'o').replace(/ş/g, 's').replace(/ü/g, 'u');
+          if (wn.length <= 3) {
+            const tokens = s.toLocaleLowerCase('tr-TR').split(/\s+/).map((t) =>
+              t.replace(/ç/g, 'c').replace(/ğ/g, 'g').replace(/ı/g, 'i').replace(/ö/g, 'o').replace(/ş/g, 's').replace(/ü/g, 'u')
+            );
+            if (tokens.includes(wn)) return { ok: false, msg: 'Lütfen uygun ve gerçek bir Ad Soyad yazın.' };
+          } else if (norm.includes(wn) || collapsed.includes(wn)) {
+            return { ok: false, msg: 'Lütfen uygun ve gerçek bir Ad Soyad yazın.' };
+          }
+        }
+        return { ok: true, clean: s };
+      }
+
+      function formatPublicName(raw) {
+        const parts = String(raw || '').trim().split(/\s+/).filter(Boolean);
+        if (!parts.length) return 'Aday';
+        const cap = (w) => w.charAt(0).toLocaleUpperCase('tr-TR') + w.slice(1).toLocaleLowerCase('tr-TR');
+        if (parts.length === 1) return cap(parts[0]);
+        return `${cap(parts[0])} ${parts[parts.length - 1].charAt(0).toLocaleUpperCase('tr-TR')}.`;
+      }
+
+      async function adminDeleteEntry(docId, displayName) {
+        if (!IS_ADMIN || !docId) return;
+        if (!confirm(`"${displayName}" kaydını sıralamadan kaldırmak istediğinize emin misiniz?`)) return;
+        await fetch(`${FS_BASE}/tg_scores/${encodeURIComponent(docId)}`, {
+          method: 'PATCH',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ fields: { kind: { stringValue: `${EXAM.examId}_deleted` } } })
+        });
+        await loadLeaderboard();
+      }
 
       function fmtSec(s) {
         const m = Math.floor(s / 60);
@@ -422,18 +475,37 @@
             rankBanner.classList.add('hidden');
           }
 
+          const headRow = document.getElementById('lbHeadRow');
+          if (headRow) {
+            headRow.innerHTML = IS_ADMIN
+              ? '<th>#</th><th>Aday</th><th>İl</th><th>Doğru</th><th>Puan</th><th>Süre</th><th>Sil</th>'
+              : '<th>#</th><th>Aday</th><th>İl</th><th>Doğru</th><th>Puan</th><th>Süre</th>';
+          }
+
           const tbody = document.getElementById('lbBody');
           tbody.innerHTML = '';
           const medals = ['🥇', '🥈', '🥉'];
-          rows.slice(0, displayLimit).forEach((r, idx) => {
+          const listToShow = IS_ADMIN ? rows : rows.slice(0, displayLimit);
+          listToShow.forEach((r, idx) => {
             const tr = document.createElement('tr');
             if (r.id === mySubmissionId) tr.className = 'me-row';
             const badge = medals[idx] || String(idx + 1);
-            tr.innerHTML = `<td>${badge}</td><td>${r.name.replace(/</g, '&lt;')}</td><td>${r.city.replace(/</g, '&lt;')}</td><td><b>${r.correct}/${EXAM.questions.length}</b></td><td><b>${r.score.toFixed(1)}</b></td><td>${fmtSec(r.durationSec)}</td>`;
+            const shownName = IS_ADMIN ? r.name : formatPublicName(r.name);
+            tr.innerHTML = `<td>${badge}</td><td>${shownName.replace(/</g, '&lt;')}</td><td>${r.city.replace(/</g, '&lt;')}</td><td><b>${r.correct}/${EXAM.questions.length}</b></td><td><b>${r.score.toFixed(1)}</b></td><td>${fmtSec(r.durationSec)}</td>`;
+            if (IS_ADMIN) {
+              const tdDel = document.createElement('td');
+              const delBtn = document.createElement('button');
+              delBtn.type = 'button';
+              delBtn.textContent = '🗑️';
+              delBtn.style.cssText = 'background:#7f1d1d;color:#fff;border:none;border-radius:6px;padding:4px 8px;cursor:pointer;';
+              delBtn.onclick = () => adminDeleteEntry(r.id, r.name);
+              tdDel.appendChild(delBtn);
+              tr.appendChild(tdDel);
+            }
             tbody.appendChild(tr);
           });
           if (!rows.length) {
-            tbody.innerHTML = '<tr><td colspan="6" style="text-align:center;color:#94a3b8;">Henüz katılım yok — ilk çözen siz olun!</td></tr>';
+            tbody.innerHTML = `<tr><td colspan="${IS_ADMIN ? 7 : 6}" style="text-align:center;color:#94a3b8;">Henüz katılım yok — ilk çözen siz olun!</td></tr>`;
           }
         } catch (e) {
           document.getElementById('lbSummary').textContent = 'Sıralama alınamadı, lütfen Yenile butonuna tıklayın.';
@@ -501,8 +573,9 @@
       }
 
       document.getElementById('btnStart').onclick = () => {
-        const name = inpName.value.trim();
-        if (name.length < 2) { alert('Lütfen adınızı veya rumuzunuzu yazın.'); inpName.focus(); return; }
+        const chk = validateDisplayName(inpName.value);
+        if (!chk.ok) { alert(chk.msg); inpName.focus(); return; }
+        inpName.value = chk.clean;
         document.getElementById('introScreen').classList.add('hidden');
         document.getElementById('examScreen').classList.remove('hidden');
         const tb = document.getElementById('timerBox');
