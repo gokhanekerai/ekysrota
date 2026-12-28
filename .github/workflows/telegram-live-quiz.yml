@@ -1,12 +1,6 @@
 name: EKYSrota Live Timed Quiz
 
 on:
-  schedule:
-    # Plan B (TRT = UTC+3): 10:30 (20) | 15:30 (20) | 19:30 (40) | 20:00 (40 + Genel Final)
-    - cron: '30 7 * * *'
-    - cron: '30 12 * * *'
-    - cron: '30 16 * * *'
-    - cron: '0 17 * * *'
   workflow_dispatch:
     inputs:
       mode:

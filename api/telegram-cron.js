@@ -695,12 +695,15 @@ module.exports = async function handler(req, res) {
       }
     }
 
-    // Default: quiz -> artık GitHub Actions Canlı Süreli Yarışma Motoru (10:30 • 15:30 • 19:30 • 20:00) yürütüyor;
-    // eski cron-job.org toplu quiz çağrıları çakışmasın diye sessizce pas geçilir (force=1 manuel test hariç).
-    if (!force) {
-      return res.status(200).json({ ok: true, type, skipped: 'migrated_to_github_live_quiz' });
-    }
+    // Default: quiz -> doğrudan @ekysrota_sohbet canlı test grubuna (is_anonymous: false, isimli!) + kanala "Grupta Cevapla" duyurusu
+    // Siyah zeminli PNG (item.img) ve grafik/tablo/şekil soruları hariç; sadece temiz metin + Coğrafya haritaları kullanılır
     const group = '@ekysrota_sohbet';
+    const cleanQuizzes = pool.quizzes.filter((q) => {
+      if (!q || !q.q || q.img) return false;
+      if (/grafik|tablo|şekil|diyagram|pasta|sütun|histogram|piramit/i.test(q.q)) return false;
+      if (q.mapImg && /grafik|tablo|chart|table|sekil/i.test(String(q.mapImg))) return false;
+      return true;
+    });
     const ROUND_PLANS = {
       1: {
         title: '1. Tur (10 Soru): Genel Kültür (8) + İnkılap Tarihi (2)',
@@ -742,8 +745,8 @@ module.exports = async function handler(req, res) {
       qTitle = plan.title;
       const usedSet = new Set();
       for (const [tag, n] of plan.mix) {
-        const sub = pool.quizzes.filter((q) => q.t && q.t.includes(tag) && !usedSet.has(q.q));
-        const picked = pickWithoutRepeat(sub.length ? sub : pool.quizzes, n, usedSet);
+        const sub = cleanQuizzes.filter((q) => q.t && q.t.includes(tag) && !usedSet.has(q.q));
+        const picked = pickWithoutRepeat(sub.length ? sub : cleanQuizzes, n, usedSet);
         picked.forEach((p) => { usedSet.add(p.q); chosen.push(p); });
       }
     } else {
@@ -770,12 +773,12 @@ module.exports = async function handler(req, res) {
       const campPhase = getCampPhase(campDate);
       const dayCount = Math.min(maxCount, Math.max(count, 10));
       if (campPhase) {
-        const filtered = pool.quizzes.filter((q) => q.t && campPhase.tags.some((t) => q.t.includes(t)));
-        chosen = pickWithoutRepeat(filtered.length ? filtered : pool.quizzes, dayCount, new Set());
+        const filtered = cleanQuizzes.filter((q) => q.t && campPhase.tags.some((t) => q.t.includes(t)));
+        chosen = pickWithoutRepeat(filtered.length ? filtered : cleanQuizzes, dayCount, new Set());
         qTitle = campPhase.title;
       } else {
-        const filtered = topic === 'all' ? pool.quizzes : pool.quizzes.filter((q) => q.t && q.t.includes(topic));
-        chosen = pickWithoutRepeat(filtered.length ? filtered : pool.quizzes, dayCount, new Set());
+        const filtered = topic === 'all' ? cleanQuizzes : cleanQuizzes.filter((q) => q.t && q.t.includes(topic));
+        chosen = pickWithoutRepeat(filtered.length ? filtered : cleanQuizzes, dayCount, new Set());
         const qTitles = {
           mevzuat: 'Mevzuat: Tüm Kanunlar',
           egitim: 'Eğitim Bilimleri & Maarif Modeli',
