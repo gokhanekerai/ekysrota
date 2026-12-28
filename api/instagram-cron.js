@@ -178,6 +178,17 @@ const CAROUSELS = [
   }
 ];
 
+function withGrowthHook(cap) {
+  const s = String(cap || '');
+  if (s.includes('deneme.html') || s.includes('@ekysrota_sohbet')) return s;
+  const hook = '🏆 Ücretsiz Türkiye Geneli Online Deneme: ekysrota.web.app/deneme.html\n📘 5\'li Renkli Özet PDF & Canlı Testler: Telegram @ekysrota_sohbet';
+  const hashIdx = s.indexOf('\n\n#');
+  if (hashIdx >= 0) {
+    return s.slice(0, hashIdx) + '\n' + hook + s.slice(hashIdx);
+  }
+  return s + '\n\n' + hook;
+}
+
 function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
 }
@@ -382,10 +393,11 @@ module.exports = async function handler(req, res) {
         ? HAP_CARDS[manualIdx - 1]
         : HAP_CARDS[dayIdx % HAP_CARDS.length];
       currentFile = item.file;
-      const fbPromise = publishToFacebookPage(fbPageId, igToken, 'photo', item.url, item.caption);
+      const cap = withGrowthHook(item.caption);
+      const fbPromise = publishToFacebookPage(fbPageId, igToken, 'photo', item.url, cap);
       const created = await graphPost(`/${igUserId}/media`, {
         image_url: item.url,
-        caption: item.caption,
+        caption: cap,
         access_token: igToken
       });
       const statusCode = await waitForContainer(created.id, igToken, 8);
@@ -414,9 +426,10 @@ module.exports = async function handler(req, res) {
         : CAROUSELS[dayIdx % CAROUSELS.length];
       currentFile = `carousel_${car.id}`;
       const slideUrls = [1, 2, 3, 4, 5, 6].map((n) => `${PUBLIC_CAROUSEL_BASE}/${car.id}/s${n}.jpg`);
+      const carCap = withGrowthHook(car.caption);
       const fbPromise = skipFb
         ? Promise.resolve({ ok: true, skipped: 'skipFb' })
-        : publishToFacebookPage(fbPageId, igToken, 'photo', slideUrls[0], car.caption);
+        : publishToFacebookPage(fbPageId, igToken, 'photo', slideUrls[0], carCap);
       const childCreated = await Promise.all(
         slideUrls.map((image_url) => graphPost(`/${igUserId}/media`, {
           image_url,
@@ -429,7 +442,7 @@ module.exports = async function handler(req, res) {
       const parent = await graphPost(`/${igUserId}/media`, {
         media_type: 'CAROUSEL',
         children: childIds.join(','),
-        caption: car.caption,
+        caption: carCap,
         access_token: igToken
       });
       const statusCode = await waitForContainer(parent.id, igToken, 8);
@@ -465,10 +478,11 @@ module.exports = async function handler(req, res) {
         ? combined[manualIdx - 1]
         : combined[dayIdx % combined.length];
       currentFile = item.file;
-      const fbPromise = publishToFacebookPage(fbPageId, igToken, 'photo', item.url, item.caption);
+      const cap = withGrowthHook(item.caption);
+      const fbPromise = publishToFacebookPage(fbPageId, igToken, 'photo', item.url, cap);
       const created = await graphPost(`/${igUserId}/media`, {
         image_url: item.url,
-        caption: item.caption,
+        caption: cap,
         access_token: igToken
       });
       const statusCode = await waitForContainer(created.id, igToken, 8);
@@ -498,7 +512,7 @@ module.exports = async function handler(req, res) {
     currentFile = chosenFile;
 
     const videoUrl = `${PUBLIC_REEL_BASE}/${chosenFile}`;
-    const caption = REEL_CAPTIONS[dayIdx % REEL_CAPTIONS.length];
+    const caption = withGrowthHook(REEL_CAPTIONS[dayIdx % REEL_CAPTIONS.length]);
 
     // Instagram Reels işlenirken Facebook video yüklemesini paralel başlat (Reels bekleme: 24x2s = 48s, Vercel maxDuration 60s)
     const fbPromise = skipFb

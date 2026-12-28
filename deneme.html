@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EKYSrota 2027 — Türkiye Geneli Ücretsiz Online Deneme Sınavı</title>
+  <meta name="description" content="MEB EKYS 2027 Türkiye Geneli Ücretsiz Online Deneme Sınavı. 40 soru, 50 dakika, anında karne, 4 parçalı çözümler ve canlı Türkiye sıralaması." />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --card2: #1e293b;
+      --border: #293548;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent2: #2563eb;
+      --green: #22c55e;
+      --red: #ef4444;
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 18px 14px 48px; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 12px 16px; background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; margin-bottom: 16px; gap: 10px; flex-wrap: wrap;
+    }
+    .brand { font-weight: 800; font-size: 16px; color: var(--accent); letter-spacing: .2px; }
+    .brand span { color: #fff; font-weight: 600; font-size: 13px; margin-left: 6px; opacity: .85; }
+    .timer {
+      background: #1e293b; border: 1px solid #334155; padding: 6px 12px;
+      border-radius: 10px; font-weight: 800; font-variant-numeric: tabular-nums;
+      color: #fbbf24; font-size: 15px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 20px; margin-bottom: 16px;
+    }
+    .hero h1 { font-size: 22px; font-weight: 800; margin-bottom: 8px; line-height: 1.3; }
+    .hero p { color: var(--muted); font-size: 14px; margin-bottom: 14px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .pill {
+      background: rgba(56,189,248,.12); color: #7dd3fc; border: 1px solid rgba(56,189,248,.28);
+      padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 700;
+    }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 580px) { .grid2 { grid-template-columns: 1fr; } }
+    label { display: block; font-size: 13px; font-weight: 700; color: #cbd5e1; margin-bottom: 5px; }
+    input, select {
+      width: 100%; padding: 11px 12px; border-radius: 10px; border: 1px solid var(--border);
+      background: #0f172a; color: #fff; font-size: 14px; outline: none;
+    }
+    input:focus, select:focus { border-color: var(--accent); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 18px; border-radius: 12px; border: none; font-weight: 800;
+      font-size: 14px; cursor: pointer; text-decoration: none; transition: .15s;
+    }
+    .btn-primary { background: linear-gradient(135deg, #2563eb, #0284c7); color: #fff; width: 100%; }
+    .btn-primary:hover { filter: brightness(1.08); }
+    .btn-green { background: #16a34a; color: #fff; }
+    .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    .btn-tg { background: #0088cc; color: #fff; }
+    .btn-wa { background: #25d366; color: #052e16; }
+    .hidden { display: none !important; }
+    .q-cat {
+      display: inline-block; font-size: 12px; font-weight: 700; color: #38bdf8;
+      background: rgba(56,189,248,.12); padding: 4px 10px; border-radius: 999px; margin-bottom: 10px;
+    }
+    .q-text { font-size: 16px; font-weight: 600; white-space: pre-line; margin-bottom: 16px; color: #f8fafc; }
+    .opt {
+      display: flex; align-items: flex-start; gap: 10px; width: 100%; text-align: left;
+      padding: 12px 14px; margin-bottom: 9px; border-radius: 12px; cursor: pointer;
+      background: #0f172a; border: 1.5px solid var(--border); color: var(--text); font-size: 14.5px;
+    }
+    .opt:hover { border-color: #475569; }
+    .opt.selected { border-color: var(--accent); background: rgba(56,189,248,.14); }
+    .opt-key {
+      min-width: 26px; height: 26px; border-radius: 8px; background: var(--card2);
+      display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px;
+    }
+    .opt.selected .opt-key { background: var(--accent); color: #0b1120; }
+    .nav-row { display: flex; justify-content: space-between; gap: 10px; margin-top: 14px; }
+    .q-dots { display: grid; grid-template-columns: repeat(10, 1fr); gap: 6px; margin-top: 14px; }
+    @media (max-width: 520px) { .q-dots { grid-template-columns: repeat(8, 1fr); } }
+    .dot {
+      height: 32px; border-radius: 8px; border: 1px solid var(--border); background: #0f172a;
+      color: var(--muted); font-weight: 700; font-size: 12px; cursor: pointer;
+    }
+    .dot.answered { background: rgba(34,197,94,.2); border-color: #22c55e; color: #86efac; }
+    .dot.current { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(56,189,248,.35); color: #fff; }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 14px 0; }
+    @media (max-width: 520px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+    .stat {
+      background: #0f172a; border: 1px solid var(--border); border-radius: 12px;
+      padding: 12px; text-align: center;
+    }
+    .stat .val { font-size: 22px; font-weight: 900; }
+    .stat .lbl { font-size: 12px; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 10px; }
+    th, td { padding: 9px 8px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { color: var(--muted); font-size: 12px; text-transform: uppercase; }
+    .me-row { background: rgba(56,189,248,.14); font-weight: 700; }
+    .cta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+    @media (max-width: 560px) { .cta-grid { grid-template-columns: 1fr; } }
+    .rev-item { border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 10px; background: #0f172a; }
+    .rev-ok { border-left: 4px solid var(--green); }
+    .rev-bad { border-left: 4px solid var(--red); }
+    .rev-exp { font-size: 13px; color: #cbd5e1; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border); }
+    .footer-note { text-align: center; color: var(--muted); font-size: 12px; margin-top: 22px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">🎯 EKYSrota 2027 <span>Türkiye Geneli Online Deneme</span></div>
+      <div id="timerBox" class="timer hidden">⏱️ 50:00</div>
+    </div>
+
+    <!-- INTRO SCREEN -->
+    <div id="introScreen" class="card hero">
+      <h1>🏆 EKYS 2027 Türkiye Geneli Ücretsiz Online Deneme #1</h1>
+      <p>Gerçek 2027 MEB EKYS müfredat oranlarına %100 uygun, şifresiz ve ücretsiz 40 soruluk deneme sınavı. Bitirdiğiniz anda puanınız, konu analiziniz ve <b>canlı Türkiye geneli sıralamanız</b> hesaplanır.</p>
+      <div class="pills">
+        <span class="pill">📝 40 Özgün Soru</span>
+        <span class="pill">⏱️ 50 Dakika</span>
+        <span class="pill">📊 Anında Türkiye Sıralaması</span>
+        <span class="pill">✅ Açıklamalı Çözümler</span>
+      </div>
+      <div class="grid2">
+        <div>
+          <label for="inpName">Ad Soyad veya Rumuz *</label>
+          <input id="inpName" type="text" maxlength="36" placeholder="Örn: Ahmet Yılmaz" />
+        </div>
+        <div>
+          <label for="inpCity">İl *</label>
+          <select id="inpCity"></select>
+        </div>
+      </div>
+      <button id="btnStart" class="btn btn-primary">🚀 Deneme Sınavına Başla (Ücretsiz)</button>
+      <div style="margin-top:12px; text-align:center;">
+        <button id="btnViewLbOnly" class="btn btn-outline" style="width:100%;">🏆 Sadece Canlı Türkiye Sıralamasını Gör</button>
+      </div>
+    </div>
+
+    <!-- EXAM SCREEN -->
+    <div id="examScreen" class="hidden">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+          <span id="qCat" class="q-cat"></span>
+          <span id="qProg" style="font-size:13px;color:#94a3b8;font-weight:700;"></span>
+        </div>
+        <div id="qText" class="q-text"></div>
+        <div id="optBox"></div>
+        <div class="nav-row">
+          <button id="btnPrev" class="btn btn-outline">◀ Önceki</button>
+          <button id="btnNext" class="btn btn-primary" style="width:auto;min-width:140px;">Sonraki ▶</button>
+          <button id="btnFinish" class="btn btn-green">✅ Sınavı Bitir</button>
+        </div>
+      </div>
+      <div class="card">
+        <div style="font-size:13px;font-weight:700;color:#cbd5e1;">Soru Gezgini (Yeşil: İşaretlendi)</div>
+        <div id="qDots" class="q-dots"></div>
+      </div>
+    </div>
+
+    <!-- RESULT & LEADERBOARD SCREEN -->
+    <div id="resultScreen" class="hidden">
+      <div id="personalKarne" class="card">
+        <h2 style="font-size:20px;margin-bottom:6px;">🎯 Deneme Sınavı Karneniz</h2>
+        <p id="resUserInfo" style="color:var(--muted);font-size:13.5px;"></p>
+        <div class="stats">
+          <div class="stat"><div id="stScore" class="val" style="color:#38bdf8;">0</div><div class="lbl">EKYS Puanı</div></div>
+          <div class="stat"><div id="stCorrect" class="val" style="color:#22c55e;">0</div><div class="lbl">Doğru</div></div>
+          <div class="stat"><div id="stWrong" class="val" style="color:#ef4444;">0</div><div class="lbl">Yanlış</div></div>
+          <div class="stat"><div id="stEmpty" class="val" style="color:#f59e0b;">0</div><div class="lbl">Boş</div></div>
+        </div>
+        <div id="catBreakdown" style="font-size:13px;color:#cbd5e1;margin-top:8px;"></div>
+        <div class="cta-grid">
+          <a class="btn btn-tg" href="https://t.me/ekysrota_sohbet" target="_blank" rel="noopener">📢 Telegram Canlı Test Grubu</a>
+          <a class="btn btn-primary" href="https://ekysrota.web.app" target="_blank" rel="noopener">🌐 3.897+ Soru Bankası (EKYSrota)</a>
+          <a id="btnWaShare" class="btn btn-wa" href="#" target="_blank" rel="noopener">📤 WhatsApp'ta Meslektaşına Gönder</a>
+          <button id="btnToggleReview" class="btn btn-outline">📖 Açıklamalı Çözümleri Gör</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <h2 style="font-size:18px;">🏆 Türkiye Geneli Canlı Sıralama</h2>
+          <button id="btnRefreshLb" class="btn btn-outline" style="padding:7px 12px;font-size:12px;">🔄 Yenile</button>
+        </div>
+        <p id="lbSummary" style="color:var(--muted);font-size:13px;margin-top:4px;">Yükleniyor...</p>
+        <div style="overflow-x:auto;">
+          <table>
+            <thead><tr><th>#</th><th>Aday</th><th>İl</th><th>Doğru</th><th>Puan</th><th>Süre</th></tr></thead>
+            <tbody id="lbBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="reviewBox" class="card hidden">
+        <h2 style="font-size:18px;margin-bottom:12px;">📖 40 Sorunun Açıklamalı Çözümleri</h2>
+        <div id="reviewList"></div>
+      </div>
+    </div>
+
+    <div class="footer-note">Gökhan Eker • EKYSrota 2027 • Tüm hakları saklıdır | <a href="https://ekysrota.web.app" style="color:#38bdf8;">ekysrota.web.app</a></div>
+  </div>
+
+  <script src="data/tg-deneme-01.js?v=395.0"></script>
+  <script>
+    (function () {
+      const FS_BASE = 'https://firestore.googleapis.com/v1/projects/ekysrota/databases/(default)/documents';
+      const EXAM = window.EKYS_TG_DENEME_01;
+      const CITIES = ['Adana','Adıyaman','Afyonkarahisar','Ağrı','Aksaray','Amasya','Ankara','Antalya','Ardahan','Artvin','Aydın','Balıkesir','Bartın','Batman','Bayburt','Bilecik','Bingöl','Bitlis','Bolu','Burdur','Bursa','Çanakkale','Çankırı','Çorum','Denizli','Diyarbakır','Düzce','Edirne','Elazığ','Erzincan','Erzurum','Eskişehir','Gaziantep','Giresun','Gümüşhane','Hakkâri','Hatay','Iğdır','Isparta','İstanbul','İzmir','Kahramanmaraş','Karabük','Karaman','Kars','Kastamonu','Kayseri','Kırıkkale','Kırklareli','Kırşehir','Kilis','Kocaeli','Konya','Kütahya','Malatya','Manisa','Mardin','Mersin','Muğla','Muş','Nevşehir','Niğde','Ordu','Osmaniye','Rize','Sakarya','Samsun','Siirt','Sinop','Sivas','Şanlıurfa','Şırnak','Tekirdağ','Tokat','Trabzon','Tunceli','Uşak','Van','Yalova','Yozgat','Zonguldak'];
+      const LETTERS = ['A', 'B', 'C', 'D', 'E'];
+
+      const inpName = document.getElementById('inpName');
+      const inpCity = document.getElementById('inpCity');
+      CITIES.forEach((c) => {
+        const opt = document.createElement('option');
+        opt.value = c; opt.textContent = c;
+        if (c === 'İstanbul') opt.selected = true;
+        inpCity.appendChild(opt);
+      });
+
+      let answers = new Array(EXAM.questions.length).fill(-1);
+      let curIdx = 0;
+      let startTs = 0;
+      let timerInt = null;
+      let mySubmissionId = '';
+
+      function fmtSec(s) {
+        const m = Math.floor(s / 60);
+        const r = s % 60;
+        return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+      }
+
+      function renderQuestion() {
+        const q = EXAM.questions[curIdx];
+        document.getElementById('qCat').textContent = q.cat;
+        document.getElementById('qProg').textContent = `Soru ${curIdx + 1} / ${EXAM.questions.length}`;
+        document.getElementById('qText').textContent = q.q;
+        const box = document.getElementById('optBox');
+        box.innerHTML = '';
+        q.o.forEach((txt, oi) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'opt' + (answers[curIdx] === oi ? ' selected' : '');
+          b.innerHTML = `<span class="opt-key">${LETTERS[oi]}</span><span>${txt.replace(/</g, '&lt;')}</span>`;
+          b.onclick = () => {
+            answers[curIdx] = oi;
+            renderQuestion();
+            renderDots();
+          };
+          box.appendChild(b);
+        });
+        document.getElementById('btnPrev').disabled = curIdx === 0;
+        document.getElementById('btnNext').classList.toggle('hidden', curIdx === EXAM.questions.length - 1);
+      }
+
+      function renderDots() {
+        const dots = document.getElementById('qDots');
+        dots.innerHTML = '';
+        EXAM.questions.forEach((_, i) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'dot' + (answers[i] >= 0 ? ' answered' : '') + (i === curIdx ? ' current' : '');
+          b.textContent = String(i + 1);
+          b.onclick = () => { curIdx = i; renderQuestion(); renderDots(); };
+          dots.appendChild(b);
+        });
+      }
+
+      async function saveResultToFirestore(rec) {
+        const docId = `tgd1_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`;
+        mySubmissionId = docId;
+        await fetch(`${FS_BASE}/tg_scores/${encodeURIComponent(docId)}`, {
+          method: 'PATCH',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            fields: {
+              kind: { stringValue: EXAM.examId },
+              name: { stringValue: rec.name },
+              city: { stringValue: rec.city },
+              correct: { integerValue: String(rec.correct) },
+              wrong: { integerValue: String(rec.wrong) },
+              empty: { integerValue: String(rec.empty) },
+              score: { doubleValue: rec.score },
+              durationSec: { integerValue: String(rec.durationSec) },
+              submittedAt: { integerValue: String(Date.now()) }
+            }
+          })
+        });
+      }
+
+      async function loadLeaderboard() {
+        document.getElementById('lbSummary').textContent = 'Canlı sıralama yükleniyor...';
+        try {
+          const res = await fetch(`${FS_BASE}:runQuery`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              structuredQuery: {
+                from: [{ collectionId: 'tg_scores' }],
+                where: {
+                  fieldFilter: {
+                    field: { fieldPath: 'kind' },
+                    op: 'EQUAL',
+                    value: { stringValue: EXAM.examId }
+                  }
+                }
+              }
+            })
+          });
+          const data = await res.json();
+          const rows = (Array.isArray(data) ? data : [])
+            .map((x) => x.document)
+            .filter(Boolean)
+            .map((d) => {
+              const f = d.fields || {};
+              return {
+                id: d.name.split('/').pop(),
+                name: (f.name && f.name.stringValue) || 'Aday',
+                city: (f.city && f.city.stringValue) || '-',
+                correct: parseInt((f.correct && f.correct.integerValue) || '0', 10),
+                score: Number((f.score && (f.score.doubleValue !== undefined ? f.score.doubleValue : f.score.integerValue)) || 0),
+                durationSec: parseInt((f.durationSec && f.durationSec.integerValue) || '0', 10)
+              };
+            })
+            .sort((a, b) => (b.correct - a.correct) || (a.durationSec - b.durationSec));
+
+          document.getElementById('lbSummary').textContent = `Toplam ${rows.length} katılımcı • Eşit puanda daha hızlı bitiren üstte yer alır.`;
+          const tbody = document.getElementById('lbBody');
+          tbody.innerHTML = '';
+          const medals = ['🥇', '🥈', '🥉'];
+          rows.slice(0, 50).forEach((r, idx) => {
+            const tr = document.createElement('tr');
+            if (r.id === mySubmissionId) tr.className = 'me-row';
+            const badge = medals[idx] || String(idx + 1);
+            tr.innerHTML = `<td>${badge}</td><td>${r.name.replace(/</g, '&lt;')}</td><td>${r.city.replace(/</g, '&lt;')}</td><td><b>${r.correct}/${EXAM.questions.length}</b></td><td><b>${r.score.toFixed(1)}</b></td><td>${fmtSec(r.durationSec)}</td>`;
+            tbody.appendChild(tr);
+          });
+          if (!rows.length) {
+            tbody.innerHTML = '<tr><td colspan="6" style="text-align:center;color:#94a3b8;">Henüz katılım yok — ilk çözen siz olun!</td></tr>';
+          }
+        } catch (e) {
+          document.getElementById('lbSummary').textContent = 'Sıralama alınamadı, lütfen Yenile butonuna tıklayın.';
+        }
+      }
+
+      async function finishExam(autoTimeout) {
+        if (timerInt) clearInterval(timerInt);
+        if (!autoTimeout) {
+          const emptyCnt = answers.filter((a) => a < 0).length;
+          if (emptyCnt > 0 && !confirm(`${emptyCnt} adet boş sorunuz var. Sınavı bitirmek istediğinize emin misiniz?`)) {
+            return;
+          }
+        }
+        const durationSec = Math.max(5, Math.round((Date.now() - startTs) / 1000));
+        let correct = 0, wrong = 0, empty = 0;
+        const byCat = {};
+        EXAM.questions.forEach((q, i) => {
+          if (!byCat[q.cat]) byCat[q.cat] = { c: 0, t: 0 };
+          byCat[q.cat].t += 1;
+          if (answers[i] < 0) empty += 1;
+          else if (answers[i] === q.a) { correct += 1; byCat[q.cat].c += 1; }
+          else wrong += 1;
+        });
+        // EKYS 2027 puanı (yanlış doğruyu götürmez; 100 üzerinden)
+        const score = Math.round((correct / EXAM.questions.length) * 1000) / 10;
+        const name = inpName.value.trim();
+        const city = inpCity.value;
+
+        document.getElementById('examScreen').classList.add('hidden');
+        document.getElementById('timerBox').classList.add('hidden');
+        document.getElementById('resultScreen').classList.remove('hidden');
+        document.getElementById('personalKarne').classList.remove('hidden');
+
+        document.getElementById('resUserInfo').textContent = `${name} (${city}) • Süre: ${fmtSec(durationSec)}`;
+        document.getElementById('stScore').textContent = score.toFixed(1);
+        document.getElementById('stCorrect').textContent = String(correct);
+        document.getElementById('stWrong').textContent = String(wrong);
+        document.getElementById('stEmpty').textContent = String(empty);
+
+        const catLines = Object.entries(byCat).map(([k, v]) => `• <b>${k}:</b> ${v.c}/${v.t}`).join(' &nbsp; ');
+        document.getElementById('catBreakdown').innerHTML = catLines;
+
+        const waMsg = encodeURIComponent(`EKYS 2027 Türkiye Geneli Ücretsiz Online Deneme Sınavında ${correct}/${EXAM.questions.length} (${score.toFixed(1)} puan) yaptım! Sen de ücretsiz çözüp canlı sıralamanı gör: https://ekysrota.web.app/deneme.html`);
+        document.getElementById('btnWaShare').href = `https://wa.me/?text=${waMsg}`;
+
+        // Render solutions
+        const revList = document.getElementById('reviewList');
+        revList.innerHTML = '';
+        EXAM.questions.forEach((q, i) => {
+          const isOk = answers[i] === q.a;
+          const div = document.createElement('div');
+          div.className = 'rev-item ' + (isOk ? 'rev-ok' : 'rev-bad');
+          const yourAns = answers[i] >= 0 ? `${LETTERS[answers[i]]}) ${q.o[answers[i]]}` : 'Boş';
+          div.innerHTML =
+            `<div style="font-size:12px;color:#38bdf8;font-weight:700;margin-bottom:4px;">Soru ${i + 1} • ${q.cat}</div>` +
+            `<div style="font-weight:600;white-space:pre-line;margin-bottom:6px;">${q.q.replace(/</g, '&lt;')}</div>` +
+            `<div style="font-size:13px;">Sizin cevabınız: <b>${yourAns.replace(/</g, '&lt;')}</b> | Doğru cevap: <b style="color:#22c55e;">${LETTERS[q.a]}) ${q.o[q.a].replace(/</g, '&lt;')}</b></div>` +
+            `<div class="rev-exp">💡 ${q.e.replace(/</g, '&lt;')}</div>`;
+          revList.appendChild(div);
+        });
+
+        await saveResultToFirestore({ name, city, correct, wrong, empty, score, durationSec }).catch(() => {});
+        await loadLeaderboard();
+      }
+
+      document.getElementById('btnStart').onclick = () => {
+        const name = inpName.value.trim();
+        if (name.length < 2) { alert('Lütfen adınızı veya rumuzunuzu yazın.'); inpName.focus(); return; }
+        document.getElementById('introScreen').classList.add('hidden');
+        document.getElementById('examScreen').classList.remove('hidden');
+        const tb = document.getElementById('timerBox');
+        tb.classList.remove('hidden');
+        startTs = Date.now();
+        let rem = EXAM.durationMinutes * 60;
+        tb.textContent = `⏱️ ${fmtSec(rem)}`;
+        timerInt = setInterval(() => {
+          rem -= 1;
+          tb.textContent = `⏱️ ${fmtSec(Math.max(0, rem))}`;
+          if (rem <= 0) finishExam(true);
+        }, 1000);
+        renderQuestion();
+        renderDots();
+      };
+
+      document.getElementById('btnViewLbOnly').onclick = () => {
+        document.getElementById('introScreen').classList.add('hidden');
+        document.getElementById('resultScreen').classList.remove('hidden');
+        document.getElementById('personalKarne').classList.add('hidden');
+        loadLeaderboard();
+      };
+
+      document.getElementById('btnPrev').onclick = () => { if (curIdx > 0) { curIdx--; renderQuestion(); renderDots(); } };
+      document.getElementById('btnNext').onclick = () => { if (curIdx < EXAM.questions.length - 1) { curIdx++; renderQuestion(); renderDots(); } };
+      document.getElementById('btnFinish').onclick = () => finishExam(false);
+      document.getElementById('btnRefreshLb').onclick = () => loadLeaderboard();
+      document.getElementById('btnToggleReview').onclick = () => {
+        document.getElementById('reviewBox').classList.toggle('hidden');
+      };
+    })();
+  </script>
+</body>
+</html>
