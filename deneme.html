@@ -241,6 +241,7 @@
           <a class="btn btn-tg" href="https://t.me/ekysrota_sohbet" target="_blank" rel="noopener" style="width:100%;">📢 Sonuç İlanı İçin Telegram Grubuna Katıl (@ekysrota_sohbet)</a>
         </div>
         <div id="lbUnlockedBox">
+          <div id="adminTrafficBar" class="hidden" style="margin-top:8px;padding:10px 14px;border-radius:10px;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.35);font-size:13px;font-weight:700;color:#86efac;"></div>
           <h3 id="lbHeading" style="font-size:15px;color:#38bdf8;margin-top:8px;"></h3>
           <p id="lbSummary" style="color:var(--muted);font-size:13px;margin-top:4px;">Yükleniyor...</p>
           <div id="myRankBanner" class="hidden" style="margin-top:10px;padding:11px 14px;border-radius:10px;background:rgba(56,189,248,.14);border:1px solid rgba(56,189,248,.35);font-size:13.5px;font-weight:700;color:#e0f2fe;"></div>
@@ -415,6 +416,45 @@
         });
       }
 
+      async function logEvent(eventKind, extraFields = {}) {
+        if (IS_ADMIN) return;
+        const id = `${eventKind}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`;
+        const fields = {
+          kind: { stringValue: eventKind },
+          ts: { integerValue: String(Date.now()) },
+          ...extraFields
+        };
+        fetch(`${FS_BASE}/tg_scores/${encodeURIComponent(id)}`, {
+          method: 'PATCH',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ fields })
+        }).catch(() => {});
+      }
+
+      if (!IS_ADMIN) {
+        try {
+          if (!sessionStorage.getItem('ekys_tgd1_viewed')) {
+            sessionStorage.setItem('ekys_tgd1_viewed', '1');
+            logEvent(`${EXAM.examId}_view`);
+          }
+        } catch (_) {}
+      }
+
+      async function countEventKind(eventKind) {
+        const res = await fetch(`${FS_BASE}:runQuery`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            structuredQuery: {
+              from: [{ collectionId: 'tg_scores' }],
+              where: { fieldFilter: { field: { fieldPath: 'kind' }, op: 'EQUAL', value: { stringValue: eventKind } } }
+            }
+          })
+        });
+        const arr = await res.json();
+        return Array.isArray(arr) ? arr.filter((x) => x.document).length : 0;
+      }
+
       async function saveResultToFirestore(rec) {
         const docId = `tgd1_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`;
         mySubmissionId = docId;
@@ -494,6 +534,18 @@
               };
             })
             .sort((a, b) => (b.correct - a.correct) || (a.durationSec - b.durationSec));
+
+          if (IS_ADMIN) {
+            const bar = document.getElementById('adminTrafficBar');
+            if (bar) {
+              const [views, starts] = await Promise.all([
+                countEventKind(`${EXAM.examId}_view`),
+                countEventKind(`${EXAM.examId}_start`)
+              ]);
+              bar.textContent = `📊 Yönetici Trafik Özeti: 👁️ Sayfayı Açan: ${views} • 🚀 Sınava Başlayan: ${starts} • ✅ Bitiren: ${rows.length}`;
+              bar.classList.remove('hidden');
+            }
+          }
 
           const avgScore = rows.length
             ? (rows.reduce((s, r) => s + r.score, 0) / rows.length).toFixed(1)
@@ -622,6 +674,10 @@
         const chk = validateDisplayName(inpName.value);
         if (!chk.ok) { alert(chk.msg); inpName.focus(); return; }
         inpName.value = chk.clean;
+        logEvent(`${EXAM.examId}_start`, {
+          name: { stringValue: chk.clean },
+          city: { stringValue: inpCity.value }
+        });
         document.getElementById('introScreen').classList.add('hidden');
         document.getElementById('examScreen').classList.remove('hidden');
         const tb = document.getElementById('timerBox');
