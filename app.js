@@ -730,41 +730,10 @@ class EKYSApp {
           }
         ]
       },
-      'inkilap-denemeler': {
-        parentKey: 'inkilap-subtopics',
-        title: '📝 İnkılap Tarihi Denemeleri',
-        desc: '2027 EKYS İnkılap Tarihi 20\'şer soruluk özgün deneme testleri (3 Deneme • 60 Soru):',
-        items: [
-          {
-            id: 'inkilap_deneme_1_card',
-            name: '📝 İnkılap Tarihi Deneme 1',
-            icon: '📝',
-            desc: 'Atatürk İlkeleri ve İnkılap Tarihi 20 soruluk tam kapsamlı özgün deneme testi (20 Soru).',
-            filterKey: 'inkilap_deneme_1',
-            badge: '🔥 YENİ • 20 Soru'
-          },
-          {
-            id: 'inkilap_deneme_2_card',
-            name: '📝 İnkılap Tarihi Deneme 2',
-            icon: '📝',
-            desc: 'Millî Mücadele, Kongreler, Cepheler, İnkılaplar ve İlkeler karma denemesi (20 Soru).',
-            filterKey: 'inkilap_deneme_2',
-            badge: '🔥 YENİ • 20 Soru'
-          },
-          {
-            id: 'inkilap_deneme_3_card',
-            name: '📝 İnkılap Tarihi Deneme 3',
-            icon: '📝',
-            desc: 'Atatürk Dönemi Dış Politika, Cumhuriyet İnkılapları ve Kurtuluş Savaşı karma denemesi (20 Soru).',
-            filterKey: 'inkilap_deneme_3',
-            badge: '🔥 YENİ • 20 Soru'
-          }
-        ]
-      },
       'inkilap-soru-kampi': {
         parentKey: 'inkilap-subtopics',
         title: '🔥 Soru Kampı',
-        desc: '2027 EKYS İnkılap Tarihi Soru Kampı mini testleri (II. Meşrutiyet, I. Dünya Savaşı, Cepheler ve Mondros):',
+        desc: '2027 EKYS İnkılap Tarihi Soru Kampı mini testleri ve 20\'şer soruluk özgün denemeler (6 Test • 109 Soru):',
         items: [
           {
             id: 'inkilap_sk_1_card',
@@ -789,6 +758,30 @@ class EKYSApp {
             desc: 'Mustafa Kemal\'in Fikir Hayatı, Altın Kılıç, Mondros Ateşkesi, Hrisantos Raporu ve Dörtyol İlk Kurşun (16 Soru).',
             filterKey: 'inkilap_sk_3',
             badge: '🔥 YENİ • 16 Soru'
+          },
+          {
+            id: 'inkilap_deneme_1_card',
+            name: '🔥 Soru Kampı Deneme 1: İnkılap Tarihi Karma (20 Soru)',
+            icon: '📝',
+            desc: 'Atatürk İlkeleri ve İnkılap Tarihi 20 soruluk tam kapsamlı özgün deneme testi (20 Soru).',
+            filterKey: 'inkilap_deneme_1',
+            badge: '🔥 YENİ • 20 Soru'
+          },
+          {
+            id: 'inkilap_deneme_2_card',
+            name: '🔥 Soru Kampı Deneme 2: Millî Mücadele ve İnkılaplar (20 Soru)',
+            icon: '📝',
+            desc: 'Millî Mücadele, Kongreler, Cepheler, İnkılaplar ve İlkeler karma denemesi (20 Soru).',
+            filterKey: 'inkilap_deneme_2',
+            badge: '🔥 YENİ • 20 Soru'
+          },
+          {
+            id: 'inkilap_deneme_3_card',
+            name: '🔥 Soru Kampı Deneme 3: Kurtuluş Savaşı ve Dış Politika (20 Soru)',
+            icon: '📝',
+            desc: 'Atatürk Dönemi Dış Politika, Cumhuriyet İnkılapları ve Kurtuluş Savaşı karma denemesi (20 Soru).',
+            filterKey: 'inkilap_deneme_3',
+            badge: '🔥 YENİ • 20 Soru'
           }
         ]
       },
@@ -801,19 +794,10 @@ class EKYSApp {
             id: 'inkilap_soru_kampi_cat',
             name: '🔥 Soru Kampı',
             icon: '🔥',
-            desc: '2027 EKYS İnkılap Tarihi Soru Kampı mini testleri (3 Test • 49 Soru).',
+            desc: '2027 EKYS İnkılap Tarihi Soru Kampı mini testleri ve 20\'şer soruluk özgün denemeler (6 Test • 109 Soru).',
             filterKey: 'inkilap_sk_1',
             targetSubtopic: 'inkilap-soru-kampi',
-            badge: '🔥 3 Test • 49 Soru'
-          },
-          {
-            id: 'inkilap_denemeler_hub_card',
-            name: '📝 İnkılap Tarihi Denemeleri',
-            icon: '📝',
-            desc: '2027 EKYS İnkılap Tarihi 20\'şer soruluk özgün deneme serisi (3 Deneme • 60 Soru).',
-            filterKey: 'inkilap_deneme_1',
-            targetSubtopic: 'inkilap-denemeler',
-            badge: '🔥 YENİ • 3 Deneme • 60 Soru'
+            badge: '🔥 6 Test • 109 Soru'
           },
           {
             id: 'inkilap_bolum1_t1_card',
