@@ -2172,7 +2172,7 @@ class EKYSApp {
       'egitim-soru-kampi': {
         parentKey: 'egitim',
         title: '🔥 Soru Kampı',
-        desc: 'Eğitim Bilimleri Soru Kampı mini testleri (Program Okuryazarlığı & ÖYT):',
+        desc: 'Eğitim Bilimleri Soru Kampı mini testleri (Program Okuryazarlığı, ÖYT, Ölçme-Değerlendirme ve Güvenli Okul — 8 Test • 100 Soru):',
         items: [
           {
             id: 'egitim_po_kamp_1_sk',
@@ -2205,6 +2205,38 @@ class EKYSApp {
             desc: 'Mikro Öğretim, Altı Şapkalı Düşünme, Metafor, Kollegyum, İstasyon, Konuşma Halkası, Görüş Geliştirme ve Gösterip Yaptırma (12 Soru).',
             filterKey: 'egitim_oyt_kamp_2',
             badge: '12 Soru • Soru Kampı'
+          },
+          {
+            id: 'egitim_olcme_kamp_1_sk',
+            name: '🔥 Soru Kampı 5: Ölçme ve Değerlendirme — Temel Kavramlar, Hata, Güvenirlik & Geçerlik',
+            icon: '🔥',
+            desc: 'Değerlendirme Türleri (Mutlak/Bağıl), Hata Türleri, Güvenirlik-Geçerlik, Ölçme Araçları ve Madde Analizi (13 Soru).',
+            filterKey: 'egitim_olcme_kamp_1',
+            badge: '🔥 YENİ • 13 Soru'
+          },
+          {
+            id: 'egitim_olcme_kamp_2_sk',
+            name: '🔥 Soru Kampı 6: Ölçme ve Değerlendirme — İstatistik, Z-T Puanı ve Dağılımlar',
+            icon: '🔥',
+            desc: 'Merkezî Eğilim-Yayılım Ölçüleri, Çarpıklık, Madde Güçlüğü/Ayırt Ediciliği, Z-T Puanları ve Korelasyon (12 Soru).',
+            filterKey: 'egitim_olcme_kamp_2',
+            badge: '🔥 YENİ • 12 Soru'
+          },
+          {
+            id: 'egitim_guvenli_kamp_1_sk',
+            name: '🔥 Soru Kampı 7: Güvenli Okul — Okul Güvenliği, Zorbalık ve Önleyici Yaklaşımlar',
+            icon: '🔥',
+            desc: 'Fiziksel-Psikolojik Güvenlik, Akran/Siber Zorbalık, Önleyici Rehberlik, Risk Analizi ve Güvenli Okul Kültürü (13 Soru).',
+            filterKey: 'egitim_guvenli_kamp_1',
+            badge: '🔥 YENİ • 13 Soru'
+          },
+          {
+            id: 'egitim_guvenli_kamp_2_sk',
+            name: '🔥 Soru Kampı 8: Güvenli Okul — Kriz Yönetimi, Müdahale ve Doğal Karar Verme',
+            icon: '🔥',
+            desc: 'Kriz Öncesi-Anı-Sonrası Yönetim, Okul Kriz Müdahale Ekibi, Travma Sonrası Destek ve Doğal Karar Verme Modeli (12 Soru).',
+            filterKey: 'egitim_guvenli_kamp_2',
+            badge: '🔥 YENİ • 12 Soru'
           }
         ]
       },
@@ -2216,10 +2248,10 @@ class EKYSApp {
             id: 'egitim_soru_kampi_card_eb',
             name: '🔥 Soru Kampı',
             icon: '🔥',
-            desc: 'Program Okuryazarlığı ve Öğretim Yöntem-Teknikleri (ÖYT) Soru Kampı testleri (4 Test • 50 Soru).',
+            desc: 'Program Okuryazarlığı, ÖYT, Ölçme-Değerlendirme ve Güvenli Okul Soru Kampı testleri (8 Test • 100 Soru).',
             filterKey: 'egitim_po_kamp_1',
             targetSubtopic: 'egitim-soru-kampi',
-            badge: '🔥 4 Test • 50 Soru'
+            badge: '🔥 8 Test • 100 Soru'
           },
           {
             id: 'egitim_olcme_test_1_eb',
@@ -3927,10 +3959,10 @@ class EKYSApp {
             id: 'egitim_soru_kampi_card_main',
             name: '🔥 Soru Kampı',
             icon: '🔥',
-            desc: 'Program Okuryazarlığı ve Öğretim Yöntem-Teknikleri (ÖYT) Soru Kampı testleri (4 Test • 50 Soru).',
+            desc: 'Program Okuryazarlığı, ÖYT, Ölçme-Değerlendirme ve Güvenli Okul Soru Kampı testleri (8 Test • 100 Soru).',
             filterKey: 'egitim_po_kamp_1',
             targetSubtopic: 'egitim-soru-kampi',
-            badge: '🔥 4 Test • 50 Soru'
+            badge: '🔥 8 Test • 100 Soru'
           },
           {
             id: 'egitim_iky_t1_main',
@@ -4583,6 +4615,10 @@ class EKYSApp {
       if (filterKey === 'egitim_po_kamp_2') return q.testId === 'egitim_po_kamp_2';
       if (filterKey === 'egitim_oyt_kamp_1') return q.testId === 'egitim_oyt_kamp_1';
       if (filterKey === 'egitim_oyt_kamp_2') return q.testId === 'egitim_oyt_kamp_2';
+      if (filterKey === 'egitim_olcme_kamp_1') return q.testId === 'egitim_olcme_kamp_1';
+      if (filterKey === 'egitim_olcme_kamp_2') return q.testId === 'egitim_olcme_kamp_2';
+      if (filterKey === 'egitim_guvenli_kamp_1') return q.testId === 'egitim_guvenli_kamp_1';
+      if (filterKey === 'egitim_guvenli_kamp_2') return q.testId === 'egitim_guvenli_kamp_2';
       if (filterKey === 'egitim_program_okuryazarligi' || filterKey === 'egitim_prog_gel_1' || filterKey === 'prog_gel_test_1') {
         if (q.testId === 'egitim_po_kamp_1' || q.testId === 'egitim_po_kamp_2') return false;
         return (q.testId === 'egitim_program_okuryazarligi' || q.testId === 'egitim_prog_gel_1' || tId === 'egitim_program_okuryazarligi' || (tName.includes('program okuryazarlığı') || (tName.includes('program geliştirme') && tName.includes('1'))));

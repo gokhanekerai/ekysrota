@@ -144117,5 +144117,1805 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     ],
     "correctAnswer": "B",
     "explanation": "✅ <strong>Doğru Cevap: B</strong> (Bab-ı Ali Baskını'nın gerçekleşmesi)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br><strong>I. Balkan Savaşı (1912–1913)</strong> sırasında Osmanlı ordusunun ağır yenilgiler alması ve Edirne'nin elden çıkma tehlikesi üzerine İttihat ve Terakki Cemiyeti, <strong>23 Ocak 1913</strong>'te hükûmet merkezi olan Babıâli'yi basarak Kâmil Paşa Hükûmeti'ni devirmiş ve yönetimi tamamen ele geçirmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Parlamenter sisteme geçilmesi:</strong> 1876'da Kanun-ı Esasi'nin ilanı ve Mebusan Meclisi'nin açılmasıyla (I. Meşrutiyet) gerçekleşmiştir; I. Balkan Savaşı'ndan çok öncedir. ❌<br>• <strong>B) Bab-ı Ali Baskını'nın gerçekleşmesi:</strong> I. Balkan Savaşı yenilgisini ve Edirne'nin terk edilmek istenmesini gerekçe gösteren İttihat ve Terakki'nin 23 Ocak 1913'te gerçekleştirdiği bu hükûmet darbesi, savaşın Osmanlı iç politikasına en doğrudan sonucudur. (Doğru Cevap ✔️)<br>• <strong>C) Fikir akımlarının ortaya çıkması:</strong> Osmanlıcılık, İslamcılık, Batıcılık ve Türkçülük akımları XIX. yüzyıldaki Tanzimat ve Meşrutiyet süreçlerinde devleti dağılmaktan kurtarmak için doğmuştur. ❌<br>• <strong>D) Çok partili yaşamın başlaması:</strong> 1908'de II. Meşrutiyet'in ilanıyla birlikte (İttihat ve Terakki, Ahrar Fırkası, Hürriyet ve İtilaf Fırkası vb.) başlamıştır. ❌<br>• <strong>E) Meşrutiyet rejimine geçilmesi:</strong> 23 Aralık 1876'da I. Meşrutiyet'in ilanıyla gerçekleşmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Babıâli Baskını (23 Ocak 1913)</strong> bir <em>rejim değişikliği değil, hükûmet darbesidir</em>: Kâmil Paşa Hükûmeti devrilmiş, yerine Mahmut Şevket Paşa Hükûmeti kurulmuş ve 1918'e kadar sürecek olan İttihat ve Terakki tek parti/üç paşalar (Enver-Talat-Cemal) dönemi başlamıştır."
+  },
+  {
+    "id": "eb_olcme_k1_q1",
+    "testId": "egitim_olcme_kamp_1",
+    "testTitle": "Soru Kampı 5: Ölçme ve Değerlendirme 1",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 1,
+    "questionText": "Bir okul yönetimi, akademik başarısı yüksek öğrencilere destekleme bursu vermek ve onları ileri düzey bir kurs programına yerleştirmek amacıyla tüm öğrencilere genel bir sınav uygulamıştır. Sınav sonucunda en yüksek puanı elde eden ilk 8 öğrenci özel kurs grubuna alınmış ve burs hakkı kazanmıştır.\n\nBuna göre bu sınavın amacına ve ölçütüne göre değerlendirme türleri aşağıdakilerin hangisinde sırasıyla doğru verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Düzey belirleyici değerlendirme – Bağıl değerlendirme"
+      },
+      {
+        "key": "B",
+        "text": "Tanılayıcı değerlendirme – Bağıl değerlendirme"
+      },
+      {
+        "key": "C",
+        "text": "Biçimlendirici değerlendirme – Bağıl değerlendirme"
+      },
+      {
+        "key": "D",
+        "text": "Tanılayıcı değerlendirme – Mutlak değerlendirme"
+      },
+      {
+        "key": "E",
+        "text": "Düzey belirleyici değerlendirme – Mutlak değerlendirme"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Tanılayıcı değerlendirme – Bağıl değerlendirme)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Değerlendirme Türleri (Amacına Göre ve Ölçütüne Göre Değerlendirme)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Sınav, bir kurs programının başında öğrencileri uygun gruba seçip yerleştirmek için yapıldığından amacına göre <strong>tanıma-yerleştirme (tanılayıcı/diagnostik)</strong> değerlendirmedir. Seçim ölçütü olarak sabit bir baraj puanı değil, grup içinde en yüksek puanı alan ilk 8 öğrenci (kontenjan/sıralama) esas alındığı için ölçütüne göre <strong>bağıl (norm referanslı)</strong> değerlendirme yapılmıştır.<br><br>• <strong>A) Düzey belirleyici – Bağıl:</strong> Ölçüt doğru olsa da sınav dönem sonunda not/sertifika vermek için değil, kursa yerleştirmek için yapılmıştır. ❌<br>• <strong>B) Tanılayıcı – Bağıl:</strong> Programa yerleştirme amacı tanılayıcı, ilk 8 kişiyi seçme ölçütü ise bağıl değerlendirmedir. (Doğru Cevap ✔️)<br>• <strong>C) Biçimlendirici – Bağıl:</strong> Biçimlendirici değerlendirme süreç içinde öğrenme eksiklerini gidermek için yapılır; burada seçme-yerleştirme vardır. ❌<br>• <strong>D) Tanılayıcı – Mutlak:</strong> Ölçüt önceden belirlenmiş sabit bir puan (ör. 85 alanlar) değil, gruptaki sıralamadır. ❌<br>• <strong>E) Düzey belirleyici – Mutlak:</strong> Hem amaç hem ölçüt açısından metindeki uygulamayla örtüşmemektedir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>'En yüksek puanlı ilk X kişi', 'kontenjan', 'çan eğrisi' veya 'grup ortalaması' ifadelerini gördüğünüzde ölçüt kesinlikle <strong>bağıl</strong>; kurs/program başında seçme-yerleştirme yapılıyorsa amaç <strong>tanılayıcı</strong>dır."
+  },
+  {
+    "id": "eb_olcme_k1_q2",
+    "testId": "egitim_olcme_kamp_1",
+    "testTitle": "Soru Kampı 5: Ölçme ve Değerlendirme 1",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 2,
+    "questionText": "Aşağıdaki uygulamalardan hangisi norma dayalı (bağıl) değerlendirmeye örnek oluşturur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "T puanı 50 ve üzerinde olan öğrencilerin bir üst sınıfa geçirilmesi"
+      },
+      {
+        "key": "B",
+        "text": "Dönem sonu puan ortalaması 70'in altında kalan öğrencilerin destek etüdüne alınması"
+      },
+      {
+        "key": "C",
+        "text": "Boy uzunluğu 180 cm ve üzerinde olan öğrencilerin okul basketbol takımına seçilmesi"
+      },
+      {
+        "key": "D",
+        "text": "Sınavdaki soruların en az %60'ını doğru yanıtlayan öğrencilerin başarılı sayılması"
+      },
+      {
+        "key": "E",
+        "text": "Önceden ilan edilen muafiyet barajını aşan öğrencilerin hazırlık sınıfından muaf tutulması"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (T puanı 50 ve üzerinde olan öğrencilerin bir üst sınıfa geçirilmesi)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Ölçütüne Göre Değerlendirme (Mutlak / Kriter Referanslı ve Bağıl / Norm Referanslı)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Norma dayalı (bağıl) değerlendirmede ölçüt, sınav uygulandıktan sonra grubun başarısına bağlı olarak ortaya çıkar. Z ve T puanları grubun aritmetik ortalaması ve standart sapması kullanılarak hesaplandığından <strong>T ≥ 50</strong> ölçütü (sınıf ortalaması ve üzeri) doğrudan bağıl bir ölçüttür.<br><br>• <strong>A) T puanı 50 ve üzeri olmak:</strong> T puanı grubun ortalama ve standart sapmasına göre belirlendiği için norma dayalı (bağıl) değerlendirmedir. (Doğru Cevap ✔️)<br>• <strong>B) Puan ortalaması 70'in altında olmak:</strong> Öğrencinin kendi ham puan ortalaması önceden belirlenmiş sabit 70 sınırıyla kıyaslanmaktadır; mutlak değerlendirmedir. ❌<br>• <strong>C) Boyu 180 cm ve üzeri olmak:</strong> Gruptan bağımsız sabit bir fiziksel eşik değer vardır; mutlak değerlendirmedir. ❌<br>• <strong>D) Soruların %60'ını doğru yanıtlamak:</strong> Önceden belirlenmiş sabit bir başarı yüzdesine dayandığından mutlak değerlendirmedir. ❌<br>• <strong>E) Belirlenen muafiyet puanına ulaşmak:</strong> Sabit baraj puanı esas alındığı için mutlak değerlendirmedir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Şıklarda <strong>Z puanı, T puanı, yüzdelik dilim, sınıf ortalaması veya standart sapma</strong> geçiyorsa değerlendirme tartışmasız <strong>bağıl (norma dayalı)</strong>dır; sabit sayısal barajlar (70 puan, %60, 180 cm) <strong>mutlak</strong>tır."
+  },
+  {
+    "id": "eb_olcme_k1_q3",
+    "testId": "egitim_olcme_kamp_1",
+    "testTitle": "Soru Kampı 5: Ölçme ve Değerlendirme 1",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 3,
+    "questionText": "Bir matematik öğretmeni, öğretim yılı boyunca öğrencilerini şu üç aşamada değerlendirmiştir:\nI. Dönem başında öğrencilerin ön koşul öğrenmelerini saptamak için hazırbulunuşluk testi uygulamıştır.\nII. Öğretim süreci sürerken izleme testleri yaparak öğrenme eksiklerini belirlemiş ve telafi çalışmaları yürütmüştür.\nIII. Dönem sonunda tüm üniteleri kapsayan bir sınav yapmış ve 50 ve üzeri T puanı alan öğrencileri başarılı saymıştır.\nBuna göre öğretmenin I, II ve III numaralı aşamalarda yaptığı değerlendirmelerin ölçütüne göre türleri aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I: Mutlak – II: Mutlak – III: Bağıl"
+      },
+      {
+        "key": "B",
+        "text": "I: Bağıl – II: Mutlak – III: Bağıl"
+      },
+      {
+        "key": "C",
+        "text": "I: Bağıl – II: Bağıl – III: Mutlak"
+      },
+      {
+        "key": "D",
+        "text": "I: Mutlak – II: Mutlak – III: Mutlak"
+      },
+      {
+        "key": "E",
+        "text": "I: Mutlak – II: Bağıl – III: Bağıl"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (I: Mutlak – II: Mutlak – III: Bağıl)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Değerlendirme Amaçları ile Mutlak/Bağıl Ölçüt İlişkisi<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Ön öğrenmeleri belirleme (I) ve süreç içi öğrenme eksiklerini tespit etme (II) çalışmalarında öğrencinin diğer arkadaşlarına göre sırası değil, hedeflenen kazanımlara sahip olup olmadığı incelenir; bu nedenle her ikisinde de <strong>mutlak değerlendirme</strong> kullanılır. Dönem sonunda 50 ve üzeri T puanı alanların başarılı sayılması (III) ise grup ortalamasına bağlı standart puan ölçütü kullandığı için <strong>bağıl değerlendirme</strong>dir.<br><br>• <strong>A) Mutlak – Mutlak – Bağıl:</strong> I. ve II. aşamalar kazanım/hedef temelli mutlak, III. aşama T puanı temelli bağıl değerlendirmedir. (Doğru Cevap ✔️)<br>• <strong>B) Bağıl – Mutlak – Bağıl:</strong> Dönem başı hazırbulunuşluk tespiti grup kıyaslamasına değil mutlak ön koşul ölçütüne dayanır. ❌<br>• <strong>C) Bağıl – Bağıl – Mutlak:</strong> Üç aşamanın tamamı ters eşleştirilmiştir; T puanı mutlak değil bağıldır. ❌<br>• <strong>D) Mutlak – Mutlak – Mutlak:</strong> III. aşamadaki T puanı ölçütü gruba bağlı olduğu için mutlak kabul edilemez. ❌<br>• <strong>E) Mutlak – Bağıl – Bağıl:</strong> İzleme testleriyle öğrenme eksiklerini gidermek (biçimlendirici değerlendirme) her zaman mutlak ölçüt gerektirir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Ön öğrenme tespiti (tanılayıcı) ve öğrenme eksiklerini giderme (biçimlendirici) süreçlerinde <strong>mutlak ölçüt</strong> esastır; T puanı (50 ve üzeri) ise doğrudan <strong>bağıl ölçüt</strong> göstergesidir."
+  },
+  {
+    "id": "eb_olcme_k1_q4",
+    "testId": "egitim_olcme_kamp_1",
+    "testTitle": "Soru Kampı 5: Ölçme ve Değerlendirme 1",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 4,
+    "questionText": "Ölçme sonuçlarına karışan hatalara ilişkin aşağıdaki örnek durumlar verilmiştir:\nI. Ders içi tutumu öğretmenin hoşuna giden bir öğrencinin yazılı kâğıdına fazladan 10 puan eklenmesi.\nII. Tarih sınavında verilen sürenin yetersiz kalması sebebiyle son 5 sorunun hiçbir öğrenci tarafından yanıtlanamaması.\nIII. Sınava girdiği gün rahatsızlanan bir öğrencinin gerçek performansının 10 puan altında sonuç alması.\nYukarıdaki durumlarda ortaya çıkan hata türleri aşağıdakilerin hangisinde sırasıyla doğru verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sabit – Tesadüfi – Sistematik"
+      },
+      {
+        "key": "B",
+        "text": "Sistematik – Tesadüfi – Sabit"
+      },
+      {
+        "key": "C",
+        "text": "Tesadüfi – Sistematik – Sabit"
+      },
+      {
+        "key": "D",
+        "text": "Sabit – Sistematik – Tesadüfi"
+      },
+      {
+        "key": "E",
+        "text": "Sistematik – Sabit – Tesadüfi"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Sistematik – Sabit – Tesadüfi)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Ölçmede Hata Türleri (Sabit, Sistematik ve Tesadüfi Hata)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>• <strong>I. Durum (Sistematik Hata):</strong> Öğretmenin yalnızca kendisiyle iyi geçinen öğrenciye ek puan vermesi yanlılık ve ayrımcılık içerir; herkese eşit uygulanmadığı için <strong>sistematik hata</strong>dır.<br>• <strong>II. Durum (Sabit Hata):</strong> Süre yetersizliği yüzünden son 5 soruyu <em>hiçbir öğrencinin</em> yanıtlayamaması, tüm öğrencilerin puanını aynı yönde ve aynı miktarda düşürdüğü için <strong>sabit hata</strong>dır.<br>• <strong>III. Durum (Tesadüfi Hata):</strong> Sınav günü yaşanan ani hastalık önceden öngörülemeyen, rastlantısal ve bireye özgü bir durum olduğundan <strong>tesadüfi (rastgele) hata</strong>dır.<br><br>• <strong>A) Sabit – Tesadüfi – Sistematik:</strong> Tüm hata türleri yanlış eşleştirilmiştir. ❌<br>• <strong>B) Sistematik – Tesadüfi – Sabit:</strong> II. durum herkese aynı miktarda yansıdığı için tesadüfi değil sabittir; III. durum ise tesadüfidir. ❌<br>• <strong>C) Tesadüfi – Sistematik – Sabit:</strong> Yanlı puanlama tesadüfi değil sistematiktir. ❌<br>• <strong>D) Sabit – Sistematik – Tesadüfi:</strong> I ve II. durumların yerleri karıştırılmıştır. ❌<br>• <strong>E) Sistematik – Sabit – Tesadüfi:</strong> Üç durumun tamamı doğru hata türüyle eşleştirilmiştir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Herkese aynı miktarda ekleme/eksiltme → <strong>Sabit</strong>; belirli kişi/gruplara yanlılık veya oranlı kayırma → <strong>Sistematik</strong>; hastalık, yorgunluk, dikkatsizlik, şans başarısı → <strong>Tesadüfi hata</strong>dır."
+  },
+  {
+    "id": "eb_olcme_k1_q5",
+    "testId": "egitim_olcme_kamp_1",
+    "testTitle": "Soru Kampı 5: Ölçme ve Değerlendirme 1",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 5,
+    "questionText": "Bir ölçme ve değerlendirme uzmanı incelediği matematik testi hakkında şu değerlendirme raporunu yazmıştır:\n\"Test, belirtke tablosuna uygun biçimde hazırlanmış olup hedef ve konuları dengeli ağırlıklarla kapsamaktadır. Uygulaması ve puanlaması zaman ile maliyet açısından oldukça ekonomiktir. Ne var ki aynı öğrenci grubuna benzer koşullarda kısa aralıklarla tekrar uygulandığında elde edilen puanlar arasında ciddi tutarsızlıklar görülmüştür.\"\n\nBu rapora göre söz konusu testin aşağıdaki niteliklerinden hangisinin düşük olduğu söylenebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kapsam geçerliliği"
+      },
+      {
+        "key": "B",
+        "text": "Yapı geçerliliği"
+      },
+      {
+        "key": "C",
+        "text": "Güvenilirlik"
+      },
+      {
+        "key": "D",
+        "text": "Kullanışlılık"
+      },
+      {
+        "key": "E",
+        "text": "Örnekleyicilik"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Güvenilirlik)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Ölçme Aracının Taşıması Gereken Nitelikler (Geçerlilik, Güvenilirlik, Kullanışlılık)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Bir testin aynı gruba benzer koşullarda kısa aralıklarla uygulanmasında (test-tekrar test) tutarlı ve birbirine yakın sonuçlar vermesi <strong>güvenilirlik (kararlılık)</strong> özelliğidir. Sonuçların ciddi biçimde farklılaşması testin güvenilirliğinin düşük olduğunu gösterir.<br><br>• <strong>A) Kapsam geçerliliği:</strong> Testin belirtke tablosuna göre hazırlanıp hedefleri uygun ağırlıklarla yoklaması kapsam geçerliliğinin yüksek olduğunu gösterir. ❌<br>• <strong>B) Yapı geçerliliği:</strong> Raporda bilişsel/psikolojik yapı boyutuna veya madde faktör yapısına ilişkin bir olumsuzluk belirtilmemiştir. ❌<br>• <strong>C) Güvenilirlik:</strong> Tekrarlı uygulamalarda tutarlı sonuç verememesi (kararlılık eksikliği) doğrudan güvenilirliğin düşük olduğuna işaret eder. (Doğru Cevap ✔️)<br>• <strong>D) Kullanışlılık:</strong> Uygulama ve puanlama açısından ekonomik olması kullanışlılığın yüksek olduğunu gösterir. ❌<br>• <strong>E) Örnekleyicilik:</strong> Konu ve hedeflerin dengeli örneklenmesi zaten kapsam geçerliliği içinde olumlu olarak vurgulanmıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soruda 'belirtke tablosu' → <strong>kapsam geçerliliği</strong>, 'ekonomik/zaman/maliyet' → <strong>kullanışlılık</strong>, 'aynı gruba tekrar uygulandığında farklı/tutarlı sonuç' → <strong>güvenilirlik</strong> anahtar kelimeleridir."
+  },
+  {
+    "id": "eb_olcme_k1_q6",
+    "testId": "egitim_olcme_kamp_1",
+    "testTitle": "Soru Kampı 5: Ölçme ve Değerlendirme 1",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 6,
+    "questionText": "Aşağıda bir değerlendirme yaklaşımına ait temel özellikler sıralanmıştır:\nI. Değerlendirme yalnızca sonuç odaklı değil, tüm öğrenme süreci boyunca yürütülür.\nII. Öğrencinin temel hedefi yüksek not almak değil, kendi gelişimini izlemek ve ilerletmektir.\nIII. Öğrencinin dönem boyunca ürettiği çalışmalar sistemli biçimde bir ürün dosyasında toplanır.\nIV. Öğretmen, öğrenci, akran ve veli gibi paydaşların değerlendirme sürecine katılmasına olanak tanır.\nV. Öğrenci değerlendirme sürecinde edilgen değil, etkin bir rol üstlenir.\nYukarıda özellikleri açıklanan çağdaş değerlendirme yaklaşımı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Öz değerlendirme"
+      },
+      {
+        "key": "B",
+        "text": "Yapılandırılmış grid"
+      },
+      {
+        "key": "C",
+        "text": "Rubrik değerlendirme"
+      },
+      {
+        "key": "D",
+        "text": "Portfolyo değerlendirme"
+      },
+      {
+        "key": "E",
+        "text": "Performans değerlendirme"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Portfolyo değerlendirme)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Çağdaş (Tamamlayıcı) Değerlendirme Araçları (Portfolyo / Öğrenci Ürün Dosyası)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Öğrencinin bir dönem veya yıl boyunca yaptığı seçilmiş çalışmaların sistemli bir dosyada biriktirildiği, süreç + ürün birlikteliğine dayalı, öğrencinin aktif olduğu ve veli/akran/öğretmen katılımına açık çağdaş yaklaşım <strong>portfolyo (öğrenci ürün dosyası) değerlendirme</strong>dir.<br><br>• <strong>A) Öz değerlendirme:</strong> Öğrencinin kendi öğrenme sürecini ve ürünlerini bizzat değerlendirmesidir; dönem boyu tüm çalışmaların toplandığı dosya sistemini tek başına kapsamaz. ❌<br>• <strong>B) Yapılandırılmış grid:</strong> Genellikle 9, 12 veya 16 kutucuktan oluşan tablo üzerinde bilgi ve kavram yanılgılarını ölçen bir araçtır. ❌<br>• <strong>C) Rubrik değerlendirme:</strong> Performans veya ürünleri ölçütlere göre dereceli olarak puanlamak için kullanılan dereceli puanlama anahtarıdır. ❌<br>• <strong>D) Portfolyo değerlendirme:</strong> Dönem içi çalışmaların bir dosyada toplanması, gelişim odaklı olması ve çoklu paydaş katılımı portfolyonun ayırt edici özellikleridir. (Doğru Cevap ✔️)<br>• <strong>E) Performans değerlendirme:</strong> Öğrencinin bir görevi gerçek yaşam bağlamında yapıp ortaya ürün koymasını ölçer; tüm dönem çalışmalarının dosyalanması portfolyoya özgüdür. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru kökünde 'dönem içi çalışmaların bir dosyada toplanması', 'gelişimi izleme' ve 'veli-öğrenci-öğretmen katılımı' geçiyorsa cevap doğrudan <strong>portfolyo (ürün dosyası)</strong> olur."
+  },
+  {
+    "id": "eb_olcme_k1_q7",
+    "testId": "egitim_olcme_kamp_1",
+    "testTitle": "Soru Kampı 5: Ölçme ve Değerlendirme 1",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 7,
+    "questionText": "Çağdaş ölçme ve değerlendirme araçlarından kontrol listeleri ile dereceli puanlama anahtarları (rubrikler) arasındaki en temel fark aşağıdakilerin hangisinde doğru ifade edilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kontrol listeleri bir davranışın varlığını ya da yokluğunu gösterirken rubriklerde davranışın var olup olmadığına dair bilgi elde edilemez."
+      },
+      {
+        "key": "B",
+        "text": "Kontrol listeleri davranışın yalnızca önemli ve gözlenebilir yanlarını içerirken rubrikler davranışın gözlenemeyen gizil boyutlarını ölçer."
+      },
+      {
+        "key": "C",
+        "text": "Kontrol listelerinin uygulanmasında öğretmen etkin rol oynarken rubriklerde değerlendirme tamamen öğrenci tarafından yapılır."
+      },
+      {
+        "key": "D",
+        "text": "Kontrol listeleri performansı oluşturan davranışların hangilerine sahip olunduğunu (var-yok) gösterirken rubrikler her bir davranışa hangi düzeyde sahip olunduğunu derecelendirerek gösterir."
+      },
+      {
+        "key": "E",
+        "text": "Kontrol listeleri üst düzey bilişsel becerileri kazandırmada yetersiz kalırken rubrikler bu becerileri doğrudan öğretmek için kullanılır."
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Kontrol listeleri var-yok; rubrikler her davranışa ne ölçüde/düzeyde sahip olunduğunu gösterir)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Çağdaş Değerlendirme Araçları (Kontrol Listeleri ve Rubrikler)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Kontrol listeleri, bir performansı oluşturan işlem basamaklarının ya da davranışların sergilenip sergilenmediğini iki uçlu (<em>var/yok, evet/hayır, yaptı/yapmadı</em>) olarak kaydeder; dolayısıyla davranışın <strong>ne kadarına sahip olunduğunu</strong> gösterir. Rubrikler (dereceli puanlama anahtarları) ise her bir ölçütün <strong>hangi kalite veya yeterlik düzeyinde</strong> (ör. 1–4 arası: geliştirilmeli, orta, iyi, çok iyi) gerçekleştirildiğini tanımlar.<br><br>• <strong>A)</strong> Rubriklerde de davranışın hiç sergilenmediği en alt düzey (0 veya 1) üzerinden varlığı/yokluğu anlaşılabilir; bu ifade yanlıştır. ❌<br>• <strong>B)</strong> Her iki araç da gözlenebilir performans ölçütlerine dayanır; rubrikler gözlenemeyen gizil özellikleri ölçmez. ❌<br>• <strong>C)</strong> Hem kontrol listeleri hem rubrikler öğretmen, öz veya akran değerlendirmesinde kullanılabilir. ❌<br>• <strong>D)</strong> Kontrol listelerinin var-yok (nicelik/tamamlanma) odaklı olması, rubriklerin ise her davranışın düzeyini (nitelik/derece) göstermesi ikisi arasındaki temel farktır. (Doğru Cevap ✔️)<br>• <strong>E)</strong> Kontrol listesi ve rubrik birer öğretim tekniği değil, ölçme ve puanlama aracıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Kontrol listesi = Var / Yok</strong> (hangi adımlar yapıldı?); <strong>Rubrik = Düzey / Derece</strong> (her adım ne kadar iyi yapıldı?). EKYS bu ayrımı sıkça yoklar."
+  },
+  {
+    "id": "eb_olcme_k1_q8",
+    "testId": "egitim_olcme_kamp_1",
+    "testTitle": "Soru Kampı 5: Ölçme ve Değerlendirme 1",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 8,
+    "questionText": "Öğrenciler arasındaki başarı farklarını ortaya koymak amacıyla geliştirilen çoktan seçmeli bir testte, nitelikli bir maddenin taşıması beklenen özellikler arasında aşağıdakilerden hangisi yer almaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Madde güçlük indeksinin (Pj) 0,50 dolayında olması"
+      },
+      {
+        "key": "B",
+        "text": "Madde ayırt edicilik indeksinin (rjx) +1'e yakın olması"
+      },
+      {
+        "key": "C",
+        "text": "Çeldiricilerin alt gruptaki öğrenciler tarafından üst gruba kıyasla daha fazla işaretlenmesi"
+      },
+      {
+        "key": "D",
+        "text": "Doğru seçeneğin üst gruptaki öğrenciler tarafından alt gruba kıyasla daha fazla işaretlenmesi"
+      },
+      {
+        "key": "E",
+        "text": "Doğru cevap dâhil tüm seçeneklerin yaklaşık eşit sayıda öğrenci tarafından işaretlenmesi"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Doğru cevap dâhil tüm seçeneklerin yaklaşık eşit sayıda öğrenci tarafından işaretlenmesi)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – İstatistik ve Madde Analizi (Madde Güçlüğü, Ayırt Edicilik ve Çeldirici Analizi)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Başarı farklarını ayırt etmek için hazırlanan iyi bir çoktan seçmeli maddede, doğru seçeneğin üst grupta belirgin biçimde daha fazla işaretlenmesi, çeldiricilerin ise alt grupta dengeli biçimde çalışması beklenir. Eğer 5 seçenekli bir soruda <em>doğru cevap dâhil tüm seçenekler</em> eşit sayıda öğrenci (%20'şer) tarafından işaretleniyorsa madde şansa bağlı işaretleme üretiyor demektir; güçlüğü çok düşer (0,20) ve ayırt ediciliği bozulur.<br><br>• <strong>A) Güçlüğün 0,50 civarında olması:</strong> Orta güçlükteki maddeler varyansı ve ayırt ediciliği en üst düzeye taşır; beklenen özelliktir. ❌<br>• <strong>B) Ayırt ediciliğin +1'e yakın olması:</strong> Bilenle bilmeyeni ayırma gücü yükseldikçe (0,40 ve üzeri) madde kalitesi artar; beklenen özelliktir. ❌<br>• <strong>C) Çeldiricilerin alt grupta daha fazla işaretlenmesi:</strong> İyi çalışan çeldirici, bilmeyen (alt grup) öğrencileri kendine çeker; beklenen özelliktir. ❌<br>• <strong>D) Doğru cevabın üst grupta daha fazla işaretlenmesi:</strong> Pozitif ayırt ediciliğin temel koşuludur; beklenen özelliktir. ❌<br>• <strong>E) Tüm seçeneklerin yaklaşık eşit işaretlenmesi:</strong> Eşit dağılım yalnızca çeldiricilerin kendi arasında (özellikle alt grupta) istenebilir; doğru cevabı da kapsayan eşit dağılım maddenin ayırt edici olmadığını gösterir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İyi bir maddede: <strong>Pj ≈ 0,50</strong>, <strong>rjx ≥ 0,40</strong>, doğru cevap <strong>üst grupta fazla</strong>, çeldiriciler <strong>alt grupta fazla</strong> olmalıdır. Tüm seçeneklerin eşit işaretlenmesi şans başarısına işaret eder."
+  },
+  {
+    "id": "eb_olcme_k1_q9",
+    "testId": "egitim_olcme_kamp_1",
+    "testTitle": "Soru Kampı 5: Ölçme ve Değerlendirme 1",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 9,
+    "questionText": "Bir matematik öğretmeni, sınıfındaki öğrencilerin kısa sınavdan aldıkları puanların frekans (öğrenci sayısı) dağılımını aşağıdaki biçimde düzenlemiştir:\n\n• 1 puan alan: 2 öğrenci\n• 2 puan alan: 1 öğrenci\n• 3 puan alan: 4 öğrenci\n• 4 puan alan: 5 öğrenci\n• 5 puan alan: 3 öğrenci\n\nBu verilere göre öğretmenin değerlendirdiği sınıfın toplam mevcudu kaçtır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "11"
+      },
+      {
+        "key": "B",
+        "text": "13"
+      },
+      {
+        "key": "C",
+        "text": "15"
+      },
+      {
+        "key": "D",
+        "text": "17"
+      },
+      {
+        "key": "E",
+        "text": "19"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (15)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Test İstatistikleri ve Frekans Dağılımları<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Bir puan dağılımında her puan değerinin karşısındaki <strong>frekans (f)</strong>, o puanı alan öğrenci sayısını gösterir. Sınıf mevcudu (N), tüm frekansların toplamına eşittir:<br><strong>N = Σf = 2 + 1 + 4 + 5 + 3 = 15</strong><br><br>• <strong>A) 11:</strong> Frekansların eksik toplanması sonucu ortaya çıkan çeldiricidir. ❌<br>• <strong>B) 13:</strong> 1 puan alan 2 öğrencinin unutulması hâlinde ulaşılan hatalı toplamdır. ❌<br>• <strong>C) 15:</strong> Tüm puanların frekans toplamı (2 + 1 + 4 + 5 + 3 = 15) sınıf mevcudunu verir. (Doğru Cevap ✔️)<br>• <strong>D) 17:</strong> Frekansların fazla sayılmasıyla oluşan çeldiricidir. ❌<br>• <strong>E) 19:</strong> Puan değerleri veya hatalı yığmalı toplama kaynaklı çeldiricidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Puan–frekans grafik ve tablolarında <strong>sınıf mevcudu (N)</strong> sorulduğunda puanları değil, yalnızca <strong>frekans (öğrenci sayısı)</strong> değerlerini toplayın."
+  },
+  {
+    "id": "eb_olcme_k1_q10",
+    "testId": "egitim_olcme_kamp_1",
+    "testTitle": "Soru Kampı 5: Ölçme ve Değerlendirme 1",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 10,
+    "questionText": "Bir tarih öğretmeni 6-A ve 6-B şubelerine aynı başarı testini uygulamış ve elde ettiği betimsel istatistikleri aşağıdaki tabloda özetlemiştir:\n\nİstatistik          | 6-A   | 6-B\nÖğrenci Sayısı      | 36    | 34\nEn Düşük Puan       | 8     | 4\nEn Yüksek Puan      | 40    | 36\nAritmetik Ortalama  | 25,50 | 18,74\nStandart Sapma      | 5,13  | 9,11\n\nTablodaki verilere göre aşağıdakilerden hangisi kesinlikle söylenebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "6-A şubesinin puan aralığı (ranjı), 6-B şubesinin puan aralığından daha geniştir."
+      },
+      {
+        "key": "B",
+        "text": "6-A şubesindeki puanlar, 6-B şubesindeki puanlara göre daha homojen bir dağılım göstermektedir."
+      },
+      {
+        "key": "C",
+        "text": "6-B şubesi, uygulanan tarih testinde 6-A şubesinden daha başarılı olmuştur."
+      },
+      {
+        "key": "D",
+        "text": "6-A şubesinde testteki tüm soruları doğru yanıtlayan en az bir öğrenci bulunmaktadır."
+      },
+      {
+        "key": "E",
+        "text": "6-B şubesindeki puan dağılımı sola çarpık bir özellik göstermektedir."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (6-A şubesindeki puanlar, 6-B şubesindeki puanlara göre daha homojen bir dağılım göstermektedir.)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Merkezi Eğilim ve Değişim (Dağılım) Ölçüleri (Ortalama, Ranj, Standart Sapma)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Standart sapma, puanların aritmetik ortalama etrafındaki yayılımını gösterir. Standart sapma küçüldükçe grup <strong>homojenleşir</strong> (puanlar birbirine yaklaşır), büyüdükçe <strong>heterojenleşir</strong>. 6-A şubesinin standart sapması (5,13), 6-B şubesinin standart sapmasından (9,11) küçük olduğu için 6-A şubesi kesinlikle daha homojendir.<br><br>• <strong>A)</strong> 6-A ranjı = 40 − 8 = 32; 6-B ranjı = 36 − 4 = 32. İki şubenin ranjı birbirine eşittir, 6-A daha geniş değildir. ❌<br>• <strong>B)</strong> Standart sapması daha küçük olan 6-A şubesi (5,13 < 9,11) daha homojen bir puan dağılımına sahiptir. (Doğru Cevap ✔️)<br>• <strong>C)</strong> Aynı testte 6-A'nın ortalaması (25,50), 6-B'nin ortalamasından (18,74) yüksektir; yani 6-A daha başarılıdır. ❌<br>• <strong>D)</strong> Testten alınabilecek en yüksek tam puan (soru sayısı) tabloda verilmediği için 40 puanın tüm soruların doğru yanıtlandığı anlamına geldiği kesin söylenemez. ❌<br>• <strong>E)</strong> Medyan ve mod değerleri bilinmeden dağılımın sola ya da sağa çarpık olduğu kesin olarak belirlenemez. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Tabloda <strong>standart sapma küçükse → homojen (benzer)</strong>, <strong>büyükse → heterojen (farklılaşmış)</strong> grup yorumunu güvenle yapabilirsiniz; soru sayısı verilmedikçe 'tam puan alındı' yorumuna düşmeyin."
+  },
+  {
+    "id": "eb_olcme_k1_q11",
+    "testId": "egitim_olcme_kamp_1",
+    "testTitle": "Soru Kampı 5: Ölçme ve Değerlendirme 1",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 11,
+    "questionText": "Bir ortaokulda 8. sınıf öğrencilerine beş farklı dersten 100 tam puan üzerinden düzey belirleme sınavı uygulanmıştır. Derslere ait aritmetik ortalama ve standart sapma değerleri aşağıdaki tabloda verilmiştir:\n\nDers            | Aritmetik Ortalama | Standart Sapma\nMatematik       | 50                 | 8\nTürkçe          | 65                 | 9\nFen Bilimleri   | 55                 | 11\nSosyal Bilgiler | 70                 | 7\nYabancı Dil     | 45                 | 12\n\nTabloyu inceleyen okul müdürünün yaptığı;\nI. Öğrencilerin Yabancı Dil testindeki puanları Matematik testine göre daha heterojendir.\nII. Öğrencilerin mutlak başarı düzeyinin en yüksek olduğu ders Sosyal Bilgilerdir.\nIII. Öğrencilerin puanları arasındaki farklılaşmanın en az olduğu ders Sosyal Bilgilerdir.\nyorumlarından hangisi ya da hangileri doğrudur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "I ve II"
+      },
+      {
+        "key": "C",
+        "text": "I ve III"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Test İstatistikleri (Aritmetik Ortalama, Standart Sapma, Mutlak Başarı ve Homojenlik)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> Standart sapma büyüdükçe grup puanları heterojenleşir. Yabancı Dil dersinin standart sapması (12), Matematik dersinin standart sapmasından (8) büyük olduğu için Yabancı Dil puanları daha heterojendir. ✔️<br>• <strong>II. Öncül:</strong> Tüm derslerde alınabilecek en yüksek puan 100 olarak eşit olduğundan, aritmetik ortalaması en yüksek olan Sosyal Bilgiler dersinde (70/100 = %70) mutlak başarı düzeyi en yüksektir. ✔️<br>• <strong>III. Öncül:</strong> Puanlar arasındaki farklılaşmanın en az olması (en homojen yapı), standart sapmanın en küçük olduğu derste görülür. Standart sapması en küçük ders Sosyal Bilgilerdir (7). ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Tam puanlar eşitse <strong>en yüksek ortalama = en yüksek mutlak başarı</strong>; <strong>en küçük standart sapma = en homojen (en az farklılaşma)</strong>; <strong>en büyük standart sapma = en heterojen (en yüksek farklılaşma)</strong> demektir."
+  },
+  {
+    "id": "eb_olcme_k1_q12",
+    "testId": "egitim_olcme_kamp_1",
+    "testTitle": "Soru Kampı 5: Ölçme ve Değerlendirme 1",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 12,
+    "questionText": "Bir matematik öğretmeni K ve L şubelerine aynı sınavı uygulamış ve merkezi eğilim ölçülerini aşağıdaki tabloda hesaplamıştır:\n\nŞube | Aritmetik Ortalama | Ortanca (Medyan) | Tepe Değer (Mod)\nK    | 70                 | 60               | 50\nL    | 75                 | 80               | 90\n\nBu tabloya göre;\nI. K şubesindeki öğrencilerin çoğunluğu aritmetik ortalamanın altında puan almıştır.\nII. Sınav, L şubesindeki öğrencilere K şubesine kıyasla daha kolay gelmiştir.\nIII. K şubesindeki öğrencilerin matematik başarısı L şubesine göre daha homojendir.\nyargılarından hangileri kesinlikle doğrudur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (I ve II)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Dağılım Eğrileri ve Çarpıklık (Sağa ve Sola Çarpık Dağılım)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> K şubesinde Mod (50) < Medyan (60) < Aritmetik Ortalama (70) sıralaması vardır. Bu durum dağılımın <strong>sağa (pozitif) çarpık</strong> olduğunu ve yığılmanın düşük puanlarda toplandığını gösterir. Medyan (60) ortalamadan (70) küçük olduğu için öğrencilerin %50'sinden fazlası (çoğunluğu) ortalamanın altında puan almıştır. ✔️<br>• <strong>II. Öncül:</strong> L şubesinde Aritmetik Ortalama (75) < Medyan (80) < Mod (90) sıralaması vardır; yani dağılım <strong>sola (negatif) çarpık</strong>tır ve puanlar yüksek değerlerde yığılmıştır. Ayrıca L'nin ortalaması (75) K'den (70) yüksektir. Dolayısıyla sınav L şubesine daha kolay gelmiştir. ✔️<br>• <strong>III. Öncül:</strong> Homojenlik veya heterojenlik yorumu için standart sapma, varyans ya da çeyrek sapma gibi bir değişim (yayılım) ölçüsü gerekir. Tabloda yalnızca merkezi eğilim ölçüleri verildiği için K şubesinin daha homojen olduğu kesinlikle söylenemez. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Ort > Medyan > Mod</strong> ise dağılım <strong>sağa çarpık</strong> (zor sınav, çoğu öğrenci ortalamanın altında); <strong>Ort < Medyan < Mod</strong> ise <strong>sola çarpık</strong> (kolay sınav, yüksek puanlarda yığılma) olur."
+  },
+  {
+    "id": "eb_olcme_k1_q13",
+    "testId": "egitim_olcme_kamp_1",
+    "testTitle": "Soru Kampı 5: Ölçme ve Değerlendirme 1",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 13,
+    "questionText": "Bir fizik öğretmeni, 10. sınıf öğrencilerine uyguladığı ortak sınavın puan–frekans dağılımını aşağıdaki biçimde belirlemiştir:\n\nPuan    : 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100\nFrekans :  2 |  4 |  6 |  8 | 10 | 10 |  8 |  6 |  4 |   2\n\nÖğretmen bu dağılıma ilişkin şu yorumları yapmıştır:\nI. Dağılım iki modludur.\nII. Dağılımın ranjı 90'dır.\nIII. Sola çarpık bir dağılım özelliği gösterir.\nIV. Simetrik ve dengeli bir dağılım söz konusudur.\nV. Sınava toplam 60 öğrenci katılmıştır.\nBuna göre öğretmenin yaptığı yorumlardan hangileri kesinlikle doğrudur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I, II ve III"
+      },
+      {
+        "key": "B",
+        "text": "I, II ve IV"
+      },
+      {
+        "key": "C",
+        "text": "I, III ve V"
+      },
+      {
+        "key": "D",
+        "text": "II, IV ve V"
+      },
+      {
+        "key": "E",
+        "text": "III, IV ve V"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (II, IV ve V)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Frekans Dağılımları, Mod Kuralları, Ranj ve Simetrik Dağılım<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> En yüksek frekansa (10) sahip puanlar 50 ve 60'tır. Ancak bu iki puan <strong>ardışık</strong> olduğundan dağılım çift modlu sayılmaz; tek modludur ve mod iki değerin ortalaması olarak (50 + 60) / 2 = 55 alınır. ❌<br>• <strong>II. Öncül:</strong> Ranj (dizi genişliği) en yüksek puan ile en düşük puanın farkıdır: 100 − 10 = 90. ✔️<br>• <strong>III. Öncül:</strong> Frekanslar merkezden her iki uca (10–8–6–4–2) birebir eşit azaldığından dağılım sola çarpık değil, tam simetriktir. ❌<br>• <strong>IV. Öncül:</strong> Mod = Medyan = Aritmetik Ortalama = 55 olduğundan tam simetrik ve dengeli bir dağılım söz konusudur. ✔️<br>• <strong>V. Öncül:</strong> Toplam öğrenci sayısı frekansların toplamıdır: 2 + 4 + 6 + 8 + 10 + 10 + 8 + 6 + 4 + 2 = 60. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>En yüksek frekansa sahip iki değer <strong>ardışıksa tek mod</strong> (ikisinin ortalaması), <strong>aralarında başka puanlar varsa (ayrıksa) çift mod</strong> vardır. Bu kural EKYS'nin en sevdiği tuzaklardandır."
+  },
+  {
+    "id": "eb_olcme_k2_q1",
+    "testId": "egitim_olcme_kamp_2",
+    "testTitle": "Soru Kampı 6: Ölçme ve Değerlendirme 2",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 1,
+    "questionText": "Bir okuldaki beş şubeye ortak matematik sınavı uygulanmıştır. Şubelere ait aritmetik ortalama, standart sapma, en yüksek puan ve en düşük puan bilgileri aşağıdaki tabloda verilmiştir:\n\nİstatistik         | A  | B  | C  | D  | E\nAritmetik Ortalama | 60 | 50 | 70 | 50 | 80\nStandart Sapma     |  4 |  4 |  2 |  3 |  3\nEn Yüksek Puan     | 70 | 70 | 80 | 65 | 90\nEn Düşük Puan      | 40 | 30 | 60 | 35 | 70\n\nTablodaki bilgilere göre;\nI. C şubesindeki öğrencilerin matematik başarı düzeyleri birbirine en yakındır.\nII. Ranjı en büyük olan şube B'dir.\nIII. D şubesinin puanları simetrik bir dağılıma sahiptir.\nifadelerinden hangileri kesinlikle doğrudur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (I ve II)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Değişim Ölçüleri (Standart Sapma, Ranj) ve Simetri Koşulu<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> Başarı düzeylerinin birbirine en yakın (en homojen) olması standart sapmanın en küçük olmasıyla anlaşılır. Tabloda en küçük standart sapma C şubesindedir (Ss = 2). ✔️<br>• <strong>II. Öncül:</strong> Şubelerin ranj (En Yüksek − En Düşük) değerleri şöyledir: A = 70 − 40 = 30; B = 70 − 30 = 40; C = 80 − 60 = 20; D = 65 − 35 = 30; E = 90 − 70 = 20. En büyük ranj B şubesindedir (40). ✔️<br>• <strong>III. Öncül:</strong> D şubesinde ortalama (50), en düşük (35) ve en yüksek (65) puanın tam orta noktası olsa da medyan ve mod değerleri tabloda verilmemiştir. Uç puanların ortalamaya eşit uzaklıkta olması dağılımın kesinlikle simetrik olduğunu kanıtlamaz. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bir dağılımın <strong>kesinlikle simetrik</strong> sayılabilmesi için Mod = Medyan = Ortalama eşitliği veya tüm frekans dağılımı bilinmelidir; sadece en düşük, en yüksek puan ve ortalamaya bakarak simetri kesinleştirilemez."
+  },
+  {
+    "id": "eb_olcme_k2_q2",
+    "testId": "egitim_olcme_kamp_2",
+    "testTitle": "Soru Kampı 6: Ölçme ve Değerlendirme 2",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 2,
+    "questionText": "Bir okulda dört ayrı dersten 40'ar soruluk başarı testleri uygulanmış ve elde edilen aritmetik ortalama ile standart sapma değerleri aşağıdaki tabloda gösterilmiştir:\n\nDers            | Soru Sayısı | Aritmetik Ortalama | Standart Sapma\nTürkçe          | 40          | 28                 | 4\nMatematik       | 40          | 20                 | 8\nFen Bilimleri   | 40          | 25                 | 5\nSosyal Bilgiler | 40          | 30                 | 3\n\nBu tabloya göre;\nI. Öğrencilerin başarı düzeyinin en yüksek olduğu ders Sosyal Bilgilerdir.\nII. Öğrenci puanlarının birbirine en benzer (en homojen) olduğu ders Sosyal Bilgilerdir.\nIII. Öğrenciler arasındaki bilgi düzeyi farklılaşmasının (heterojenliğin) en yüksek olduğu ders Matematiktir.\nyargılarından hangisi ya da hangileri doğrudur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "I ve II"
+      },
+      {
+        "key": "C",
+        "text": "II ve III"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Test İstatistiklerinin Yorumlanması (Ortalama, Homojenlik ve Heterojenlik)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> Dört dersin tamamında soru sayısı eşit (40) olduğundan ortalama puanlar doğrudan kıyaslanabilir. En yüksek ortalama Sosyal Bilgiler dersinde (30) olduğu için başarı düzeyi en yüksek ders Sosyal Bilgilerdir. ✔️<br>• <strong>II. Öncül:</strong> Standart sapması en küçük olan derste puanlar ortalamaya en yakındır (en homojen). En küçük standart sapma Sosyal Bilgiler dersindedir (3). ✔️<br>• <strong>III. Öncül:</strong> Standart sapması en büyük olan derste öğrenciler arasındaki farklılaşma (heterojenlik) en yüksektir. En büyük standart sapma Matematik dersindedir (8). ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru sayıları eşitse ortalamayı doğrudan başarı kıyasında kullanın; farklıysa ortalama/soru sayısı (test güçlüğü) oranına bakın. Standart sapma ise her durumda homojenlik/heterojenlik göstergesidir."
+  },
+  {
+    "id": "eb_olcme_k2_q3",
+    "testId": "egitim_olcme_kamp_2",
+    "testTitle": "Soru Kampı 6: Ölçme ve Değerlendirme 2",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 3,
+    "questionText": "Bir okul müdürü, beş dersin yıl sonu puanları arasındaki korelasyon katsayılarını aşağıdaki matriste hesaplamıştır:\n\nDers      | Edebiyat | Matematik | Fizik | Kimya | Felsefe\nEdebiyat  |   ---    |   +0,60   | +0,10 | -0,20 |  +0,80\nMatematik |  +0,60   |    ---    | +0,85 | +0,40 |  +0,30\nFizik     |  +0,10   |   +0,85   |  ---  | +0,70 |  -0,80\nKimya     |  -0,20   |   +0,40   | +0,70 |  ---  |  -0,90\nFelsefe   |  +0,80   |   +0,30   | -0,80 | -0,90 |   ---\n\nBu tabloya göre aşağıdaki yorumlardan hangisi yanlıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "En zayıf ilişki Fizik ile Edebiyat puanları arasındadır."
+      },
+      {
+        "key": "B",
+        "text": "En güçlü ilişki Felsefe ile Kimya puanları arasındadır."
+      },
+      {
+        "key": "C",
+        "text": "Matematik puanları ile diğer tüm ders puanları arasında pozitif yönlü ilişki vardır."
+      },
+      {
+        "key": "D",
+        "text": "Felsefenin Edebiyat ve Fizik puanlarıyla ilişkileri, yönleri ters olsa da aynı güçtedir."
+      },
+      {
+        "key": "E",
+        "text": "Matematik ile Fizik puanları arasındaki ilişki, Matematik ile Kimya puanları arasındaki ilişkiden daha zayıftır."
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Matematik ile Fizik puanları arasındaki ilişki, Matematik ile Kimya puanları arasındaki ilişkiden daha zayıftır.)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Korelasyon Katsayısı (r) Yorumlama (Yön ve Güç)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Korelasyon katsayısı −1 ile +1 arasında değer alır. Katsayının başındaki <strong>işaret (+/−) yalnızca ilişkinin yönünü</strong>, <strong>mutlak değer büyüklüğü (0'dan uzaklığı) ise ilişkinin gücünü</strong> gösterir.<br><br>• <strong>A)</strong> Sıfıra en yakın değer Fizik–Edebiyat (+0,10) olduğundan en zayıf ilişki bu ikisi arasındadır. (Doğru yorum ❌)<br>• <strong>B)</strong> Mutlak değerce 1'e en yakın katsayı Felsefe–Kimya (|−0,90| = 0,90) olduğundan en güçlü ilişki bu ikisi arasındadır. (Doğru yorum ❌)<br>• <strong>C)</strong> Matematik satırındaki tüm değerler (+0,60; +0,85; +0,40; +0,30) pozitiftir. (Doğru yorum ❌)<br>• <strong>D)</strong> Felsefe–Edebiyat (+0,80) ile Felsefe–Fizik (−0,80) ilişkileri zıt yönlüdür ancak mutlak değerleri (0,80) eşit olduğundan aynı güçtedir. (Doğru yorum ❌)<br>• <strong>E)</strong> Matematik–Fizik ilişkisi (+0,85), Matematik–Kimya ilişkisinden (+0,40) daha zayıf değil, çok daha <strong>güçlüdür</strong>. Bu yorum yanlıştır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Korelasyonda <strong>negatif işaret zayıflık demek değildir!</strong> Örneğin −0,90 ilişkisi +0,85 ilişkisinden daha güçlüdür; güç kıyaslanırken her zaman <strong>mutlak değere</strong> bakılır."
+  },
+  {
+    "id": "eb_olcme_k2_q4",
+    "testId": "egitim_olcme_kamp_2",
+    "testTitle": "Soru Kampı 6: Ölçme ve Değerlendirme 2",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 4,
+    "questionText": "A ve B şubelerine uygulanan aynı okuduğunu anlama testinin kutu grafiğinden elde edilen beş sayı özeti (en düşük puan, alt çeyrek, medyan, üst çeyrek ve en yüksek puan) aşağıdaki tabloda verilmiştir:\n\nŞube | En Düşük | Alt Çeyrek (Q1) | Medyan | Üst Çeyrek (Q3) | En Yüksek\nA    |    50    |       65        |   75   |       85        |    95\nB    |    20    |       45        |   60   |       80        |   100\n\nBu verilere göre;\nI. A şubesinin medyanı, B şubesinin medyanından yüksektir.\nII. A şubesinin çeyrekler arası açıklığı, B şubesinin çeyrekler arası açıklığından küçüktür.\nIII. A şubesinin ranjı, B şubesinin ranjından büyüktür.\nyorumlarından hangisi ya da hangileri doğrudur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "I ve II"
+      },
+      {
+        "key": "C",
+        "text": "I ve III"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (I ve II)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Kutu Grafiği (Box Plot), Medyan, Çeyrekler Arası Açıklık ve Ranj<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> A şubesinin medyanı 75, B şubesinin medyanı 60'tır (75 > 60). Dolayısıyla A şubesinin medyanı daha yüksektir. ✔️<br>• <strong>II. Öncül:</strong> Çeyrekler arası açıklık (IQR = Q₃ − Q₁), kutunun genişliğini verir. A şubesi için 85 − 65 = 20, B şubesi için 80 − 45 = 35'tir (20 < 35). A şubesinin çeyrekler arası açıklığı B'ninkinden küçüktür. ✔️<br>• <strong>III. Öncül:</strong> Ranj (En Yüksek − En Düşük), A şubesi için 95 − 50 = 45, B şubesi için 100 − 20 = 80'dir. A şubesinin ranjı B'den büyük değil, daha küçüktür (45 < 80). ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Kutu grafiğinde: <strong>Bıyık uçları arasındaki mesafe = Ranj</strong>, <strong>kutu genişliği (Q₃ − Q₁) = Çeyrekler arası açıklık</strong>, <strong>kutu içindeki çizgi = Medyan</strong>dır."
+  },
+  {
+    "id": "eb_olcme_k2_q5",
+    "testId": "egitim_olcme_kamp_2",
+    "testTitle": "Soru Kampı 6: Ölçme ve Değerlendirme 2",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 5,
+    "questionText": "Öğrencilerin dijital teknoloji kullanım alışkanlıkları ile akademik çalışma verimliliği arasındaki ilişkiyi araştıran bir okul müdürü, kapsamlı bir sınav uygulamış ve şu korelasyon katsayılarına ulaşmıştır:\n\nTeknoloji Kullanım Biçimi | Sınav Puanı | Çalışma Motivasyonu\nOyun oynama süresi        |   -0,82     |       -0,62\nAraştırma süresi          |   +0,80     |       +0,60\nVideo izleme süresi       |   +0,07     |       -0,12\n\nOkul müdürü bu sonuçlara dayanarak aşağıdaki yorumları yapmıştır:\nI. Oyun oynama süresi arttıkça çalışma verimliliği düşmektedir.\nII. Video izleme süresinin çalışma verimliliği üzerinde kayda değer bir ilişkisi/etkisi bulunmamaktadır.\nIII. Araştırmaya ayrılan sürenin çalışma verimliliği üzerindeki ilişkisi, oyun oynama süresinden daha güçlüdür.\nBuna göre okul müdürünün yaptığı yorumlardan hangisi ya da hangileri yanlıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I ve II"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Yalnız III)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Korelasyon Katsayısının Yön ve Büyüklük Yorumu<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Soru kökünde <strong>yanlış olan</strong> yorum sorulmaktadır:<br>• <strong>I. Öncül:</strong> Oyun oynama süresi ile sınav puanı (−0,82) ve çalışma motivasyonu (−0,62) arasında güçlü ve negatif yönlü ilişki vardır; yani oyun süresi arttıkça verimlilik göstergeleri düşmektedir. (Doğru yorum ✔️)<br>• <strong>II. Öncül:</strong> Video izleme süresi ile sınav puanı (+0,07) ve motivasyon (−0,12) arasındaki katsayılar sıfıra çok yakın olduğundan kayda değer bir ilişki yoktur. (Doğru yorum ✔️)<br>• <strong>III. Öncül:</strong> İlişki gücü karşılaştırılırken işaretlere değil <strong>mutlak değerlere</strong> bakılır. Oyun oynama süresinin korelasyon büyüklükleri (|−0,82| = 0,82 ve |−0,62| = 0,62), araştırma süresinin büyüklüklerinden (+0,80 ve +0,60) daha fazladır. Dolayısıyla araştırma süresinin daha güçlü olduğu yorumu <strong>yanlıştır</strong>. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Korelasyon tablolarında negatif değerleri pozitif değerlerden küçük sanmak en yaygın çeldiricidir: |−0,82| > |+0,80| olduğunu ve soru kökünün 'yanlıştır' sorduğunu mutlaka kontrol edin."
+  },
+  {
+    "id": "eb_olcme_k2_q6",
+    "testId": "egitim_olcme_kamp_2",
+    "testTitle": "Soru Kampı 6: Ölçme ve Değerlendirme 2",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 6,
+    "questionText": "Lise öğrencileri üzerinde yürütülen bir araştırmada, öğrencilerin son bir yılda okudukları kitap sayısı (KS) ile haftalık sosyal medya kullanım süreleri (SMKS) arasında kuvvetli ve negatif yönlü doğrusal bir ilişki olduğu belirlenmiştir.\n\nYatay eksende SMKS, dikey eksende KS yer almak üzere bu ilişkiyi gösteren saçılım (serpilme) grafiğinin aşağıdaki görünümlerden hangisine benzer olması beklenir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Noktaların sol alt köşeden sağ üst köşeye doğru dar bir doğrusal bant hâlinde yükseldiği grafik"
+      },
+      {
+        "key": "B",
+        "text": "Noktaların önce aşağı doğru inip orta bölgede dip yaptıktan sonra sağda tekrar yükseldiği U biçimli grafik"
+      },
+      {
+        "key": "C",
+        "text": "Noktaların önce yukarı doğru çıkıp orta bölgede tepe yaptıktan sonra sağda tekrar alçaldığı ters U biçimli grafik"
+      },
+      {
+        "key": "D",
+        "text": "Noktaların sol üst köşeden sağ alt köşeye doğru dar bir doğrusal bant hâlinde alçaldığı grafik"
+      },
+      {
+        "key": "E",
+        "text": "Noktaların başlangıçta yatay ilerleyip ortada hızla yükseldiği, üst kısımda yeniden yataylaştığı S biçimli grafik"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Noktaların sol üst köşeden sağ alt köşeye doğru dar bir doğrusal bant hâlinde alçaldığı grafik)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Korelasyon ve Saçılım (Serpilme) Grafikleri<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>İki değişken arasında <strong>negatif</strong> ilişki varsa biri (SMKS) artarken diğeri (KS) azalır; bu nedenle noktalar soldan sağa doğru <strong>aşağı iner</strong>. İlişkinin <strong>kuvvetli</strong> olması ise noktaların bir doğru etrafında <strong>dar ve sıkı bir bant</strong> oluşturduğunu gösterir.<br><br>• <strong>A) Sol alttan sağ üste dar doğrusal bant:</strong> Kuvvetli ve <em>pozitif</em> doğrusal ilişkiyi gösterir. ❌<br>• <strong>B) U biçimli parabolik dağılım:</strong> Doğrusal olmayan (eğrisel) ilişki örneğidir. ❌<br>• <strong>C) Ters U biçimli parabolik dağılım:</strong> Doğrusal olmayan (eğrisel) ilişki örneğidir. ❌<br>• <strong>D) Sol üstten sağ alta dar doğrusal bant:</strong> Sosyal medya süresi arttıkça kitap sayısının düzenli biçimde azaldığını, yani kuvvetli negatif doğrusal ilişkiyi gösterir. (Doğru Cevap ✔️)<br>• <strong>E) S biçimli (sigmoid) dağılım:</strong> Doğrusal olmayan, pozitif eğilimli bir örüntüdür. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Saçılım grafiğinde soldan sağa <strong>yukarı çıkış = pozitif</strong>, <strong>aşağı iniş = negatif</strong>; noktaların doğruya <strong>sıkı toplanması = kuvvetli</strong>, <strong>dağınık olması = zayıf</strong> korelasyondur."
+  },
+  {
+    "id": "eb_olcme_k2_q7",
+    "testId": "egitim_olcme_kamp_2",
+    "testTitle": "Soru Kampı 6: Ölçme ve Değerlendirme 2",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 7,
+    "questionText": "Bir öğretmen geliştirdiği başarı testini derse başlamadan önce (ön test) ve öğretim süreci tamamlandıktan sonra (son test) sınıfına uygulamıştır. Elde ettiği ön test ve son test puan dağılımlarını karşılaştıran öğretmen, kullandığı öğretim yöntem ve tekniklerinin öğrenme üzerinde etkili olduğu sonucuna ulaşmıştır.\n\nBuna göre öğretmenin incelediği (Ön Test → Son Test) puan dağılımı çifti aşağıdakilerden hangisi olabilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ön test: tüm puanlarda eşit frekanslı tekdüze dağılım → Son test: düşük puanlarda yığılma gösteren sağa çarpık dağılım"
+      },
+      {
+        "key": "B",
+        "text": "Ön test: orta puanlarda yığılmalı simetrik dağılım → Son test: iki uçta yığılma gösteren çift modlu (U biçimli) dağılım"
+      },
+      {
+        "key": "C",
+        "text": "Ön test: düşük puanlarda yığılma gösteren sağa çarpık dağılım → Son test: yüksek puanlarda yığılma gösteren sola çarpık dağılım"
+      },
+      {
+        "key": "D",
+        "text": "Ön test: iki uçta yığılma gösteren çift modlu dağılım → Son test: orta puanlarda yığılmalı simetrik dağılım"
+      },
+      {
+        "key": "E",
+        "text": "Ön test: orta puanlarda yığılmalı simetrik dağılım → Son test: düşük puanlarda yığılma gösteren sağa çarpık dağılım"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Ön test: sağa çarpık dağılım → Son test: sola çarpık dağılım)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Öğretim Etkililiği ve Çarpıklık Grafikleri (Ön Test – Son Test Karşılaştırması)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Öğretim öncesinde (ön test) öğrenciler konuyu henüz öğrenmediği için puanların düşük değerlerde yığılması (<strong>sağa çarpık dağılım</strong>) beklenir. Etkili bir öğretim sonrasında (son test) öğrencilerin büyük çoğunluğu hedeflere ulaştığından puanlar yüksek değerlerde yığılır (<strong>sola çarpık dağılım</strong>).<br><br>• <strong>A) Tekdüze → Sağa çarpık:</strong> Son testte düşük puanlarda yığılma artmış, yani başarı gerilemiştir. ❌<br>• <strong>B) Simetrik → İki uçlu (çift modlu):</strong> Sınıfın bir bölümü düşük puanlara kaymış, kutuplaşma oluşmuştur. ❌<br>• <strong>C) Sağa çarpık → Sola çarpık:</strong> Başlangıçta düşük puanlarda toplanan sınıf, öğretim sonunda yüksek puanlarda toplanarak belirgin öğrenme artışı göstermiştir. (Doğru Cevap ✔️)<br>• <strong>D) Çift modlu → Simetrik:</strong> Başlangıçta yüksek puan alan bir grup varken son testte yüksek puanlarda yığılma sağlanamamış, puanlar ortaya toplanmıştır. ❌<br>• <strong>E) Simetrik → Sağa çarpık:</strong> Öğretim sonunda puanların düşük değerlere kayması başarının düştüğünü gösterir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İdeal bir öğretim sürecinde puan dağılımı <strong>sağa çarpıktan (düşük yığılma) → sola çarpığa (yüksek yığılma)</strong> doğru evrilir."
+  },
+  {
+    "id": "eb_olcme_k2_q8",
+    "testId": "egitim_olcme_kamp_2",
+    "testTitle": "Soru Kampı 6: Ölçme ve Değerlendirme 2",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 8,
+    "questionText": "Çevrim içi bir film değerlendirme platformunda bir sinema filmine verilen izleyici puanlarını inceleyen bir araştırmacı şu tespitte bulunmuştur:\n\"Bu film her izleyiciye hitap etmiyor; izleyenlerin önemli bir bölümü filme bayılıp en yüksek puanları verirken diğer bir bölümü hiç beğenmeyip en düşük puanları vermiş.\"\n\nBu açıklamaya göre filme verilen oyların puan–frekans dağılımının aşağıdakilerden hangisine benzer olması beklenir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "En düşük ve en yüksek puanlarda yığılma, orta puanlarda ise belirgin düşüş gösteren iki uçlu (U biçimli / çift modlu) dağılım"
+      },
+      {
+        "key": "B",
+        "text": "Yalnızca yüksek puanlarda yığılma gösteren tek tepeli sola çarpık dağılım"
+      },
+      {
+        "key": "C",
+        "text": "Orta puanlarda yığılma, uçlarda azalma gösteren simetrik (normal) dağılım"
+      },
+      {
+        "key": "D",
+        "text": "Yalnızca düşük puanlarda yığılma gösteren tek tepeli sağa çarpık dağılım"
+      },
+      {
+        "key": "E",
+        "text": "Tüm puan aralıklarında eşit frekans gösteren tekdüze (düz/modsuz) dağılım"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (En düşük ve en yüksek puanlarda yığılma, orta puanlarda düşüş gösteren iki uçlu / çift modlu dağılım)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Dağılım Biçimleri (Çift Modlu / İki Uçlu Heterojen Dağılım)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Bir grubun iki zıt uçta kutuplaştığı (bir kesimin çok yüksek, diğer kesimin çok düşük puan verdiği; orta puanların ise az kaldığı) durumlarda dağılım <strong>çift modlu (iki uçlu / U biçimli)</strong> bir görünüm kazanır.<br><br>• <strong>A) İki uçlu (U biçimli / çift modlu) dağılım:</strong> Hem en düşük hem en yüksek puanlarda frekansın tepe yapması, orta puanlarda düşmesi araştırmacının betimlemesini birebir karşılar. (Doğru Cevap ✔️)<br>• <strong>B) Sola çarpık dağılım:</strong> İzleyicilerin neredeyse tamamının filmi çok beğendiğini gösterir. ❌<br>• <strong>C) Simetrik (normal) dağılım:</strong> İzleyicilerin çoğunun filmi 'orta/idare eder' bulduğunu gösterir. ❌<br>• <strong>D) Sağa çarpık dağılım:</strong> İzleyicilerin büyük çoğunluğunun filmi hiç beğenmediğini gösterir. ❌<br>• <strong>E) Tekdüze (düz) dağılım:</strong> Her puana eşit sayıda oy verildiğini, uçlarda özel bir yığılma olmadığını gösterir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>'Bir grup çok yüksek, bir grup çok düşük' ya da 'kutuplaşma / iki farklı seviye' ifadeleri her zaman <strong>çift modlu (iki tepeli)</strong> heterojen dağılıma işaret eder."
+  },
+  {
+    "id": "eb_olcme_k2_q9",
+    "testId": "egitim_olcme_kamp_2",
+    "testTitle": "Soru Kampı 6: Ölçme ve Değerlendirme 2",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 9,
+    "questionText": "Aynı 200 öğrenciye uygulanan iki ayrı sınav sonucunda öğrenciler 'başarılı' ve 'başarısız' biçiminde sınıflandırılmış ve elde edilen ortak dağılım aşağıdaki tabloda verilmiştir:\n\n                  | 2. Sınav Başarılı | 2. Sınav Başarısız\n1. Sınav Başarılı |        132        |         18\n1. Sınav Başarısız|         12        |         38\n\nBu tabloya göre;\nI. 1. sınavda toplam 150 öğrenci başarılı olmuştur.\nII. 2. sınavda toplam 144 öğrenci başarılı olmuştur.\nIII. Öğrencilerin %85'i her iki sınavda da aynı biçimde sınıflandırılmıştır.\nyorumlarından hangisi ya da hangileri doğrudur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Çapraz Tablo (2×2 Sınıflandırma) Okuma ve Sınıflandırma Tutarlılığı<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> 1. sınavda başarılı olanlar birinci satırın toplamıdır: 132 + 18 = 150 öğrenci. ✔️<br>• <strong>II. Öncül:</strong> 2. sınavda başarılı olanlar birinci sütunun toplamıdır: 132 + 12 = 144 öğrenci. ✔️<br>• <strong>III. Öncül:</strong> Her iki sınavda da aynı sınıflandırmaya girenler, 'ikisinde de başarılı' (132) ile 'ikisinde de başarısız' (38) olanların toplamıdır: 132 + 38 = 170 öğrenci. Toplam 200 öğrencide bu oran (170 / 200) × 100 = %85'tir. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>2×2 tutarlılık tablolarında <strong>ana köşegen toplamı</strong> (Başarılı–Başarılı + Başarısız–Başarısız) iki ölçme arasındaki <strong>sınıflandırma tutarlılığını</strong> verir."
+  },
+  {
+    "id": "eb_olcme_k2_q10",
+    "testId": "egitim_olcme_kamp_2",
+    "testTitle": "Soru Kampı 6: Ölçme ve Değerlendirme 2",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 10,
+    "questionText": "Bir lisede 12. sınıfa geçen tüm öğrencilere her yıl aynı düzey belirleme sınavı uygulanmaktadır. 2022 ve 2023 yıllarına ait puan–frekans eğrileri aynı eksenler üzerinde incelendiğinde; sayısal frekans ölçeği belirtilmeyen grafikte 2022 eğrisinin düşük puanlarda tepe yaparak sağa doğru uzanan sağa çarpık, 2023 eğrisinin ise yüksek puanlarda tepe yaparak sola doğru uzanan sola çarpık bir görünüm sergilediği, her iki eğrinin tepe yükseklikleri ile yatay yayılım genişliklerinin birbirine yakın olduğu görülmektedir.\n\nBu grafik bilgilerine göre 2022 ve 2023 yıllarında sınava giren öğrencilerin karşılaştırılmasına yönelik;\nI. Öğrencilerin başarı düzeyleri 2023 yılında artmıştır.\nII. Öğrencilerin puanları 2023 yılında heterojenleşmiştir.\nIII. İki yılda sınava giren öğrenci sayıları aynı kalmıştır.\nifadelerinden hangisi ya da hangileri kesinlikle doğrudur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "II ve III"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Yalnız I)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Frekans Eğrilerinin Karşılaştırılması (Çarpıklık, Yayılım ve Grup Büyüklüğü)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>• <strong>I. Öncül:</strong> 2022 dağılımı düşük puanlarda yığılan sağa çarpık bir eğri iken 2023 dağılımı yüksek puanlarda yığılan sola çarpık bir eğriye dönüşmüştür. Puanların bütünüyle yüksek bölgeye kayması başarı düzeyinin kesinlikle arttığını gösterir. ✔️<br>• <strong>II. Öncül:</strong> İki eğrinin yatay eksendeki yayılım genişliği birbirine yakındır ve standart sapma/varyans değerleri verilmemiştir; bu nedenle puanların heterojenleştiği kesin olarak söylenemez. ❌<br>• <strong>III. Öncül:</strong> Öğrenci sayısı eğri altındaki toplam alana (frekanslar toplamına) eşittir. Frekans ekseninde sayısal ölçek ve alan değerleri verilmediğinden iki yılın öğrenci sayısının kesinlikle eşit olduğu söylenemez. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Sayısal ölçeği verilmeyen eğri grafiklerinde <strong>sağa çarpıktan sola çarpığa geçiş = başarı artışı</strong> kesin yorumlanır; ancak <strong>kesin öğrenci sayısı veya standart sapma farkı</strong> sayısal veri olmadan kesinleştirilemez."
+  },
+  {
+    "id": "eb_olcme_k2_q11",
+    "testId": "egitim_olcme_kamp_2",
+    "testTitle": "Soru Kampı 6: Ölçme ve Değerlendirme 2",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 11,
+    "questionText": "Öğrencilerin eleştirel düşünme becerilerindeki gelişimi izlemek isteyen bir öğretmen, 2011 ve 2012 yıllarında 8. sınıf öğrencilerine aynı eleştirel düşünme testini uygulamıştır. İki yılın sonuçlarını karşılaştırdığında en düşük ve en yüksek puanların değişmediğini, ancak aritmetik ortalamanın üzerinde puan alan öğrenci sayısında belirgin bir artış olduğunu tespit etmiştir.\n\nBuna göre bu iki uygulamaya ait puan–frekans eğrilerinin karşılaştırmalı görünümü aşağıdakilerden hangisi olabilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "2011 ve 2012 eğrilerinin her ikisi de aynı alt-üst puan sınırlarında simetrik olup 2012 eğrisinin tepe yüksekliği daha düşüktür."
+      },
+      {
+        "key": "B",
+        "text": "2011 eğrisi düşük puanlarda tepe yapan sağa çarpık, 2012 eğrisi ise aynı en düşük ve en yüksek puan sınırları içinde yüksek puanlarda tepe yapan sola çarpık dağılımdır."
+      },
+      {
+        "key": "C",
+        "text": "2011 eğrisi yüksek puanlarda yığılan sola çarpık dağılım iken 2012 eğrisi daha dar bir puan aralığında ve daha düşük tepeyle ortada toplanmıştır."
+      },
+      {
+        "key": "D",
+        "text": "2011 ve 2012 eğrileri aynı biçimde olup 2012 eğrisi yatay eksende tamamen sağa kayarak daha yüksek en düşük ve en yüksek puan sınırlarına ulaşmıştır."
+      },
+      {
+        "key": "E",
+        "text": "2011 ve 2012 eğrileri aynı merkezde simetrik olup 2012 eğrisi daha basık ve daha geniş puan sınırlarına (daha büyük ranja) sahiptir."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (2011 sağa çarpık, 2012 aynı alt-üst sınırlar içinde sola çarpık dağılım)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Dağılım Eğrilerinin Yorumlanması (Ranj Sabitken Çarpıklık Değişimi)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Soruda iki temel koşul verilmiştir: (1) <strong>En düşük ve en yüksek puanlar değişmemiş</strong> (yani iki eğri yatay eksende aynı başlangıç ve bitiş noktalarına sahip olmalı), (2) <strong>Ortalamanın üzerinde puan alan öğrenci sayısı belirgin biçimde artmış</strong> (yani 2011'de düşük puanlarda yığılma / sağa çarpıklık varken, 2012'de yüksek puanlarda yığılma / sola çarpıklık oluşmalı).<br><br>• <strong>A)</strong> Her iki eğri de aynı merkezde simetriktir; ortalamanın üzerinde puan alanların oranında artış değil, yalnızca toplam frekansta azalma görülür. ❌<br>• <strong>B)</strong> İki eğri de aynı en düşük ve en yüksek puan sınırlarında kalırken 2011'in sağa çarpıktan 2012'de sola çarpığa dönmesi, ortalamanın üzerinde puan alan öğrenci sayısındaki belirgin artışı tam olarak yansıtır. (Doğru Cevap ✔️)<br>• <strong>C)</strong> 2012'de en düşük ve en yüksek puan aralığı daralmış ve yüksek puanlardaki yığılma azalmıştır. ❌<br>• <strong>D)</strong> 2012 eğrisi sağa kaydığı için en düşük ve en yüksek puanlar da değişmiştir; birinci koşula aykırıdır. ❌<br>• <strong>E)</strong> 2012 eğrisinin tabanı genişlediği için en düşük ve en yüksek puanlar değişmiştir; ayrıca dağılım simetrik kalmıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bu tip sorularda önce '<strong>en düşük ve en yüksek puanlar değişmedi</strong>' koşulundan eğri tabanları farklı olan şıkları eleyin, ardından '<strong>ortalamanın üstünde artış</strong>' koşuluyla sola çarpık dönüşümü seçin."
+  },
+  {
+    "id": "eb_olcme_k2_q12",
+    "testId": "egitim_olcme_kamp_2",
+    "testTitle": "Soru Kampı 6: Ölçme ve Değerlendirme 2",
+    "topicId": "egitim_olcme_degerlendirme",
+    "topicName": "Ölçme ve Değerlendirme",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 12,
+    "questionText": "Bir öğrencinin üç ayrı dersten aldığı puanlar ile bu derslere ait sınıf aritmetik ortalamaları ve standart sapmaları aşağıdaki tabloda verilmiştir:\n\nDers          | Öğrenci Puanı | Sınıf Ortalaması | Standart Sapma\nMatematik     |      70       |        60        |       5\nTürkçe        |      80       |        70        |      10\nFen Bilimleri |      60       |        50        |       4\n\nBuna göre öğrencinin sınıfına göre göreli başarısının en yüksekten en düşüğe doğru sıralaması aşağıdakilerin hangisinde doğru verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Fen Bilimleri – Matematik – Türkçe"
+      },
+      {
+        "key": "B",
+        "text": "Matematik – Fen Bilimleri – Türkçe"
+      },
+      {
+        "key": "C",
+        "text": "Türkçe – Matematik – Fen Bilimleri"
+      },
+      {
+        "key": "D",
+        "text": "Fen Bilimleri – Türkçe – Matematik"
+      },
+      {
+        "key": "E",
+        "text": "Matematik – Türkçe – Fen Bilimleri"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Fen Bilimleri – Matematik – Türkçe)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Ölçme ve Değerlendirme – Standart Puanlar (Z ve T Puanı ile Göreli Başarı Karşılaştırması)<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Farklı derslerdeki göreli (sınıfa göre) başarıyı karşılaştırmak için ham puanlar yerine standart <strong>Z puanı</strong> hesaplanır:<br><strong>Z = (Öğrenci Puanı − Ortalama) / Standart Sapma</strong><br>• <strong>Fen Bilimleri:</strong> Z = (60 − 50) / 4 = +2,50 (En yüksek göreli başarı)<br>• <strong>Matematik:</strong> Z = (70 − 60) / 5 = +2,00 (İkinci sırada)<br>• <strong>Türkçe:</strong> Z = (80 − 70) / 10 = +1,00 (En düşük göreli başarı)<br><br>• <strong>A) Fen Bilimleri – Matematik – Türkçe:</strong> Z puanlarına göre +2,50 > +2,00 > +1,00 sıralamasını doğru vermektedir. (Doğru Cevap ✔️)<br>• <strong>B) Matematik – Fen Bilimleri – Türkçe:</strong> Fen Bilimleri (+2,50) Matematikten (+2,00) daha yüksek Z puanına sahiptir. ❌<br>• <strong>C) Türkçe – Matematik – Fen Bilimleri:</strong> Ham puanlara (80 > 70 > 60) göre yapılan hatalı sıralamadır; standart sapma ihmal edilmiştir. ❌<br>• <strong>D) Fen Bilimleri – Türkçe – Matematik:</strong> Matematik (+2,00) Türkçeden (+1,00) daha başarılıdır. ❌<br>• <strong>E) Matematik – Türkçe – Fen Bilimleri:</strong> Z puanı sıralamasıyla uyuşmamaktadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Tüm derslerde (Puan − Ortalama) farkı eşit ve pozitifse (burada hepsi +10), <strong>standart sapması en küçük olan derste Z puanı (göreli başarı) en yüksek</strong> çıkar! İşlem yapmadan bile hızlıca çözebilirsiniz."
+  },
+  {
+    "id": "eb_guvenli_k1_q1",
+    "testId": "egitim_guvenli_kamp_1",
+    "testTitle": "Soru Kampı 7: Güvenli Okul ve Kriz Yönetimi 1",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 1,
+    "questionText": "Bir lisede okul yönetimi, karar alma yetkisini tek elde toplamak yerine çalışanlar arasında dengeli biçimde paylaştırmış; kurumsal gelişmelere dair bilgileri gecikmeden tüm paydaşlara aktarmış ve öğretmenlerin özgün öğretim uygulamaları üretmesini teşvik etmiştir.\n\nOkul yönetiminin sergilediği bu üç uygulama, örgüt sağlığının aşağıdaki boyutlarıyla sırasıyla hangisinde doğru eşleştirilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Çatışma yönetimi – Otonomi – Bağlılık"
+      },
+      {
+        "key": "B",
+        "text": "Otonomi – Bağlılık – Çatışma yönetimi"
+      },
+      {
+        "key": "C",
+        "text": "Kaynak kullanımı – Çatışma yönetimi – Otonomi"
+      },
+      {
+        "key": "D",
+        "text": "Uygun güç eşitliği – İletişim ve bilgi akışı – Yenilikçilik"
+      },
+      {
+        "key": "E",
+        "text": "İletişim ve bilgi akışı – Uygun güç eşitliği – Kaynak kullanımı"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Uygun güç eşitliği – İletişim ve bilgi akışı – Yenilikçilik)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Örgüt Sağlığının Boyutları (Uygun Güç Eşitliği, İletişim Yeterliği, Yenilikçilik).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Örgüt sağlığı, okulun bir kurum olarak uyumlu, şeffaf ve üretken biçimde işlemesini ifade eder. Soru kökündeki üç uygulama sırasıyla şu boyutlara karşılık gelir:<br>• <strong>A) Çatışma yönetimi – Otonomi – Bağlılık:</strong> Sıralama ve kavram eşleştirmesi yanlıştır; burada yetki paylaşımı, bilgi aktarımı ve yeni uygulama üretimi vurgulanmaktadır. ❌<br>• <strong>B) Otonomi – Bağlılık – Çatışma yönetimi:</strong> Otonomi çevreden bağımsız karar verebilme, bağlılık kuruma aidiyet hissetmedir; sorudaki üçlü sıralamayı karşılamaz. ❌<br>• <strong>C) Kaynak kullanımı – Çatışma yönetimi – Otonomi:</strong> Kaynak kullanımı zaman, insan gücü ve maddi imkânların verimli değerlendirilmesidir; metinde bu boyuta değinilmemiştir. ❌<br>• <strong>D) Uygun güç eşitliği – İletişim ve bilgi akışı – Yenilikçilik:</strong> Karar yetkisinin dengeli dağıtılması <em>uygun güç eşitliği</em>, bilgilerin zamanında paylaşılması <em>iletişim ve bilgi akışı (iletişim yeterliği)</em>, yeni uygulamaların desteklenmesi ise <em>yenilikçilik</em> boyutudur. (Doğru Cevap ✔️)<br>• <strong>E) İletişim ve bilgi akışı – Uygun güç eşitliği – Kaynak kullanımı:</strong> İlk iki boyut yer değiştirmiş, üçüncü boyut ise yenilikçilik yerine yanlış olarak kaynak kullanımı şeklinde verilmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Örgüt sağlığı sorularında anahtar kelimeleri eşleştirin: <strong>yetki paylaşımı</strong> → Uygun güç eşitliği; <strong>zamanında ve doğru bilgi aktarımı</strong> → İletişim yeterliği; <strong>yeni fikir/yöntem geliştirme</strong> → Yenilikçilik."
+  },
+  {
+    "id": "eb_guvenli_k1_q2",
+    "testId": "egitim_guvenli_kamp_1",
+    "testTitle": "Soru Kampı 7: Güvenli Okul ve Kriz Yönetimi 1",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 2,
+    "questionText": "Bir ortaokulda öğretmenlere; öğretim yöntemlerini, ölçme-değerlendirme araçlarını ve ders materyallerini belirlemede geniş bir hareket alanı tanınmıştır. Okul yönetimi, öğretmenlerin mesleki yeterliklerine duyduğu güveni dile getirerek sınıf içi süreçlere gereksiz müdahaleden kaçınmış; bunun sonucunda öğretmenlerin motivasyonunda ve okula ilişkin olumlu tutumlarında belirgin bir artış gözlenmiştir.\n\nOkul yönetiminin sınıf içi uygulamalara müdahaleyi en aza indirerek öğretmenlerin mesleki bağımsızlığını desteklemesi, örgüt sağlığının hangi boyutuyla doğrudan ilişkilidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bağlılık"
+      },
+      {
+        "key": "B",
+        "text": "Otonomi"
+      },
+      {
+        "key": "C",
+        "text": "Amaç odaklılık"
+      },
+      {
+        "key": "D",
+        "text": "Kaynak kullanımı"
+      },
+      {
+        "key": "E",
+        "text": "Uygun güç eşitliği"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Otonomi)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Örgüt Sağlığının Boyutları (Özerklik / Otonomi).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Örgüt sağlığında özerklik (otonomi), kurumun ve çalışanların baskı ya da aşırı müdahale altında kalmadan kendi profesyonel kararlarını alabilmesini ifade eder:<br>• <strong>A) Bağlılık:</strong> Çalışanların kendilerini okulun bir parçası olarak görmesi ve kurumda kalmaya/iş birliğine istekli olmasıdır; metindeki temel vurgu ise mesleki serbestliktir. ❌<br>• <strong>B) Otonomi:</strong> Öğretmenlerin ders yöntemi, materyal ve ölçme aracı seçiminde serbest hareket edebilmesi ve yönetimin sınıf içi uygulamalara müdahaleyi en aza indirerek bağımsızlığı desteklemesi doğrudan <em>otonomi (özerklik)</em> boyutudur. (Doğru Cevap ✔️)<br>• <strong>C) Amaç odaklılık:</strong> Okul hedeflerinin açık, ulaşılabilir ve çalışanlarca benimsenmiş olmasıyla ilgilidir. ❌<br>• <strong>D) Kaynak kullanımı:</strong> İnsan gücü, zaman ve bütçenin etkili ve verimli biçimde değerlendirilmesidir. ❌<br>• <strong>E) Uygun güç eşitliği:</strong> Karar yetkisinin tek elde toplanmaması ve çalışanların da yöneticileri etkileyebilmesidir; soru kökünde ise karar paylaşımından çok öğretmenin kendi alanında bağımsız hareket etmesi vurgulanmaktadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soru kökünde <strong>\"serbest hareket etme\", \"bağımsızlık\", \"müdahalenin en aza indirilmesi\", \"kendi kararını verebilme\"</strong> ifadelerini gördüğünüzde ilk akla gelen boyut <strong>Otonomi (Özerklik)</strong> olmalıdır."
+  },
+  {
+    "id": "eb_guvenli_k1_q3",
+    "testId": "egitim_guvenli_kamp_1",
+    "testTitle": "Soru Kampı 7: Güvenli Okul ve Kriz Yönetimi 1",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 3,
+    "questionText": "I. Bir bireyin ya da grubun, kendisinden daha güçsüz konumda bulunan kişi veya kişilere kasıtlı ve tekrarlayıcı biçimde zarar verici davranışlar yöneltmesidir.\nII. Bir kimsenin kendisine, başka bir kişiye ya da gruba karşı tehdit ederek veya doğrudan doğruya bilinçli biçimde fiziksel güç uygulamasıdır.\nIII. Çocuğun ya da öğrencinin bakımından sorumlu olan kişinin, onun sağlıklı gelişimi için zorunlu olan temel ihtiyaçlarını karşılamaması veya göz ardı etmesidir.\n\nYukarıda tanımları verilen kavramlar sırasıyla aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Vandalizm, şiddet, ihmal"
+      },
+      {
+        "key": "B",
+        "text": "Zorbalık, şiddet, istismar"
+      },
+      {
+        "key": "C",
+        "text": "Zorbalık, suç, ihmal"
+      },
+      {
+        "key": "D",
+        "text": "Vandalizm, suç, istismar"
+      },
+      {
+        "key": "E",
+        "text": "Zorbalık, şiddet, ihmal"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Zorbalık, şiddet, ihmal)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Okul Güvenliğini Tehdit Eden Temel Kavramlar (Zorbalık, Şiddet, İhmal).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Verilen üç tanım okul güvenliği literatüründeki temel risk kavramlarını ayırt etmektedir:<br>• <strong>A) Vandalizm, şiddet, ihmal:</strong> Vandalizm kamu veya okul malına kasıtlı zarar vermektir; I. tanım ise kişiye yönelik güç dengesizliği ve tekrarlılık içeren zorbalığı tanımlar. ❌<br>• <strong>B) Zorbalık, şiddet, istismar:</strong> İstismar çocuğa aktif olarak zarar verici eylemde bulunmaktır; III. tanım ise temel ihtiyaçların karşılanmaması (pasif yoksun bırakma) yani ihmaldir. ❌<br>• <strong>C) Zorbalık, suç, ihmal:</strong> II. tanım genel hukuki suç kavramını değil, bilinçli fiziksel güç kullanımı olan şiddeti tanımlamaktadır. ❌<br>• <strong>D) Vandalizm, suç, istismar:</strong> Üç kavramın tamamı verilen tanımlarla uyuşmamaktadır. ❌<br>• <strong>E) Zorbalık, şiddet, ihmal:</strong> I. öncül kasıt, süreklilik ve güç dengesizliği unsurlarıyla <em>zorbalığı</em>; II. öncül tehdit veya doğrudan fiziksel güç kullanımıyla <em>şiddeti</em>; III. öncül bakım sorumluluğundaki temel ihtiyaçların karşılanmamasıyla <em>ihmali</em> tanımlar. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>İhmal</strong> (ihtiyaçları karşılamama – pasif durum) ile <strong>İstismar</strong> (zarar verici eylemde bulunma – aktif durum) ayrımı EKYS'de sık sorulur. <strong>Zorbalık</strong> için mutlaka <em>kasıt + tekrarlılık + güç dengesizliği</em> üçlüsünü arayın."
+  },
+  {
+    "id": "eb_guvenli_k1_q4",
+    "testId": "egitim_guvenli_kamp_1",
+    "testTitle": "Soru Kampı 7: Güvenli Okul ve Kriz Yönetimi 1",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 4,
+    "questionText": "Bir lisede görev yapan fizik öğretmeni Selim Bey, öğrencilerinden Efe'nin ev ortamında şiddete maruz kaldığını öğrenmiştir.\n\nBu durum karşısında Selim Öğretmenin izlemesi gereken en doğru yol aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Efe'nin ailesini okula çağırarak konuyu doğrudan onlarla görüşmelidir."
+      },
+      {
+        "key": "B",
+        "text": "Gizlilik ilkesini zedelememek için öğrendiği bilgiyi hiç kimseyle paylaşmamalıdır."
+      },
+      {
+        "key": "C",
+        "text": "Efe'nin anlattıklarının doğruluğunu arkadaşlarına sorarak araştırmalı ve kanıt toplamalıdır."
+      },
+      {
+        "key": "D",
+        "text": "Zaman kaybetmeden durumu okul rehber öğretmenine de bildirerek derhâl okul polisini aramalıdır."
+      },
+      {
+        "key": "E",
+        "text": "Şiddetin olumsuz etkilerini azaltmak amacıyla Efe'ye kendisi psikolojik danışmanlık hizmeti vermeye başlamalıdır."
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Zaman kaybetmeden durumu okul rehber öğretmenine de bildirerek derhâl okul polisini aramalıdır.)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Aile İçi Şiddet / Çocuk Koruma ve Bildirim Yükümlülüğü.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Çocuğa yönelik şiddet, istismar veya ağır ihmal şüphesi öğrenildiğinde öğretmenin önceliği çocuğun can güvenliğini sağlamak ve resmi bildirim mekanizmasını derhâl işletmektir:<br>• <strong>A) Aileyi okula çağırmak:</strong> Şiddeti uygulayan tarafın aile olma ihtimali nedeniyle bu adım öğrenciyi daha büyük bir tehlikeye atabilir. ❌<br>• <strong>B) Kimseyle paylaşmamak:</strong> Çocuğun güvenliğini tehdit eden şiddet ve istismar durumlarında gizlilik ilkesi geçerli değildir; kamu görevlisinin suçu bildirme yükümlülüğü vardır. ❌<br>• <strong>C) Arkadaşlarına sorup delil toplamak:</strong> Soruşturma ve delil toplama görevi öğretmene değil adli makamlara aittir; ayrıca bu davranış öğrenciyi damgalar ve ifşa eder. ❌<br>• <strong>D) Rehber öğretmene bildirip derhâl okul polisini aramak:</strong> Vakit kaybetmeden kolluk kuvvetlerine (okul polisi/emniyet) bildirimde bulunmak ve okul içi psikososyal destek için rehber öğretmeni bilgilendirmek hem yasal hem pedagojik açıdan en doğru yaklaşımdır. (Doğru Cevap ✔️)<br>• <strong>E) Kendisi psikolojik danışmanlık başlatmak:</strong> Fizik öğretmeni psikolojik danışmanlık yetkisine sahip değildir ve acil bildirim yükümlülüğünü yerine getirmemiş olur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Şiddet ve istismar vakalarında <strong>gizlilik ilkesi işlemez, soruşturma/delil toplama öğretmenin işi değildir ve şiddet şüphesi olan aileyle doğrudan yüzleşme yapılmaz</strong>. İlk kural: <em>Hızlı resmi bildirim + rehberlik desteği</em>."
+  },
+  {
+    "id": "eb_guvenli_k1_q5",
+    "testId": "egitim_guvenli_kamp_1",
+    "testTitle": "Soru Kampı 7: Güvenli Okul ve Kriz Yönetimi 1",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 5,
+    "questionText": "Bağımlılık kavramının temel özellikleri dikkate alındığında;\nI. Maddeye veya bağımlılık yapan davranışa ulaşmaya yönelik kontrol edilmesi güç bir istek duyulur.\nII. Aynı etkiyi yeniden yaşayabilmek için kullanım sıklığı veya miktarı zamanla artırılır.\nIII. Maddeye ya da davranışa erişim kesildiğinde huzursuzluk ve yoksunluk belirtileri görülür.\n\nyargılarından hangisi ya da hangileri doğrudur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Bağımlılık ve Teknoloji Bağımlılığı (Temel Belirtiler).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Bağımlılık, bir maddeyi kullanmayı ya da bir davranışı sürdürmeyi kontrol etmekte zorlanma ve olumsuz sonuçlarına rağmen devam etme durumudur:<br>• <strong>I. Öncül:</strong> Maddeye veya davranışa yönelik engellenemez/kontrol edilemez bir istek (aşerme, aşırı meşguliyet) bağımlılığın temel ölçütlerinden biridir. ✔️<br>• <strong>II. Öncül:</strong> Aynı etkiyi elde etmek için kullanım miktarının giderek artırılması (tolerans gelişimi) bağımlılığın ayırt edici bir özelliğidir. ✔️<br>• <strong>III. Öncül:</strong> Madde kullanılmadığında veya erişim olmadığında fiziksel/ruhsal huzursuzluk ve yoksunluk belirtilerinin ortaya çıkması bağımlılığın temel göstergelerindendir. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bağımlılık sorularında 4 klasik göstergeyi birlikte hatırlayın: <strong>(1) Kontrol kaybı / aşırı istek, (2) Tolerans (miktar artışı), (3) Yoksunluk (erişim yokken huzursuzluk), (4) Olumsuz sonuçlara rağmen sürdürme ve sorumlulukları ihmal</strong>."
+  },
+  {
+    "id": "eb_guvenli_k1_q6",
+    "testId": "egitim_guvenli_kamp_1",
+    "testTitle": "Soru Kampı 7: Güvenli Okul ve Kriz Yönetimi 1",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 6,
+    "questionText": "Bir okulda meydana gelen akran zorbalığı olayının ardından; mağdur öğrenci derslere odaklanmakta güçlük çekmiş, olaya tanıklık eden öğrenciler benzer bir durumun kendi başlarına da gelebileceği endişesine kapılmış, veliler okulun güvenlik düzeyini sorgulamaya başlamış ve kurumun çevredeki saygınlığı zedelenmiştir.\n\nTek bir zorbalık olayının merkezden dışa doğru genişleyerek tüm okul paydaşlarını etkilemesi aşağıdaki kavramlardan hangisiyle ifade edilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Toplumsal çözülme"
+      },
+      {
+        "key": "B",
+        "text": "Dolaylı şiddet"
+      },
+      {
+        "key": "C",
+        "text": "Dalga etkisi"
+      },
+      {
+        "key": "D",
+        "text": "Akran baskısı"
+      },
+      {
+        "key": "E",
+        "text": "Sosyal dışlanma"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Dalga etkisi)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Okul Zorbalığı ve Zorbalığın Dalga Etkisi.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Okulda yaşanan bir zorbalık olayı yalnızca mağdur ve zorba ile sınırlı kalmaz; suya atılan bir taşın oluşturduğu halkalar gibi genişler:<br>• <strong>A) Toplumsal çözülme:</strong> Okul çevresindeki sosyal düzensizliğin ve suç ortamının okula yansımasını açıklayan okul güvenliği kuramıdır. ❌<br>• <strong>B) Dolaylı şiddet:</strong> Dışlama, dedikodu yayma ve sosyal ilişkileri bozma biçiminde görülen ilişkisel şiddet türüdür. ❌<br>• <strong>C) Dalga etkisi:</strong> Zorbalığın sırasıyla mağdurun derse katılımını bozması, tanıklarda kaygı yaratması, okul dışı korkuya dönüşmesi, diğer öğrencilerin okulu güvensiz algılaması ve ailelerin tepki/intikam duygusu geliştirerek okul itibarını sorgulaması <em>dalga etkisi</em> kavramıyla açıklanır. (Doğru Cevap ✔️)<br>• <strong>D) Akran baskısı:</strong> Bireyin arkadaş grubunun beklentileri doğrultusunda tutum veya davranış değiştirmeye zorlanmasıdır. ❌<br>• <strong>E) Sosyal dışlanma:</strong> Bir öğrencinin akran gruplarınca kasıtlı olarak oyunlara, etkinliklere veya sosyal ortamlara alınmamasıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Zorbalığın <strong>Mağdur → Tanık → Okul dışı kaygı → Diğer öğrenciler → Aile/Çevre</strong> şeklinde halkalar hâlinde yayılması her zaman <strong>Dalga Etkisi</strong> olarak sorulur."
+  },
+  {
+    "id": "eb_guvenli_k1_q7",
+    "testId": "egitim_guvenli_kamp_1",
+    "testTitle": "Soru Kampı 7: Güvenli Okul ve Kriz Yönetimi 1",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 7,
+    "questionText": "Bir okulda görev yapan üç çalışanın karşılaşılan kurumsal sorunlara verdiği tepkiler aşağıda özetlenmiştir:\nI. Çalışan: Kendi düşüncesini dile getirmekten çekinmekte ve alınan her karara edilgen biçimde uymaktadır.\nII. Çalışan: Gündeme getirilen önerilere etraflıca düşünmeden anında itiraz etmekte, buna karşın herhangi bir çözüm yolu sunmamaktadır.\nIII. Çalışan: Ortaya çıkan sorunların nedenlerini sorgulamakta, yapıcı eleştirileriyle birlikte uygulanabilir çözüm önerileri geliştirmektedir.\n\nBu üç çalışanın kişilik/tutum özellikleri sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Reaktif – İnaktif – Proaktif"
+      },
+      {
+        "key": "B",
+        "text": "İnaktif – Reaktif – Proaktif"
+      },
+      {
+        "key": "C",
+        "text": "İnaktif – Proaktif – Reaktif"
+      },
+      {
+        "key": "D",
+        "text": "Proaktif – İnaktif – Reaktif"
+      },
+      {
+        "key": "E",
+        "text": "Proaktif – Reaktif – İnaktif"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (İnaktif – Reaktif – Proaktif)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Zor Kişiliklerle İletişim (İnaktif, Reaktif, Proaktif Tutumlar).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Okul ortamında çalışanların sorun çözme ve iletişim süreçlerindeki tutumları üç temel başlıkta incelenir:<br>• <strong>A) Reaktif – İnaktif – Proaktif:</strong> İlk iki çalışanın özellikleri ters verilmiştir; edilgen uyum gösteren kişi reaktif değil inaktiftir. ❌<br>• <strong>B) İnaktif – Reaktif – Proaktif:</strong> I. çalışan görüşünü söyleyemeyip edilgen uyduğu için <em>inaktif</em> (\"Nasıl isterseniz\"); II. çalışan önerilere hemen karşı çıkıp çözüm sunmadığı için <em>reaktif</em> (\"Olmaz, yapamayız\"); III. çalışan sorunu sorgulayıp yapıcı çözüm ürettiği için <em>proaktif</em> (\"Şöyle deneyebiliriz\") özelliktedir. (Doğru Cevap ✔️)<br>• <strong>C) İnaktif – Proaktif – Reaktif:</strong> II. ve III. çalışanların özellikleri yer değiştirmiştir. ❌<br>• <strong>D) Proaktif – İnaktif – Reaktif:</strong> I. çalışan sorumluluk alan yapıcı tutum sergilememekte, edilgen kalmaktadır. ❌<br>• <strong>E) Proaktif – Reaktif – İnaktif:</strong> İlk ve son çalışanın özellikleri tamamen ters eşleştirilmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Kısa kodlama: <strong>İnaktif</strong> = Pasif/edilgen (\"Nasıl isterseniz\"), <strong>Reaktif</strong> = Tepkisel/itirazcı (\"Olmaz, yapamayız\"), <strong>Proaktif</strong> = Yapıcı/çözüm odaklı (\"Şöyle deneyebiliriz\")."
+  },
+  {
+    "id": "eb_guvenli_k1_q8",
+    "testId": "egitim_guvenli_kamp_1",
+    "testTitle": "Soru Kampı 7: Güvenli Okul ve Kriz Yönetimi 1",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 8,
+    "questionText": "Güvenli bir okul ortamı oluşturmak amacıyla yürütülen;\nI. Merdiven korkuluklarının, laboratuvar donanımlarının ve acil çıkış kapılarının güvenlik standartlarına uygun hâle getirilmesi,\nII. Öğrencilerin alay edilme veya dışlanma endişesi taşımadan düşüncelerini özgürce ifade edebildiği bir sınıf atmosferi oluşturulması,\nIII. Okul giriş-çıkışlarının kontrol altında tutulması ve güvenlik kamerası ile aydınlatma sistemlerinin düzenli çalışmasının sağlanması,\nIV. Öğretmenler ve öğrenciler arasında karşılıklı saygı, güven ve kurumsal aidiyet duygusunu güçlendiren ilişkilerin geliştirilmesi\n\nuygulamalarından hangileri okulun psikolojik ve duygusal güvenliğiyle doğrudan ilişkilidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I ve II"
+      },
+      {
+        "key": "B",
+        "text": "I ve III"
+      },
+      {
+        "key": "C",
+        "text": "II ve IV"
+      },
+      {
+        "key": "D",
+        "text": "I, II ve IV"
+      },
+      {
+        "key": "E",
+        "text": "II, III ve IV"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (II ve IV)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Okul Güvenliğinin Boyutları (Fiziksel Güvenlik ve Psikolojik/Duygusal Güvenlik).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Güvenli okul kavramı hem fiziki donanım ve tedbirleri hem de öğrencilerin kendilerini ruhen güvende ve değerli hissettikleri iklimi kapsar:<br>• <strong>I. Öncül:</strong> Merdiven boşlukları, laboratuvarlar ve yangın çıkışlarının standartlara uygunluğu doğrudan <em>fiziksel güvenlik</em> kapsamındadır. ❌<br>• <strong>II. Öncül:</strong> Öğrencilerin alay edilme veya dışlanma kaygısı olmadan kendilerini ifade edebilmeleri doğrudan <em>psikolojik ve duygusal güvenlik</em> ile ilgilidir. ✔️<br>• <strong>III. Öncül:</strong> Giriş-çıkış denetimi, kamera ve aydınlatma sistemleri binanın ve bahçenin <em>fiziksel güvenliğine</em> yönelik önlemlerdir. ❌<br>• <strong>IV. Öncül:</strong> Karşılıklı saygı, güven ve aidiyet duygusunu besleyen ilişkiler okulun <em>psikolojik ve duygusal güvenliğini</em> doğrudan güçlendirir. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Somut yapı, donanım, kamera, aydınlatma ve çıkış kapıları <strong>fiziksel güvenlik</strong>; saygı, kabul görme, aidiyet ve kaygısız ifade ortamı ise <strong>psikolojik/duygusal güvenlik</strong> kapsamındadır."
+  },
+  {
+    "id": "eb_guvenli_k1_q9",
+    "testId": "egitim_guvenli_kamp_1",
+    "testTitle": "Soru Kampı 7: Güvenli Okul ve Kriz Yönetimi 1",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 9,
+    "questionText": "I. Panik ve kaygı oluşturmamak gerekçesiyle yaşanan olaylar hakkında velilere bilgi vermekten kaçınmak\nII. Öğrencileri tanık oldukları veya maruz kaldıkları şiddet olaylarını okul yönetimiyle paylaşmaya özendirmek\nIII. Olası olumsuzlukları engellemek adına öğrencilerin bir araya gelip etkileşime gireceği sosyal etkinlikleri kısıtlamak\nIV. Öğrencilere yönelik koruyucu, destekleyici ve içten bir tutum sergilemek\n\nBir okul müdürünün okulunda yaşanan şiddet olaylarıyla mücadele ederken yukarıdaki davranışlardan hangilerini sergilemesi uygun değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I ve II"
+      },
+      {
+        "key": "B",
+        "text": "I ve III"
+      },
+      {
+        "key": "C",
+        "text": "II ve III"
+      },
+      {
+        "key": "D",
+        "text": "II ve IV"
+      },
+      {
+        "key": "E",
+        "text": "III ve IV"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (I ve III)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Okulda Şiddeti Önleme ve Yönetici Yaklaşımları.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Okulda şiddetin önlenmesinde açık iletişim, aile iş birliği ve öğrencilerin olumlu sosyal etkinliklere katılımı esastır. Soru kökünde <em>uygun olmayan</em> davranışlar istenmektedir:<br>• <strong>I. Öncül:</strong> Ailelere bilgi vermekten kaçınmak şeffaflığı zedeler, söylentilere yol açar ve aile iş birliğini engeller; bu nedenle <em>uygun olmayan</em> bir davranıştır. ✔️<br>• <strong>II. Öncül:</strong> Öğrencilerin yaşadıkları şiddet olaylarını güvenle idareye bildirmelerini teşvik etmek erken müdahale sağlar; <em>uygun</em> bir davranıştır. ❌<br>• <strong>III. Öncül:</strong> Sosyal, kültürel ve sportif etkileşim etkinliklerini sınırlandırmak öğrencilerin okula aidiyetini zayıflatır ve şiddeti önlemez; aksine sosyal etkinlikler şiddeti azaltır. Bu nedenle <em>uygun olmayan</em> bir davranıştır. ✔️<br>• <strong>IV. Öncül:</strong> Öğrencilere koruyucu ve samimi yaklaşmak olumlu okul iklimini ve güven duygusunu besler; <em>uygun</em> bir davranıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Güvenli okul sorularında <strong>\"bilgi gizleme\", \"aileye haber vermeme\", \"sosyal etkinlikleri yasaklama/kısıtlama\"</strong> ifadeleri her zaman yanlış (uygun olmayan) yönetim uygulamalarıdır."
+  },
+  {
+    "id": "eb_guvenli_k1_q10",
+    "testId": "egitim_guvenli_kamp_1",
+    "testTitle": "Soru Kampı 7: Güvenli Okul ve Kriz Yönetimi 1",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 10,
+    "questionText": "Bir ortaöğretim kurumunda öğrenciler arasında siber zorbalık vakalarının artması üzerine okul yönetimi tarafından planlanan;\nI. Tüm öğrencilere yönelik \"dijital vatandaşlık\" ve \"eleştirel medya okuryazarlığı\" eğitimleri düzenlemek,\nII. Siber zorbalık davranışında bulunan öğrencileri görmezden gelerek davranışın kendiliğinden sönmesini beklemek,\nIII. Öğrencilerle zorbalığın etkilerini fark ettirmeye yönelik empati temelli atölye çalışmaları yürütmek\n\nuygulamalarından hangisi ya da hangileri siber zorbalığın tekrarını önleme ve okul güvenliğini güçlendirme bakımından doğrudur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "I ve II"
+      },
+      {
+        "key": "C",
+        "text": "I ve III"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (I ve III)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Siber Zorbalıkla Mücadele ve Önleyici Çalışmalar.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Siber zorbalık dijital ortamda hızla yayılan, geniş kitlelere ulaşabilen ve kalıcı izler bırakabilen ciddi bir güvenlik sorunudur:<br>• <strong>I. Öncül:</strong> Dijital vatandaşlık ve eleştirel medya okuryazarlığı eğitimleri, öğrencilerin çevrimiçi sorumluluklarını ve güvenli internet kullanımını öğrenmelerini sağlayan etkili önleyici çalışmalardır. ✔️<br>• <strong>II. Öncül:</strong> Zorbalık ve şiddet davranışları kesinlikle görmezden gelinemez; müdahale edilmemesi zorbayı cesaretlendirir ve mağduriyeti derinleştirir. ❌<br>• <strong>III. Öncül:</strong> Empati temelli atölye çalışmaları öğrencilerin başkasının duygularını anlamasını geliştirerek zorbalık davranışlarının tekrarını önlemede etkilidir. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Okul güvenliği ve zorbalık sorularında <strong>\"görmezden gelmek / kendi hâline bırakmak / sönmesini beklemek\"</strong> seçeneği her zaman yanlıştır; zorbalığa mutlaka bilinçli, eğitici ve kararlı biçimde müdahale edilir."
+  },
+  {
+    "id": "eb_guvenli_k1_q11",
+    "testId": "egitim_guvenli_kamp_1",
+    "testTitle": "Soru Kampı 7: Güvenli Okul ve Kriz Yönetimi 1",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 11,
+    "questionText": "Öğrencilerin sergiledikleri zorbalık davranışları; bireysel özellikler, arkadaş grubu, okul iklimi, aile yapısı ve çevresel etmenler gibi pek çok faktörle ilişkilidir. Benzer biçimde zorbalığa maruz kalan öğrencilerin durumları da bireysel, ailesel ve sosyal değişkenlerden etkilenmektedir.\n\nBuna göre okul zorbalığıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Zorbalık davranışı sergileyen öğrencilerin çoğunlukla zihinsel ya da bedensel bir engele sahip oldukları gözlenmektedir."
+      },
+      {
+        "key": "B",
+        "text": "Zorbalar bu eylemleri tek başlarına veya grup hâlinde yapabilir; mağdurlar da bireysel ya da grup olarak zarar görebilir."
+      },
+      {
+        "key": "C",
+        "text": "Zorbaca davranışlar sergileyen bireylerin bu eylemler aracılığıyla kendilerine çeşitli çıkarlar sağladıkları görülebilir."
+      },
+      {
+        "key": "D",
+        "text": "Zorbalık tek seferlik bir olay değildir; zarar verici davranışın belirli aralıklarla tekrarlanması gerekir."
+      },
+      {
+        "key": "E",
+        "text": "Zorbalar, hedef aldıkları kişi veya kişilerin acı çekmesinden ve küçük düşmesinden memnuniyet duyabilirler."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Zorbalık davranışı sergileyen öğrencilerin çoğunlukla zihinsel ya da bedensel bir engele sahip oldukları gözlenmektedir.)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Zorbalığın Özellikleri ve Zorba/Mağdur Profili.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Zorbalıkla ilgili bilimsel bulgular ve temel tanım ölçütleri incelendiğinde:<br>• <strong>A) Zorbaların genellikle zihinsel/bedensel engele sahip olması:</strong> Bu ifade tamamen yanlıştır. Zorbalar genellikle fiziksel veya sosyal güç yönünden avantajlı konumda olan bireylerdir; zihinsel ya da bedensel bir engele sahip olma gibi bir genelleme söz konusu değildir. (Doğru Cevap ✔️)<br>• <strong>B) Bireysel veya grup hâlinde gerçekleşmesi:</strong> Zorbalık tek bir öğrenci tarafından yapılabileceği gibi grup desteğiyle de yapılabilir; mağdur da tek kişi veya bir grup olabilir. ❌<br>• <strong>C) Çıkar sağlama:</strong> Zorbalar eylemleri sonucunda statü kazanma, eşya/para alma veya baskınlık kurma gibi çıkarlar elde edebilirler. ❌<br>• <strong>D) Tekrarlılık ölçütü:</strong> Bir davranışın zorbalık sayılabilmesi için tek seferlik olmaması, zaman içinde tekrarlanması temel koşuldur. ❌<br>• <strong>E) Küçük düşürmeden zevk alma:</strong> Zorbalık kasıtlı bir incitme amacı taşır ve zorbalar mağdurun zor duruma düşmesinden haz duyabilirler. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Zorbalığın temelinde <strong>güç dengesizliği</strong> vardır; zorba genellikle fiziksel güç, sosyal statü veya grup desteği bakımından üstün konumdadır. Dolayısıyla zorbaları \"genellikle engelli bireyler\" olarak niteleyen yargılar açıkça yanlıştır."
+  },
+  {
+    "id": "eb_guvenli_k1_q12",
+    "testId": "egitim_guvenli_kamp_1",
+    "testTitle": "Soru Kampı 7: Güvenli Okul ve Kriz Yönetimi 1",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 12,
+    "questionText": "Zorbalık; yaşça daha büyük, fiziksel ya da sosyal bakımdan daha güçlü konumda olan öğrencilerin, kendilerinden daha savunmasız durumdaki akranlarını sürekli biçimde hırpalaması, incitmesi ve rahatsız etmesidir.\n\nAşağıda okul zorbalığına ilişkin verilen bilgilerden hangisi doğru değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Zorbalar eylemlerini bireysel ya da grup olarak gerçekleştirebilir; mağdurlar da tek kişi ya da grup hâlinde etkilenebilir."
+      },
+      {
+        "key": "B",
+        "text": "Zorbalıkla mücadelede en etkili yaklaşımların başında yaşanan olayın aileler tarafından duyulmasını önlemek gelir."
+      },
+      {
+        "key": "C",
+        "text": "Zorbalığa maruz kalan mağdurun, söz konusu durum karşısında kendini koruyamayacak ve savunamayacak bir güç dengesizliği içinde olması gerekir."
+      },
+      {
+        "key": "D",
+        "text": "Zorbaca davranışlar sergileyen kişilerin bu eylemlerin sonucunda genellikle kendilerine bir çıkar sağladıkları görülür."
+      },
+      {
+        "key": "E",
+        "text": "Zorbalar, hedef aldıkları kişilerin acı çekmesinden ve küçük düşürülmesinden zevk alabilirler."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Zorbalıkla mücadelede en etkili yaklaşımların başında yaşanan olayın aileler tarafından duyulmasını önlemek gelir.)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Zorbalıkla Mücadele ve Aile İş Birliği.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Zorbalıkla etkili mücadele; okul yönetimi, rehberlik servisi, öğretmenler ve ailelerin şeffaf iş birliğini gerektirir:<br>• <strong>A) Bireysel/grup boyutu:</strong> Zorbalık hem uygulayan hem de maruz kalan açısından bireysel veya grup düzeyinde ortaya çıkabilir. ❌<br>• <strong>B) Olayın ailelerden gizlenmesi:</strong> Kesinlikle yanlıştır. Zorbalık vakalarının ailelerden saklanması sorunu çözmez, aksine büyütür; ailelerin sürece bilinçli biçimde dâhil edilmesi ve iş birliği kurulması zorunludur. (Doğru Cevap ✔️)<br>• <strong>C) Savunmasızlık ve güç dengesizliği:</strong> Zorbalıkta mağdurun kendini koruyamayacak veya eşit koşullarda savunamayacak durumda olması (güç dengesizliği) ayırt edici bir unsurdur. ❌<br>• <strong>D) Çıkar elde etme:</strong> Zorbalar eylemleriyle sosyal üstünlük veya maddi/manevi çıkar elde etmeyi amaçlayabilirler. ❌<br>• <strong>E) İncitmekten haz duyma:</strong> Zorbalık kasıtlı zarar verme davranışıdır ve zorba, mağdurun küçük düşmesinden memnuniyet duyabilir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Okul güvenliğinde <strong>aile-okul iş birliği</strong> temel ilkedir. \"Ailelerden gizlemek\" veya \"duyulmasını engellemek\" içeren ifadeler EKYS sorularında doğrudan çeldirici/yanlış yargı olarak karşınıza çıkar."
+  },
+  {
+    "id": "eb_guvenli_k1_q13",
+    "testId": "egitim_guvenli_kamp_1",
+    "testTitle": "Soru Kampı 7: Güvenli Okul ve Kriz Yönetimi 1",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 13,
+    "questionText": "Bir lisede okul müdürü olarak görev yapan Kemal Bey, 11. sınıf öğrencilerinden bazılarının sık sık şiddete yöneldiklerini ve özellikle alt sınıflardaki öğrencilere zorbalık yaptıklarını tespit etmiştir.\n\nOkulda şiddet davranışlarını önlemeye yönelik tedbirler planlayan Kemal Müdürün aşağıdakilerden hangisini yapması uygun değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Şiddet eğilimli öğrencilerin diğer öğrencilere olumsuz örnek olmasını önlemek gerekçesiyle başka okullara nakillerini sağlamak"
+      },
+      {
+        "key": "B",
+        "text": "Tehlike oluşturan ağır şiddet vakalarında gerektiğinde kolluk ve adli birimlerden destek almak"
+      },
+      {
+        "key": "C",
+        "text": "Şiddet davranışlarının azaltılmasında olumlu akran gruplarının desteğinden yararlanmak"
+      },
+      {
+        "key": "D",
+        "text": "Hem öğrencilere hem de velilere yönelik önleyici eğitim ve farkındalık çalışmaları düzenlemek"
+      },
+      {
+        "key": "E",
+        "text": "Süreci okul rehberlik servisiyle yakın eşgüdüm içinde yürütmek"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Şiddet eğilimli öğrencilerin diğer öğrencilere olumsuz örnek olmasını önlemek gerekçesiyle başka okullara nakillerini sağlamak)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Zorbalığa ve Şiddete Uygun Olmayan Müdahaleler.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Şiddet ve zorbalık vakalarında amaç, öğrenciyi sistem dışına itmek değil; davranışı düzeltmek ve güvenli ortamı kalıcı biçimde kurmaktır:<br>• <strong>A) Başka okula nakil sağlamak:</strong> Öğrenciyi başka bir okula nakletmek sorunu çözmez, yalnızca başka bir kuruma taşır. Okul güvenliği ilkelerine göre zorba ile mağdur arasında arabuluculuk yapmak, herkesin önünde özür diletmek veya başka okula nakletmek uygun çözüm değildir. (Doğru Cevap ✔️)<br>• <strong>B) Gerektiğinde adli birimlerden yardım almak:</strong> Can güvenliğini tehdit eden veya suç teşkil eden şiddet durumlarında adli/kolluk birimleriyle iş birliği yapılması doğrudur. ❌<br>• <strong>C) Akran gruplarından destek almak:</strong> Olumlu akran liderliği ve akran desteği şiddeti önlemede etkili bir yaklaşımdır. ❌<br>• <strong>D) Aile ve öğrenci eğitimleri düzenlemek:</strong> Farkındalık, öfke kontrolü ve iletişim eğitimleri önleyici okul güvenliğinin temelidir. ❌<br>• <strong>E) Rehberlik servisiyle eşgüdüm içinde çalışmak:</strong> Psikolojik danışma ve rehberlik desteği sürecin vazgeçilmez parçasıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Zorbalıkta <strong>3 YASAK/UYGUN OLMAYAN</strong> uygulamayı ezberleyin: <strong>(1) Zorba ile mağdur arasında arabuluculuk yapılmaz, (2) Öğrenciye herkesin önünde zorla özür diletme yapılmaz, (3) Öğrenciyi başka okula nakletmek çözüm değildir.</strong>"
+  },
+  {
+    "id": "eb_guvenli_k2_q1",
+    "testId": "egitim_guvenli_kamp_2",
+    "testTitle": "Soru Kampı 8: Güvenli Okul ve Kriz Yönetimi 2",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 1,
+    "questionText": "Okul güvenliği; kurum içinde ve çevresinde yaşanabilecek şiddet, zorbalık, vandalizm, ihmal ve istismar gibi tüm risk alanlarını kapsar. Bu güvenli ortamın oluşturulmasında okul yönetiminin yanı sıra rehber öğretmenlerin, branş öğretmenlerinin ve diğer okul çalışanlarının belirli sorumlulukları bulunmaktadır.\n\nBuna göre aşağıdakilerden hangisi okul rehber öğretmenlerinin okul güvenliğine ilişkin görev ve sorumlulukları arasında yer almaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Öğrenciler için planlanan sosyal, kültürel ve sportif etkinliklerde öğretmenlerle iş birliği yapmak"
+      },
+      {
+        "key": "B",
+        "text": "Öğretmenlere ve öğrencilere olumsuz davranışlarla başa çıkma ve çatışma çözümü konularında rehberlik etmek"
+      },
+      {
+        "key": "C",
+        "text": "Okul güvenliğini tehdit eden risk etmenlerini ve alınabilecek önlemleri belirlemeye yönelik çalışmalar yürütmek"
+      },
+      {
+        "key": "D",
+        "text": "Okul ve sınıf kurallarına uyum güçlüğü yaşayan öğrencilerle bireysel görüşmeler gerçekleştirmek"
+      },
+      {
+        "key": "E",
+        "text": "Okul güvenliği planlama komisyonunu kurmak ve tüm kurum içi koordinasyonu yönetmek"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Okul güvenliği planlama komisyonunu kurmak ve tüm kurum içi koordinasyonu yönetmek)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Okul Yöneticisi ve Rehber Öğretmenin Görev ve Rolleri.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Okul güvenliğinde yönetsel organizasyon ve ekip kurma sorumluluğu okul yöneticisine, psikososyal önleme ve rehberlik çalışmaları ise rehber öğretmene aittir:<br>• <strong>A) Sosyal/kültürel/sportif etkinlikleri desteklemek:</strong> Rehber öğretmen sosyal etkinlikleri destekler ve öğretmenlerle iş birliği yapar. ❌<br>• <strong>B) İletişim ve çatışma çözümünde yol göstermek:</strong> Öğretmen ve öğrencilere olumsuz davranışlarla baş etme ile çatışma yönetimi konularında psikoeğitim ve rehberlik sunmak rehber öğretmenin görevidir. ❌<br>• <strong>C) Risk etmenlerini belirlemek:</strong> Okul güvenliğini tehdit eden riskleri belirlemek ve güvenlik planına katkıda bulunmak rehber öğretmenin görevlerindendir. ❌<br>• <strong>D) Uyum güçlüğü yaşayan öğrencilerle görüşmek:</strong> Bireysel/grup rehberliği ve psikolojik danışma yürütmek rehber öğretmenin temel sorumluluğudur. ❌<br>• <strong>E) Güvenlik planlama komisyonunu kurmak ve koordinasyonu yönetmek:</strong> Güvenlik planlama ve sosyal destek ekiplerini kurmak, yıllık güvenlik değerlendirmesi yapmak ve krize müdahale planını yönetmek rehber öğretmenin değil <em>okul yöneticisinin</em> görevidir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>\"Ekip/komisyon kurmak, planı onaylamak ve yönetsel koordinasyonu sağlamak\"</strong> = Okul Yöneticisi; <strong>\"Plana katılmak, risk belirlemek, psikoeğitim ve görüşme yapmak\"</strong> = Rehber Öğretmen."
+  },
+  {
+    "id": "eb_guvenli_k2_q2",
+    "testId": "egitim_guvenli_kamp_2",
+    "testTitle": "Soru Kampı 8: Güvenli Okul ve Kriz Yönetimi 2",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 2,
+    "questionText": "I. Bireylerin toplumsal değerlere ve kurallara olan bağlılık düzeyleri okuldaki istenmeyen davranışları doğrudan etkiler.\nII. Okul, öğrenci ve aile arasında kurulan güçlü bağlar şiddet ve kural dışı davranışların azalmasına katkı sağlar.\nIII. Okul, toplumsal kontrolü ve düzeni destekleyen en önemli kurumsal araçlardan biridir.\nIV. Öğrencilerin yeteneklerini geliştirebilecekleri kulüp, spor ve sosyal etkinliklere katılımı teşvik edilmelidir.\n\nYukarıda temel varsayımları verilen okul güvenliği kuramı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Toplumsal düzensizlik teorisi"
+      },
+      {
+        "key": "B",
+        "text": "Toplumsal kontrol teorisi"
+      },
+      {
+        "key": "C",
+        "text": "Okul iklimi teorisi"
+      },
+      {
+        "key": "D",
+        "text": "Zihinsel çerçeve teorisi"
+      },
+      {
+        "key": "E",
+        "text": "Toplumsal çözülme teorisi"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Toplumsal kontrol teorisi)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Okul Güvenliği Teorileri (Sosyal / Toplumsal Kontrol Teorisi).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Okul güvenliği kuramları, şiddet ve istenmeyen davranışların kaynağını farklı açılardan açıklar:<br>• <strong>A) Toplumsal düzensizlik teorisi:</strong> Çevresel yoksulluk, göç ve mahalle düzeyindeki sosyal düzensizliğin suça etkisini vurgular. ❌<br>• <strong>B) Toplumsal kontrol teorisi:</strong> Sosyal (Toplumsal) Kontrol Teorisine göre öğrencinin okula, kurallara, değerlere ve sosyal etkinliklere (kulüp/spor) bağlılığı güçlendikçe riskli davranış ve şiddet eğilimi azalır. (Doğru Cevap ✔️)<br>• <strong>C) Okul iklimi teorisi:</strong> Kurum içi açık, destekleyici ve güven veren atmosferin okul güvenliğine etkisine odaklanır. ❌<br>• <strong>D) Zihinsel çerçeve teorisi:</strong> Öğrencinin okula dair olumsuz zihinsel algılarının olumlu deneyimlerle değiştirilmesini esas alır. ❌<br>• <strong>E) Toplumsal çözülme teorisi:</strong> Okulun toplumun aynası olduğunu, çevredeki güvensizliğin okula yansıdığını savunur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Bağlılık (aidiyet), açık kurallar, değerlere uyum, kulüp/spor etkinliklerine katılım</strong> vurgusu varsa cevap her zaman <strong>Sosyal (Toplumsal) Kontrol Teorisi</strong>dir."
+  },
+  {
+    "id": "eb_guvenli_k2_q3",
+    "testId": "egitim_guvenli_kamp_2",
+    "testTitle": "Soru Kampı 8: Güvenli Okul ve Kriz Yönetimi 2",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 3,
+    "questionText": "Okul güvenliğine ilişkin kuramlar dikkate alındığında, aşağıdakilerden hangisi \"Toplumsal Çözülme Kuramı\"nın savunduğu temel ilkeler arasında yer alır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bir okulda olumsuz bir kurum iklimi hâkimse o okulun güvenlik düzeyi de zayıf olur."
+      },
+      {
+        "key": "B",
+        "text": "Okulun güvenli bir ortama dönüşebilmesinin ön koşulu, içinde bulunduğu toplumun ve ailenin güvenli hâle getirilmesidir."
+      },
+      {
+        "key": "C",
+        "text": "Okullarda öğrencilerin ilgi ve yeteneklerini ortaya çıkaracak kulüp ve etkinliklere ağırlık verilmelidir."
+      },
+      {
+        "key": "D",
+        "text": "Bir okul ne ölçüde sağlıklı ve açık bir iklime sahipse o ölçüde güvenli kabul edilir."
+      },
+      {
+        "key": "E",
+        "text": "Okul, toplumsal kontrolü ve kural bilincini sağlamaya yönelik en temel araçtır."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Okulun güvenli bir ortama dönüşebilmesinin ön koşulu, içinde bulunduğu toplumun ve ailenin güvenli hâle getirilmesidir.)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Okul Güvenliği Teorileri (Toplumsal Çözülme Teorisi).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Toplumsal Çözülme Teorisi, okulun çevresinden yalıtılmış bir ada olmadığını vurgular:<br>• <strong>A) Olumsuz iklimin güvenliği zayıflatması:</strong> Bu ilke <em>Okul İklimi Teorisi</em>ne aittir. ❌<br>• <strong>B) Toplumun ve ailenin güvenli kılınması:</strong> Toplumsal Çözülme Teorisine göre okul toplumun aynasıdır; çevredeki suç, yoksulluk ve güvensizlik doğrudan okula yansır. Bu nedenle okul güvenliği için toplumun ve ailenin güvenli hâle getirilmesi, aile ve çevre kurumlarıyla iş birliği esastır. (Doğru Cevap ✔️)<br>• <strong>C) Yetenekleri ortaya çıkaran etkinliklere önem verilmesi:</strong> Bu ilke <em>Sosyal (Toplumsal) Kontrol Teorisi</em>nin vurgusudur. ❌<br>• <strong>D) Sağlıklı ve açık iklimin güvenliği artırması:</strong> Bu görüş de <em>Okul İklimi Teorisi</em> kapsamındadır. ❌<br>• <strong>E) Okulun toplumsal kontrol aracı olması:</strong> Bu ifade doğrudan <em>Sosyal (Toplumsal) Kontrol Teorisi</em>ne aittir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>\"Okul toplumun aynasıdır\"</strong> veya <strong>\"Çevredeki/toplumdaki güvensizlik okula yansır; önce toplum ve aile güvenli olmalıdır\"</strong> cümleleri <strong>Toplumsal Çözülme Teorisi</strong>nin imza ifadeleridir."
+  },
+  {
+    "id": "eb_guvenli_k2_q4",
+    "testId": "egitim_guvenli_kamp_2",
+    "testTitle": "Soru Kampı 8: Güvenli Okul ve Kriz Yönetimi 2",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 4,
+    "questionText": "Bir okul müdürü, dönem başı öğretmenler kurulu toplantısında okullarda şiddet vakalarını en aza indirmek ve güvenli bir öğrenme ortamı kurmak için öncelikle olumlu bir okul iklimi oluşturulması gerektiğini vurgulamış; bu süreçte hem yöneticilere hem de öğretmenlere önemli sorumluluklar düştüğünü ifade etmiştir.\n\nBuna göre aşağıdakilerden hangisi güvenli okul iklimi oluşturmak amacıyla yöneticilerin ve öğretmenlerin sergilemesi gereken davranışlardan biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Öğrencilerin sergilediği davranış sorunlarını yalnızca derslik içinde değil, okulun diğer alanlarında da izlemek"
+      },
+      {
+        "key": "B",
+        "text": "Öğrencilerden beklenen olumlu davranışları ve kuralları açık, anlaşılır ve net biçimde ortaya koymak"
+      },
+      {
+        "key": "C",
+        "text": "Olumsuz davranışların zamanla sönmesini sağlamak amacıyla bu tür davranışları görmezden gelmek"
+      },
+      {
+        "key": "D",
+        "text": "Risk grubunda bulunan öğrencileri erken aşamada belirleyip yakından takip etmek"
+      },
+      {
+        "key": "E",
+        "text": "Okul genelinde tutarlı ve ortak bir disiplin yaklaşımı benimsemek"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Olumsuz davranışların zamanla sönmesini sağlamak amacıyla bu tür davranışları görmezden gelmek)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Olumlu Okul İklimi ve Tutarlı Disiplin Anlayışı.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Güvenli bir okul iklimi, kuralların netliği, tutarlı uygulama ve risklerin yakından izlenmesiyle inşa edilir:<br>• <strong>A) Sınıf içi ve dışı takip:</strong> Davranış problemlerinin koridor, bahçe ve kantin gibi sınıf dışı alanlarda da izlenmesi güvenliği artırır. ❌<br>• <strong>B) Beklenen davranışların netleştirilmesi:</strong> Açık ve anlaşılır kurallar belirsizliği giderir ve kural ihlallerini azaltır. ❌<br>• <strong>C) Olumsuz davranışları görmezden gelmek:</strong> Güvenli okul ikliminde şiddet ve kural dışı davranışlar görmezden gelinmez; görmezden gelme tutarsızlık algısı yaratır ve olumsuz davranışların pekişip yayılmasına yol açar. (Doğru Cevap ✔️)<br>• <strong>D) Risk grubundaki öğrencilerin izlenmesi:</strong> Erken tespit ve rehberlik desteği önleyici okul güvenliğinin temelidir. ❌<br>• <strong>E) Tutarlı disiplin yaklaşımı:</strong> Okul genelinde tüm öğretmen ve yöneticilerin ortak ve adil bir disiplin anlayışı uygulaması güven duygusunu pekiştirir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Tutarsız disiplin ve olumsuz davranışları <strong>görmezden gelmek</strong>, okulda şiddeti artıran başlıca okul ortamı risk etmenlerindendir."
+  },
+  {
+    "id": "eb_guvenli_k2_q5",
+    "testId": "egitim_guvenli_kamp_2",
+    "testTitle": "Soru Kampı 8: Güvenli Okul ve Kriz Yönetimi 2",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 5,
+    "questionText": "Okul iklimi kuramına göre bir kurumun sağlıklı ve açık bir iklime sahip olması ile okul güvenliği arasında doğrudan bir bağlantı vardır. Bu nedenle güvenli okul inşa edebilmek için sağlıklı iklim özelliklerinin geliştirilmesi kadar sağlıksız iklim göstergelerinin de giderilmesi gerekir.\n\nBuna göre aşağıdakilerden hangisi sağlıksız örgüt ikliminin özellikleri arasında gösterilemez?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yenilikler ve değişimler karşısında düşük uyum düzeyi"
+      },
+      {
+        "key": "B",
+        "text": "Kuralları uygulama konusunda kararlı ve ısrarcı olma"
+      },
+      {
+        "key": "C",
+        "text": "Birbirinin kopyası olan tekdüze davranışların yaygınlaşması"
+      },
+      {
+        "key": "D",
+        "text": "Kurum içinde yaratıcılığın zayıflaması ve giderek körelmesi"
+      },
+      {
+        "key": "E",
+        "text": "Sorunları gizleyerek mevcut durumdan memnun olma ya da memnun görünme"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Kuralları uygulama konusunda kararlı ve ısrarcı olma)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Okul İklimi Teorisi (Sağlıklı ve Sağlıksız Örgüt İklimi).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Sağlıksız okul ikliminde yabancılaşma, değişime direnç, tekdüzelik ve sorunları halının altına süpürme eğilimi görülür:<br>• <strong>A) Yeniliklere düşük uyum:</strong> Değişime direnç ve uyumsuz kalma sağlıksız örgüt ikliminin belirgin bir göstergesidir. ❌<br>• <strong>B) Kuralları uygulama konusunda ısrarcı/kararlı olma:</strong> Belirlenen okul kurallarının tutarlı ve kararlı biçimde uygulanması sağlıksız iklim özelliği değil, aksine güvenli ve sağlıklı okul iklimini destekleyen olumlu bir tutumdur. (Doğru Cevap ✔️)<br>• <strong>C) Birbirinin kopyası davranışların çokluğu:</strong> Tekdüzelik ve özgünlüğün kaybolması sağlıksız iklim göstergesidir. ❌<br>• <strong>D) Yaratıcılığın zayıflaması:</strong> Yeni fikirlerin desteklenmemesi ve yaratıcılığın körelmesi sağlıksız iklim belirtisidir. ❌<br>• <strong>E) Mevcut durumdan memnun görünme:</strong> Sorunların açıkça konuşulmayıp gizlenmesi ve yapay bir memnuniyet görüntüsü sergilenmesi sağlıksız iklimin tipik özelliğidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Sağlıksız iklim belirtilerini bir arada tutun: <strong>değişime direnç, tekdüzelik, yaratıcılığın körelmesi, yabancılaşma ve sorunları gizleyip \"her şey yolunda\" görüntüsü verme</strong>. Kurallarda tutarlılık ise sağlıklı iklim özelliğidir."
+  },
+  {
+    "id": "eb_guvenli_k2_q6",
+    "testId": "egitim_guvenli_kamp_2",
+    "testTitle": "Soru Kampı 8: Güvenli Okul ve Kriz Yönetimi 2",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 6,
+    "questionText": "Bir lisede 10. sınıfta öğrenim gören bir öğrencinin cinsel içerikli görüntüleri, aynı okulda okuyan başka bir öğrenci tarafından internet ortamında yayılmıştır. Bu olayın ardından yoğun psikolojik sıkıntılar yaşamaya başlayan mağdur öğrenci, okul rehber öğretmenine başvurarak yaşadıklarını anlatmış ve yardım talep etmiştir.\n\nBu durumla karşılaşan okul rehber öğretmeninin yapması gereken en doğru işlem aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Öğrenciye olayı büyütmemesini telkin ederek yalnızca psikolojik destek sunmak"
+      },
+      {
+        "key": "B",
+        "text": "Öğrencinin ailesini çağırarak yasal şikâyette bulunmaları için onları ikna etmeye çalışmak"
+      },
+      {
+        "key": "C",
+        "text": "Durumu doğrudan emniyet birimlerine bildirmek ve konu hakkında sıralı amirlerini bilgilendirmek"
+      },
+      {
+        "key": "D",
+        "text": "Öncelikle okul müdüründen izin ve onay aldıktan sonra emniyet birimlerine ihbarda bulunmak"
+      },
+      {
+        "key": "E",
+        "text": "Görüntüleri internetten paylaşan öğrenciyi odaya çağırarak kendi başına görüşme yürütmek"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Durumu doğrudan emniyet birimlerine bildirmek ve konu hakkında sıralı amirlerini bilgilendirmek)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Çocuğa Yönelik Cinsel İstismar / Siber Suç ve Kamu Görevlisinin Bildirim Yükümlülüğü.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Çocuğa ait cinsel içerikli görüntülerin paylaşılması ağır bir adli suç ve istismar vakasıdır; gecikmeksizin yetkili makamlara bildirilmesi zorunludur:<br>• <strong>A) Olayı büyütmemesini telkin etmek:</strong> Suçu örtbas etmek anlamına gelir ve hem etik hem hukuki açıdan ağır ihlaldir. ❌<br>• <strong>B) Aileyi şikâyete ikna etmeye çalışmak:</strong> Bildirim yükümlülüğü ailenin rızasına veya şikâyetine bağlı değildir; kamu görevlisi resen bildirmek zorundadır. ❌<br>• <strong>C) Emniyet birimlerine bildirmek ve amirlerini bilgilendirmek:</strong> Rehber öğretmen suçu gecikmeden doğrudan emniyet/adli birimlere bildirmeli ve aynı zamanda kurum amirlerini (okul yönetimini) bilgilendirmelidir. (Doğru Cevap ✔️)<br>• <strong>D) Okul müdürünün onayını beklemek:</strong> Adli bildirim amirin iznine veya onayına tabi tutulamaz; onay beklemek süreci geciktirir ve yasal sorumluluk doğurur. ❌<br>• <strong>E) Paylaşımı yapan öğrenciyle görüşme yapmak:</strong> Adli soruşturma gerektiren bir vakada delillerin karartılmasına yol açabilecek bireysel yüzleştirme/görüşme yapılmaz. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>C ve D şıkları arasındaki ince farka dikkat! Kamu görevlisi adli ihbarı <strong>amirin onayına bağlamaz</strong>; doğrudan emniyet/savcılığa <strong>bildirir</strong> ve amirini de <strong>bilgilendirir</strong>."
+  },
+  {
+    "id": "eb_guvenli_k2_q7",
+    "testId": "egitim_guvenli_kamp_2",
+    "testTitle": "Soru Kampı 8: Güvenli Okul ve Kriz Yönetimi 2",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 7,
+    "questionText": "Okullarda yürütülen kriz yönetimi süreçleriyle ilgili aşağıdaki ifadelerden hangisi doğru değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kriz sürecinde aileler ve gerektiğinde medya kuruluşları doğrulanmış bilgilerle bilgilendirilmelidir."
+      },
+      {
+        "key": "B",
+        "text": "Eğitim-öğretim yılının başında okulun krize müdahale planı hazırlanmış olmalıdır."
+      },
+      {
+        "key": "C",
+        "text": "Kriz ortaya çıktığında müdahale edebilmek için bir süre ortamın kendiliğinden sakinleşmesini beklemek gerekir."
+      },
+      {
+        "key": "D",
+        "text": "Okul müdürü, kriz anında kurumda bulunmaması ihtimaline karşı yerine karar verecek ikinci bir yetkili belirlemelidir."
+      },
+      {
+        "key": "E",
+        "text": "Yaşanan bir krizin ardından yalnızca öğrencilere değil, okul personeline yönelik de psikolojik destek çalışmaları yürütülmelidir."
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Kriz ortaya çıktığında müdahale edebilmek için bir süre ortamın kendiliğinden sakinleşmesini beklemek gerekir.)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Kriz Yönetiminin Temel İlkeleri ve Acil Müdahale.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Kriz, okulun olağan işleyişini ve güvenliğini tehdit eden, zaman baskısı yaratan ve hızlı müdahale gerektiren beklenmedik durumdur:<br>• <strong>A) Aile ve medyanın bilgilendirilmesi:</strong> Kriz anında söylentileri önlemek için velilere doğrulanmış bilgi verilir ve gerekli basın açıklaması hazırlanır. ❌<br>• <strong>B) Yıl başında krize müdahale planı hazırlanması:</strong> Etki öncesi safhada riskler belirlenir, kriz ekibi kurulur ve planlar önceden hazırlanır. ❌<br>• <strong>C) Ortamın sakinleşmesini beklemek:</strong> Yanlıştır. Krizler acil ve hızlı müdahale gerektirir; beklemek zararın, paniğin ve can/mal kaybı riskinin büyümesine neden olur. (Doğru Cevap ✔️)<br>• <strong>D) İkinci yetkili belirlenmesi:</strong> Okul müdürünün yokluğunda komuta boşluğu oluşmaması için yedek/ikinci karar verici önceden tanımlanır. ❌<br>• <strong>E) Personel için de psikolojik destek:</strong> Krizden öğretmenler ve diğer çalışanlar da etkilendiğinden psikososyal destek tüm okul bileşenlerini kapsar. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Krizin doğasında <strong>zaman baskısı ve acil müdahale zorunluluğu</strong> vardır. \"Beklemek\", \"ertesi günü görmek\" veya \"sakinleşmesini beklemek\" içeren seçenekler her zaman yanlıştır."
+  },
+  {
+    "id": "eb_guvenli_k2_q8",
+    "testId": "egitim_guvenli_kamp_2",
+    "testTitle": "Soru Kampı 8: Güvenli Okul ve Kriz Yönetimi 2",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 8,
+    "questionText": "Bir okul yönetimi, deprem ve yangın gibi acil durumlarda okul binasının en kısa sürede ve güvenli biçimde boşaltılmasını sağlamak amacıyla tahliye planı hazırlamıştır.\n\nAcil durum tahliye uygulamaları açısından aşağıdakilerden hangisi doğrudur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tahliye sürecinde zaman kazanmak amacıyla okulda bulunan asansörlerin kullanılması"
+      },
+      {
+        "key": "B",
+        "text": "Acil çıkış kapılarının dışarıdan izinsiz girişi önlemek gerekçesiyle ders saatlerinde kilitli tutulması"
+      },
+      {
+        "key": "C",
+        "text": "Acil çıkış yönlendirme levhalarının yalnızca koridorların başlangıç noktasına yerleştirilmesi"
+      },
+      {
+        "key": "D",
+        "text": "Tahliye tatbikatlarının sadece okula yeni kayıt yaptıran öğrencilerle sınırlı tutulması"
+      },
+      {
+        "key": "E",
+        "text": "Tahliye sonrasında öğrenci ve personel yoklamasının yapılacağı güvenli bir toplanma alanının okul bahçesinde belirlenmesi"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Tahliye sonrasında öğrenci ve personel yoklamasının yapılacağı güvenli bir toplanma alanının okul bahçesinde belirlenmesi)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Afet Hazırlığı ve Acil Durum Tahliye Planı.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Tahliye planı, can güvenliğini en üst düzeyde koruyacak standart kurallara göre hazırlanmalı ve uygulanmalıdır:<br>• <strong>A) Asansörlerin kullanılması:</strong> Deprem ve yangında elektrik kesintisi, halat kopması veya duman dolması riski nedeniyle asansörler kesinlikle kullanılmaz. ❌<br>• <strong>B) Acil çıkış kapılarının kilitli tutulması:</strong> Acil çıkış kapıları her zaman içeriden kolayca açılabilir ve engelsiz olmalıdır; kilitli tutulması ölümcül risk doğurur. ❌<br>• <strong>C) Yönlendirmelerin yalnızca koridor girişinde olması:</strong> Acil çıkış işaretleri tüm güzergâh boyunca, karanlıkta da görülebilecek biçimde kesintisiz yerleştirilmelidir. ❌<br>• <strong>D) Tatbikatın yalnızca yeni öğrencilerle yapılması:</strong> Tahliye tatbikatları okulun tüm öğrencileri ve tüm personeliyle düzenli olarak gerçekleştirilir. ❌<br>• <strong>E) Güvenli toplanma alanı belirlenmesi ve yoklama alınması:</strong> Tahliye sonrasında binadan uzak, güvenli bir toplanma alanında eksiksiz yoklama alınması acil durum planının temel gereğidir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Tahliye kurallarında 4 kesin yasak: <strong>Asansör kullanma, acil çıkışı kilitleme, merdivenleri eşyayla kapatma, tatbikatı eksik grupla yapma</strong>. Doğru adım: <strong>Açık çıkışlar + güvenli toplanma alanı + tam yoklama</strong>."
+  },
+  {
+    "id": "eb_guvenli_k2_q9",
+    "testId": "egitim_guvenli_kamp_2",
+    "testTitle": "Soru Kampı 8: Güvenli Okul ve Kriz Yönetimi 2",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 9,
+    "questionText": "Ders saatinde meydana gelen şiddetli bir deprem sırasında tüm öğretmenler kriz planına uygun biçimde öğrencilerin güvenliğini sağlayarak sarsıntının bitmesini beklemiştir. Sarsıntı sona erdiğinde panik yaşanmadan tahliye planı uygulanmış ve öğrencilerle birlikte okul bahçesindeki deprem toplanma alanına geçilmiştir.\n\nBu aşamada okul müdürünün gerçekleştirmesi gereken davranışlar arasında aşağıdakilerden hangisi yer almaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yetkili birimlerden yeni bir yönlendirme gelene kadar toplanma alanından kimsenin izinsiz ayrılmamasını sağlamak"
+      },
+      {
+        "key": "B",
+        "text": "Kısa bir süre bekledikten sonra öğrencileri yeniden sınıflara alarak derslerin sürdürülmesini sağlamak"
+      },
+      {
+        "key": "C",
+        "text": "Öğretmenlerin öğrencilerinin başında olduğundan ve herkesin güvende bulunduğundan emin olmak"
+      },
+      {
+        "key": "D",
+        "text": "Öğrencilere yaşanan durum ve izlenecek adımlar hakkında sakinleştirici ve doğru bilgi vermek"
+      },
+      {
+        "key": "E",
+        "text": "İkincil tehlikeleri önlemek amacıyla okulun elektrik, su ve doğalgaz hatlarının kapatılmasını sağlamak"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Kısa bir süre bekledikten sonra öğrencileri yeniden sınıflara alarak derslerin sürdürülmesini sağlamak)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Deprem Sonrası Tahliye ve Toplanma Alanı Yönetimi.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Büyük bir depremin ardından artçı sarsıntı ve yapısal hasar riski devam ettiği için binaya giriş yetkili teknik inceleme ve resmi onay olmadan kesinlikle yapılmaz:<br>• <strong>A) Toplanma alanından izinsiz ayrılmayı önlemek:</strong> Öğrenci takibi ve güvenli veli teslimi açısından zorunludur. ❌<br>• <strong>B) Bir süre sonra öğrencileri sınıfa alıp derse devam etmek:</strong> Kesinlikle yanlıştır. Büyük bir depremden sonra bina güvenliği teknik ekiplerce doğrulanmadan ve üst makamlardan onay alınmadan öğrencilerin binaya geri sokulması hayati tehlike oluşturur. (Doğru Cevap ✔️)<br>• <strong>C) Öğretmen ve öğrenci güvenliğini teyit etmek:</strong> Yoklama ve gözetim sorumluluğunun gereğidir. ❌<br>• <strong>D) Doğru bilgilendirme yapmak:</strong> Paniği azaltmak ve süreci kontrollü yönetmek için öğrencilere açık bilgi verilir. ❌<br>• <strong>E) Elektrik, su ve doğalgazı kesmek:</strong> Yangın, patlama ve kaçak gibi ikincil afetleri önlemek için alınması gereken temel güvenlik tedbiridir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Kriz anında <strong>can güvenliği her zaman öğretim akışının önündedir</strong>. Büyük deprem sonrası \"kısa süre bekleyip sınıfa dönmek\" seçeneği her zaman yanlıştır."
+  },
+  {
+    "id": "eb_guvenli_k2_q10",
+    "testId": "egitim_guvenli_kamp_2",
+    "testTitle": "Soru Kampı 8: Güvenli Okul ve Kriz Yönetimi 2",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 10,
+    "questionText": "Bir okul müdürü afet ve kriz yönetimi kapsamında sırasıyla aşağıdaki çalışmaları yürütmüştür:\nI. Olası bir afete karşı okul genelinde deprem tahliye tatbikatları düzenlemiştir.\nII. Deprem anında ortaya çıkabilecek can kaybı ve yaralanmaları önlemek amacıyla öğrencileri ve personeli koruyacak acil tahliye ve güvenlik önlemlerini uygulamıştır.\nIII. Depremin üzerinden belirli bir süre geçtikten sonra yapılan müdahalelerin eksiklerini değerlendirmiş, planları güncelleyerek kurumsal yenilenme sürecini başlatıp sürdürmüştür.\n\nOkul müdürünün yürüttüğü bu çalışmalar kriz yönetiminin aşamalarıyla sırasıyla aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Etki safhası – Tepki safhası – Etki sonrası safha"
+      },
+      {
+        "key": "B",
+        "text": "Etki öncesi safha – İyileşme ve yeniden yapılanma safhası – Tepki safhası"
+      },
+      {
+        "key": "C",
+        "text": "Etki safhası – Etki sonrası safha – İyileşme ve yeniden yapılanma safhası"
+      },
+      {
+        "key": "D",
+        "text": "Etki öncesi safha – Etki safhası – İyileşme ve yeniden yapılanma safhası"
+      },
+      {
+        "key": "E",
+        "text": "Etki öncesi safha – Etki sonrası safha – İyileşme ve yeniden yapılanma safhası"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Etki öncesi safha – Etki safhası – İyileşme ve yeniden yapılanma safhası)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Kriz Yönetiminin 5 Aşaması.<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Kriz yönetimi 5 temel aşamadan oluşur: (1) Etki öncesi, (2) Etki, (3) Tepki, (4) Etki sonrası, (5) İyileşme ve yeniden yapılanma:<br>• <strong>A) Etki – Tepki – Etki sonrası:</strong> Tatbikat krize hazırlık aşamasıdır (etki öncesi); değerlendirme ve yenilenme ise son aşamadır. ❌<br>• <strong>B) Etki öncesi – İyileşme ve yeniden yapılanma – Tepki:</strong> İkinci ve üçüncü adımların sıralaması tamamen yanlıştır. ❌<br>• <strong>C) Etki – Etki sonrası – İyileşme ve yeniden yapılanma:</strong> I. adımdaki tatbikat kriz anında değil kriz öncesinde yapılır. ❌<br>• <strong>D) Etki öncesi safha – Etki safhası – İyileşme ve yeniden yapılanma safhası:</strong> I. adımda tatbikat ve hazırlık <em>etki öncesi safha</em>; II. adımda deprem esnasında can güvenliğine yönelik acil koruma <em>etki safhası</em>; III. adımda yapılanların değerlendirilip planların güncellenmesi ve kurumsal yenilenme ise <em>iyileşme ve yeniden yapılanma safhası</em>dır. (Doğru Cevap ✔️)<br>• <strong>E) Etki öncesi – Etki sonrası – İyileşme ve yeniden yapılanma:</strong> II. adım depremden sonrasını değil, bizzat deprem anını (etki safhasını) anlatmaktadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>5 aşamayı anahtar kelimelerle kodlayın: <strong>Etki öncesi</strong> = hazırlık/tatbikat; <strong>Etki</strong> = olay anı/tahliye/ilk yardım; <strong>Tepki</strong> = etkileri azaltma/ilk psikolojik destek; <strong>Etki sonrası</strong> = süren psikolojik izleme; <strong>İyileşme ve yeniden yapılanma</strong> = değerlendirme, plan güncelleme ve normale dönüş."
+  },
+  {
+    "id": "eb_guvenli_k2_q11",
+    "testId": "egitim_guvenli_kamp_2",
+    "testTitle": "Soru Kampı 8: Güvenli Okul ve Kriz Yönetimi 2",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 11,
+    "questionText": "Bir okul müdür yardımcısı, bazı öğrencilerin ders saatlerinde okulun yakınındaki bir kafeteryada zaman geçirdiklerini ve burada zararlı alışkanlıklara yöneldiklerini belirlemiştir. Bunun üzerine okul rehber öğretmeni ve beden eğitimi öğretmeniyle birlikte söz konusu işletmeyi ziyaret etmiş; işletme sahipleriyle bilgi alışverişinde bulunarak okul güvenliği bakımından dikkat edilmesi gereken hususları paylaşmıştır. Bu girişimin ardından öğrencilerin devamsızlık sorunlarında ve zararlı alışkanlıklara eğilimlerinde belirgin bir azalma görülmüştür.\n\nOkul müdür yardımcısının okul güvenliğini güçlendirmeye yönelik bu uygulaması aşağıdaki kavramlardan hangisi kapsamında değerlendirilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Çevre ile ilişkiler"
+      },
+      {
+        "key": "B",
+        "text": "Krize müdahale etme"
+      },
+      {
+        "key": "C",
+        "text": "Güvenlik soruşturması"
+      },
+      {
+        "key": "D",
+        "text": "İzleme ve değerlendirme"
+      },
+      {
+        "key": "E",
+        "text": "Önleyici disiplin uygulamaları"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Çevre ile ilişkiler)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Aile ve Çevre İş Birliği (Okul-Çevre İlişkileri).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Güvenli okul yalnızca bina içi tedbirlerle değil, okul çevresindeki esnaf, işletme, aile ve yerel kurumlarla kurulan yapıcı iş birliğiyle sağlanır:<br>• <strong>A) Çevre ile ilişkiler:</strong> Okul dışındaki kafeterya işletmecileriyle doğrudan iletişim kurulması, bilgi alışverişi yapılması ve okul güvenliği için ortak duyarlılık oluşturulması doğrudan <em>çevre ile ilişkiler</em> (okul-çevre iş birliği) kapsamındadır. (Doğru Cevap ✔️)<br>• <strong>B) Krize müdahale etme:</strong> Ani ve beklenmedik bir tehdit/afet anında yürütülen acil müdahale sürecidir; burada önleyici bir çevre ziyareti söz konusudur. ❌<br>• <strong>C) Güvenlik soruşturması:</strong> Adli/idari bir inceleme sürecidir ve okul yöneticisinin kafeterya ziyaretini karşılamaz. ❌<br>• <strong>D) İzleme ve değerlendirme:</strong> Planlanan programların sonuçlarının ölçülmesi sürecidir; sorudaki temel eylem ise çevre işletmeleriyle iş birliği kurmaktır. ❌<br>• <strong>E) Önleyici disiplin uygulamaları:</strong> Okul içi kural ve davranış yönetimi stratejilerini ifade eder; çevre esnafıyla kurulan iletişim bu kavramın dar kapsamını aşar. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Okul dışındaki esnaf, mahalle muhtarı, belediye, veliler veya sivil toplum kuruluşlarıyla kurulan her türlü yapıcı iş birliği EKYS'de <strong>Çevre ile ilişkiler / Aile-toplum iş birliği</strong> başlığı altında değerlendirilir."
+  },
+  {
+    "id": "eb_guvenli_k2_q12",
+    "testId": "egitim_guvenli_kamp_2",
+    "testTitle": "Soru Kampı 8: Güvenli Okul ve Kriz Yönetimi 2",
+    "topicId": "egitim_guvenli_okul",
+    "topicName": "Güvenli Okul ve Kriz Yönetimi",
+    "category": "Eğitim Bilimleri",
+    "questionNumber": 12,
+    "questionText": "Kriz anlarında doğal karar verme modelini benimseyen bir okul yöneticisinin;\nI. Karşılaştığı kriz durumunu geçmiş mesleki deneyimlerindeki benzer örüntülerle ilişkilendirmesi,\nII. Duruma uygun ve uygulanabilir gördüğü ilk eylem seçeneğinin olası sonuçlarını zihninde canlandırması,\nIII. Mevcut tüm alternatifleri her yönüyle ayrıntılı biçimde karşılaştırdıktan sonra en ideal seçeneği belirlemesi\n\ndavranışlarından hangisini ya da hangilerini sergilemesi beklenir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (I ve II)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Krizde Karar Verme Modelleri (Doğal Karar Verme Modeli).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Doğal karar verme modeli, gerçek kriz koşullarındaki zaman baskısı ve belirsizlik altında yöneticinin deneyimine dayanarak duruma uygun hızlı eylem geliştirmesini açıklar:<br>• <strong>I. Öncül:</strong> Doğal karar verme modelinde yönetici, mevcut durumu geçmiş deneyimlerindeki benzer örüntülerle (tanıma temelli) eşleştirerek hızla anlamlandırır. ✔️<br>• <strong>II. Öncül:</strong> Yönetici, uygulanabilir gördüğü ilk eylem seçeneğinin sonuçlarını zihinsel simülasyonla değerlendirir; işleyeceğini görürse uygular, yetersizse uyarlar. ✔️<br>• <strong>III. Öncül:</strong> Bütün seçeneklerin her yönüyle ayrıntılı ve sistemli biçimde karşılaştırılması <em>doğal karar verme modelinin</em> değil, yeterli zaman ve bilgi gerektiren <em>rasyonel karar verme modelinin</em> özelliğidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>4 karar modelini tek bakışta ayırın: <strong>Rasyonel</strong> = tüm seçenekleri ayrıntılı karşılaştırır; <strong>Sınırlı rasyonel</strong> = yeterli/uygulanabilir ilk çözümü seçer; <strong>Sezgisel</strong> = sezgiye dayalı hızlı karar; <strong>Doğal karar verme</strong> = gerçek krizde deneyim örüntüsü + zihinsel canlandırma ile tek tek eylem geliştirir (tüm alternatifleri tek tek kıyaslamaz)."
   }
 ];
