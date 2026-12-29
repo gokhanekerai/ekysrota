@@ -145917,5 +145917,725 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     ],
     "correctAnswer": "C",
     "explanation": "✅ <strong>Doğru Cevap: C</strong> (I ve II)<br><br>📐 <strong>Konu & Kavram Koordinatı:</strong><br>Güvenli Okul ve Kriz Yönetimi – Krizde Karar Verme Modelleri (Doğal Karar Verme Modeli).<br><br>🔍 <strong>Detaylı Pedagojik Analiz:</strong><br>Doğal karar verme modeli, gerçek kriz koşullarındaki zaman baskısı ve belirsizlik altında yöneticinin deneyimine dayanarak duruma uygun hızlı eylem geliştirmesini açıklar:<br>• <strong>I. Öncül:</strong> Doğal karar verme modelinde yönetici, mevcut durumu geçmiş deneyimlerindeki benzer örüntülerle (tanıma temelli) eşleştirerek hızla anlamlandırır. ✔️<br>• <strong>II. Öncül:</strong> Yönetici, uygulanabilir gördüğü ilk eylem seçeneğinin sonuçlarını zihinsel simülasyonla değerlendirir; işleyeceğini görürse uygular, yetersizse uyarlar. ✔️<br>• <strong>III. Öncül:</strong> Bütün seçeneklerin her yönüyle ayrıntılı ve sistemli biçimde karşılaştırılması <em>doğal karar verme modelinin</em> değil, yeterli zaman ve bilgi gerektiren <em>rasyonel karar verme modelinin</em> özelliğidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>4 karar modelini tek bakışta ayırın: <strong>Rasyonel</strong> = tüm seçenekleri ayrıntılı karşılaştırır; <strong>Sınırlı rasyonel</strong> = yeterli/uygulanabilir ilk çözümü seçer; <strong>Sezgisel</strong> = sezgiye dayalı hızlı karar; <strong>Doğal karar verme</strong> = gerçek krizde deneyim örüntüsü + zihinsel canlandırma ile tek tek eylem geliştirir (tüm alternatifleri tek tek kıyaslamaz)."
+  },
+  {
+    "id": "inkilap_d4_q1",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 1,
+    "questionText": "I. Dünya Savaşı sürerken İtilaf Devletleri, Osmanlı topraklarını kendi aralarında bölüşmek maksadıyla çeşitli gizli antlaşmalar imzalamışlardır.\nAşağıdakilerden hangisi bu gizli paylaşım antlaşmaları arasında yer almaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sykes-Picot"
+      },
+      {
+        "key": "B",
+        "text": "Rethondes"
+      },
+      {
+        "key": "C",
+        "text": "Petrograt"
+      },
+      {
+        "key": "D",
+        "text": "Mac Mahon"
+      },
+      {
+        "key": "E",
+        "text": "Saint Jean de Maurienne"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Rethondes)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı Gizli Antlaşmaları (1915–1917) ve Savaş Sonu Ateşkes Antlaşmaları (1918)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İtilaf Devletleri, savaş devam ederken Osmanlı coğrafyasını paylaşmak için bir dizi gizli antlaşma yapmıştır. Rethondes ise gizli bir paylaşım antlaşması değil, I. Dünya Savaşı sonunda Almanya ile imzalanan ateşkes antlaşmasıdır.<br><br>• <strong>A) Sykes-Picot:</strong> İngiltere ve Fransa arasında Osmanlı'nın Orta Doğu topraklarını paylaşmak amacıyla 1916'da imzalanan gizli antlaşmadır. ❌<br>• <strong>B) Rethondes:</strong> 11 Kasım 1918'de Almanya ile İtilaf Devletleri arasında imzalanan ateşkes antlaşmasıdır; Osmanlı'yı paylaşmaya yönelik gizli antlaşmalardan biri değildir. (Doğru Cevap ✔️)<br>• <strong>C) Petrograt:</strong> 1916'da Rusya'ya Doğu Anadolu ve Doğu Karadeniz'in bırakılmasını öngören gizli protokoldür. ❌<br>• <strong>D) Mac Mahon:</strong> 1916'da İngiltere ile Hicaz Emiri Şerif Hüseyin arasında yapılan gizli antlaşmadır. ❌<br>• <strong>E) Saint Jean de Maurienne:</strong> 1917'de İtalya'ya İzmir ve çevresi ile Güneybatı Anadolu'yu vadeden gizli antlaşmadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Gizli antlaşmalar (İstanbul/Boğazlar, Londra, Sykes-Picot, Petrograt, Mac Mahon, Saint Jean de Maurienne) ile 1918 ateşkeslerini (Selanik, Mondros, Villa Gusti, Rethondes) birbirinden kesin çizgilerle ayırın."
+  },
+  {
+    "id": "inkilap_d4_q2",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 2,
+    "questionText": "Osmanlı Devleti'nin I. Dünya Savaşı'nda halife sıfatıyla \"Cihad-ı Ekber\" (kutsal cihat) çağrısında bulunmasına karşın Arap liderlerinin bir bölümü İngiltere ile ortak hareket etmiştir.\nBu iş birliğinin ortaya çıkmasında belirleyici olan gizli antlaşma aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Petrograt Protokolü"
+      },
+      {
+        "key": "B",
+        "text": "Sykes-Picot Antlaşması"
+      },
+      {
+        "key": "C",
+        "text": "Londra Antlaşması"
+      },
+      {
+        "key": "D",
+        "text": "Mac Mahon Antlaşması"
+      },
+      {
+        "key": "E",
+        "text": "İstanbul Antlaşması"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Mac Mahon Antlaşması)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı — Gizli Antlaşmalar ve Hicaz-Yemen Cephesi (1916)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İngiltere'nin Mısır Yüksek Komiseri Sir Henry McMahon ile Hicaz Emiri Şerif Hüseyin arasında yapılan yazışmalar ve gizli mutabakat (Mac Mahon Antlaşması), Arap isyanının başlamasında ve ümmetçilik politikasının etkisini yitirmesinde belirleyici olmuştur.<br><br>• <strong>A) Petrograt Protokolü:</strong> İngiltere, Fransa ve Rusya arasında Doğu Anadolu ve Trabzon çevresinin Rusya'ya verilmesini düzenler. ❌<br>• <strong>B) Sykes-Picot Antlaşması:</strong> İngiltere ve Fransa'nın Arap coğrafyasını kendi nüfuz bölgelerine böldüğü antlaşmadır; Araplara bağımsızlık vaadi içermez. ❌<br>• <strong>C) Londra Antlaşması:</strong> 1915'te İtalya'nın İtilaf Devletleri safına geçmesi karşılığında imzalanmıştır. ❌<br>• <strong>D) Mac Mahon Antlaşması:</strong> İngiltere'nin bağımsız bir Arap krallığı kurma vaadi karşılığında Şerif Hüseyin'in Osmanlı'ya karşı ayaklanmasını sağlayan gizli antlaşmadır. (Doğru Cevap ✔️)<br>• <strong>E) İstanbul Antlaşması:</strong> 1915'te Boğazlar ve İstanbul'un Çarlık Rusyası'na bırakılmasını öngören gizli antlaşmadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soruda \"Kutsal cihat çağrısının başarısız olması\", \"Şerif Hüseyin\" veya \"Arapların İngilizlerle iş birliği\" ifadelerini gördüğünüzde doğrudan Mac Mahon Antlaşması'na gidin."
+  },
+  {
+    "id": "inkilap_d4_q3",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 3,
+    "questionText": "I. Dünya Savaşı sırasında Osmanlı topraklarının paylaşılmasına dair imzalanan;\nI. Londra,\nII. Sykes-Picot,\nIII. Mac Mahon,\nIV. Saint Jean de Maurienne\nantlaşmalarından hangileri, İngiltere ve Fransa'nın İtalya'yı kendi bloklarına çekmek ve Anadolu'da İtalya'ya bırakılacak bölgeleri netleştirmek amacıyla yapılmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I ve IV"
+      },
+      {
+        "key": "B",
+        "text": "I ve III"
+      },
+      {
+        "key": "C",
+        "text": "II ve III"
+      },
+      {
+        "key": "D",
+        "text": "III ve IV"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve IV"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (I ve IV)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı — İtalya'nın Saf Değiştirmesi ve Gizli Antlaşmalar (1915–1917)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İtilaf Devletleri, savaşın başında tarafsız kalan İtalya'yı yanlarına çekmek ve daha sonra Rusya'nın savaştan çekilme ihtimaline karşı İtalya'nın payını genişletmek için iki temel gizli antlaşma imzalamıştır:<br><br>• <strong>I. Öncül (Londra Antlaşması - 1915):</strong> İtalya'nın İttifak bloğundan ayrılıp İtilaf Devletleri yanında savaşa girmesi karşılığında Antalya ve çevresi ile On İki Ada üzerindeki haklarının tanındığı antlaşmadır. ✔️<br>• <strong>II. Öncül (Sykes-Picot Antlaşması - 1916):</strong> İtalya'nın haberi olmadan İngiltere ve Fransa arasında Orta Doğu'yu paylaşmak için yapılmıştır; İtalya'ya yer belirlemez. ❌<br>• <strong>III. Öncül (Mac Mahon Antlaşması - 1916):</strong> İngiltere ile Hicaz Emiri Şerif Hüseyin arasında yapılan gizli antlaşmadır; İtalya ile ilgisi yoktur. ❌<br>• <strong>IV. Öncül (Saint Jean de Maurienne Antlaşması - 1917):</strong> Sykes-Picot'yu öğrenip tepki gösteren İtalya'yı yatıştırmak için Antalya'ya ek olarak Konya, Aydın ve İzmir çevresinin İtalya'ya bırakılmasını öngören antlaşmadır. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İtalya ile ilgili iki gizli antlaşmayı \"L-S\" (Londra ve Saint Jean de Maurienne) şeklinde kodlayabilirsiniz. Ancak Paris Barış Konferansı'nda İzmir İtalya'dan alınıp Yunanistan'a verilmiştir."
+  },
+  {
+    "id": "inkilap_d4_q4",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 4,
+    "questionText": "1916 yılında İngiltere ile Hicaz Emiri Şerif Hüseyin arasında gerçekleştirilen; Arapların Osmanlı Devleti'ne karşı isyan etmesi karşılığında İngiltere'nin bağımsız bir Arap devleti kurulmasını taahhüt ettiği gizli antlaşma aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sykes-Picot Antlaşması"
+      },
+      {
+        "key": "B",
+        "text": "Petrograt Protokolü"
+      },
+      {
+        "key": "C",
+        "text": "Mac Mahon Antlaşması"
+      },
+      {
+        "key": "D",
+        "text": "İstanbul Antlaşması"
+      },
+      {
+        "key": "E",
+        "text": "Saint Jean de Maurienne Antlaşması"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Mac Mahon Antlaşması)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı — Arap Yarımadası ve Gizli Antlaşmalar (1916)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İngiltere, Osmanlı'yı güney cephelerinden zayıflatmak ve Hicaz-Yemen bölgesindeki Osmanlı hâkimiyetini kırmak için Mısır Valisi/Yüksek Komiseri Henry McMahon aracılığıyla Mekke Emiri Şerif Hüseyin ile gizlice anlaşmıştır.<br><br>• <strong>A) Sykes-Picot Antlaşması:</strong> İngiltere ve Fransa'nın Orta Doğu'yu kendi aralarında paylaştığı antlaşmadır; Şerif Hüseyin ile imzalanmamıştır. ❌<br>• <strong>B) Petrograt Protokolü:</strong> Çarlık Rusyası'nın Doğu Anadolu'daki payını belirleyen gizli protokoldür. ❌<br>• <strong>C) Mac Mahon Antlaşması:</strong> 1916'da İngiltere ile Hicaz Emiri Şerif Hüseyin arasında yapılan, Arap isyanına karşılık Arap bağımsızlığını vadeden gizli antlaşmadır. (Doğru Cevap ✔️)<br>• <strong>D) İstanbul Antlaşması:</strong> 1915'te İstanbul ve Boğazların Rusya'ya bırakılmasını öngören gizli antlaşmadır. ❌<br>• <strong>E) Saint Jean de Maurienne Antlaşması:</strong> 1917'de İtalya'nın Batı ve Güneybatı Anadolu'daki payını belirleyen gizli antlaşmadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>İngiltere aynı yıl (1916) hem Şerif Hüseyin'e bağımsızlık vadetmiş (Mac Mahon) hem de Fransa ile Arap topraklarını bölüşmüştür (Sykes-Picot). Bu iki antlaşmanın taraflarını karıştırmayın."
+  },
+  {
+    "id": "inkilap_d4_q5",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 5,
+    "questionText": "I. Dünya Savaşı devam ederken İtilaf Devletleri'nin Osmanlı topraklarını bölüşmek amacıyla imzaladığı gizli antlaşmaları tüm dünya kamuoyuna açıklayan devlet aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rusya"
+      },
+      {
+        "key": "B",
+        "text": "Almanya"
+      },
+      {
+        "key": "C",
+        "text": "İtalya"
+      },
+      {
+        "key": "D",
+        "text": "ABD"
+      },
+      {
+        "key": "E",
+        "text": "Osmanlı Devleti"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Rusya)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1917 Bolşevik İhtilali — Sovyet Rusya'nın Savaştan Çekilmesi<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>1917 Ekim (Bolşevik) Devrimi ile Çarlık yönetimine son veren Sovyet Rusya, emperyalist savaş politikalarını reddederek savaştan çekilmiş ve Çarlık arşivlerinde bulunan tüm gizli paylaşım antlaşmalarını (Sarı Kitap ile) dünya kamuoyuna ifşa etmiştir.<br><br>• <strong>A) Rusya:</strong> Bolşevik İhtilali sonrası kurulan yeni Sovyet yönetimi, gizli antlaşmaları yayımlayarak dünyaya duyurmuştur. (Doğru Cevap ✔️)<br>• <strong>B) Almanya:</strong> İttifak bloğunda yer aldığı için İtilaf Devletleri'nin gizli antlaşmalarına taraf olmamış ve bunları yayımlamamıştır. ❌<br>• <strong>C) İtalya:</strong> Gizli antlaşmaların (Londra, Saint Jean de Maurienne) doğrudan tarafı olup bunların gizli kalmasını istemiştir. ❌<br>• <strong>D) ABD:</strong> Wilson İlkeleri'nde gizli diplomasiye karşı çıkmış ancak Osmanlı'yı paylaşan gizli antlaşmaları ilk ifşa eden devlet olmamıştır. ❌<br>• <strong>E) Osmanlı Devleti:</strong> Toprakları paylaşılan devlet konumundadır; bu antlaşmalardan Rusya'nın ifşası sonrasında haberdar olmuştur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Gizli antlaşmaları dünyaya duyuran devlet = Sovyet Rusya (1917 Bolşevik İhtilali sonrası); gizli antlaşmalara ilkesel olarak karşı çıkan devlet = ABD (Wilson İlkeleri)."
+  },
+  {
+    "id": "inkilap_d4_q6",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 6,
+    "questionText": "ABD Başkanı Woodrow Wilson tarafından 8 Ocak 1918'de açıklanan Wilson İlkeleri'nin maddeleri dikkate alındığında, aşağıdakilerden hangisi bu ilkeler arasında yer almaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yenilen devletler savaş tazminatı ödemeyecek"
+      },
+      {
+        "key": "B",
+        "text": "Devletler arasında gizli antlaşmalar yapılmayacak"
+      },
+      {
+        "key": "C",
+        "text": "Devletler arasındaki sorunların çözümü için uluslararası bir teşkilat kurulacak"
+      },
+      {
+        "key": "D",
+        "text": "Her millet çoğunlukta olduğu bölgelerde kendi geleceğini kendisi belirleyecek"
+      },
+      {
+        "key": "E",
+        "text": "Fransa, Alsace-Lorraine kömür havzasını Almanya'ya geri verecek"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Fransa, Alsace-Lorraine kömür havzasını Almanya'ya geri verecek)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>8 Ocak 1918 — Wilson İlkeleri (14 Madde)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Wilson İlkeleri'nin 8. maddesi, 1871'de Prusya (Almanya) tarafından işgal edilen Alsace-Lorraine bölgesinin Fransa'ya iade edilmesini öngörür. E seçeneğinde taraflar kasıtlı olarak ters çevrilmiştir.<br><br>• <strong>A) Yenilen devletler savaş tazminatı ödemeyecek:</strong> Wilson İlkeleri'nin \"yenenler yenilenlerden toprak ve savaş tazminatı almayacak\" ilkesiyle örtüşür. ❌<br>• <strong>B) Devletler arasında gizli antlaşmalar yapılmayacak:</strong> Açık diplomasi ilkesi Wilson'un 1. maddesidir. ❌<br>• <strong>C) Devletler arasındaki sorunların çözümü için uluslararası bir teşkilat kurulacak:</strong> Milletler Cemiyeti'nin (Cemiyet-i Akvam) kurulmasını öngören 14. maddedir. ❌<br>• <strong>D) Her millet çoğunlukta olduğu bölgelerde kendi geleceğini kendisi belirleyecek:</strong> Self-determinasyon ilkesi olup Osmanlı için 12. maddede de vurgulanmıştır. ❌<br>• <strong>E) Fransa, Alsace-Lorraine kömür havzasını Almanya'ya geri verecek:</strong> Yanlıştır; Wilson İlkeleri'ne göre Alsace-Lorraine'i Fransa'ya geri verecek olan devlet Almanya'dır. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Alsace-Lorraine (Alsas-Loren) 1871 Sedan Savaşı'nda Almanya'nın eline geçmiştir; I. Dünya Savaşı sonunda ise Almanya'dan alınıp Fransa'ya geri verilmiştir. Yön tuzağına dikkat edin!"
+  },
+  {
+    "id": "inkilap_d4_q7",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 7,
+    "questionText": "I. Devletlerarası gizli diplomasi yapılmayacak.\nII. Yenilen devletler savaş tazminatı ödemeyecek.\nIII. Boğazlar her devletin ticaret gemilerine açık olmayacak.\nYukarıdaki hükümlerden hangileri Wilson İlkeleri kapsamında yer almaz?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "I ve III"
+      },
+      {
+        "key": "E",
+        "text": "II ve III"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Yalnız III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>8 Ocak 1918 — Wilson İlkeleri (12. Madde ve Genel İlkeler)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Wilson İlkeleri'nin özellikle 12. maddesi Osmanlı Devleti'ni ve Boğazların statüsünü doğrudan ilgilendirir:<br><br>• <strong>I. Öncül:</strong> Devletler arasında gizli antlaşma ve gizli diplomasi yapılmayacağı, Wilson İlkeleri'nin 1. maddesidir (Wilson İlkeleri'nde yer alır). ❌<br>• <strong>II. Öncül:</strong> Yenen devletlerin yenilen devletlerden toprak ve savaş tazminatı almayacağı, Wilson İlkeleri'nin temel barış esaslarındandır (Wilson İlkeleri'nde yer alır). ❌<br>• <strong>III. Öncül:</strong> Wilson İlkeleri'nin 12. maddesine göre Çanakkale ve İstanbul Boğazları, uluslararası güvence altında <strong>tüm devletlerin ticaret gemilerine sürekli açık</strong> tutulacaktır. \"Açık olmayacak\" ifadesi ilkenin tam tersidir; dolayısıyla Wilson İlkeleri'nde yer almaz. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Olumsuz soru köklerinde (\"yer almaz / değildir\") öncüldeki \"açık olmayacak\" gibi olumsuz ekleri dikkatle okuyun; Wilson İlkeleri serbest ticareti ve Boğazların tüm ticaret gemilerine açıklığını savunur."
+  },
+  {
+    "id": "inkilap_d4_q8",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 8,
+    "questionText": "8 Ocak 1918 tarihinde yayımlanan Wilson İlkeleri'nde açıkça adı geçerek denize çıkışı olan bağımsız bir devlet olarak yeniden kurulması öngörülen ülke aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yugoslavya"
+      },
+      {
+        "key": "B",
+        "text": "Polonya"
+      },
+      {
+        "key": "C",
+        "text": "Letonya"
+      },
+      {
+        "key": "D",
+        "text": "Estonya"
+      },
+      {
+        "key": "E",
+        "text": "Çekoslovakya"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Polonya)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>8 Ocak 1918 — Wilson İlkeleri (13. Madde)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Wilson İlkeleri'nin 13. maddesi, XVIII. yüzyıl sonlarında Rusya, Prusya ve Avusturya arasında bölüşülerek haritadan silinen Polonya'nın, denize serbest ve güvenli çıkışı sağlanarak bağımsız bir devlet olarak yeniden kurulmasını açıkça hükme bağlamıştır.<br><br>• <strong>A) Yugoslavya:</strong> I. Dünya Savaşı sonrası Avusturya-Macaristan'ın dağılmasıyla kurulmuştur ancak Wilson İlkeleri'nde adı geçen yeniden kurulacak devlet değildir. ❌<br>• <strong>B) Polonya:</strong> Wilson İlkeleri'nin 13. maddesinde bağımsız olarak yeniden kurulması doğrudan öngörülen devlettir. (Doğru Cevap ✔️)<br>• <strong>C) Letonya:</strong> I. Dünya Savaşı sonrası Çarlık Rusyası'nın dağılmasıyla bağımsızlığını kazanan Baltık devletlerindendir. ❌<br>• <strong>D) Estonya:</strong> Savaş sonrası Rusya'dan ayrılarak kurulan Baltık devletlerinden biridir; 13. maddenin konusu değildir. ❌<br>• <strong>E) Çekoslovakya:</strong> Savaş sonrası Avusturya-Macaristan topraklarında kurulan yeni devletlerdendir; Wilson'un 13. maddesinde özel olarak belirtilen devlet Polonya'dır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Wilson İlkeleri'nde özel maddeyle (13. madde) yeniden kurulması kararlaştırılan devlet = <strong>Polonya</strong>. (Savaş sonunda Danzig Koridoru ile Baltık Denizi'ne bağlanmıştır.)"
+  },
+  {
+    "id": "inkilap_d4_q9",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 9,
+    "questionText": "I. Dünya Savaşı'nın sonunda İttifak bloğunda yer alıp yenilen devletlerle imzalanan;\nI. Selanik,\nII. Rethondes,\nIII. Mondros\nateşkes antlaşmalarıyla savaştan çekilen devletler aşağıdakilerin hangisinde sırasıyla doğru eşleştirilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I: Almanya — II: Avusturya-Macaristan — III: Osmanlı"
+      },
+      {
+        "key": "B",
+        "text": "I: Bulgaristan — II: Osmanlı — III: Almanya"
+      },
+      {
+        "key": "C",
+        "text": "I: Avusturya-Macaristan — II: Osmanlı — III: Bulgaristan"
+      },
+      {
+        "key": "D",
+        "text": "I: Bulgaristan — II: Almanya — III: Osmanlı"
+      },
+      {
+        "key": "E",
+        "text": "I: Avusturya-Macaristan — II: Bulgaristan — III: Osmanlı"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (I: Bulgaristan — II: Almanya — III: Osmanlı)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı Sonu Ateşkes Antlaşmaları (Eylül–Kasım 1918)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>I. Dünya Savaşı'ndan yenilgiyle ayrılan İttifak Devletleri'nin imzaladığı ateşkes antlaşmaları sırasıyla şöyledir: Bulgaristan → <strong>Selanik</strong> (29 Eylül 1918), Osmanlı Devleti → <strong>Mondros</strong> (30 Ekim 1918), Avusturya-Macaristan → <strong>Villa Gusti</strong> (3 Kasım 1918), Almanya → <strong>Rethondes</strong> (11 Kasım 1918).<br><br>• <strong>A) I: Almanya — II: Avusturya-Macaristan — III: Osmanlı:</strong> Selanik ve Rethondes eşleştirmeleri yanlıştır. ❌<br>• <strong>B) I: Bulgaristan — II: Osmanlı — III: Almanya:</strong> II ve III yer değiştirmiştir. ❌<br>• <strong>C) I: Avusturya-Macaristan — II: Osmanlı — III: Bulgaristan:</strong> Üç ateşkesin de devlet eşleştirmesi yanlıştır. ❌<br>• <strong>D) I: Bulgaristan — II: Almanya — III: Osmanlı:</strong> Selanik (Bulgaristan), Rethondes (Almanya) ve Mondros (Osmanlı) eşleştirmelerinin tamamı doğrudur. (Doğru Cevap ✔️)<br>• <strong>E) I: Avusturya-Macaristan — II: Bulgaristan — III: Osmanlı:</strong> I ve II yanlış eşleştirilmiştir (Avusturya-Macaristan'ın ateşkesi Villa Gusti'dir). ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Ateşkesleri kronolojik sırayla <strong>SeMoViRe</strong> diye kodlayın: <strong>Se</strong>lanik (Bulgaristan) → <strong>Mo</strong>ndros (Osmanlı) → <strong>Vi</strong>lla Gusti (Avusturya-Macaristan) → <strong>Re</strong>thondes (Almanya)."
+  },
+  {
+    "id": "inkilap_d4_q10",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 10,
+    "questionText": "I. Dünya Savaşı'nın siyasi, ekonomik ve sömürgeci sonuçları değerlendirildiğinde, bu savaştan en kârlı çıkan devlet aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İtalya"
+      },
+      {
+        "key": "B",
+        "text": "Fransa"
+      },
+      {
+        "key": "C",
+        "text": "Almanya"
+      },
+      {
+        "key": "D",
+        "text": "İngiltere"
+      },
+      {
+        "key": "E",
+        "text": "Rusya"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (İngiltere)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı'nın Genel Sonuçları (1918–1920)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Savaş sonunda Almanya'nın donanma ve sömürge rekabetinden kurtulan, Osmanlı'nın petrol zengini Irak-Musul ve Filistin bölgelerini manda sistemiyle denetimine alan ve \"üzerinde güneş batmayan imparatorluk\" konumunu pekiştiren İngiltere, savaştan en kârlı çıkan devlettir.<br><br>• <strong>A) İtalya:</strong> Galip tarafta yer almasına karşın gizli antlaşmalarla vadedilen İzmir ve çevresini alamadığı için \"yaralı galip\" olarak çıkmıştır. ❌<br>• <strong>B) Fransa:</strong> Alsace-Lorraine'i geri almış ve Suriye-Lübnan mandasını elde etmişse de toprakları savaş alanı olduğu için ağır yıkıma uğramıştır. ❌<br>• <strong>C) Almanya:</strong> Savaştan yenik çıkmış, Versay Antlaşması ile tüm sömürgelerini kaybetmiş ve ağır tazminata mahkûm edilmiştir. ❌<br>• <strong>D) İngiltere:</strong> En büyük rakibi Almanya'yı saf dışı bırakmış, Orta Doğu petrol havzalarını ve sömürge yollarının güvenliğini ele geçirerek savaştan en kârlı çıkan devlet olmuştur. (Doğru Cevap ✔️)<br>• <strong>E) Rusya:</strong> 1917 Bolşevik İhtilali ile savaştan erken çekilmiş, Brest-Litovsk Antlaşması ile geniş topraklar kaybetmiş ve iç savaşa sürüklenmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>I. Dünya Savaşı'nın en kârlı devleti = <strong>İngiltere</strong>; sömürgeciliğin yeni adı = <strong>Manda ve Himaye</strong>; savaş sonunda kurulan barış örgütü = <strong>Milletler Cemiyeti</strong>."
+  },
+  {
+    "id": "inkilap_d4_q11",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 11,
+    "questionText": "I. Dünya Savaşı sonunda çok uluslu imparatorlukların dağılmasıyla Avrupa haritası yeniden şekillenmiş ve birçok yeni ulus devlet ortaya çıkmıştır.\nAşağıdaki devletlerden hangisi I. Dünya Savaşı'nın ardından kurulan devletlerden biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Polonya"
+      },
+      {
+        "key": "B",
+        "text": "Estonya"
+      },
+      {
+        "key": "C",
+        "text": "Arnavutluk"
+      },
+      {
+        "key": "D",
+        "text": "Yugoslavya"
+      },
+      {
+        "key": "E",
+        "text": "Çekoslovakya"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Arnavutluk)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Balkan Savaşı (1912) vs. I. Dünya Savaşı Sonrası Yeni Devletler (1918–1923)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>I. Dünya Savaşı sonrasında Osmanlı, Avusturya-Macaristan, Çarlık Rusyası ve Alman İmparatorluğu dağılmış; yerlerine Türkiye, Avusturya, Macaristan, Polonya, Çekoslovakya, Yugoslavya, Estonya, Letonya, Litvanya ve Finlandiya gibi devletler kurulmuştur. Arnavutluk ise daha önce kurulmuştur.<br><br>• <strong>A) Polonya:</strong> I. Dünya Savaşı sonrası yeniden bağımsız devlet olarak kurulmuştur. ❌<br>• <strong>B) Estonya:</strong> Çarlık Rusyası'nın dağılmasıyla I. Dünya Savaşı sonunda bağımsızlığını kazanmıştır. ❌<br>• <strong>C) Arnavutluk:</strong> I. Dünya Savaşı'ndan sonra değil, <strong>I. Balkan Savaşı</strong> sırasında (28 Kasım 1912) Osmanlı Devleti'nden ayrılarak bağımsızlığını ilan etmiştir. (Doğru Cevap ✔️)<br>• <strong>D) Yugoslavya:</strong> Avusturya-Macaristan'ın dağılmasıyla I. Dünya Savaşı sonrasında kurulmuştur. ❌<br>• <strong>E) Çekoslovakya:</strong> Avusturya-Macaristan'ın dağılmasıyla I. Dünya Savaşı sonrasında kurulan devletlerdendir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Osmanlı'dan ayrılıp bağımsız olan <strong>son Balkan milleti</strong> Arnavutluk'tur (1912 — I. Balkan Savaşı). Bu kronolojik fark EKYS ve KPSS'de sıkça çeldirici olarak sorulur."
+  },
+  {
+    "id": "inkilap_d4_q12",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 12,
+    "questionText": "I. Dünya Savaşı'na İtilaf Devletleri safında en son katılan devlet ile Uzak Doğu'daki Alman sömürgelerini ele geçirdikten sonra savaştan ilk çekilen devlet aşağıdakilerin hangisinde sırasıyla doğru verilmiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yunanistan – Japonya"
+      },
+      {
+        "key": "B",
+        "text": "ABD – Rusya"
+      },
+      {
+        "key": "C",
+        "text": "Almanya – Japonya"
+      },
+      {
+        "key": "D",
+        "text": "Bulgaristan – Yunanistan"
+      },
+      {
+        "key": "E",
+        "text": "ABD – Almanya"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Yunanistan – Japonya)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı'na Katılma ve Savaştan Çekilme Kronolojisi (1914–1918)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İtilaf Devletleri safında savaşa en son katılan devlet <strong>Yunanistan</strong> (Haziran 1917); Uzak Doğu'daki Alman sömürgelerini kısa sürede ele geçirip hedefini gerçekleştirdikten sonra fiilen savaştan ilk çekilen devlet ise <strong>Japonya</strong>'dır.<br><br>• <strong>A) Yunanistan – Japonya:</strong> Savaşa en son katılan (Yunanistan) ve savaştan ilk çekilen (Japonya) devletleri doğru sırayla verir. (Doğru Cevap ✔️)<br>• <strong>B) ABD – Rusya:</strong> ABD Nisan 1917'de Yunanistan'dan önce savaşa girmiştir; Rusya ise 1917 Bolşevik İhtilali sonrası Brest-Litovsk ile çekilmiştir. ❌<br>• <strong>C) Almanya – Japonya:</strong> Almanya savaşın başlangıcından (1914) itibaren savaşın ana aktörüdür. ❌<br>• <strong>D) Bulgaristan – Yunanistan:</strong> Bulgaristan, İttifak bloğuna en son katılan (1915) ve yenilgiyi kabul edip ateşkesle ilk çekilen (Selanik, 1918) İttifak devletidir; ancak genel sıralamada doğru ikili değildir. ❌<br>• <strong>E) ABD – Almanya:</strong> Almanya savaştan en son ateşkesle çekilen İttifak devletidir (11 Kasım 1918). ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Dört kritik \"ilk/son\" bilgisini ezberleyin: Savaşa en son katılan = <strong>Yunanistan</strong>; savaştan ilk çekilen = <strong>Japonya</strong>; İttifak bloğuna son katılıp ateşkesle ilk çekilen = <strong>Bulgaristan</strong>; taraf değiştiren = <strong>İtalya</strong>."
+  },
+  {
+    "id": "inkilap_d4_q13",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 13,
+    "questionText": "Osmanlı Devleti'nin Çanakkale Cephesi'nde kazandığı zafer, Bulgaristan'ın İttifak Devletleri safında I. Dünya Savaşı'na katılmasına zemin hazırlamıştır.\nBulgaristan'ın İttifak bloğuna girmesi karşılığında Osmanlı Devleti'nin Bulgaristan'a bıraktığı stratejik yer aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kavala"
+      },
+      {
+        "key": "B",
+        "text": "Dimetoka"
+      },
+      {
+        "key": "C",
+        "text": "Dedeağaç"
+      },
+      {
+        "key": "D",
+        "text": "Gümülcine"
+      },
+      {
+        "key": "E",
+        "text": "İpsala"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Dimetoka)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1915 — Çanakkale Zaferi Sonrası Osmanlı–Bulgaristan Antlaşması<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Bulgaristan'ın 1915'te İttifak Devletleri yanında savaşa girmesiyle Almanya, Avusturya-Macaristan ve Osmanlı Devleti arasında kesintisiz kara bağlantısı sağlanmıştır. Osmanlı Devleti bu katılım karşılığında Meriç'in batısındaki <strong>Dimetoka</strong> ve çevresini (demiryolu hattı güvenliği için) Bulgaristan'a bırakmıştır.<br><br>• <strong>A) Kavala:</strong> Balkan Savaşları sonunda Yunanistan'ın eline geçen Batı Trakya/Makedonya kentidir. ❌<br>• <strong>B) Dimetoka:</strong> II. Balkan Savaşı sonrası 1913 İstanbul Antlaşması'yla Osmanlı'da kalmış, 1915'te Bulgaristan'ı İttifak bloğuna çekmek için Bulgaristan'a verilmiştir. (Doğru Cevap ✔️)<br>• <strong>C) Dedeağaç:</strong> Balkan Savaşları sonunda Bulgaristan'a bırakılmış, I. Dünya Savaşı sonrası Nöyyi Antlaşması ile Yunanistan'a geçmiştir. ❌<br>• <strong>D) Gümülcine:</strong> Batı Trakya'da yer alır; 1913'te kaybedilmiş, 1915'te Bulgaristan'a verilen yer değildir. ❌<br>• <strong>E) İpsala:</strong> Meriç Nehri'nin doğusunda yer alan ve Türkiye sınırları içinde kalan bir ilçedir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bulgaristan'ın savaşa girmesiyle oluşan iki sonucu mutlaka bilin: (1) Almanya–Osmanlı kara bağlantısı sağlandı, (2) Osmanlı, Bulgaristan'a <strong>Dimetoka</strong>'yı bıraktı."
+  },
+  {
+    "id": "inkilap_d4_q14",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 14,
+    "questionText": "I. Dünya Savaşı'nın sonunda Almanya ile İtilaf Devletleri arasında imzalanarak fiili çatışmaları durduran ateşkes antlaşması aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Versay"
+      },
+      {
+        "key": "B",
+        "text": "Nöyyi"
+      },
+      {
+        "key": "C",
+        "text": "Rethondes"
+      },
+      {
+        "key": "D",
+        "text": "Villa Gusti"
+      },
+      {
+        "key": "E",
+        "text": "Saint Germain"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Rethondes)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>11 Kasım 1918 — I. Dünya Savaşı Ateşkes Antlaşmaları<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Soru özellikle <strong>ateşkes</strong> (mütareke) antlaşmasını sormaktadır. Almanya ile imzalanan barış antlaşması Versay (1919), ateşkes antlaşması ise Rethondes'tir (11 Kasım 1918).<br><br>• <strong>A) Versay:</strong> Almanya ile 28 Haziran 1919'da imzalanan <strong>barış</strong> antlaşmasıdır; ateşkes değildir. ❌<br>• <strong>B) Nöyyi (Neuilly):</strong> Bulgaristan ile 1919'da imzalanan <strong>barış</strong> antlaşmasıdır. ❌<br>• <strong>C) Rethondes:</strong> 11 Kasım 1918'de Almanya ile İtilaf Devletleri arasında imzalanan <strong>ateşkes</strong> antlaşmasıdır. (Doğru Cevap ✔️)<br>• <strong>D) Villa Gusti:</strong> Avusturya-Macaristan ile 3 Kasım 1918'de imzalanan ateşkes antlaşmasıdır. ❌<br>• <strong>E) Saint Germain:</strong> Avusturya ile 1919'da imzalanan <strong>barış</strong> antlaşmasıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Soruda \"ateşkes\" mi yoksa \"barış\" antlaşması mı sorulduğunu mutlaka altını çizerek okuyun! Almanya için: Ateşkes = <strong>Rethondes</strong>, Barış = <strong>Versay</strong>."
+  },
+  {
+    "id": "inkilap_d4_q15",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 15,
+    "questionText": "İtilaf Devletleri, I. Dünya Savaşı yıllarında Osmanlı coğrafyasını paylaşmaya yönelik pek çok gizli antlaşma gerçekleştirmiştir.\nSınırları cetvelle çizerek günümüzde Orta Doğu'da süregelen siyasi istikrarsızlık ve çatışmaların temelini atan gizli antlaşma aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sykes-Picot"
+      },
+      {
+        "key": "B",
+        "text": "İstanbul"
+      },
+      {
+        "key": "C",
+        "text": "Londra"
+      },
+      {
+        "key": "D",
+        "text": "Saint Jean de Maurienne"
+      },
+      {
+        "key": "E",
+        "text": "Petrograt"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Sykes-Picot)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>16 Mayıs 1916 — Sykes-Picot Gizli Antlaşması<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İngiliz diplomat Mark Sykes ile Fransız diplomat François Georges-Picot arasında imzalanan antlaşma, Osmanlı'nın Orta Doğu topraklarını etnik, mezhepsel ve sosyolojik gerçekleri gözetmeden yapay sınırlarla İngiliz (Irak, Ürdün) ve Fransız (Suriye, Lübnan, Çukurova) nüfuz bölgelerine ayırmıştır.<br><br>• <strong>A) Sykes-Picot:</strong> Orta Doğu'nun yapay sınırlarla bölünmesinin ve günümüze uzanan bölgesel krizlerin temelini oluşturan İngiltere–Fransa gizli antlaşmasıdır. (Doğru Cevap ✔️)<br>• <strong>B) İstanbul:</strong> Boğazlar ve İstanbul'un Rusya'ya bırakılmasını konu alır; Orta Doğu paylaşımı değildir. ❌<br>• <strong>C) Londra:</strong> İtalya'nın İtilaf safına geçmesi ve Akdeniz/Antalya payıyla ilgilidir. ❌<br>• <strong>D) Saint Jean de Maurienne:</strong> İtalya'ya Batı ve Güneybatı Anadolu'nun verilmesini düzenler. ❌<br>• <strong>E) Petrograt:</strong> Doğu Anadolu ve Doğu Karadeniz'in Rusya'ya bırakılmasını kapsar. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>\"Orta Doğu'nun sınırlarının çizilmesi\", \"günümüz Orta Doğu kaosunun temeli\" ve \"İngiltere-Fransa arasında Arap topraklarının paylaşımı\" ifadelerinin tamamı <strong>Sykes-Picot</strong>'yu işaret eder."
+  },
+  {
+    "id": "inkilap_d4_q16",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 16,
+    "questionText": "I. Balfour Deklarasyonu\nII. Wilson İlkeleri\nIII. Paris Barış Konferansı\nYukarıdaki gelişmelerden hangilerinin Milletler Cemiyeti'nin (Cemiyet-i Akvam) kuruluşuna zemin hazırladığı söylenebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (II ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Wilson İlkeleri (1918) → Paris Barış Konferansı (1919) → Milletler Cemiyeti'nin Kuruluşu (10 Ocak 1920)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>I. Dünya Savaşı sonrasında dünya barışını korumak amacıyla kurulan Milletler Cemiyeti'nin fikrî ve kurumsal temelleri şu gelişmelere dayanır:<br><br>• <strong>I. Öncül (Balfour Deklarasyonu - 1917):</strong> İngiltere Dışişleri Bakanı Arthur Balfour'un Filistin'de bir Yahudi yurdu kurulmasına destek veren bildirisidir; Milletler Cemiyeti'nin kuruluşuyla ilgisi yoktur. ❌<br>• <strong>II. Öncül (Wilson İlkeleri - 1918):</strong> 14. maddesinde devletlerin siyasi bağımsızlığını ve toprak bütünlüğünü güvence altına alacak uluslararası bir barış örgütünün (Milletler Cemiyeti) kurulmasını ilk kez öneren belgedir. ✔️<br>• <strong>III. Öncül (Paris Barış Konferansı - 1919):</strong> Wilson'un önerisi doğrultusunda Milletler Cemiyeti Misakı'nın kabul edilerek örgütün kurulmasına karar verildiği konferanstır. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Milletler Cemiyeti'nin fikir babası = <strong>Wilson İlkeleri (1918)</strong>; kurulma kararının alındığı yer = <strong>Paris Barış Konferansı (1919)</strong>; resmen faaliyete geçişi = <strong>10 Ocak 1920</strong>; Türkiye'nin üyeliği = <strong>1932</strong>."
+  },
+  {
+    "id": "inkilap_d4_q17",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 17,
+    "questionText": "I. Dünya Savaşı'nın sonlarına doğru ABD Başkanı tarafından yayımlanan Wilson İlkeleri, içerik ve barış vizyonu bakımından kendisinden sonra II. Dünya Savaşı sürecinde yayımlanan aşağıdaki belgelerden hangisiyle büyük ölçüde benzeşmektedir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Versay Antlaşması"
+      },
+      {
+        "key": "B",
+        "text": "Truman Doktrini"
+      },
+      {
+        "key": "C",
+        "text": "Atlantik Bildirisi"
+      },
+      {
+        "key": "D",
+        "text": "Eisenhower Doktrini"
+      },
+      {
+        "key": "E",
+        "text": "Brest-Litovsk Antlaşması"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Atlantik Bildirisi)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Wilson İlkeleri (1918) — Atlantik Bildirisi (14 Ağustos 1941)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>II. Dünya Savaşı sırasında ABD Başkanı Franklin D. Roosevelt ile İngiltere Başbakanı Winston Churchill tarafından yayımlanan <strong>Atlantik Bildirisi</strong> (1941); savaştan sonra toprak kazanılmaması, ulusların kendi geleceğini belirlemesi, uluslararası ticaret serbestliği ve yeni bir barış örgütünün (Birleşmiş Milletler) temellerinin atılması bakımından Wilson İlkeleri ile birebir benzeşir.<br><br>• <strong>A) Versay Antlaşması:</strong> Almanya'ya ağır tazminat ve toprak kayıpları yüklediği için Wilson İlkeleri'nin ruhuna aykırıdır. ❌<br>• <strong>B) Truman Doktrini:</strong> 1947'de Soğuk Savaş döneminde Sovyet tehdidine karşı Türkiye ve Yunanistan'a ABD yardımını öngören politikadır. ❌<br>• <strong>C) Atlantik Bildirisi:</strong> 1941'de ABD ve İngiltere tarafından yayımlanan, toprak kazancı gözetmeme ve self-determinasyon gibi ilkeleriyle Wilson İlkeleri'nin II. Dünya Savaşı'ndaki karşılığı olan belgedir. (Doğru Cevap ✔️)<br>• <strong>D) Eisenhower Doktrini:</strong> 1957'de ABD'nin Orta Doğu ülkelerine komünizm tehdidine karşı ekonomik ve askerî yardım planıdır. ❌<br>• <strong>E) Brest-Litovsk Antlaşması:</strong> 1918'de Sovyet Rusya'nın I. Dünya Savaşı'ndan çekildiği antlaşmadır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Analojik eşleştirmeyi unutmayın: <strong>I. Dünya Savaşı → Wilson İlkeleri → Milletler Cemiyeti</strong>; <strong>II. Dünya Savaşı → Atlantik Bildirisi → Birleşmiş Milletler</strong>."
+  },
+  {
+    "id": "inkilap_d4_q18",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 18,
+    "questionText": "Osmanlı Devleti'nin I. Dünya Savaşı'nda mücadele ettiği;\nI. Yemen – Hicaz,\nII. Kanal,\nIII. Kafkas\ncephelerinden hangilerinde yaşanan başarısızlıklar, \"Ümmetçilik (İslamcılık)\" fikir akımının geçerliliğini yitirmesinde etkili olmuştur?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "I ve II"
+      },
+      {
+        "key": "C",
+        "text": "I ve III"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (I ve II)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı Cepheleri ve Fikir Akımlarının Çöküşü (1914–1918)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Halifenin cihat çağrısına rağmen Müslüman Arap topluluklarının İngilizlerle iş birliği yapması ve Osmanlı ordusuna destek vermemesi, Ümmetçilik (İslamcılık) düşüncesinin iflasına yol açmıştır:<br><br>• <strong>I. Öncül (Yemen – Hicaz Cephesi):</strong> Kutsal toprakları savunan Osmanlı birliklerine (özellikle Medine Müdafii Fahrettin Paşa'ya) karşı Şerif Hüseyin önderliğindeki Arapların İngilizlerle iş birliği yapması, Ümmetçilik fikrine en ağır darbeyi vurmuştur. ✔️<br>• <strong>II. Öncül (Kanal Cephesi):</strong> Mısır'ı İngilizlerden geri almak ve Süveyş Kanalı'nı kontrol etmek için açılan bu cephede Müslüman Mısır ve Arap halkından beklenen destek alınamamış, alınan yenilgi Ümmetçilik politikasının etkisizliğini göstermiştir. ✔️<br>• <strong>III. Öncül (Kafkas Cephesi):</strong> Rusya'ya karşı açılan bu cephede yaşanan Sarıkamış faciası, Ümmetçilikten ziyade Orta Asya Türkleriyle birleşmeyi hedefleyen <strong>Turancılık (Pantürkizm)</strong> idealinin gerçekleşemeyeceğini ortaya koymuştur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Fikir akımı–cephe eşleştirmesini net tutun: <strong>Hicaz-Yemen & Kanal</strong> → <strong>Ümmetçilik (İslamcılık)</strong> zayıfladı; <strong>Kafkas</strong> → <strong>Turancılık</strong> hayali gerçekleşemedi; <strong>Balkan Savaşları</strong> → <strong>Osmanlıcılık</strong> çöktü."
+  },
+  {
+    "id": "inkilap_d4_q19",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 19,
+    "questionText": "İtilaf Devletleri, I. Dünya Savaşı'nda Çanakkale Cephesi'ni açarak;\nI. Asya ve Afrika'da yeni cephelerin açılmasını sağlamak,\nII. Karadeniz üzerinden müttefikleri Rusya'ya askerî ve ekonomik yardım ulaştırmak,\nIII. İstanbul'u ele geçirerek Osmanlı Devleti'ni savaş dışı bırakıp fiilen sonlandırmak\namaçlarından hangilerini gerçekleştirmeyi hedeflemiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "C",
+        "text": "I ve III"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (II ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1915 — Çanakkale Cephesi'nin Açılma Nedenleri<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İtilaf Devletleri, savaşı kısa sürede bitirmek için Boğazları geçerek Osmanlı başkentini düşürmeyi ve zor durumdaki Rusya'ya yardım götürmeyi planlamıştır:<br><br>• <strong>I. Öncül:</strong> İtilaf Devletleri yeni cepheler açıp savaşı Asya ve Afrika'ya yaymayı değil, tam tersine Osmanlı'yı erkenden saf dışı bırakarak savaşı kısa sürede bitirmeyi ve cephe sayısını azaltmayı amaçlamıştır. ❌<br>• <strong>II. Öncül:</strong> Boğazları geçip Karadeniz üzerinden Çarlık Rusyası'na silah-mühimmat ulaştırmak ve Rusya'nın tarım ürünlerini Avrupa'ya taşımak temel hedeflerden biridir. ✔️<br>• <strong>III. Öncül:</strong> Başkent İstanbul'u işgal ederek Osmanlı Devleti'ni teslim almak, fiilen ortadan kaldırmak ve Balkan devletlerini kendi yanlarına çekmek ana amaçtır. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Çanakkale Cephesi'nin açılma amaçları arasında \"yeni cepheler açmak\" değil, \"savaşı kısa sürede bitirmek, Rusya'ya yardım götürmek ve İstanbul'u alarak Osmanlı'yı savaş dışı bırakmak\" vardır. Sonuçta ise Çanakkale zaferi savaşı en az 2 yıl uzatmıştır."
+  },
+  {
+    "id": "inkilap_d4_q20",
+    "testId": "inkilap_deneme_4",
+    "testTitle": "İnkılap Tarihi Deneme 4",
+    "topicId": "inkilap-denemeler",
+    "topicName": "İnkılap Tarihi Denemeleri",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 20,
+    "questionText": "Osmanlı Devleti'nin I. Dünya Savaşı'na girmesinin ardından Çanakkale Boğazı'na düzenlenecek deniz ve kara harekâtıyla İstanbul'u ele geçirme fikrini planlayıp savunan dönemin İngiltere Donanma Bakanı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Liman von Sanders"
+      },
+      {
+        "key": "B",
+        "text": "General Townshend"
+      },
+      {
+        "key": "C",
+        "text": "Woodrow Wilson"
+      },
+      {
+        "key": "D",
+        "text": "Winston Churchill"
+      },
+      {
+        "key": "E",
+        "text": "Amiral Calthrope"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Winston Churchill)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1915 — Çanakkale Cephesi (İngiltere Bahriye Nazırlığı)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Çanakkale Boğazı'nın yalnızca donanma gücüyle geçilip İstanbul'un işgal edilebileceğini savunan ve Çanakkale Harekâtı'nın mimarı sayılan kişi, dönemin İngiltere Donanma Bakanı (Bahriye Nazırı) <strong>Winston Churchill</strong>'dir. Harekâtın başarısızlıkla sonuçlanması üzerine görevinden istifa etmek zorunda kalmıştır.<br><br>• <strong>A) Liman von Sanders:</strong> Çanakkale Cephesi'nde Osmanlı 5. Ordusu'nun başında görev yapan Alman komutandır. ❌<br>• <strong>B) General Townshend:</strong> Irak Cephesi'nde Kut'ül Amare'de Halil (Kut) Paşa komutasındaki Osmanlı ordusuna esir düşen İngiliz komutandır. ❌<br>• <strong>C) Woodrow Wilson:</strong> I. Dünya Savaşı dönemindeki ABD Başkanıdır; 14 maddelik Wilson İlkeleri'ni yayımlamıştır. ❌<br>• <strong>D) Winston Churchill:</strong> Dönemin İngiltere Donanma Bakanı olarak Çanakkale Boğazı'na saldırı planını hazırlayan siyasetçidir. (Doğru Cevap ✔️)<br>• <strong>E) Amiral Calthrope:</strong> 30 Ekim 1918'de Mondros Ateşkes Antlaşması'nı İtilaf Devletleri adına imzalayan İngiliz Akdeniz Filosu Komutanıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>I. Dünya Savaşı'nın 5 kritik yabancı ismini tek bakışta ayırın: <strong>Churchill</strong> (Çanakkale planı), <strong>Liman von Sanders</strong> (5. Ordu), <strong>Townshend</strong> (Kut'ül Amare esiri), <strong>Calthrope</strong> (Mondros imzacısı), <strong>Wilson</strong> (14 İlke)."
   }
 ];

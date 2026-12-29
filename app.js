@@ -733,7 +733,7 @@ class EKYSApp {
       'inkilap-soru-kampi': {
         parentKey: 'inkilap-subtopics',
         title: '🔥 Soru Kampı',
-        desc: '2027 EKYS İnkılap Tarihi Soru Kampı mini testleri ve 20\'şer soruluk özgün denemeler (6 Test • 109 Soru):',
+        desc: '2027 EKYS İnkılap Tarihi Soru Kampı mini testleri ve 20\'şer soruluk özgün denemeler (7 Test • 129 Soru):',
         items: [
           {
             id: 'inkilap_sk_1_card',
@@ -782,6 +782,14 @@ class EKYSApp {
             desc: 'Atatürk Dönemi Dış Politika, Cumhuriyet İnkılapları ve Kurtuluş Savaşı karma denemesi (20 Soru).',
             filterKey: 'inkilap_deneme_3',
             badge: '🔥 YENİ • 20 Soru'
+          },
+          {
+            id: 'inkilap_deneme_4_card',
+            name: '🔥 Soru Kampı Deneme 4: İnkılap Tarihi Karma (20 Soru)',
+            icon: '📝',
+            desc: 'Wilson İlkeleri, Mondros, Cemiyetler, Millî Mücadele ve Cumhuriyet İnkılapları karma denemesi (20 Soru).',
+            filterKey: 'inkilap_deneme_4',
+            badge: '🔥 YENİ • 20 Soru'
           }
         ]
       },
@@ -794,10 +802,10 @@ class EKYSApp {
             id: 'inkilap_soru_kampi_cat',
             name: '🔥 Soru Kampı',
             icon: '🔥',
-            desc: '2027 EKYS İnkılap Tarihi Soru Kampı mini testleri ve 20\'şer soruluk özgün denemeler (6 Test • 109 Soru).',
+            desc: '2027 EKYS İnkılap Tarihi Soru Kampı mini testleri ve 20\'şer soruluk özgün denemeler (7 Test • 129 Soru).',
             filterKey: 'inkilap_sk_1',
             targetSubtopic: 'inkilap-soru-kampi',
-            badge: '🔥 6 Test • 109 Soru'
+            badge: '🔥 7 Test • 129 Soru'
           },
           {
             id: 'inkilap_bolum1_t1_card',
