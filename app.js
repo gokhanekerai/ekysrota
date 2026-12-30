@@ -2847,6 +2847,46 @@ class EKYSApp {
             desc: 'Personel, Destek Hizmetleri, Bilgi İşlem, İnşaat-Emlak, TTKB, Teftiş Kurulu, SGB ve Emeklilik Hükümleri (17 Soru).',
             filterKey: 'mevzuat_1cbk_t3',
             badge: '17 Soru • Soru Kampı'
+          },
+          {
+            id: 'mevzuat_sk_4688_peki_1',
+            name: '🔥 Soru Kampı 4: 4688 Sayılı Kanun — Üyelik, Hizmet Kolları & Kuruluş',
+            icon: '🤝',
+            desc: 'Üyelik, Sendika Yasakları, 11 Hizmet Kolu, Kuruluş, Zorunlu Organlar ve Genel Kurul (18 Soru • A-E Çözümlü).',
+            filterKey: 'mevzuat_4688_peki_1',
+            badge: '🔥 YENİ • 18 Soru'
+          },
+          {
+            id: 'mevzuat_sk_4688_peki_2',
+            name: '🔥 Soru Kampı 5: 4688 Sayılı Kanun — Kurullar, 15 Mayıs & Hakem Kurulu',
+            icon: '🤝',
+            desc: 'Yönetim/Denetim/Disiplin Kurulları, Çekilme, Gelir-Gider, 15 Mayıs, Hakem Kurulu ve İzin Süreleri (16 Soru).',
+            filterKey: 'mevzuat_4688_peki_2',
+            badge: '🔥 YENİ • 16 Soru'
+          },
+          {
+            id: 'mevzuat_sk_4688_peki_3',
+            name: '🔥 Soru Kampı 6: 4688 Sayılı Kanun — Delege, Şube, Temsilci & Süreler',
+            icon: '🤝',
+            desc: 'Genel Kurul, Hakem Kurulu Yeter Sayısı, Delege/Şube/Temsilci Sayıları, Kapatma ve Süreler (16 Soru).',
+            filterKey: 'mevzuat_4688_peki_3',
+            badge: '🔥 YENİ • 16 Soru'
+          },
+          {
+            id: 'mevzuat_sk_4688_quiz_1',
+            name: '🔥 Soru Kampı 7: 4688 Sayılı Kanun — Kapsam, Tanımlar & Tüzük',
+            icon: '🤝',
+            desc: 'Kapsam, Amaç, Tanımlar, 11 Hizmet Kolu, Kuruluş, Tüzük, Zorunlu Organlar ve Genel Kurul (15 Soru).',
+            filterKey: 'mevzuat_4688_quiz_1',
+            badge: '🔥 YENİ • 15 Soru'
+          },
+          {
+            id: 'mevzuat_sk_4688_quiz_2',
+            name: '🔥 Soru Kampı 8: 4688 Sayılı Kanun — DSİ İstisnası, KPDK & Toplu Sözleşme',
+            icon: '🤝',
+            desc: 'Üyelik, DSİ İstisnası, Emeklilik, 400 Şube Barajı, Yasaklar, KPDK, Temsilci ve Toplu Sözleşme (15 Soru).',
+            filterKey: 'mevzuat_4688_quiz_2',
+            badge: '🔥 YENİ • 15 Soru'
           }
         ]
       },
@@ -2858,10 +2898,10 @@ class EKYSApp {
             id: 'mevzuat_soru_kampi_card',
             name: '🔥 Soru Kampı',
             icon: '🔥',
-            desc: 'Mevzuat Soru Kampı mini testleri — 1 Sayılı CBK 51 Soru (3 Test • 51 Soru).',
+            desc: 'Mevzuat Soru Kampı mini testleri — 1 Sayılı CBK (51 Soru) ve 4688 Sayılı Kanun (80 Soru) (8 Test • 131 Soru).',
             filterKey: 'mevzuat_1cbk_t1',
             targetSubtopic: 'mevzuat-soru-kampi',
-            badge: '🔥 3 Test • 51 Soru'
+            badge: '🔥 8 Test • 131 Soru'
           },
           {
             id: 'mevzuat_anayasa',
