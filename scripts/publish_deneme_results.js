@@ -191,7 +191,7 @@ async function main() {
   const storyUrl = 'https://ekysrota.web.app/social_cards/deneme_01_sonuc_story.jpg';
   const reelUrl = 'https://ekysrota.web.app/social_cards/deneme_01_sonuc_reel.mp4';
 
-  // 1. Telegram (@ekysrota_sohbet & @ekysrota)
+  // 1. Telegram (@ekysrota kanalı — bağlı @ekysrota_sohbet grubuna otomatik yansır, çift düşmez)
   const isSmall = rows.length < 10;
   const medals = ['🥇', '🥈', '🥉'];
   const tgLines = [
@@ -210,7 +210,7 @@ async function main() {
       [{ text: '🌐 EKYSrota 2027 (3.897+ Soru)', url: 'https://ekysrota.web.app' }]
     ]
   };
-  for (const chatId of ['@ekysrota_sohbet', '@ekysrota']) {
+  for (const chatId of ['@ekysrota']) {
     await fetch(`https://api.telegram.org/bot${tgToken}/sendPhoto`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
