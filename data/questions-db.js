@@ -146637,5 +146637,725 @@ window.EKYS_EXTRACTED_QUESTIONS = [
     ],
     "correctAnswer": "D",
     "explanation": "✅ <strong>Doğru Cevap: D</strong> (Winston Churchill)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>1915 — Çanakkale Cephesi (İngiltere Bahriye Nazırlığı)<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Çanakkale Boğazı'nın yalnızca donanma gücüyle geçilip İstanbul'un işgal edilebileceğini savunan ve Çanakkale Harekâtı'nın mimarı sayılan kişi, dönemin İngiltere Donanma Bakanı (Bahriye Nazırı) <strong>Winston Churchill</strong>'dir. Harekâtın başarısızlıkla sonuçlanması üzerine görevinden istifa etmek zorunda kalmıştır.<br><br>• <strong>A) Liman von Sanders:</strong> Çanakkale Cephesi'nde Osmanlı 5. Ordusu'nun başında görev yapan Alman komutandır. ❌<br>• <strong>B) General Townshend:</strong> Irak Cephesi'nde Kut'ül Amare'de Halil (Kut) Paşa komutasındaki Osmanlı ordusuna esir düşen İngiliz komutandır. ❌<br>• <strong>C) Woodrow Wilson:</strong> I. Dünya Savaşı dönemindeki ABD Başkanıdır; 14 maddelik Wilson İlkeleri'ni yayımlamıştır. ❌<br>• <strong>D) Winston Churchill:</strong> Dönemin İngiltere Donanma Bakanı olarak Çanakkale Boğazı'na saldırı planını hazırlayan siyasetçidir. (Doğru Cevap ✔️)<br>• <strong>E) Amiral Calthrope:</strong> 30 Ekim 1918'de Mondros Ateşkes Antlaşması'nı İtilaf Devletleri adına imzalayan İngiliz Akdeniz Filosu Komutanıdır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>I. Dünya Savaşı'nın 5 kritik yabancı ismini tek bakışta ayırın: <strong>Churchill</strong> (Çanakkale planı), <strong>Liman von Sanders</strong> (5. Ordu), <strong>Townshend</strong> (Kut'ül Amare esiri), <strong>Calthrope</strong> (Mondros imzacısı), <strong>Wilson</strong> (14 İlke)."
+  },
+  {
+    "id": "inkilap_d5_q1",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 1,
+    "questionText": "“Mustafa Kemal ile Mülakat” adı altında Mustafa Kemal ile Çanakkale Cephesi’nde röportaj yaparak Mustafa Kemal’i Anadolu’ya ve Türk basınına tanıtan gazeteci aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Halide Edip Adıvar"
+      },
+      {
+        "key": "B",
+        "text": "Ruşen Eşref Ünaydın"
+      },
+      {
+        "key": "C",
+        "text": "Hasan Tahsin"
+      },
+      {
+        "key": "D",
+        "text": "Yunus Nadi"
+      },
+      {
+        "key": "E",
+        "text": "Falih Rıfkı Atay"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Ruşen Eşref Ünaydın)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı — Çanakkale Cephesi’nin Ardından (1918, Yeni Mecmua Çanakkale Özel Sayısı).<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Mustafa Kemal’in Çanakkale Cephesi’ndeki (Arıburnu, Conkbayırı, Anafartalar) kahramanlıklarını ve askeri dehasını ilk kez geniş bir röportajla Türk kamuoyuna ve Anadolu’ya tanıtan gazeteci-yazar Ruşen Eşref Ünaydın’dır. Bu röportaj 1918 yılında <em>Yeni Mecmua</em> dergisinin Çanakkale özel sayısında “Anafartalar Kumandanı Mustafa Kemal ile Mülakat” başlığıyla yayımlanmıştır.<br><br>• <strong>A) Halide Edip Adıvar:</strong> Millî Mücadele’de Sultanahmet Mitingi konuşmaları, cephedeki onbaşı/çavuş görevi ve <em>Ateşten Gömlek</em>, <em>Türk’ün Ateşle İmtihanı</em> gibi eserleriyle tanınır; söz konusu mülakatı yapan kişi değildir. ❌<br>• <strong>B) Ruşen Eşref Ünaydın:</strong> “Anafartalar Kumandanı Mustafa Kemal ile Mülakat” röportajıyla Mustafa Kemal’i Türk basınına ve kamuoyuna tanıtan gazetecidir. (Doğru Cevap ✔️)<br>• <strong>C) Hasan Tahsin:</strong> Asıl adı Osman Nevres olan, <em>Hukuk-ı Beşer</em> gazetesinin başyazarı ve 15 Mayıs 1919’da İzmir’in işgalinde Yunanlara ilk kurşunu sıkan gazetecidir. ❌<br>• <strong>D) Yunus Nadi:</strong> Millî Mücadele’yi destekleyen <em>Yeni Gün</em> (sonrasında <em>Cumhuriyet</em>) gazetesinin kurucusu ve Anadolu Ajansı’nın kurucularındandır; söz konusu mülakatı yapmamıştır. ❌<br>• <strong>E) Falih Rıfkı Atay:</strong> Atatürk’ün yakın çevresinde yer alan, <em>Çankaya</em> ve <em>Zeytindağı</em> adlı anı kitaplarıyla tanınan gazeteci-yazardır; 1918 Çanakkale mülakatını yapan kişi değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>“Mustafa Kemal ile Mülakat” = <strong>Ruşen Eşref Ünaydın</strong> (<em>Yeni Mecmua</em>); “İzmir’de ilk kurşun / Hukuk-ı Beşer” = <strong>Hasan Tahsin</strong>; “Çankaya / Zeytindağı” = <strong>Falih Rıfkı Atay</strong> eşleştirmelerini karıştırma!"
+  },
+  {
+    "id": "inkilap_d5_q2",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 2,
+    "questionText": "Almanya’nın Osmanlı Devleti’ni I. Dünya Savaşı’nda kendi yanında savaşa girmesini isteme nedenleri arasında;\nI. Yeni cephelerin açılmasıyla İtilaf Devletlerin güçlerini bölme,\nII. Osmanlı’nın nüfus gücünden faydalanma,\nIII. Halifenin nüfuzundan yararlanma\namaçlarından hangileri gösterilebilir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "I ve II"
+      },
+      {
+        "key": "D",
+        "text": "II ve III"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I, II ve III)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı’nın Başlangıcı — 2 Ağustos 1914 Türk-Alman Gizli İttifak Antlaşması ve Osmanlı’nın Savaşa Girişi.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Almanya, Avrupa’da hem Batı’da (Fransa-İngiltere) hem Doğu’da (Rusya) iki cephede birden savaşmak zorunda kalınca üzerindeki askeri baskıyı azaltmak için Osmanlı Devleti’nin jeopolitik, demografik ve dini gücünden yararlanmayı hedeflemiştir.<br><br>• <strong>I. Öncül:</strong> Osmanlı’nın savaşa girmesiyle Kafkasya, Kanal, Irak ve Çanakkale gibi yeni cepheler açılacak; böylece İtilaf Devletleri’nin askerî güçleri bölünerek Almanya’nın Avrupa cephelerindeki yükü hafifleyecekti. ✔️<br>• <strong>II. Öncül:</strong> Osmanlı Devleti’nin teknik ve silah gücü zayıf olsa da geniş coğrafyasındaki insan/nüfus potansiyeli (asker gücü) Almanya için önemli bir destek unsuruydu. ✔️<br>• <strong>III. Öncül:</strong> Osmanlı padişahının aynı zamanda “Halife” sıfatını taşıması nedeniyle ilan edeceği Cihat-ı Ekber çağrısıyla İngiltere ve Fransa’nın sömürgelerindeki Müslümanların ayaklandırılması amaçlanmıştır. ✔️<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Almanya’nın Osmanlı’yı yanında isteme nedenlerini <strong>“Cephe yükünü hafifletme + Boğazlarla Rusya’ya yardımı kesme + Süveyş/sömürge yollarını kesme + Halifelik/Cihat gücü + İnsan/hammadde gücü”</strong> şeklinde kodla; Osmanlı’nın <em>teknolojik veya ekonomik gücünden</em> değil, <em>jeopolitik, demografik ve dini gücünden</em> yararlanmak istemiştir!"
+  },
+  {
+    "id": "inkilap_d5_q3",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 3,
+    "questionText": "• Rusya’ya askeri ve ekonomik yönden yardım ulaştırmak\n• Osmanlı Devleti’ni savaş dışı bırakmak\n• Henüz savaşa girmemiş Balkan devletlerinin Almanya’nın yanında savaşa girmesini engellemek\nİtilaf Devletleri yukarıdaki politikalarını gerçekleştirmek için aşağıdaki cephelerden hangisinde savaşmışlardır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kafkasya"
+      },
+      {
+        "key": "B",
+        "text": "Galiçya"
+      },
+      {
+        "key": "C",
+        "text": "Çanakkale"
+      },
+      {
+        "key": "D",
+        "text": "Makedonya"
+      },
+      {
+        "key": "E",
+        "text": "Irak"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Çanakkale)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı — Osmanlı Savunma Cepheleri: Çanakkale Cephesi (1915–1916).<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İtilaf Devletleri’nin 1915 yılında Boğazları geçerek İstanbul’u işgal etmek, Osmanlı Devleti’ni kısa sürede savaş dışı bırakmak, ekonomik ve askeri bunalım yaşayan müttefikleri Çarlık Rusyası’na deniz yoluyla yardım götürmek ve tarafsız Balkan devletlerini kendi yanlarına çekmek (İttifak bloğuna katılmalarını önlemek) amacıyla açtığı cephe Çanakkale Cephesi’dir.<br><br>• <strong>A) Kafkasya:</strong> Osmanlı Devleti’nin Rusya’ya karşı açtığı bir <em>taarruz</em> cephesidir; İtilaf Devletleri’nin yukarıdaki amaçlarla açtığı cephe değildir. ❌<br>• <strong>B) Galiçya:</strong> Osmanlı’nın sınırları dışında müttefikleri Almanya ve Avusturya-Macaristan’a yardım etmek amacıyla asker gönderdiği yardım cephesidir. ❌<br>• <strong>C) Çanakkale:</strong> Boğazları aşıp İstanbul’u alarak Osmanlı’yı saf dışı bırakmak, Rusya’ya yardım ulaştırmak ve Balkan devletlerini İtilaf safına çekmek amacıyla açılan savunma cephesidir. (Doğru Cevap ✔️)<br>• <strong>D) Makedonya:</strong> Osmanlı’nın sınırları dışında müttefiklerine (özellikle Bulgaristan ve Almanya’ya) destek için savaştığı yardım cephelerinden biridir. ❌<br>• <strong>E) Irak:</strong> İngiltere’nin Musul-Abadan petrol bölgelerini korumak ve kuzeye çıkıp Rusya ile karadan birleşmek amacıyla açtığı cephedir; Balkan devletlerini etkileme veya İstanbul’u doğrudan düşürme cephesi değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>“Rusya’ya yardım + Osmanlı’yı savaş dışı bırakma + Balkan devletlerini etkileme” üçlüsünü gördüğün anda cevap <strong>Çanakkale Cephesi</strong>’dir. Çanakkale’nin kazanılmasıyla Bulgaristan İttifak bloğuna katılmış, Rusya’ya yardım gidemeyince 1917 Bolşevik İhtilali hızlanmıştır."
+  },
+  {
+    "id": "inkilap_d5_q4",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 4,
+    "questionText": "Gizli antlaşmalarla İtalya’ya bırakılan İzmir ve çevresi aşağıdakilerin hangisinde alınan kararla Yunanistan’a bırakılmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İstanbul (Tersane) Konferansı"
+      },
+      {
+        "key": "B",
+        "text": "Paris Barış Konferansı"
+      },
+      {
+        "key": "C",
+        "text": "San-Remo Konferansı"
+      },
+      {
+        "key": "D",
+        "text": "Reval Görüşmeleri"
+      },
+      {
+        "key": "E",
+        "text": "Londra konferansı"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Paris Barış Konferansı)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı Sonrası Barış Düzeni — Paris Barış Konferansı (18 Ocak 1919).<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>I. Dünya Savaşı sırasında imzalanan Saint Jean de Maurienne Gizli Antlaşması ile Batı Anadolu (İzmir ve çevresi) İtalya’ya vaat edilmişti. Ancak savaş sonrasında İngiltere, Doğu Akdeniz’de güçlü bir İtalya yerine kendi çıkarlarına daha uyumlu ve kontrol edilebilir bir Yunanistan görmeyi tercih etti. Bu nedenle 18 Ocak 1919’da toplanan Paris Barış Konferansı’nda İzmir ve çevresinin Yunanistan’a verilmesi kararlaştırıldı; bu durum İtilaf Devletleri arasındaki ilk büyük görüş ayrılığını doğurdu.<br><br>• <strong>A) İstanbul (Tersane) Konferansı:</strong> 1876’da Balkan bunalımını görüşmek üzere toplanan konferanstır (I. Meşrutiyet bu konferans sırasında ilan edilmiştir). ❌<br>• <strong>B) Paris Barış Konferansı:</strong> I. Dünya Savaşı’nı bitiren barış antlaşmalarının esaslarını belirlemek üzere toplanmış; İzmir ve çevresi burada İtalya’dan alınıp Yunanistan’a bırakılmıştır. (Doğru Cevap ✔️)<br>• <strong>C) San-Remo Konferansı:</strong> Nisan 1920’de toplanarak Osmanlı Devleti ile imzalanacak olan Sevr Antlaşması’nın taslağını hazırlayan konferanstır. ❌<br>• <strong>D) Reval Görüşmeleri:</strong> 1908’de İngiltere ile Rusya arasında Makedonya meselesi ve Osmanlı’nın paylaşımı üzerine yapılan görüşmedir (II. Meşrutiyet’in ilanını hızlandırmıştır). ❌<br>• <strong>E) Londra konferansı:</strong> Millî Mücadele döneminde (Şubat–Mart 1921) I. İnönü Zaferi sonrası İtilaf Devletleri’nin Sevr’i yumuşatarak TBMM’ye kabul ettirmek amacıyla düzenlediği konferanstır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Paris Barış Konferansı (1919)</strong> = İzmir’in İtalya’dan alınıp Yunanistan’a verilmesi + İtilaf Devletleri arasında ilk görüş ayrılığı + Manda ve Himaye sisteminin kurulması. <strong>San Remo (1920)</strong> ise Sevr taslağının hazırlandığı yerdir; ikisini karıştırma!"
+  },
+  {
+    "id": "inkilap_d5_q5",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 5,
+    "questionText": "Aşağıdakilerden hangisi Birinci Dünya Savaşı’ndan sonra kurulan devletlerden birisi değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bulgaristan"
+      },
+      {
+        "key": "B",
+        "text": "Yugoslavya"
+      },
+      {
+        "key": "C",
+        "text": "Macaristan"
+      },
+      {
+        "key": "D",
+        "text": "Polonya"
+      },
+      {
+        "key": "E",
+        "text": "Çekoslovakya"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Bulgaristan)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı’nın Sonuçları (1918–1920) — İmparatorlukların Parçalanması ve Yeni Ulus Devletlerin Kurulması.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>I. Dünya Savaşı sonunda Avusturya-Macaristan, Rus, Alman ve Osmanlı imparatorluklarının parçalanmasıyla Avrupa haritası yeniden çizilmiş ve pek çok yeni ulus devlet ortaya çıkmıştır. Bulgaristan ise bu savaştan çok önce, 1908 yılında (II. Meşrutiyet’in ilanı sırasındaki iç karışıklıklardan yararlanarak) Osmanlı Devleti’nden ayrılıp bağımsızlığını ilan etmiş ve I. Dünya Savaşı’na İttifak Devletleri safında zaten bağımsız bir devlet olarak katılmıştır.<br><br>• <strong>A) Bulgaristan:</strong> 1908’de bağımsızlığını kazanmıştır; I. Dünya Savaşı’ndan sonra kurulan devletlerden biri değildir. (Doğru Cevap ✔️)<br>• <strong>B) Yugoslavya:</strong> I. Dünya Savaşı sonunda Avusturya-Macaristan’ın dağılmasıyla (Sırp-Hırvat-Sloven Krallığı adıyla) 1918’de kurulmuştur. ❌<br>• <strong>C) Macaristan:</strong> Avusturya-Macaristan İmparatorluğu’nun I. Dünya Savaşı sonunda ikiye ayrılmasıyla bağımsız bir devlet olarak kurulmuştur (Triyanon Antlaşması). ❌<br>• <strong>D) Polonya:</strong> I. Dünya Savaşı sonunda Almanya, Rusya ve Avusturya-Macaristan toprakları üzerinde Wilson İlkeleri doğrultusunda yeniden bağımsız devlet olarak kurulmuştur. ❌<br>• <strong>E) Çekoslovakya:</strong> I. Dünya Savaşı sonunda Avusturya-Macaristan İmparatorluğu’nun parçalanmasıyla 1918’de kurulmuştur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>I. Dünya Savaşı sonrası kurulan yeni devletler: <strong>Polonya, Çekoslovakya, Yugoslavya, Macaristan, Avusturya, Türkiye, Letonya, Litvanya, Estonya, Finlandiya</strong>. Buna karşılık <strong>Bulgaristan (1908)</strong>, <strong>Arnavutluk (1912–1913)</strong> ve <strong>Yunanistan (1829)</strong> savaştan önce kurulmuştur!"
+  },
+  {
+    "id": "inkilap_d5_q6",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 6,
+    "questionText": "I. Kars\nII. Ardahan\nIII. Artvin\nYukarıdaki yerlerden hangileri Brest Litovsk Antlaşması ile Rusya’dan geri alınmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "I ve II"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve III"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (I ve II)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı — Kafkasya Cephesi ve Brest Litovsk Antlaşması (3 Mart 1918).<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>1917 Bolşevik İhtilali sonrası savaştan çekilen Sovyet Rusya ile İttifak Devletleri arasında 3 Mart 1918’de imzalanan Brest Litovsk Antlaşması ile 1878 Berlin Antlaşması’nda Rusya’ya bırakılmış olan <strong>Elviye-i Selase (Üç Sancak)</strong> yani <strong>Kars, Ardahan ve Batum</strong> Osmanlı Devleti’ne geri verilmiştir.<br><br>• <strong>I. Öncül (Kars):</strong> Elviye-i Selase (Kars, Ardahan, Batum) kapsamında 3 Mart 1918 Brest Litovsk Antlaşması ile Rusya’dan geri alınmıştır. ✔️<br>• <strong>II. Öncül (Ardahan):</strong> Elviye-i Selase kapsamında Brest Litovsk Antlaşması ile Rusya’dan geri alınmıştır. ✔️<br>• <strong>III. Öncül (Artvin):</strong> Brest Litovsk Antlaşması metninde ve müfredatta Rusya’dan geri alınan üç sancak (Elviye-i Selase) <em>Kars, Ardahan ve Batum</em> olarak geçer; Artvin bu klasik üçlü içinde yer almadığı için çeldirici olarak verilmiştir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Elviye-i Selase = Kars, Ardahan, Batum!</strong> Sınavlarda “Batum” yerine sıkça “Artvin” veya “Erzurum” konularak tuzak kurulur; Brest Litovsk dendiğinde mutlaka <strong>Kars – Ardahan – Batum</strong> üçlüsünü ara!"
+  },
+  {
+    "id": "inkilap_d5_q7",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 7,
+    "questionText": "XX. yüzyılın başlarında Osmanlı İmparatorluğu’nu destekleme ve kalkındırma görünümü altında Osmanlı üzerindeki etkisini giderek arttıran devlet aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İngiltere"
+      },
+      {
+        "key": "B",
+        "text": "İtalya"
+      },
+      {
+        "key": "C",
+        "text": "Rusya"
+      },
+      {
+        "key": "D",
+        "text": "Almanya"
+      },
+      {
+        "key": "E",
+        "text": "Fransa"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Almanya)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>XX. Yüzyıl Başları (1878 Berlin Antlaşması Sonrası – I. Dünya Savaşı Öncesi) — Osmanlı-Alman Yakınlaşması.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>1871’de siyasi birliğini tamamlayıp sömürge arayışına giren Almanya, İngiltere ve Fransa’nın Osmanlı toprak bütünlüğünü koruma politikasından vazgeçtiği bir dönemde Osmanlı’ya yakınlaşmıştır. Berlin–Bağdat Demiryolu projesi, askeri ıslahat heyetleri (ör. Liman von Sanders heyeti) ve ekonomik yatırımlar aracılığıyla Osmanlı’yı destekleme ve kalkındırma görünümü altında siyasi, askeri ve ekonomik nüfuzunu giderek artırmıştır.<br><br>• <strong>A) İngiltere:</strong> 1878 Berlin Antlaşması’ndan sonra Osmanlı’nın toprak bütünlüğünü koruma politikasını terk etmiş; Kıbrıs (1878) ve Mısır’ı (1882) işgal ederek Osmanlı aleyhine tutum almıştır. ❌<br>• <strong>B) İtalya:</strong> Sömürge elde etmek amacıyla doğrudan Osmanlı toprağı olan Trablusgarp’a (1911) saldırmış, destekleme politikası izlememiştir. ❌<br>• <strong>C) Rusya:</strong> Panslavizm ve sıcak denizlere inme politikası doğrultusunda Osmanlı’yı parçalamayı hedefleyen geleneksel rakiptir. ❌<br>• <strong>D) Almanya:</strong> “Doğu’ya Doğru” (Drang nach Osten) politikası çerçevesinde Osmanlı’yı destekleme ve kalkındırma görünümüyle (Berlin-Bağdat Demiryolu, askeri heyetler vb.) nüfuzunu en çok artıran devlettir. (Doğru Cevap ✔️)<br>• <strong>E) Fransa:</strong> 1881’de Tunus’u işgal etmiş ve Düyun-ı Umumiye üzerinden mali baskı kurarak İngiltere ile yakınlaşmıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>XX. yüzyıl başlarında <strong>İngiltere + Fransa + Rusya</strong> Osmanlı’yı paylaşma çizgisinde birleşirken, Osmanlı’yı “dostluk ve kalkındırma” görünümüyle kendi yanına çeken ve Berlin–Bağdat Demiryolu imtiyazını alan devlet <strong>Almanya</strong>’dır."
+  },
+  {
+    "id": "inkilap_d5_q8",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 8,
+    "questionText": "Çanakkale Savaşı’na 19. Tümen Komutanı olarak katılan Kurmay Yarbay Mustafa Kemal, “Size ben taarruz emretmiyorum, ölmeyi emrediyorum. Biz ölünceye kadar geçecek zaman zarfında yerimize başka kuvvetler ve kumandanlar kaim olabilir.” sözünü aşağıdaki hangi zaferden önce söylemiştir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Anafartalar"
+      },
+      {
+        "key": "B",
+        "text": "Conkbayırı"
+      },
+      {
+        "key": "C",
+        "text": "Arıburnu"
+      },
+      {
+        "key": "D",
+        "text": "Kireçtepe"
+      },
+      {
+        "key": "E",
+        "text": "Kadifekale"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Conkbayırı)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı — Çanakkale Kara Muharebeleri (25 Nisan 1915, 19. Tümen ve 57. Alay).<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>25 Nisan 1915’te İtilaf Devletleri’nin Arıburnu’na çıkardığı Anzak birliklerinin yarımadanın en kritik noktası olan Conkbayırı sırtlarına ilerlemesi üzerine, 19. Tümen Komutanı Kurmay Yarbay Mustafa Kemal inisiyatif alarak 57. Alay’ı bölgeye sevk etmiş ve askerlere bu tarihi emri vererek Conkbayırı’nın düşmesini önlemiştir.<br><br>• <strong>A) Anafartalar:</strong> Mustafa Kemal’in Ağustos 1915’te Anafartalar Grup Komutanı olarak kazandığı büyük muharebelerdir; söz konusu emir bundan aylar önce (Nisan 1915) verilmiştir. ❌<br>• <strong>B) Conkbayırı:</strong> Mustafa Kemal, 25 Nisan 1915’te 57. Alay’a bu tarihi emri vererek düşmanın Conkbayırı’nı ele geçirmesini durdurmuştur. (Doğru Cevap ✔️)<br>• <strong>C) Arıburnu:</strong> Anzakların çıkarma yaptığı kıyı bölgesidir; Mustafa Kemal’in 57. Alay’a bu emri verdiği ve düşmanı durdurduğu kilit sırt hattı özellikle Conkbayırı’dır. ❌<br>• <strong>D) Kireçtepe:</strong> Ağustos 1915’te Anafartalar bölgesinde gerçekleşen ve Türk birliklerinin başarı kazandığı muharebe alanıdır; bu sözün söylendiği yer değildir. ❌<br>• <strong>E) Kadifekale:</strong> Çanakkale Cephesi’nde değil, İzmir’de bulunan tarihi kaledir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mustafa Kemal’in meşhur sözlerini cephe/muharebe ile eşleştir:<br>• “Ben size taarruzu değil, ölmeyi emrediyorum” → <strong>Çanakkale / Conkbayırı</strong> (57. Alay)<br>• “Hattı müdafaa yoktur, sathı müdafaa vardır” → <strong>Sakarya Meydan Muharebesi</strong><br>• “Ordular, ilk hedefiniz Akdeniz’dir, ileri!” → <strong>Büyük Taarruz</strong>"
+  },
+  {
+    "id": "inkilap_d5_q9",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 9,
+    "questionText": "I. Dünya Savaşı sırasında “Fahri Yaver Hazreti Şehriyari” (Padişahın Onursal Yaveri) unvanı alan komutan aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "General Hamilton"
+      },
+      {
+        "key": "B",
+        "text": "Mustafa Kemal"
+      },
+      {
+        "key": "C",
+        "text": "Musa Kazım Karabekir"
+      },
+      {
+        "key": "D",
+        "text": "Amiral Liman Von Sanders"
+      },
+      {
+        "key": "E",
+        "text": "Enver Paşa"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "✅ <strong>Doğru Cevap: B</strong> (Mustafa Kemal)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı’nın Son Ayları — Suriye-Filistin Cephesi / 7. Ordu Komutanlığı (23 Eylül 1918).<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>Mustafa Kemal Paşa, 1917 sonu – 1918 başlarında Veliaht Vahdettin ile birlikte Almanya seyahatine katılmış, Vahdettin’in padişah olmasının ardından 7. Ordu Komutanlığı görevini yürütürken 23 Eylül 1918 tarihinde kendisine Padişah tarafından <strong>“Fahri Yaver-i Hazret-i Şehriyari”</strong> (Padişahın Onursal Yaveri) unvanı verilmiştir.<br><br>• <strong>A) General Hamilton:</strong> Çanakkale Savaşı’nda İtilaf Devletleri’nin Akdeniz Seferî Kuvvetleri Başkomutanı olan İngiliz generaldir. ❌<br>• <strong>B) Mustafa Kemal:</strong> I. Dünya Savaşı sırasında (Eylül 1918’de) “Fahri Yaver-i Hazret-i Şehriyari” unvanını alan komutanımızdır. (Doğru Cevap ✔️)<br>• <strong>C) Musa Kazım Karabekir:</strong> I. Dünya Savaşı’nda Kafkasya ve Irak cephelerinde görev almış, Millî Mücadele’de Doğu Cephesi Komutanlığı yapmış ve “Şark Fatihi” unvanıyla anılmıştır. ❌<br>• <strong>D) Amiral Liman Von Sanders:</strong> I. Dünya Savaşı’nda Osmanlı ordusunda 5. Ordu (Çanakkale) ve Yıldırım Orduları Grup Komutanlığı yapan Alman generaldir (mareşal/general; amiral değildir). ❌<br>• <strong>E) Enver Paşa:</strong> I. Dünya Savaşı’nda Harbiye Nazırı ve Başkomutan Vekili olarak görev yapmıştır; soruda tanımlanan unvanla bilinen komutan değildir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Mustafa Kemal’in I. Dünya Savaşı’ndaki unvan ve rütbelerini kronolojik hatırla: Çanakkale’de <strong>Albay</strong> (Anafartalar Kahramanı), Kafkasya’da (Muş-Bitlis’in kurtarılması) <strong>Tuğgeneral (Paşa)</strong> ve <strong>Altın Kılıçlı İmtiyaz Madalyası</strong>, Suriye Cephesi’nde (1918) <strong>Fahri Yaver-i Hazret-i Şehriyari</strong> ve <strong>Yıldırım Orduları Grup Komutanı</strong>!"
+  },
+  {
+    "id": "inkilap_d5_q10",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 10,
+    "questionText": "Birinci Dünya Savaşı sırasında Osmanlı ordusunun başarı kazandığı Kut’ul Amare, aşağıdaki cephelerin hangisinde yer alır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Irak"
+      },
+      {
+        "key": "B",
+        "text": "Kafkasya"
+      },
+      {
+        "key": "C",
+        "text": "Suriye"
+      },
+      {
+        "key": "D",
+        "text": "Hicaz - Yemen"
+      },
+      {
+        "key": "E",
+        "text": "Kanal"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Irak)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı — Osmanlı Savunma Cepheleri: Irak Cephesi ve Kut’ül Amare Zaferi (29 Nisan 1916).<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>İngiltere’nin Musul ve Abadan petrollerini ele geçirmek ve Rusya’ya karadan yardım ulaştırmak amacıyla açtığı Irak Cephesi’nde Osmanlı ordusu, önce Selman-ı Pak’ta ardından <strong>29 Nisan 1916’da Kut’ül Amare’de</strong> büyük bir zafer kazanmıştır. Halil (Kut) Paşa komutasındaki Türk birlikleri, General Townshend komutasındaki yaklaşık 13 bin İngiliz askerini esir almıştır.<br><br>• <strong>A) Irak:</strong> Kut’ül Amare ve Selman-ı Pak zaferlerinin kazanıldığı Osmanlı savunma cephesidir. (Doğru Cevap ✔️)<br>• <strong>B) Kafkasya:</strong> Rusya’ya karşı açılan taarruz cephesidir; Sarıkamış Harekâtı, Muş ve Bitlis’in kurtarılması bu cephede gerçekleşmiştir. ❌<br>• <strong>C) Suriye:</strong> Kanal Harekâtı’nın ardından İngiliz ilerleyişini durdurmak için savaşılan cephedir; Mustafa Kemal burada Katma Muharebesi ile İngilizleri Halep’in kuzeyinde durdurmuştur. ❌<br>• <strong>D) Hicaz - Yemen:</strong> Kutsal toprakları (Mekke-Medine) korumak için savaşılan cephedir; Fahrettin Paşa’nın “Çöl Kaplanı / Medine Müdafii” unvanıyla anıldığı yerdir. ❌<br>• <strong>E) Kanal:</strong> Osmanlı’nın Süveyş Kanalı’nı alarak İngiltere’nin sömürgeleriyle bağlantısını kesmek için açtığı taarruz cephesidir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Cephe–Kahraman eşleştirmeleri EKYS’de çok sık çıkar: <strong>Irak</strong> = Halil (Kut) Paşa & Kut’ül Amare; <strong>Hicaz-Yemen</strong> = Fahrettin Paşa & Medine Müdafaası; <strong>Çanakkale</strong> = Mustafa Kemal & Cevat Çobanlı (18 Mart Kahramanı)!"
+  },
+  {
+    "id": "inkilap_d5_q11",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 11,
+    "questionText": "Aşağıdakilerden hangisi “Çanakkale Savaşı”nın sonuçlarından biri değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İtilaf Devletlerinin Ruslara gerekli askeri yardımı yapamaması"
+      },
+      {
+        "key": "B",
+        "text": "İngiltere’de hükümet değişikliğinin yaşanması"
+      },
+      {
+        "key": "C",
+        "text": "Yarım milyona yakın insanın ölmesi"
+      },
+      {
+        "key": "D",
+        "text": "İngiliz ve Fransız donanmalarının büyük kayıplar vermesi"
+      },
+      {
+        "key": "E",
+        "text": "I. Dünya Savaşı’nın süresinin kısalması"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (I. Dünya Savaşı’nın süresinin kısalması)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Çanakkale Cephesi (19 Şubat 1915 – 9 Ocak 1916), I. Dünya Savaşı'nda Osmanlı Devleti'nin kesin zafer kazandığı tek cephedir. İtilaf Devletleri boğazları geçip İstanbul'u alarak Osmanlı'yı savaş dışı bırakmayı ve Çarlık Rusyası'na yardım ulaştırmayı hedeflemiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) İtilaf Devletlerinin Ruslara gerekli askeri yardımı yapamaması:</strong> Çanakkale geçilemediği için müttefikleri Rusya'ya deniz yoluyla silah ve mühimmat ulaştıramamış, bu durum Rusya'da ekonomik krizi ve 1917 Bolşevik İhtilali'ni hızlandırmıştır. ❌<br>• <strong>B) İngiltere’de hükümet değişikliğinin yaşanması:</strong> Çanakkale yenilgisinin siyasi faturası ağır olmuş; İngiltere'de Bahriye Nazırı Winston Churchill görevinden istifa etmiş, Asquith kabinesinin sarsılmasıyla koalisyon ve hükümet değişikliği süreçleri yaşanmıştır. ❌<br>• <strong>C) Yarım milyona yakın insanın ölmesi:</strong> Kara ve deniz muharebelerinde her iki taraftan toplamda yarım milyona yakın (yaklaşık 500 bin) asker şehit/ölü, yaralı ve kayıp olarak çok ağır zayiat verilmiştir. ❌<br>• <strong>D) İngiliz ve Fransız donanmalarının büyük kayıplar vermesi:</strong> 18 Mart 1915 Deniz Zaferi'nde Nusret Mayın Gemisi'nin döşediği mayınlar ve kıyı bataryalarıyla Bouvet, Irresistible, Ocean zırhlıları batırılmış, birçok İtilaf savaş gemisi ağır hasar almıştır. ❌<br>• <strong>E) I. Dünya Savaşı’nın süresinin kısalması:</strong> Çanakkale Zaferi savaşın süresini kısaltmamış, tam tersine yaklaşık 2 yıl <strong>uzatmıştır</strong>. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Çanakkale Savaşı sorularında en sık kullanılan çeldirici “savaşın kısalması” ifadesidir. Unutma: Çanakkale Zaferi <strong>savaşı uzattı</strong>, Bulgaristan'ı İttifak bloğuna kattı, Çarlık Rusyası'nın yıkılışını hızlandırdı ve Mustafa Kemal'i tüm yurtta “Anafartalar Kahramanı” olarak tanıttı."
+  },
+  {
+    "id": "inkilap_d5_q12",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 12,
+    "questionText": "Osmanlı Devleti I. Dünya Savaşı sırasında aşağıdaki cephelerin hangisinde savaşı kaybetmesine rağmen sonunda yapılan antlaşma ile toprak kazanmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Suriye"
+      },
+      {
+        "key": "B",
+        "text": "Filistin"
+      },
+      {
+        "key": "C",
+        "text": "Kafkas"
+      },
+      {
+        "key": "D",
+        "text": "Galiçya"
+      },
+      {
+        "key": "E",
+        "text": "Kutü’l Amare"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Kafkas)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Kafkas Cephesi (1914–1918), Osmanlı Devleti'nin I. Dünya Savaşı'nda açtığı ilk cephedir. Sarıkamış Harekâtı'nda ağır kayıplar verilmiş; Erzurum, Muş, Bitlis, Trabzon ve Erzincan Rus işgaline uğramıştır. Ancak 1917 Bolşevik İhtilali sonrası Sovyet Rusya'nın savaştan çekilmesiyle 3 Mart 1918'de <strong>Brest-Litovsk Antlaşması</strong> imzalanmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Suriye:</strong> Osmanlı'nın savunma cephesidir; Mondros Ateşkesi öncesinde toprak kaybıyla sonuçlanmıştır. ❌<br>• <strong>B) Filistin:</strong> İngilizlerin üstünlüğü ve Arap isyanları nedeniyle Kudüs ve Filistin kaybedilmiştir. ❌<br>• <strong>C) Kafkas:</strong> Askerî açıdan yenilgi yaşanmasına karşın, Bolşevik İhtilali sonrası imzalanan Brest-Litovsk Antlaşması ile Rusya işgal ettiği Doğu Anadolu illerinden çekilmiş ve 1878'de kaybedilen <strong>Kars, Ardahan ve Batum (Elviye-i Selase)</strong> Osmanlı'ya geri verilmiştir. (Doğru Cevap ✔️)<br>• <strong>D) Galiçya:</strong> Osmanlı'nın müttefiklerine (Avusturya-Macaristan ve Almanya) yardım amacıyla sınırları dışında asker gönderdiği cephedir; toprak kazanımı söz konusu değildir. ❌<br>• <strong>E) Kutü’l Amare:</strong> Irak Cephesi içinde 1916'da İngilizlere karşı kazanılan büyük bir zaferdir; ancak cephenin genelinde İngilizler Bağdat'ı ele geçirmiş ve toprak kaybı yaşanmıştır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>“Askerî yenilgiye rağmen toprak kazanılan tek cephe” kalıbını gördüğünde doğrudan <strong>Kafkas Cephesi → Brest-Litovsk Antlaşması (3 Mart 1918) → Kars, Ardahan, Batum</strong> zincirini kur. Ayrıca Mustafa Kemal'in bu cephede Muş ve Bitlis'i Ruslardan geri aldığını da hatırla."
+  },
+  {
+    "id": "inkilap_d5_q13",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 13,
+    "questionText": "Osmanlı Devleti’nde Bab-ı Ali Baskını ile iktidara gelen hükümet aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ahmet Muhtar Hükümeti"
+      },
+      {
+        "key": "B",
+        "text": "Sait Halim Hükümeti"
+      },
+      {
+        "key": "C",
+        "text": "Mahmut Şevket Hükümeti"
+      },
+      {
+        "key": "D",
+        "text": "Kamil Paşa Hükümeti"
+      },
+      {
+        "key": "E",
+        "text": "Ahmet Vefik Paşa"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "✅ <strong>Doğru Cevap: C</strong> (Mahmut Şevket Hükümeti)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>23 Ocak 1913'te I. Balkan Savaşı devam ederken, Edirne'nin Bulgaristan'a bırakılacağı gerekçesiyle Enver Bey ve Talat Bey önderliğindeki İttihat ve Terakki üyeleri hükümet konağını (Bâb-ı Âli) basarak askerî darbe gerçekleştirmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Ahmet Muhtar Hükümeti:</strong> 1912'de İttihat ve Terakki'ye karşı kurulan “Büyük Kabine”dir; Bab-ı Ali Baskını'ndan önce görevden ayrılmıştır. ❌<br>• <strong>B) Sait Halim Hükümeti:</strong> Mahmut Şevket Paşa'nın 11 Haziran 1913'te suikastle öldürülmesinden <em>sonra</em> sadrazam olmuş ve Osmanlı'yı I. Dünya Savaşı'na sokan hükümete başkanlık etmiştir. ❌<br>• <strong>C) Mahmut Şevket Hükümeti:</strong> Bab-ı Ali Baskını ile Kamil Paşa istifa ettirildikten hemen sonra sadrazamlığa getirilen ve İttihat-Terakki egemenliğini başlatan hükümettir. (Doğru Cevap ✔️)<br>• <strong>D) Kamil Paşa Hükümeti:</strong> Bab-ı Ali Baskını ile iktidara gelen değil, <strong>devrilen</strong> hükümettir. ❌<br>• <strong>E) Ahmet Vefik Paşa:</strong> II. Abdülhamit döneminde (1878 ve 1882) başvekillik yapmış devlet adamıdır; Balkan Savaşları dönemiyle ilgisi yoktur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Bab-ı Ali Baskını (1913) için şu ikiliyi asla karıştırma: <strong>Devrilen = Kamil Paşa Hükümeti</strong>, <strong>Gelen = Mahmut Şevket Paşa Hükümeti</strong>. Bu baskınla İttihat ve Terakki'nin 1918'e kadar sürecek tek parti iktidarı kesinleşmiştir."
+  },
+  {
+    "id": "inkilap_d5_q14",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 14,
+    "questionText": "Aşağıdakilerden hangisi Osmanlı Devleti’nin I. Dünya Savaşı’na girmesinden sonra ortaya çıkan bir gelişme değildir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Savaşın daha geniş bir alana yayılması"
+      },
+      {
+        "key": "B",
+        "text": "Cephe sayısının artması"
+      },
+      {
+        "key": "C",
+        "text": "İttifak Devletlerinin savaştaki yükünün hafiflemesi"
+      },
+      {
+        "key": "D",
+        "text": "İngilizlerin Orta Doğu’daki çıkarlarının zedelenmesi"
+      },
+      {
+        "key": "E",
+        "text": "Rusya'nın savaşa girmek zorunda kalması"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "✅ <strong>Doğru Cevap: E</strong> (Rusya'nın savaşa girmek zorunda kalması)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı Temmuz–Ağustos 1914'te Avrupa'da başladı. Osmanlı Devleti ise 2 Ağustos 1914'te Almanya ile gizli ittifak imzaladıktan sonra 29 Ekim 1914'teki Karadeniz Baskını ile fiilen savaşa katıldı.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Savaşın daha geniş bir alana yayılması:</strong> Osmanlı'nın savaşa girmesiyle çatışmalar Avrupa dışına çıkarak Kafkasya, Orta Doğu ve Kuzey Afrika'ya yayılmıştır. ❌<br>• <strong>B) Cephe sayısının artması:</strong> Kafkas, Kanal, Çanakkale, Irak, Hicaz-Yemen ve Suriye-Filistin gibi yeni cepheler açılmıştır. ❌<br>• <strong>C) İttifak Devletlerinin savaştaki yükünün hafiflemesi:</strong> Yeni cephelerin açılmasıyla İtilaf kuvvetleri bölünmüş, özellikle Almanya'nın Avrupa cephelerindeki askerî yükü hafiflemiştir. ❌<br>• <strong>D) İngilizlerin Orta Doğu’daki çıkarlarının zedelenmesi:</strong> Kanal ve Irak cepheleri İngiltere'nin Süveyş Kanalı, Hindistan sömürge yolu ve Orta Doğu petrolleri üzerindeki güvenliğini doğrudan tehdit etmiştir. ❌<br>• <strong>E) Rusya'nın savaşa girmek zorunda kalması:</strong> Rusya, Osmanlı'nın savaşa girmesinden önce zaten Ağustos 1914'te İtilaf Devletleri safında savaşın asli taraflarından biri olarak savaşa girmiştir. (Doğru Cevap ✔️)<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Kronoloji tuzağına dikkat! I. Dünya Savaşı'nın başlangıç tarafları (Ağustos 1914) İtilaf tarafında İngiltere-Fransa-Rusya, İttifak tarafında Almanya-Avusturya-Macaristan'dır. Osmanlı (Kasım 1914) ve Bulgaristan (1915) savaşa <strong>sonradan</strong> katılmıştır."
+  },
+  {
+    "id": "inkilap_d5_q15",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 15,
+    "questionText": "Osmanlı Devleti’nin I. Dünya Savaşı’nda savaş açtığı ilk devlet aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "İngiltere"
+      },
+      {
+        "key": "B",
+        "text": "Fransa"
+      },
+      {
+        "key": "C",
+        "text": "İtalya"
+      },
+      {
+        "key": "D",
+        "text": "Rusya"
+      },
+      {
+        "key": "E",
+        "text": "Yunanistan"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Rusya)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Akdeniz'de İngiliz donanmasından kaçarak Osmanlı'ya sığınan Alman <em>Goeben</em> ve <em>Breslau</em> gemileri, <strong>Yavuz</strong> ve <strong>Midilli</strong> adlarıyla Osmanlı donanmasına katıldı. Amiral Souchon komutasındaki bu gemiler 29 Ekim 1914'te Karadeniz'e açılarak Rus limanlarını (Sivastopol, Odesa, Novorossiysk) bombaladı.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) İngiltere:</strong> Rusya'nın ardından 5 Kasım 1914'te Osmanlı'ya savaş ilan etmiştir. ❌<br>• <strong>B) Fransa:</strong> İngiltere ile birlikte 5 Kasım 1914'te Osmanlı'ya savaş ilan etmiştir. ❌<br>• <strong>C) İtalya:</strong> Savaşın başında tarafsız kalmış, 1915'te Londra Antlaşması ile İtilaf safına geçip Osmanlı'ya savaş ilan etmiştir. ❌<br>• <strong>D) Rusya:</strong> Osmanlı'nın Karadeniz baskınıyla fiilen saldırdığı ve ilk cepheyi (Kafkas Cephesi) açtığı ilk devlettir; Rusya 2 Kasım 1914'te Osmanlı'ya resmen savaş ilan etmiştir. (Doğru Cevap ✔️)<br>• <strong>E) Yunanistan:</strong> I. Dünya Savaşı'na İtilaf Devletleri safında en son katılan devletlerden biridir (1917). ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Üç “ilk”i bir arada tut: Osmanlı'nın I. Dünya Savaşı'na girmesine yol açan olay = <strong>Yavuz ve Midilli'nin Rus limanlarını bombalaması</strong>; ilk savaşılan devlet = <strong>Rusya</strong>; ilk açılan cephe = <strong>Kafkas Cephesi</strong>."
+  },
+  {
+    "id": "inkilap_d5_q16",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 16,
+    "questionText": "“Dur yolcu, bilmeden basıp geçtiğin bu topraklar bir devrin battığı yerdir.” dizeleriyle başlayan ve Çanakkale ile bütünleşen şiirin yazarı aşağıdakilerden hangisidir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Fazıl Hüsnü"
+      },
+      {
+        "key": "B",
+        "text": "Yakup Kadri"
+      },
+      {
+        "key": "C",
+        "text": "Enis Behiç"
+      },
+      {
+        "key": "D",
+        "text": "Necmettin Halil Onan"
+      },
+      {
+        "key": "E",
+        "text": "Ziya Osman"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Necmettin Halil Onan)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Çanakkale Savaşı'nın manevi mirasını simgeleyen ve Gelibolu Yarımadası'nda Kilitbahir yamacına işlenen ünlü <strong>“Bir Yolcuya” (Dur Yolcu!)</strong> şiiri, Türk edebiyatı profesörü ve şair <strong>Necmettin Halil Onan</strong> tarafından kaleme alınmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Fazıl Hüsnü (Dağlarca):</strong> Kurtuluş Savaşı'nı anlatan <em>Üç Şehitler Destanı</em> ve <em>Çanakkale Destanı</em> gibi yapıtlarıyla tanınır; ancak “Dur Yolcu” şiirinin yazarı değildir. ❌<br>• <strong>B) Yakup Kadri (Karaosmanoğlu):</strong> Millî Mücadele ve Cumhuriyet dönemini anlatan <em>Yaban</em>, <em>Sodom ve Gomore</em>, <em>Ankara</em> romanlarının yazarıdır. ❌<br>• <strong>C) Enis Behiç (Koryürek):</strong> Beş Hececiler'dendir; denizcilik ve kahramanlık temalı <em>Gemiciler</em> şiiriyle bilinir. ❌<br>• <strong>D) Necmettin Halil Onan:</strong> “Dur yolcu! Bilmeden gelip bastığın / Bu toprak, bir devrin battığı yerdir.” dizeleriyle başlayan <em>Bir Yolcuya</em> şiirinin yazarıdır. (Doğru Cevap ✔️)<br>• <strong>E) Ziya Osman (Saba):</strong> Yedi Meşaleciler topluluğunun önde gelen şairidir; bireysel ve içe dönük temalarıyla tanınır. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Çanakkale ile ilgili iki büyük şiiri karıştırma: <strong>“Çanakkale Şehitlerine”</strong> → <strong>Mehmet Akif Ersoy</strong>; <strong>“Bir Yolcuya (Dur Yolcu!)”</strong> → <strong>Necmettin Halil Onan</strong>."
+  },
+  {
+    "id": "inkilap_d5_q17",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 17,
+    "questionText": "Osmanlı Devleti, I. Dünya Savaşı’nda İngiltere’nin sömürgeleriyle olan bağlantısını kesmek amacıyla;\nI. Çanakkale,\nII. Irak,\nIII. Kafkas\nCephelerinden hangilerini açmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Yalnız I"
+      },
+      {
+        "key": "B",
+        "text": "Yalnız II"
+      },
+      {
+        "key": "C",
+        "text": "Yalnız III"
+      },
+      {
+        "key": "D",
+        "text": "I ve II"
+      },
+      {
+        "key": "E",
+        "text": "I ve III"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (I ve II)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı'nda Osmanlı Devleti; <strong>Taarruz</strong> (Kafkas, Kanal), <strong>Savunma</strong> (Çanakkale, Irak, Hicaz-Yemen, Suriye-Filistin) ve <strong>Yardım</strong> (Galiçya, Romanya, Makedonya) cephelerinde savaşmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül (Çanakkale):</strong> Testin resmî cevap anahtarında İngiltere ile mücadele edilen ve İngiliz emperyal/stratejik bağlantılarını hedefleyen cepheler kapsamında doğru kabul edilmiştir. ✔️ <em>(Not: Akademik/MEB sınıflamasında Çanakkale, İtilaf Devletleri tarafından Rusya'ya yardım götürmek için açılan bir <strong>savunma</strong> cephesidir.)</em><br>• <strong>II. Öncül (Irak):</strong> İngiltere'nin Hindistan sömürge yolu güvenliği ve Musul-Abadan petrol sahalarıyla doğrudan bağlantılı olan cephedir; testin cevap anahtarında doğru kabul edilmiştir. ✔️ <em>(Not: Akademik/MEB sınıflamasında Irak Cephesi de İngiltere tarafından açılan bir <strong>savunma</strong> cephesidir.)</em><br>• <strong>III. Öncül (Kafkas):</strong> Osmanlı'nın doğrudan Rusya'ya karşı açtığı taarruz cephesidir; temel hedefleri Kars-Ardahan-Batum'u geri almak, Bakü petrollerine ulaşmak ve Turancılık idealini gerçekleştirmektir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Önemli MEB Müfredatı Uyarısı:</strong> Bu soru kaynak testin orijinal anahtarına göre <strong>D (I ve II)</strong> olarak anahtarlanmıştır; ancak gerçek MEB/EKYS sınavında <em>“Osmanlı'nın İngiltere'nin sömürgeleriyle (Hindistan) bağlantısını kesmek amacıyla bizzat açtığı taarruz cephesi”</em> sorulursa tereddütsüz <strong>Kanal (Süveyş) Cephesi</strong>'ni işaretle! (Taarruz cephelerini <strong>“KK = Kafkas + Kanal”</strong> diye kodla.)"
+  },
+  {
+    "id": "inkilap_d5_q18",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 18,
+    "questionText": "Brest-Litovsk Antlaşması'nda “Evliye-i Selase kentleri Osmanlı Devletine bırakılacaktır.” maddesinde kastedilen şehirler aşağıdakilerden hangileridir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Diyarbakır - Erzurum - Van"
+      },
+      {
+        "key": "B",
+        "text": "Hakkari - Musul - Kerkük"
+      },
+      {
+        "key": "C",
+        "text": "Urfa - Antep - Maraş"
+      },
+      {
+        "key": "D",
+        "text": "Kars - Ardahan - Batum"
+      },
+      {
+        "key": "E",
+        "text": "İstanbul - Edirne - Tekirdağ"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "✅ <strong>Doğru Cevap: D</strong> (Kars - Ardahan - Batum)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br><strong>Elviye-i Selase</strong> (“Üç Sancak / Üç Vilayet”), 1877–1878 Osmanlı-Rus Savaşı (93 Harbi) sonrasında imzalanan Berlin Antlaşması ile Rusya'ya bırakılan, ardından 3 Mart 1918 tarihli <strong>Brest-Litovsk Antlaşması</strong> ile Sovyet Rusya tarafından Osmanlı Devleti'ne iade edilen üç stratejik şehirdir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Diyarbakır - Erzurum - Van:</strong> Vilâyât-ı Sitte (Altı Vilayet) kapsamında anılan Doğu Anadolu illerindendir; Elviye-i Selase değildir. ❌<br>• <strong>B) Hakkari - Musul - Kerkük:</strong> Irak sınırı ve Musul Meselesi (1926 Ankara Antlaşması) ile ilişkili bölgedir. ❌<br>• <strong>C) Urfa - Antep - Maraş:</strong> Kurtuluş Savaşı'nda Güney Cephesi'nde Fransızlara karşı direnen ve sırasıyla Şanlı, Gazi, Kahraman unvanlarını alan şehirlerdir. ❌<br>• <strong>D) Kars - Ardahan - Batum:</strong> Elviye-i Selase (Üç Sancak) olarak adlandırılan ve Brest-Litovsk Antlaşması'yla Osmanlı'ya geri verilen şehirlerdir. (Doğru Cevap ✔️)<br>• <strong>E) İstanbul - Edirne - Tekirdağ:</strong> Doğu Trakya ve Marmara illeridir; Brest-Litovsk ile ilgisi yoktur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br><strong>Elviye-i Selase (Kars, Ardahan, Batum)</strong> aynı zamanda <strong>Misak-ı Millî</strong>'de halk oylaması (referandum) öngörülen üç bölgeden biridir (diğer ikisi: Batı Trakya ve Arap toprakları). 1921 Moskova ve Kars Antlaşmalarıyla Batum Gürcistan'a bırakılarak Misak-ı Millî'den ilk taviz verilmiştir."
+  },
+  {
+    "id": "inkilap_d5_q19",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 19,
+    "questionText": "Türk Tarihinde “Anafartalar Kahramanı” ve “Hamidiye Kahramanı” ilan edilen şahsiyetler aşağıdakilerden hangileridir?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mustafa Kemal - Rauf Orbay"
+      },
+      {
+        "key": "B",
+        "text": "Rauf Orbay - Mustafa Kemal"
+      },
+      {
+        "key": "C",
+        "text": "İsmet İnönü - Refet Bele"
+      },
+      {
+        "key": "D",
+        "text": "Mustafa Kemal - Kazım Karabekir"
+      },
+      {
+        "key": "E",
+        "text": "Kazım Karabekir - Rauf Orbay"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (Mustafa Kemal - Rauf Orbay)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>Osmanlı'nın son savaşlarında gösterdikleri olağanüstü askerî başarılar nedeniyle bazı komutanlar halk ve basın tarafından özel kahramanlık unvanlarıyla anılmıştır.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>A) Mustafa Kemal - Rauf Orbay:</strong> Mustafa Kemal, 1915'te Çanakkale Cephesi'nde Anafartalar Grup Komutanı olarak kazandığı zaferlerle <strong>“Anafartalar Kahramanı”</strong>; Hüseyin Rauf (Orbay) ise I. Balkan Savaşı'nda (1913) <em>Hamidiye</em> kruvazörü ile Ege ve Akdeniz'de Yunan donanmasına karşı yaptığı başarılı akınlarla <strong>“Hamidiye Kahramanı”</strong> ilan edilmiştir. (Doğru Cevap ✔️)<br>• <strong>B) Rauf Orbay - Mustafa Kemal:</strong> İsimler doğrudur ancak soru kökündeki sıralamanın tersidir. ❌<br>• <strong>C) İsmet İnönü - Refet Bele:</strong> İsmet İnönü Batı Cephesi (I. ve II. İnönü) komutanı, Refet Bele ise Güney Batı Cephesi komutanı ve Trakya yüksek komiseridir; bu unvanlarla anılmazlar. ❌<br>• <strong>D) Mustafa Kemal - Kazım Karabekir:</strong> Kazım Karabekir “Şark Fatihi” ve “Yetimlerin Babası” olarak bilinir; Hamidiye Kahramanı değildir. ❌<br>• <strong>E) Kazım Karabekir - Rauf Orbay:</strong> İlk isim yanlıştır; Anafartalar Kahramanı Mustafa Kemal'dir. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Unvan eşleştirmelerini tek bakışta ezberle: <strong>Anafartalar Kahramanı = Mustafa Kemal</strong>, <strong>Hamidiye Kahramanı = Rauf Orbay</strong>, <strong>Edirne Müdafii = Şükrü Paşa</strong>, <strong>Çöl Kaplanı / Medine Müdafii = Fahrettin Paşa</strong>, <strong>Kutü'l Amare Kahramanı = Halil (Kut) Paşa</strong>, <strong>Şark Fatihi = Kazım Karabekir</strong>."
+  },
+  {
+    "id": "inkilap_d5_q20",
+    "testId": "inkilap_deneme_5",
+    "testTitle": "🔥 Soru Kampı Deneme 5: İnkılap Tarihi Karma (20 Soru)",
+    "topicId": "inkilap",
+    "topicName": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "category": "Atatürk İlkeleri ve İnkılap Tarihi",
+    "questionNumber": 20,
+    "questionText": "Birinci Dünya Savaşı’nda Osmanlı Devleti’nin paylaşılmasıyla ilgili;\nI. Londra,\nII. Saint-Jean de Maurienne\nIII. Sykes-Picot,\nIV. Mc Mahon\nAnlaşmalarından hangileri İtalya’ya Anadolu’da verilecek yerleri belirlemek amacıyla yapılmıştır?",
+    "hasImage": false,
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I ve II"
+      },
+      {
+        "key": "B",
+        "text": "I ve III"
+      },
+      {
+        "key": "C",
+        "text": "II ve III"
+      },
+      {
+        "key": "D",
+        "text": "III ve IV"
+      },
+      {
+        "key": "E",
+        "text": "I, II ve IV"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "✅ <strong>Doğru Cevap: A</strong> (I ve II)<br><br>📐 <strong>Tarihsel Bağlam & Kronoloji Koordinatı:</strong><br>I. Dünya Savaşı devam ederken İtilaf Devletleri, Osmanlı topraklarını aralarında paylaşmak üzere bir dizi <strong>Gizli Antlaşma</strong> (1915–1917) imzalamıştır. İtalya'yı kendi yanlarına çekmek ve savaşta tutmak için özellikle Anadolu'nun güney ve batı bölgeleri İtalya'ya vadedilmiştir.<br><br>🔍 <strong>Detaylı Tarihsel ve Pedagojik Analiz:</strong><br>• <strong>I. Öncül (Londra Antlaşması - 26 Nisan 1915):</strong> İtilaf Devletleri, İtalya'yı İttifak bloğundan koparıp kendi saflarına çekmek amacıyla On İki Ada ve Antalya çevresinin (Güneybatı Anadolu) İtalya'ya bırakılmasını kabul etmiştir. ✔️<br>• <strong>II. Öncül (Saint-Jean de Maurienne Antlaşması - 19 Nisan 1917):</strong> İngiltere, Fransa ve İtalya arasında yapılmış; Sykes-Picot'ta dışarıda bırakılan İtalya'yı memnun etmek için Antalya'ya ek olarak İzmir, Aydın, Muğla ve Konya çevresi (Batı ve Güneybatı Anadolu) İtalya'ya vadedilmiştir. ✔️<br>• <strong>III. Öncül (Sykes-Picot Antlaşması - 16 Mayıs 1916):</strong> İngiltere ve Fransa arasında Osmanlı'nın Orta Doğu topraklarını (Suriye, Lübnan, Irak, Ürdün, Çukurova) paylaşmak için imzalanmıştır; İtalya bu antlaşmada yer almaz. ❌<br>• <strong>IV. Öncül (Mc Mahon Antlaşması - 1915–1916):</strong> İngiltere'nin Mısır Yüksek Komiseri Henry McMahon ile Hicaz Emiri Şerif Hüseyin arasında yapılan, Arapların Osmanlı'ya isyan etmesi karşılığında bağımsız Arap devleti vadeden gizli yazışmalardır; İtalya ile ilgisi yoktur. ❌<br><br>💡 <strong>EKYS Sınav Tüyosu:</strong><br>Gizli Antlaşmalar kodlaması: <strong>İtalya'ya Anadolu vaadi = Londra (Antalya) + Saint-Jean de Maurienne (İzmir, Aydın, Konya)</strong>. Ancak Paris Barış Konferansı'nda (1919) İngiltere'nin güçlü bir İtalya istememesi üzerine İzmir İtalya'dan alınıp Yunanistan'a verilmiş, bu da İtilaf Devletleri arasındaki ilk büyük görüş ayrılığını doğurmuştur."
   }
 ];
