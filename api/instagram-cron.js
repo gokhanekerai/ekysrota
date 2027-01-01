@@ -264,22 +264,31 @@ async function publishToFacebookPage(pageId, sysToken, kind, mediaUrl, caption) 
   }
 }
 
-async function notifyOwnerTelegram(text) {
+async function notifyOwnerTelegram(text, replyMarkup = null) {
   try {
     const tgToken = process.env.TELEGRAM_BOT_TOKEN;
     const ownerId = process.env.OWNER_CHAT_ID || '1127831335';
     if (!tgToken || !ownerId) return;
+    const body = {
+      chat_id: ownerId,
+      text: String(text || '').slice(0, 3800)
+    };
+    if (replyMarkup) body.reply_markup = replyMarkup;
     await fetch(`https://api.telegram.org/bot${tgToken}/sendMessage`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        chat_id: ownerId,
-        text: String(text || '').slice(0, 3800)
-      })
+      body: JSON.stringify(body)
     });
   } catch (e) {
     console.error('Telegram alert failed:', e.message);
   }
+}
+
+function buildPendingPublishMarkup(cronKey, creationId, file) {
+  const url = `https://ekysrota.vercel.app/api/instagram-cron?key=${encodeURIComponent(cronKey)}&action=publish_pending&creationId=${encodeURIComponent(creationId)}&file=${encodeURIComponent(file || '')}`;
+  return {
+    inline_keyboard: [[{ text: '🚀 Bekleyen Gönderiyi Şimdi Yayınla', url }]]
+  };
 }
 
 function vercelWaitUntil(promise) {
@@ -309,6 +318,24 @@ module.exports = async function handler(req, res) {
       ok: false,
       error: 'Missing IG_USER_ID or IG_ACCESS_TOKEN in Vercel Environment Variables'
     });
+  }
+
+  // 0. PENDING KURTARMA MODU (?action=publish_pending&creationId=...)
+  if ((req.query && req.query.action) === 'publish_pending') {
+    const cid = String((req.query && req.query.creationId) || '').trim();
+    const pFile = String((req.query && req.query.file) || '-');
+    if (!cid) return res.status(400).json({ ok: false, error: 'Missing creationId' });
+    try {
+      const statusCode = await waitForContainer(cid, igToken, 15);
+      if (statusCode !== 'FINISHED') {
+        return res.status(202).json({ ok: false, pending: true, creationId: cid, file: pFile, statusCode });
+      }
+      const published = await graphPost(`/${igUserId}/media_publish`, { creation_id: cid, access_token: igToken });
+      await notifyOwnerTelegram(`✅ Bekleyen EKYSrota IG gönderisi yayınlandı!\nDosya: ${pFile}\nMedia ID: ${published.id}`);
+      return res.status(200).json({ ok: true, recovered: true, file: pFile, creationId: cid, mediaId: published.id });
+    } catch (recErr) {
+      return res.status(500).json({ ok: false, creationId: cid, error: recErr.message });
+    }
   }
 
   const type = String((req.query && req.query.type) || 'reel').toLowerCase();
@@ -357,9 +384,12 @@ module.exports = async function handler(req, res) {
       });
       const finishStory = async () => {
         try {
-          const statusCode = await waitForContainer(created.id, igToken, 24);
+          const statusCode = await waitForContainer(created.id, igToken, 25);
           if (statusCode !== 'FINISHED') {
-            await notifyOwnerTelegram(`⚠️ EKYSrota IG (${type}) zaman aşımı / pending\nDosya: ${currentFile}\nDurum: ${statusCode}`);
+            await notifyOwnerTelegram(
+              `⚠️ EKYSrota IG (${type}) zaman aşımı / pending\nDosya: ${currentFile}\nDurum: ${statusCode}\nCreation ID: ${created.id}\n\n👇 1 dk sonra tek tıkla yayınlayabilirsin:`,
+              buildPendingPublishMarkup(cronKey, created.id, currentFile)
+            );
             return { ok: false, pending: true, statusCode };
           }
           const published = await graphPost(`/${igUserId}/media_publish`, {
@@ -527,10 +557,13 @@ module.exports = async function handler(req, res) {
     });
     const finishReel = async () => {
       try {
-        const statusCode = await waitForContainer(created.id, igToken, 24);
+        const statusCode = await waitForContainer(created.id, igToken, 25);
         if (statusCode !== 'FINISHED') {
           const fb = await fbPromise;
-          await notifyOwnerTelegram(`⚠️ EKYSrota IG (${type}) pending (48s doldu)\nDosya: ${currentFile}\nDurum: ${statusCode}\nFB: ${fb && fb.ok ? 'OK' : (fb && fb.error) || 'ERR'}`);
+          await notifyOwnerTelegram(
+            `⚠️ EKYSrota IG (${type}) pending (50s doldu)\nDosya: ${currentFile}\nDurum: ${statusCode}\nCreation ID: ${created.id}\nFB: ${fb && fb.ok ? 'OK' : (fb && fb.error) || 'ERR'}\n\n👇 1 dk sonra tek tıkla yayınlayabilirsin:`,
+            buildPendingPublishMarkup(cronKey, created.id, currentFile)
+          );
           return { ok: false, pending: true, statusCode, facebook: fb };
         }
         const [published, fb] = await Promise.all([
