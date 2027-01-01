@@ -237,6 +237,7 @@ class EKYSApp {
   // --- MERKEZİ İSTATİSTİK HESAPLAMA MOTORU (Dashboard ve Başarı Analizi Senkron) ---
   getOverallPerformanceMetrics() {
     const history = window.storageService ? window.storageService.getQuizHistory() : [];
+    const isSoruKampi = String(categoryKey || '').includes('soru-kampi');
     const allQuestions = window.storageService ? window.storageService.getQuestions() : [];
     const totalPoolCount = allQuestions.length || 2156;
     const testHubCards = this.getTestHubCardsDefinition();
@@ -330,6 +331,7 @@ class EKYSApp {
     const wrongPool = window.storageService ? window.storageService.getWrongPool() : [];
     const favs = window.storageService ? window.storageService.getFavorites() : [];
     const history = window.storageService ? window.storageService.getQuizHistory() : [];
+    const isSoruKampi = String(categoryKey || '').includes('soru-kampi');
 
     // Tüm ekranlarla birebir uyumlu merkezi performans verileri
     const metrics = this.getOverallPerformanceMetrics();
@@ -5063,14 +5065,24 @@ class EKYSApp {
     if (modalDescEl) modalDescEl.textContent = data.desc;
 
     const history = window.storageService ? window.storageService.getQuizHistory() : [];
+    const isSoruKampi = String(categoryKey || '').includes('soru-kampi');
+    const kampResets = this.getKampResets();
 
     if (modalGridEl) {
       modalGridEl.innerHTML = data.items.map(item => {
         const questions = this.getQuestionsForFilter(item.filterKey);
         const qCount = questions.length;
 
-        // Bu alt konuya / teste ait çözülen geçmiş (Birebir kesin eşleşme)
-        const itemHistory = history.filter(h => this.isHistoryMatchForTest(h, item));
+        // Bu alt konuya / teste ait çözülen geçmiş (Birebir kesin eşleşme; Soru Kampı'nda sıfırlananlar sadece sıfırlama sonrası kayıtları gösterir)
+        const resetTs = isSoruKampi ? Number(kampResets[item.filterKey] || 0) : 0;
+        const itemHistory = history.filter(h => {
+          if (!this.isHistoryMatchForTest(h, item)) return false;
+          if (resetTs > 0) {
+            const hTs = h.date ? new Date(h.date).getTime() : 0;
+            return hTs > resetTs;
+          }
+          return true;
+        });
 
         // Bu teste ait tüm denemeler içerisinden EN YÜKSEK DOĞRU SAYISINA sahip denemeyi bul
         let bestAttempt = null;
@@ -5099,9 +5111,18 @@ class EKYSApp {
         if (item.targetSubtopic) {
           const subTests = this.getAllTestItemsForCategory(item.targetSubtopic);
           const subTotalTests = subTests.length;
+          const isTargetKamp = String(item.targetSubtopic || '').includes('soru-kampi');
           let subSolvedCount = 0;
           subTests.forEach(st => {
-            const isSolved = history.some(h => this.isHistoryMatchForTest(h, st));
+            const stResetTs = isTargetKamp ? Number(kampResets[st.filterKey] || 0) : 0;
+            const isSolved = history.some(h => {
+              if (!this.isHistoryMatchForTest(h, st)) return false;
+              if (stResetTs > 0) {
+                const hTs = h.date ? new Date(h.date).getTime() : 0;
+                return hTs > stResetTs;
+              }
+              return true;
+            });
             if (isSolved) subSolvedCount++;
           });
           const subTestRate = subTotalTests > 0 ? Math.min(100, Math.round((subSolvedCount / subTotalTests) * 100)) : 0;
@@ -5179,13 +5200,17 @@ class EKYSApp {
                 </div>
               </div>
             </div>
-            <div style="display: flex; gap: 8px; margin-top: auto;">
+            <div style="display: flex; gap: 8px; margin-top: auto; flex-wrap: wrap;">
               <button class="btn btn-primary btn-sm" style="flex: 1;" data-key="${String(item.filterKey || '').replace(/"/g, '&quot;')}" data-title="${String(item.name || '').replace(/"/g, '&quot;')}" onclick="app.startSubTopicQuiz(this.dataset.key, this.dataset.title, 'practice')">
                 🎯 Pratik Çöz
               </button>
               <button class="btn btn-secondary btn-sm" style="flex: 1;" data-key="${String(item.filterKey || '').replace(/"/g, '&quot;')}" data-title="${String(item.name || '').replace(/"/g, '&quot;')}" onclick="app.startSubTopicQuiz(this.dataset.key, this.dataset.title, 'exam')">
                 ⏱️ Sınav Modu
               </button>
+              ${isSoruKampi && bestAttempt ? `
+              <button class="btn btn-sm" style="background: rgba(239, 68, 68, 0.14); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.45); font-weight: 700; padding: 6px 10px;" title="Bu testin çözüm geçmişini sıfırla" data-cat="${String(categoryKey || '').replace(/"/g, '&quot;')}" data-key="${String(item.filterKey || '').replace(/"/g, '&quot;')}" data-title="${String(item.name || '').replace(/"/g, '&quot;')}" onclick="event.stopPropagation(); app.resetSoruKampiTest(this.dataset.cat, this.dataset.key, this.dataset.title)">
+                🔄 Sıfırla
+              </button>` : ''}
             </div>
           </div>
         `;
@@ -5198,6 +5223,48 @@ class EKYSApp {
       modal.style.display = 'flex';
       sessionStorage.setItem('ekys_last_subtopic', categoryKey);
     }
+  }
+
+  getKampResets() {
+    try {
+      const fromLocal = JSON.parse(localStorage.getItem('ekys_kamp_resets') || '{}') || {};
+      const settings = window.storageService && typeof window.storageService.getSettings === 'function'
+        ? (window.storageService.getSettings() || {})
+        : {};
+      const fromCloud = (settings && settings.kampResets && typeof settings.kampResets === 'object') ? settings.kampResets : {};
+      const merged = { ...fromCloud, ...fromLocal };
+      Object.keys(fromCloud).forEach(k => {
+        if (Number(fromCloud[k] || 0) > Number(merged[k] || 0)) merged[k] = fromCloud[k];
+      });
+      return merged;
+    } catch (e) {
+      return {};
+    }
+  }
+
+  setKampReset(filterKey, ts) {
+    if (!filterKey) return;
+    const resets = this.getKampResets();
+    resets[filterKey] = ts;
+    try {
+      localStorage.setItem('ekys_kamp_resets', JSON.stringify(resets));
+    } catch (e) {}
+    try {
+      if (window.storageService && typeof window.storageService.saveSettings === 'function') {
+        const settings = window.storageService.getSettings() || {};
+        settings.kampResets = resets;
+        window.storageService.saveSettings(settings);
+      }
+    } catch (e) {}
+  }
+
+  resetSoruKampiTest(categoryKey, filterKey, itemTitle) {
+    if (!confirm(`"${itemTitle}" testini Soru Kampı'nda sıfırlamak istediğinize emin misiniz?\n\n(Genel istatistikleriniz ve diğer menülerdeki çözüm geçmişiniz korunur.)`)) {
+      return;
+    }
+    this.setKampReset(filterKey, Date.now());
+    this.openSubTopicModal(categoryKey);
+    this.showToast(`🔄 "${itemTitle}" Soru Kampı'nda sıfırlandı! Genel istatistikleriniz korundu.`, 'success');
   }
 
   closeSubTopicModal(event) {
