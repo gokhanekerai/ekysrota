@@ -237,7 +237,6 @@ class EKYSApp {
   // --- MERKEZİ İSTATİSTİK HESAPLAMA MOTORU (Dashboard ve Başarı Analizi Senkron) ---
   getOverallPerformanceMetrics() {
     const history = window.storageService ? window.storageService.getQuizHistory() : [];
-    const isSoruKampi = String(categoryKey || '').includes('soru-kampi');
     const allQuestions = window.storageService ? window.storageService.getQuestions() : [];
     const totalPoolCount = allQuestions.length || 2156;
     const testHubCards = this.getTestHubCardsDefinition();
@@ -331,7 +330,6 @@ class EKYSApp {
     const wrongPool = window.storageService ? window.storageService.getWrongPool() : [];
     const favs = window.storageService ? window.storageService.getFavorites() : [];
     const history = window.storageService ? window.storageService.getQuizHistory() : [];
-    const isSoruKampi = String(categoryKey || '').includes('soru-kampi');
 
     // Tüm ekranlarla birebir uyumlu merkezi performans verileri
     const metrics = this.getOverallPerformanceMetrics();
