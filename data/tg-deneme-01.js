@@ -278,7 +278,7 @@ window.EKYS_TG_DENEME_01 = {
       "cat": "İnkılap Tarihi"
     },
     {
-      "q": "Hareket Ordusu (Mahmut Şevket Paşa), Kanal Cephesi (Cemal Paşa), Kut'ül Amare (Halil Paşa) ve Çanakkale (Seyit Onbaşı) eşleştirildiğinde hangi komutan dışarıda kalır?",
+      "q": "Hareket Ordusu, Kanal Cephesi, Kut'ül Amare Zaferi ve Çanakkale Muharebeleri aşağıdaki komutan ve kahramanlarla eşleştirildiğinde hangisi dışarıda kalır?",
       "o": [
         "Halil Paşa",
         "Seyit Onbaşı",
